@@ -1,0 +1,13 @@
+title: Constant-time programming
+slug: constant-time-programming
+category: mitigation
+summary: Eliminate secret-dependent timing by ensuring control flow, memory addresses, and instruction
+  latencies never depend on secret data.
+prerequisites: []
+see_also: []
+sources:
+- title: BearSSL — Constant-Time Crypto
+  url: https://www.bearssl.org/constanttime.html
+- title: 'GoFetch: Breaking Constant-Time Cryptographic Implementations Using DMPs (USENIX Security 2024)'
+  url: https://gofetch.fail/
+status: verified

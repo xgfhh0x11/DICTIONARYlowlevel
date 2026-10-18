@@ -1,0 +1,22 @@
+title: APRR (Access Protection Re-mapping Register)
+slug: aprr
+category: mitigation
+summary: Apple's custom A11+ hardware feature that indirects page-table permission bits through a per-core
+  register, letting whole groups of pages flip permissions atomically — the basis for fast W^X enforcement
+  of WebKit's JIT region and for the kernel's PPL.
+prerequisites: []
+see_also:
+- amcc-rorgn
+- pac
+- pointer-authentication
+- w-x-kernel-dep
+- ktrr
+- ppl
+sources:
+- title: APRR — Siguza's Blog
+  url: https://blog.siguza.net/APRR/
+- title: A survey of recent iOS kernel exploits — Project Zero
+  url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+- title: 'JITSploitation III: Subverting Control Flow — Project Zero'
+  url: https://googleprojectzero.blogspot.com/2020/09/jitsploitation-three.html
+status: verified

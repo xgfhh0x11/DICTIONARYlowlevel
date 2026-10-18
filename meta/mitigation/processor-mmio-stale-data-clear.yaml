@@ -1,0 +1,22 @@
+title: Processor MMIO Stale Data clear
+slug: processor-mmio-stale-data-clear
+category: mitigation
+summary: 'Intel''s mitigation for Processor MMIO Stale Data (SBDR/SBDS/DRPW/SRBDS-update): a microcode-enhanced
+  `VERW` overwrites the CPU fill buffers, and the kernel issues that clear on transitions to less-privileged
+  domains so MMIO reads cannot sample stale uncore data.'
+prerequisites:
+- mds-buffer-clear
+- microcode-mitigations
+see_also:
+- l1d-cache-flush
+- tsx-asynchronous-abort-mitigation
+sources:
+- title: Processor MMIO Stale Data Vulnerabilities (Documentation/admin-guide/hw-vuln/processor_mmio_stale_data.rst)
+    — The Linux Kernel
+  url: https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/processor_mmio_stale_data.html
+- title: Processor MMIO Stale Data Vulnerabilities advisory guidance (INTEL-SA-00615) — Intel
+  url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/processor-mmio-stale-data-vulnerabilities.html
+- title: Processor MMIO Stale Data Vulnerabilities (technical docs, FB_CLEAR = IA32_ARCH_CAPABILITIES
+    bit 17) — Intel
+  url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/processor-mmio-stale-data-vulnerabilities.html
+status: verified

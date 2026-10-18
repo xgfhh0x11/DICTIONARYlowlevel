@@ -1,0 +1,13 @@
+title: Module signature enforcement
+slug: module-signature-enforcement
+category: mitigation
+summary: The kernel can require every loadable module to carry a valid appended PKCS#7 signature from
+  a trusted key; with enforcement on, unsigned or unverifiable modules are rejected instead of merely
+  tainting the kernel.
+prerequisites: []
+see_also:
+- loadpin
+sources:
+- title: 'Linux kernel: Kernel module signing facility'
+  url: https://docs.kernel.org/admin-guide/module-signing.html
+status: verified

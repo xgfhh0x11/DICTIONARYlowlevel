@@ -1,0 +1,18 @@
+title: SLAB freelist hardening
+slug: slab-freelist-hardening
+category: mitigation
+summary: Obfuscates SLUB free-list pointers with a per-cache random XOR keyed on the pointer's own storage
+  address, breaking the classic freelist-overwrite heap primitive.
+prerequisites: []
+see_also:
+- slab-freelist-randomization
+- init-on-free
+- init-on-alloc
+- hardened-usercopy
+- glibc-safe-linking
+sources:
+- title: '[PATCH v4] mm: Add SLUB free list pointer obfuscation'
+  url: https://www.openwall.com/lists/kernel-hardening/2017/07/26/5
+- title: CONFIG_SLAB_FREELIST_HARDENED — Linux Kernel Driver DataBase
+  url: https://cateee.net/lkddb/web-lkddb/SLAB_FREELIST_HARDENED.html
+status: verified

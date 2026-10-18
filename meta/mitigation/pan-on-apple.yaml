@@ -1,0 +1,19 @@
+title: PAN (Privileged Access Never) on Apple
+slug: pan-on-apple
+category: mitigation
+summary: 'ARM''s hardware equivalent of Intel SMAP: a PSTATE bit that faults when privileged (kernel/EL1)
+  code touches user-accessible (EL0) memory, present on Apple A10 and later to blunt kernel exploits that
+  pivot through user-controlled buffers.'
+prerequisites: []
+see_also:
+- arm-privileged-access-never
+- pxn-on-apple
+- supervisor-mode-access-prevention
+sources:
+- title: 'Siguza: PAN'
+  url: https://blog.siguza.net/PAN/
+- title: 'Apple Platform Security: operating system integrity'
+  url: https://support.apple.com/guide/security/operating-system-integrity-sec8b776536b/web
+- title: 'arm64: kernel: Add support for Privileged Access Never (LWN)'
+  url: https://lwn.net/Articles/651614/
+status: verified

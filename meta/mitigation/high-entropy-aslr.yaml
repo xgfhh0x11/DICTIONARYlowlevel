@@ -1,0 +1,16 @@
+title: High Entropy ASLR (HEASLR)
+slug: high-entropy-aslr
+category: mitigation
+summary: Windows 64-bit bottom-up randomization that uses the full 64-bit address space to add far more
+  entropy to image and allocation bases than 32-bit ASLR can.
+prerequisites:
+- address-space-layout-randomization
+see_also:
+- force-randomization-for-images
+- kernel-address-space-layout-randomization
+sources:
+- title: /HIGHENTROPYVA (Support 64-Bit ASLR) — Microsoft Learn
+  url: https://learn.microsoft.com/en-us/cpp/build/reference/highentropyva-support-64-bit-aslr?view=msvc-170
+- title: Exploit protection reference — Microsoft Learn
+  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+status: verified

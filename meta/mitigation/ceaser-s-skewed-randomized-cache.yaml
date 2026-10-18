@@ -1,0 +1,20 @@
+title: CEASER-S skewed randomized cache
+slug: ceaser-s-skewed-randomized-cache
+category: mitigation
+summary: Encrypted-address LLC with per-partition keys and periodic remapping, designed to make conflict-based
+  eviction-set construction infeasible — but practically breakable.
+prerequisites:
+- ceaser-randomized-cache
+see_also:
+- scattercache
+- ceaser-randomized-cache
+sources:
+- title: Systematic Analysis of Randomization-based Protected Cache Architectures (Purnal et al., IEEE
+    S&P 2021)
+  url: https://antoonpurnal.github.io/files/pdf/SystematicAnalysis.pdf
+- title: 'CEASER: Mitigating Conflict-Based Cache Attacks via Encrypted-Address and Remapping (Qureshi,
+    MICRO 2018)'
+  url: https://dl.acm.org/doi/10.1109/MICRO.2018.00068
+- title: New Attacks and Defense for Encrypted-Address Cache (Qureshi, ISCA 2019)
+  url: https://dl.acm.org/doi/10.1145/3307650.3322246
+status: verified

@@ -1,0 +1,16 @@
+title: ptmalloc consistency checks
+slug: ptmalloc-consistency-checks
+category: mitigation
+summary: glibc's malloc (ptmalloc) sprinkles integrity assertions through `malloc.c` — unlink FD/BK validation,
+  `size` vs. `prev_size` agreement, double-linked-list checks, tcache key double-free detection and fastbin/top
+  sanity — that call `malloc_printerr` and `abort()` when heap metadata is corrupted.
+prerequisites:
+- glibc-tcache-double-free-key
+see_also:
+- glibc-safe-linking
+sources:
+- title: 'glibc source: malloc/malloc.c (unlink_chunk, tcache/fastbin checks, malloc_printerr strings)'
+  url: https://sourceware.org/git/?p=glibc.git;a=blob;f=malloc/malloc.c
+- title: Bootlin Elixir cross-reference of glibc malloc/malloc.c
+  url: https://elixir.bootlin.com/glibc/latest/source/malloc/malloc.c
+status: verified

@@ -1,0 +1,20 @@
+title: TSX Asynchronous Abort mitigation
+slug: tsx-asynchronous-abort-mitigation
+category: mitigation
+summary: TAA (CVE-2019-11135) is an MDS-class transient-execution leak via aborted Intel TSX transactions;
+  it is mitigated by clearing CPU buffers with VERW or by disabling TSX.
+prerequisites:
+- mds-buffer-clear
+- microcode-mitigations
+see_also:
+- l1d-cache-flush
+- mds-buffer-clear
+- microcode-mitigations
+sources:
+- title: Intel TSX Asynchronous Abort / CVE-2019-11135 / INTEL-SA-00270
+  url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/intel-tsx-asynchronous-abort.html
+- title: Linux kernel documentation - TAA - TSX Asynchronous Abort
+  url: https://www.infradead.org/~mchehab/kernel_docs/admin-guide/hw-vuln/tsx_async_abort.html
+- title: Red Hat - CVE-2019-11135 TSX Asynchronous Abort
+  url: https://access.redhat.com/articles/tsx-asynchronousabort
+status: verified

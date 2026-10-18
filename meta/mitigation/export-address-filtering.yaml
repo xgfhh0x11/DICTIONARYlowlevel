@@ -1,0 +1,19 @@
+title: Export Address Filtering (EAF)
+slug: export-address-filtering
+category: mitigation
+summary: EAF (and EAF+) guard reads of the export tables of key modules (kernel32, ntdll) so shellcode
+  that walks exports to resolve API addresses is detected and blocked.
+prerequisites: []
+see_also:
+- emet
+- data-execution-prevention
+- address-space-layout-randomization
+- control-flow-guard
+- arbitrary-code-guard
+- import-address-filtering
+sources:
+- title: Exploit protection reference (Microsoft Learn)
+  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+- title: Customize exploit protection (Microsoft Learn)
+  url: https://learn.microsoft.com/en-us/defender-endpoint/customize-exploit-protection
+status: verified

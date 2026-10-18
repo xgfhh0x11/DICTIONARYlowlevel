@@ -1,0 +1,18 @@
+title: zone_require
+slug: zone-require
+category: mitigation
+summary: An XNU check that a kernel pointer really belongs to the zone its type demands — turning type-confused
+  "fake objects" into instant panics.
+prerequisites: []
+see_also:
+- kalloc-type
+- kheap-segregation
+- pointer-array-isolation
+sources:
+- title: 'Towards the next generation of XNU memory safety: kalloc_type — Apple Security Research'
+  url: https://security.apple.com/blog/towards-the-next-generation-of-xnu-memory-safety/
+- title: Exploiting Intel Graphics Kernel Extensions on macOS — RET2 Systems Blog
+  url: https://blog.ret2.io/2022/06/29/pwn2own-2021-safari-sandbox-intel-graphics-exploit/
+- title: xnu osfmk/kern/kalloc.h — kalloc_data_require() / kalloc_non_data_require() declarations (apple-oss-distributions/xnu)
+  url: https://github.com/apple-oss-distributions/xnu/blob/main/osfmk/kern/kalloc.h
+status: verified

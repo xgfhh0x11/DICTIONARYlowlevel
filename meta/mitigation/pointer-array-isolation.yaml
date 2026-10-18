@@ -1,0 +1,19 @@
+title: Pointer-array isolation (OOL ports kheap)
+slug: pointer-array-isolation
+category: mitigation
+summary: XNU segregates arrays of pointers — most notably out-of-line (OOL) Mach port arrays — into their
+  own dedicated kernel heap (kheap / pointer zones), so this historically universal use-after-free reallocation
+  primitive can no longer be confused with arbitrary data objects.
+prerequisites:
+- kalloc-type
+- kheap-segregation
+see_also:
+- kalloc-type
+- kheap-segregation
+- zone-require
+sources:
+- title: 'Apple Security - Towards the next generation of XNU memory safety: kalloc_type'
+  url: https://security.apple.com/blog/towards-the-next-generation-of-xnu-memory-safety/
+- title: Project Zero - A survey of recent iOS kernel exploits
+  url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+status: verified

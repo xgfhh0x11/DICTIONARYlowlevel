@@ -1,0 +1,18 @@
+title: MDS buffer clear (VERW)
+slug: mds-buffer-clear
+category: mitigation
+summary: Repurposes the obsolete `VERW` instruction (plus a microcode update) to overwrite the CPU's internal
+  data buffers on privilege transitions, closing the Microarchitectural Data Sampling leak.
+prerequisites:
+- microcode-mitigations
+see_also:
+- l1d-cache-flush
+- processor-mmio-stale-data-clear
+- tsx-asynchronous-abort-mitigation
+- microcode-mitigations
+sources:
+- title: MDS — Microarchitectural Data Sampling — The Linux Kernel documentation
+  url: https://docs.kernel.org/admin-guide/hw-vuln/mds.html
+- title: Microarchitectural Data Sampling (MDS) mitigation — The Linux Kernel documentation
+  url: https://docs.kernel.org/arch/x86/mds.html
+status: verified

@@ -1,0 +1,19 @@
+title: Stack canaries / Stack Protector
+slug: stack-canaries-stack-protector
+category: mitigation
+summary: The compiler stores a secret guard value (`__stack_chk_guard`) between local buffers and the
+  saved return address; a sequential stack overflow must clobber the guard, and the epilogue aborts via
+  `__stack_chk_fail()` if the value changed.
+prerequisites:
+- no-execute-data-execution-prevention
+see_also:
+- stack-canaries
+sources:
+- title: 'OSDev Wiki: Stack Smashing Protector'
+  url: https://wiki.osdev.org/Stack_Smashing_Protector
+- title: '"Strong" stack protection for GCC — LWN.net'
+  url: https://lwn.net/Articles/584225/
+- title: 'MCU on Eclipse: Stack Canaries with GCC'
+  url: https://mcuoneclipse.com/2019/09/28/stack-canaries-with-gcc-checking-for-stack-overflow-at-runtime/
+status: verified
+alias_of: stack-canaries

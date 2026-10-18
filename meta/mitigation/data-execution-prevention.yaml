@@ -1,0 +1,19 @@
+title: Data Execution Prevention (DEP)
+slug: data-execution-prevention
+category: mitigation
+summary: DEP/NX marks data pages (stack, heap) non-executable so the CPU faults if control flow ever tries
+  to run injected shellcode from them — enforcing W^X.
+prerequisites: []
+see_also:
+- address-space-layout-randomization
+- control-flow-guard
+- cet-hardware-enforced-stack-protection
+- no-execute-data-execution-prevention
+sources:
+- title: Data Execution Prevention (Microsoft Learn)
+  url: https://learn.microsoft.com/en-us/windows/win32/memory/data-execution-prevention
+- title: Exploit protection reference (Microsoft Learn)
+  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+- title: NX bit — Wikipedia
+  url: https://en.wikipedia.org/wiki/NX_bit
+status: verified

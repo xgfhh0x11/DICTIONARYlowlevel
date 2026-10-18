@@ -1,0 +1,15 @@
+title: No-eXecute / Data Execution Prevention
+slug: no-execute-data-execution-prevention
+category: mitigation
+summary: A per-page hardware permission (NX/XD/XN bit) that lets the OS mark data pages non-executable,
+  so injected shellcode on the stack or heap cannot run — enforcing the W^X invariant.
+prerequisites: []
+see_also:
+- data-execution-prevention
+sources:
+- title: NX bit — Wikipedia
+  url: https://en.wikipedia.org/wiki/NX_bit
+- title: CET Shadow Stack — The Linux Kernel documentation
+  url: https://docs.kernel.org/arch/x86/shstk.html
+status: verified
+alias_of: data-execution-prevention

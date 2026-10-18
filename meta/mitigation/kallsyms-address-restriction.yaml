@@ -1,0 +1,17 @@
+title: kallsyms address restriction
+slug: kallsyms-address-restriction
+category: mitigation
+summary: Gate the runtime addresses exported by `/proc/kallsyms` (and `/proc/modules`) behind `CAP_SYSLOG`
+  and `kptr_restrict`, so unprivileged readers see symbol names with their addresses zeroed.
+prerequisites:
+- kernel-address-space-layout-randomization
+see_also:
+- kptr-restrict
+- hashed-kernel-pointers
+- dmesg-restrict
+sources:
+- title: proc_kallsyms(5) — Linux manual page
+  url: https://man7.org/linux/man-pages/man5/proc_kallsyms.5.html
+- title: Documentation for /proc/sys/kernel/ — kptr_restrict (The Linux Kernel documentation)
+  url: https://docs.kernel.org/admin-guide/sysctl/kernel.html
+status: verified

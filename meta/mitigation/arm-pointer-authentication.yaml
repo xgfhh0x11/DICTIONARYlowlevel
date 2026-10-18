@@ -1,0 +1,19 @@
+title: ARM Pointer Authentication
+slug: arm-pointer-authentication
+category: mitigation
+summary: 'Armv8.3 cryptographic CFI: sign pointers (return addresses, code/data pointers) with a keyed
+  PAC stored in unused high bits, and authenticate before use — a corrupted pointer fails the check and
+  faults on dereference.'
+prerequisites: []
+see_also:
+- arm-branch-target-identification
+- arm-pacbti
+- code-pointer-integrity
+- pac
+- pointer-authentication
+sources:
+- title: 'Project Zero: Examining Pointer Authentication on the iPhone XS'
+  url: https://projectzero.google/2019/02/examining-pointer-authentication-on.html
+- title: 'Arm Community: Enabling PAC and BTI on AArch64 for Linux'
+  url: https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/enabling-pac-and-bti-on-aarch64
+status: verified

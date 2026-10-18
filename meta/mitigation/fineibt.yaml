@@ -1,0 +1,18 @@
+title: FineIBT
+slug: fineibt
+category: mitigation
+summary: Hardens coarse hardware CFI (Intel CET IBT `endbr64` landing pads) with a fine-grained software
+  type-hash check at each indirect-call target.
+prerequisites:
+- intel-cet-indirect-branch-tracking
+- kernel-control-flow-integrity
+see_also:
+- clang-cfi
+- kernel-control-flow-integrity
+- intel-cet-indirect-branch-tracking
+sources:
+- title: 'x86/fineibt: Poison ENDBR at +0 (Linux kernel patch)'
+  url: https://www.spinics.net/lists/kernel/msg4828502.html
+- title: 'FineIBT: Fine-grain Control-flow Enforcement with Indirect Branch Tracking (arXiv 2303.16353)'
+  url: https://arxiv.org/abs/2303.16353
+status: verified

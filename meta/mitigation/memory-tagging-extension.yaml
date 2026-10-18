@@ -1,0 +1,18 @@
+title: Memory Tagging Extension (MTE)
+slug: memory-tagging-extension
+category: mitigation
+summary: 'Armv8.5-A lock-and-key memory safety: every 16-byte granule of memory carries a 4-bit *allocation
+  tag*, every pointer carries a matching 4-bit *address tag* in its top byte, and a tag mismatch on load/store
+  faults — catching use-after-free and out-of-bounds access probabilistically.'
+prerequisites: []
+see_also:
+- arm-memory-tagging-extension
+- hardware-assisted-addresssanitizer
+- memory-integrity-enforcement-enhanced-mte
+- stickytags-efficient-and-deterministic-spatial-memory-error
+sources:
+- title: 'Linux kernel: Memory Tagging Extension (MTE) in AArch64 Linux'
+  url: https://docs.kernel.org/arch/arm64/memory-tagging-extension.html
+- title: 'LWN: The Arm64 memory tagging extension in Linux'
+  url: https://lwn.net/Articles/834289/
+status: verified

@@ -1,0 +1,15 @@
+title: App Control for Business / WDAC
+slug: app-control-for-business-wdac
+category: mitigation
+summary: 'Windows'' policy-driven code-integrity enforcement (formerly Windows Defender Application Control
+  / Device Guard configurable code integrity): a machine-wide allowlist deciding which drivers and applications
+  are permitted to load, enforced by the kernel''s Code Integrity engine.'
+prerequisites: []
+see_also:
+- hypervisor-protected-code-integrity
+- code-integrity-guard
+- arbitrary-code-guard
+sources:
+- title: App Control and AppLocker Overview — Microsoft Learn
+  url: https://learn.microsoft.com/en-us/windows/security/application-security/application-control/app-control-for-business/appcontrol-and-applocker-overview
+status: verified

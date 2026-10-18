@@ -1,0 +1,18 @@
+title: Strict kernel RWX (no W+X mappings)
+slug: strict-kernel-rwx
+category: mitigation
+summary: 'Enforces W^X in kernel space: text/rodata are mapped read-only, all data is mapped non-executable,
+  so no kernel page is simultaneously writable and executable.'
+prerequisites:
+- no-execute-data-execution-prevention
+see_also:
+- pax-kernexec
+- read-only-after-init
+- module-signature-enforcement
+- kernel-control-flow-integrity
+sources:
+- title: 'Linux kernel docs: Kernel Self-Protection (Executable Memory, STRICT_KERNEL_RWX)'
+  url: https://docs.kernel.org/security/self-protection.html
+- title: 'Linux Kernel Driver DataBase: CONFIG_STRICT_KERNEL_RWX'
+  url: https://cateee.net/lkddb/web-lkddb/STRICT_KERNEL_RWX.html
+status: verified

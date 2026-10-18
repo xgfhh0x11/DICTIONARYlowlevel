@@ -1,0 +1,15 @@
+title: ARM PACBTI (combined PAC + BTI)
+slug: arm-pacbti
+category: mitigation
+summary: Armv8.1-M extension for Cortex-M that combines Pointer Authentication (signs return addresses)
+  with Branch Target Identification (landing pads), mitigating ROP and JOP together on microcontrollers.
+prerequisites:
+- arm-pointer-authentication
+- arm-branch-target-identification
+see_also: []
+sources:
+- title: 'Arm Community: Armv8.1-M PACBTI Extension'
+  url: https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/armv8-1-m-pointer-authentication-and-branch-target-identification-extension
+- title: 'Arm Community: Introducing Cortex-M52'
+  url: https://developer.arm.com/community/arm-community-blogs/b/internet-of-things-blog/posts/introducing-cortex-m52
+status: verified

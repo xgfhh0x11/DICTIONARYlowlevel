@@ -1,0 +1,17 @@
+title: ARM Memory Tagging Extension
+slug: arm-memory-tagging-extension
+category: mitigation
+summary: 'Armv8.5 lock-and-key memory safety: every 16-byte granule carries a 4-bit tag, the pointer carries
+  a matching tag in its top byte, and a mismatch on load/store faults — catching UAF and overflow probabilistically.'
+prerequisites: []
+see_also:
+- memory-tagging-extension
+sources:
+- title: 'Linux kernel: Memory Tagging Extension (MTE) in AArch64 Linux'
+  url: https://docs.kernel.org/arch/arm64/memory-tagging-extension.html
+- title: 'LLVM: MemTagSanitizer'
+  url: https://llvm.org/docs/MemTagSanitizer.html
+- title: 'LWN: The Arm64 memory tagging extension in Linux'
+  url: https://lwn.net/Articles/834289/
+status: verified
+alias_of: memory-tagging-extension

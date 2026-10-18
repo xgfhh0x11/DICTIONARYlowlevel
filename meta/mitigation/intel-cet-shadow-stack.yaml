@@ -1,0 +1,18 @@
+title: Intel CET Shadow Stack
+slug: intel-cet-shadow-stack
+category: mitigation
+summary: Hardware shadow stack that keeps a protected second copy of every return address so a stack-buffer
+  overwrite of the normal return address is caught at `RET` by a control-protection (#CP) fault, neutralizing
+  ROP.
+prerequisites: []
+see_also:
+- cet-hardware-enforced-stack-protection
+- intel-cet-supervisor-shadow-stack
+- intel-cet-indirect-branch-tracking
+- fineibt
+sources:
+- title: 'The Linux Kernel: Control-flow Enforcement Technology (CET) Shadow Stack'
+  url: https://docs.kernel.org/next/x86/shstk.html
+- title: 'The Linux Kernel v6.6: CET Shadow Stack'
+  url: https://www.kernel.org/doc/html/v6.6/arch/x86/shstk.html
+status: verified

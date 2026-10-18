@@ -1,0 +1,17 @@
+title: RANDSTRUCT structure layout randomization
+slug: randstruct-structure-layout-randomization
+category: mitigation
+summary: Build-time randomization of selected kernel struct field order (originally grsecurity/PaX `GRKERNSEC_RANDSTRUCT`,
+  now `CONFIG_RANDSTRUCT`) so attackers cannot hardcode the offset of a function pointer or credential
+  field within a structure.
+prerequisites: []
+see_also:
+- kptr-restrict
+sources:
+- title: Randomizing structure layout (LWN)
+  url: https://lwn.net/Articles/722293/
+- title: CONFIG_RANDSTRUCT_FULL (kernelconfig.io)
+  url: https://www.kernelconfig.io/config_randstruct_full
+- title: CONFIG_GCC_PLUGIN_RANDSTRUCT (Linux Kernel Driver DataBase)
+  url: https://cateee.net/lkddb/web-lkddb/GCC_PLUGIN_RANDSTRUCT.html
+status: verified

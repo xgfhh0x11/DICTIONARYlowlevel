@@ -1,0 +1,18 @@
+title: Windows Arbitrary Code Guard
+slug: windows-arbitrary-code-guard
+category: mitigation
+summary: 'ACG is a Windows process-mitigation policy that enforces a strict W^X invariant: a process can
+  neither allocate new executable memory nor make existing executable pages writable.'
+prerequisites:
+- no-execute-data-execution-prevention
+see_also:
+- arbitrary-code-guard
+sources:
+- title: Microsoft Learn - PROCESS_MITIGATION_DYNAMIC_CODE_POLICY (winnt.h)
+  url: https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_dynamic_code_policy
+- title: Microsoft Edge Blog - Mitigating arbitrary native code execution in Microsoft Edge
+  url: https://blogs.windows.com/msedgedev/2017/02/23/mitigating-arbitrary-native-code-execution/
+- title: Microsoft Learn - Exploit protection reference
+  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+status: verified
+alias_of: arbitrary-code-guard

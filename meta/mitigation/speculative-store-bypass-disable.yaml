@@ -1,0 +1,18 @@
+title: Speculative Store Bypass Disable
+slug: speculative-store-bypass-disable
+category: mitigation
+summary: SSBD sets a CPU control bit (IA32_SPEC_CTRL[SSBD]) that stops loads from speculatively bypassing
+  older, unresolved stores to overlapping addresses — the mitigation for Spectre Variant 4 (CVE-2018-3639).
+prerequisites: []
+see_also:
+- indirect-branch-restricted-speculation
+- retpoline
+- indirect-branch-prediction-barrier
+sources:
+- title: 'Ubuntu SecurityTeam KnowledgeBase: Variant 4 (Speculative Store Bypass)'
+  url: https://wiki.ubuntu.com/SecurityTeam/KnowledgeBase/Variant4
+- title: ssbd-tools README (tyhicks)
+  url: https://github.com/tyhicks/ssbd-tools/blob/master/README.md
+- title: 'Phoronix: An Initial Look At Spectre V4 Speculative Store Bypass With AMD On Linux'
+  url: https://www.phoronix.com/review/spectre4-amd-initial
+status: verified

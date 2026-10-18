@@ -1,0 +1,17 @@
+title: Block remote images
+slug: block-remote-images
+category: mitigation
+summary: A Windows process-mitigation policy that prevents a process from mapping executable images that
+  reside on a remote device such as a UNC share, removing network-path DLL hijack surface.
+prerequisites: []
+see_also:
+- block-low-integrity-images
+- code-integrity-guard
+- app-control-for-business-wdac
+- attack-surface-reduction
+sources:
+- title: PROCESS_MITIGATION_IMAGE_LOAD_POLICY (winnt.h) - Microsoft Learn
+  url: https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_image_load_policy
+- title: SetProcessMitigationPolicy (processthreadsapi.h) - Microsoft Learn
+  url: https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setprocessmitigationpolicy
+status: verified

@@ -1,0 +1,20 @@
+title: Indirect Branch Prediction Barrier
+slug: indirect-branch-prediction-barrier
+category: mitigation
+summary: IBPB is an x86 indirect-branch control (write `IA32_PRED_CMD` bit 0) that flushes the indirect
+  branch predictors at a privilege/context boundary so pre-barrier software cannot steer post-barrier
+  indirect-branch predictions — used against Spectre-v2 cross-context BTI training.
+prerequisites: []
+see_also:
+- indirect-branch-restricted-speculation
+- enhanced-ibrs
+- retpoline
+- single-thread-indirect-branch-predictors
+- indirect-target-selection-mitigation
+- microcode-mitigations
+sources:
+- title: Spectre Side Channels — The Linux Kernel documentation
+  url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
+- title: spectre.rst (kernel.org)
+  url: https://www.kernel.org/doc/Documentation/admin-guide/hw-vuln/spectre.rst
+status: verified

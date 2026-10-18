@@ -1,0 +1,16 @@
+title: ScatterCache
+slug: scattercache
+category: mitigation
+summary: 'Werner et al. (USENIX Security 2019): a randomized skewed-associative cache that uses a keyed
+  Index Derivation Function to map each (address, security domain) to a *different* set in every cache
+  way, eliminating fixed cache-set congruences so attackers cannot build static eviction sets for Prime+Probe.'
+prerequisites: []
+see_also:
+- ceaser-randomized-cache
+- ceaser-s-skewed-randomized-cache
+sources:
+- title: 'ScatterCache: Thwarting Cache Attacks via Cache Set Randomization (USENIX Security 2019)'
+  url: https://www.usenix.org/conference/usenixsecurity19/presentation/werner
+- title: ScatterCache PDF
+  url: https://gruss.cc/files/scattercache.pdf
+status: verified

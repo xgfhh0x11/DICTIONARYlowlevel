@@ -1,0 +1,42 @@
+site_name: DICTIONARYlowlevel
+site_description: A source-backed encyclopedia of low-level security techniques — public defensive sample.
+site_author: Utku Erol
+repo_url: https://github.com/xgfhh0x11/DICTIONARYlowlevel
+repo_name: xgfhh0x11/DICTIONARYlowlevel
+docs_dir: docs
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+plugins:
+  - search
+
+# Some entries cross-reference techniques that live only in the full (gated)
+# corpus, so link checking is a warning, not a hard failure, in this sample.
+validation:
+  links:
+    not_found: warn

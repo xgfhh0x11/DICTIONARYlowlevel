@@ -1,0 +1,16 @@
+title: Virtualization-Based Security (VBS)
+slug: virtualization-based-security
+category: mitigation
+summary: Windows uses the hypervisor to carve the OS into trust levels so a compromised kernel cannot
+  reach the most sensitive code and data.
+prerequisites: []
+see_also:
+- hypervisor-protected-code-integrity
+- hyperguard
+- kernel-data-protection
+- w-x-kernel-dep
+- exclaves
+sources:
+- title: Virtualization-based Security (VBS) — Microsoft Learn
+  url: https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-vbs
+status: verified

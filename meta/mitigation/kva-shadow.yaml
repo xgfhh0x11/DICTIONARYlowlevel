@@ -1,0 +1,17 @@
+title: KVA Shadow (Windows PTI)
+slug: kva-shadow
+category: mitigation
+summary: 'Windows'' kernel/user page-table isolation: run user mode with privileged kernel memory unmapped
+  so the Meltdown transient load has nothing to leak — the Windows analogue of Linux KPTI.'
+prerequisites:
+- kpti
+see_also:
+- kernel-address-space-layout-randomization
+- l1d-cache-flush
+sources:
+- title: 'Microsoft MSRC: KVA Shadow: Mitigating Meltdown on Windows'
+  url: https://www.microsoft.com/en-us/msrc/blog/2018/03/kva-shadow-mitigating-meltdown-on-windows
+- title: 'Blue Frost Security: Meltdown Reloaded: Breaking Windows KASLR by Leaking KVA Shadow Mappings
+    (arşivlenmiş kopya — Wayback Machine)'
+  url: https://web.archive.org/web/20250414175102/https://labs.bluefrostsecurity.de/blog/2020/06/30/meltdown-reloaded-breaking-windows-kaslr/
+status: verified

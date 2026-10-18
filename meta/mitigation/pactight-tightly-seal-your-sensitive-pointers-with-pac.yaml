@@ -1,0 +1,18 @@
+title: 'PACTight: Tightly Seal Your Sensitive Pointers with PAC'
+slug: pactight-tightly-seal-your-sensitive-pointers-with-pac
+category: mitigation
+summary: A PAC-based scheme that binds each sensitive pointer to a unique, location-specific modifier
+  so the pointer becomes unforgeable, non-copyable, and non-dangling — closing the PAC-reuse/replay gap
+  left by type-only signing.
+prerequisites:
+- arm-pointer-authentication
+- pac
+see_also:
+- parts-pointer-integrity-using-arm-pointer-authentication
+- pacstack-an-authenticated-call-stack
+sources:
+- title: Tightly Seal Your Sensitive Pointers with PACTight (USENIX Security 2022)
+  url: https://www.usenix.org/conference/usenixsecurity22/presentation/ismail
+- title: Tightly Seal Your Sensitive Pointers with PACTight (arXiv:2203.15121)
+  url: https://arxiv.org/abs/2203.15121
+status: verified

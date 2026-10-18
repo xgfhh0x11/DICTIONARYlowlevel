@@ -1,0 +1,22 @@
+title: 'StickyTags: Efficient and Deterministic Spatial Memory Error Mitigation'
+slug: stickytags-efficient-and-deterministic-spatial-memory-error
+category: mitigation
+summary: A VUSec design that uses ARM MTE with persistent, per-size-class tags so adjacent objects always
+  differ — turning probabilistic MTE into deterministic detection of bounded buffer overflows, at low
+  overhead.
+prerequisites:
+- arm-memory-tagging-extension
+see_also:
+- memory-tagging-extension
+- stack-canaries
+sources:
+- title: StickyTags project page — VUSec
+  url: https://www.vusec.net/projects/stickytags/
+- title: 'Sticky Tags: Efficient and Deterministic Spatial Memory Error Mitigation using Persistent Memory
+    Tags (PDF)'
+  url: https://project-theseus.nl/publication/2024/sticky-tags/sticky-tags.pdf
+- title: Sticky Tags — IEEE Xplore (IEEE S&P 2024)
+  url: https://ieeexplore.ieee.org/document/10646704
+- title: vusec/stickytags — GitHub
+  url: https://github.com/vusec/stickytags
+status: verified

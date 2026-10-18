@@ -1,0 +1,17 @@
+title: CEASER randomized cache
+slug: ceaser-randomized-cache
+category: mitigation
+summary: Encrypt the line-address-to-set mapping of the last-level cache and periodically re-key, so the
+  attacker's eviction set goes stale before it can be built — defeating conflict-based cache attacks like
+  Prime+Probe.
+prerequisites: []
+see_also:
+- ceaser-s-skewed-randomized-cache
+- scattercache
+- intel-cache-allocation-technology
+sources:
+- title: 'CEASER: Mitigating Conflict-Based Cache Attacks via Encrypted-Address and Remapping (MICRO 2018)'
+  url: https://fast.cc.gatech.edu/papers/MICRO_2018_2.pdf
+- title: 'IEEE Xplore: CEASER (MICRO 2018), DOI 10.1109/MICRO.2018.00068'
+  url: https://ieeexplore.ieee.org/document/8574585/
+status: verified

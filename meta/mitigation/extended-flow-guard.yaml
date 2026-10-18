@@ -1,0 +1,16 @@
+title: eXtended Flow Guard (XFG)
+slug: extended-flow-guard
+category: mitigation
+summary: 'XFG is a type-aware evolution of Control Flow Guard: indirect calls must match a ~55-bit hash
+  of the target function''s prototype, not just be any valid function entry.'
+prerequisites:
+- control-flow-guard
+see_also:
+- windows-extended-flow-guard
+sources:
+- title: Exploit Development - Examining XFG (Connor McGarr)
+  url: https://connormcgarr.github.io/examining-xfg/
+- title: How the MSVC Compiler Generates XFG Function Prototype Hashes (Quarkslab)
+  url: https://blog.quarkslab.com/how-the-msvc-compiler-generates-xfg-function-prototype-hashes.html
+status: verified
+alias_of: windows-extended-flow-guard

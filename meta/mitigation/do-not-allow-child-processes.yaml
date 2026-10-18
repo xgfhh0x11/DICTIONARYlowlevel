@@ -1,0 +1,17 @@
+title: Do not allow child processes
+slug: do-not-allow-child-processes
+category: mitigation
+summary: A process-mitigation policy that prevents a process from creating child processes, denying attackers
+  the common "spawn a shell/LOLBin" step after code execution.
+prerequisites: []
+see_also:
+- disable-win32k-system-calls
+- code-integrity-guard
+- arbitrary-code-guard
+- attack-surface-reduction
+sources:
+- title: UpdateProcThreadAttribute - child process policy (Microsoft Learn)
+  url: https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-updateprocthreadattribute
+- title: Exploit protection reference (Microsoft Learn)
+  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+status: verified

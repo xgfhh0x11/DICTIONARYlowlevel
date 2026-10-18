@@ -1,0 +1,13 @@
+title: eXclusive Page Frame Ownership
+slug: exclusive-page-frame-ownership
+category: mitigation
+summary: Make each physical page frame owned exclusively by kernel or user, unmapping user pages from
+  the kernel direct map so the kernel can't reach attacker data through it — defeating ret2dir.
+prerequisites: []
+see_also:
+- supervisor-mode-access-prevention
+- kpti
+sources:
+- title: Exclusive page-frame ownership — LWN.net
+  url: https://lwn.net/Articles/700647/
+status: verified

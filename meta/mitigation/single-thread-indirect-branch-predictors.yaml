@@ -1,0 +1,20 @@
+title: Single Thread Indirect Branch Predictors
+slug: single-thread-indirect-branch-predictors
+category: mitigation
+summary: STIBP isolates indirect-branch prediction between SMT sibling threads on one core, blocking cross-thread
+  Spectre v2 (branch target injection).
+prerequisites: []
+see_also:
+- indirect-branch-restricted-speculation
+- enhanced-ibrs
+- indirect-branch-prediction-barrier
+- retpoline
+- seccomp-syscall-filtering
+sources:
+- title: Spectre Side Channels — The Linux Kernel documentation
+  url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
+- title: Spectre Side Channels — spectre.rst (kernel.org)
+  url: https://www.kernel.org/doc/Documentation/admin-guide/hw-vuln/spectre.rst
+- title: Taming STIBP (LWN.net)
+  url: https://lwn.net/Articles/773118/
+status: verified

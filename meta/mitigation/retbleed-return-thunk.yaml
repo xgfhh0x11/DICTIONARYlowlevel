@@ -1,0 +1,17 @@
+title: Retbleed return thunk (jmp2ret)
+slug: retbleed-return-thunk
+category: mitigation
+summary: 'Retbleed mitigation: replace every `ret` with a `jmp` to a single return thunk that first **untrains**
+  the branch predictor (`UNTRAIN_RET` / `zen_untrain_ret`), so speculative return-target injection (Retbleed,
+  CVE-2022-29900 / CVE-2022-29901) can no longer steer returns to a gadget.'
+prerequisites:
+- retpoline
+see_also:
+- call-depth-tracking
+- srso-mitigation
+sources:
+- title: 'RETBLEED: Arbitrary Speculative Code Execution with Return Instructions (USENIX Security 2022)'
+  url: https://comsec.ethz.ch/wp-content/files/retbleed_sec22.pdf
+- title: The "Retbleed" speculative execution vulnerabilities (LWN)
+  url: https://lwn.net/Articles/900917/
+status: verified

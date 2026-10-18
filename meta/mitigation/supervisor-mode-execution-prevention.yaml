@@ -1,0 +1,15 @@
+title: Supervisor Mode Execution Prevention
+slug: supervisor-mode-execution-prevention
+category: mitigation
+summary: Intel CPU feature (CR4.SMEP, bit 20) that page-faults whenever ring-0 *fetches an instruction*
+  from a user-mapped page, killing the classic ret2usr escalation.
+prerequisites: []
+see_also:
+- supervisor-mode-access-prevention
+- pax-kernexec
+sources:
+- title: Supervisor Mode Execution Protection (SMEP) — Breaking Bits
+  url: https://breaking-bits.gitbook.io/breaking-bits/exploit-development/linux-kernel-exploit-development/supervisor-mode-execution-protection-smep
+- title: 'SMEP: What is it, and how to beat it on Windows — j00ru'
+  url: https://j00ru.vexillium.org/2011/06/smep-what-is-it-and-how-to-beat-it-on-windows/
+status: verified

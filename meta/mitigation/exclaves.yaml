@@ -1,0 +1,19 @@
+title: Exclaves (secure execution domains)
+slug: exclaves
+category: mitigation
+summary: Apple's Exclaves (surfacing in iOS 17) split sensitive resources into hardware-isolated domains
+  that the XNU kernel cannot access even when fully compromised, refactoring XNU toward a microkernel-with-secure-monitor
+  model.
+prerequisites: []
+see_also:
+- ctrr
+- arm-pointer-authentication
+- memory-domains
+- sptm
+- txm
+sources:
+- title: How Apple rearranged its XNU kernel with security exclaves (The Register)
+  url: https://www.theregister.com/2025/03/08/kernel_sanders_apple_rearranges_xnu/
+- title: Modern iOS Security Features - A Deep Dive into SPTM, TXM, and Exclaves (arXiv 2510.09272)
+  url: https://arxiv.org/pdf/2510.09272
+status: verified

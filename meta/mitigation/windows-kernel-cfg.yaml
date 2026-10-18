@@ -1,0 +1,22 @@
+title: Windows Kernel CFG
+slug: windows-kernel-cfg
+category: mitigation
+summary: 'Control Flow Guard applied to the Windows kernel: indirect calls in `ntoskrnl` are validated
+  against a kCFG bitmap of legal targets, and with HVCI the bitmap is made immutable to kernel-mode writes
+  so even an arbitrary kernel write cannot widen the target set.'
+prerequisites:
+- windows-control-flow-guard
+see_also:
+- windows-control-flow-guard
+- windows-extended-flow-guard
+- windows-hardware-enforced-stack-protection
+- kernel-control-flow-integrity
+- virtualization-based-security
+sources:
+- title: 'Connor McGarr: No Code Execution? No Problem! VBS, HVCI, and Kernel CFG'
+  url: https://connormcgarr.github.io/hvci/
+- title: 'Connor McGarr: Investigating Kernel Mode Shadow Stacks on Windows'
+  url: https://connormcgarr.github.io/km-shadow-stacks/
+- title: 'Microsoft Learn: Control Flow Guard for platform security'
+  url: https://learn.microsoft.com/en-us/windows/win32/secbp/control-flow-guard
+status: verified

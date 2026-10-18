@@ -1,0 +1,16 @@
+title: ARM Privileged Execute Never
+slug: arm-privileged-execute-never
+category: mitigation
+summary: Page-table attribute that makes user-mapped (EL0) pages non-executable at kernel (EL1) privilege
+  — the AArch64 analogue of x86 SMEP / PaX KERNEXEC, blocking ret2usr.
+prerequisites: []
+see_also:
+- arm-privileged-access-never
+- supervisor-mode-execution-prevention
+- pax-kernexec
+sources:
+- title: 'Arm: Learn the architecture - AArch64 memory model'
+  url: https://developer.arm.com/documentation/102376/latest/
+- title: 'ret2dir: Rethinking Kernel Isolation (USENIX Security 2014)'
+  url: https://cs.brown.edu/~vpk/papers/ret2dir.sec14.pdf
+status: verified

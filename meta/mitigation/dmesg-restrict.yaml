@@ -1,0 +1,14 @@
+title: dmesg_restrict
+slug: dmesg-restrict
+category: mitigation
+summary: '`kernel.dmesg_restrict` blocks unprivileged users from reading the kernel log, denying easy
+  access to KASLR/pointer leaks.'
+prerequisites: []
+see_also:
+- kptr-restrict
+- kallsyms-address-restriction
+- hashed-kernel-pointers
+sources:
+- title: kernel.rst — Documentation for /proc/sys/kernel/
+  url: https://www.kernel.org/doc/Documentation/admin-guide/sysctl/kernel.rst
+status: verified

@@ -1,0 +1,18 @@
+title: Intel Memory Protection Extensions (historical)
+slug: intel-memory-protection-extensions
+category: mitigation
+summary: 'Deprecated Skylake-era hardware bounds checking: four `BND0`-`BND3` registers plus `bndcl`/`bndcu`
+  checks inserted around pointer dereferences, removed from GCC 9, the Linux kernel (5.6), and glibc (2.35)
+  after poor performance and adoption.'
+prerequisites: []
+see_also:
+- addresssanitizer
+- cheri-capabilities
+sources:
+- title: 'Wikipedia: Intel MPX'
+  url: https://en.wikipedia.org/wiki/Intel_MPX
+- title: Intel MPX Explained (arXiv 1702.00719)
+  url: https://arxiv.org/pdf/1702.00719
+- title: 'Phoronix: Glibc 2.35 Removes The Long-Deprecated Intel MPX Support'
+  url: https://www.phoronix.com/news/Glibc-2.35-Removes-Intel-MPX
+status: verified

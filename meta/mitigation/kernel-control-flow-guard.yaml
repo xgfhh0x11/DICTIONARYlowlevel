@@ -1,0 +1,28 @@
+title: Kernel Control Flow Guard (kCFG)
+slug: kernel-control-flow-guard
+category: mitigation
+summary: Windows kernel-mode forward-edge control-flow integrity that validates the targets of indirect
+  calls against a bitmap of legitimate function entry points, with the bitmap protected by virtualization-based
+  security.
+prerequisites:
+- control-flow-guard
+- kernel-control-flow-integrity
+see_also:
+- windows-kernel-cfg
+- kernel-control-flow-integrity
+- control-flow-guard
+- windows-control-flow-guard
+- kernel-data-protection
+- hypervisor-protected-code-integrity
+- kaslr-kernel-heap-aslr
+- windows-hardware-enforced-stack-protection
+sources:
+- title: Exploring Control Flow Guard in Windows 10 (Trend Micro)
+  url: https://documents.trendmicro.com/assets/wp/exploring-control-flow-guard-in-windows10.pdf
+- title: Examining XFG — Connor McGarr
+  url: https://connormcgarr.github.io/examining-xfg/
+- title: 'Out Of Control: How KCFG and KCET Redefine Control Flow (Black Hat USA 2025)'
+  url: https://i.blackhat.com/BH-USA-25/Presentations/USA-25-McGarr-Out-Of-Control-KCFG-And-KCET.pdf
+- title: 'Bypassing Windows Kernel Mitigations: Overview (hackyboiz)'
+  url: https://hackyboiz.github.io/2024/12/08/l0ch/bypassing-kernel-mitigation-part1/en/
+status: verified

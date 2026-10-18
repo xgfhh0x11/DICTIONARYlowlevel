@@ -1,0 +1,20 @@
+title: Intel CET Supervisor Shadow Stack
+slug: intel-cet-supervisor-shadow-stack
+category: mitigation
+summary: 'The supervisor (ring-0) side of CET shadow stacks: per-privilege-level shadow-stack pointers
+  in MSRs and a protected return-address copy that turns a kernel ROP attempt into a control-protection
+  (#CP) fault, gated by `CR4.CET`.'
+prerequisites:
+- intel-cet-shadow-stack
+see_also:
+- intel-cet-indirect-branch-tracking
+- fineibt
+- kernel-control-flow-integrity
+sources:
+- title: 'The Linux Kernel: Control-flow Enforcement Technology (CET) Shadow Stack'
+  url: https://docs.kernel.org/next/x86/shstk.html
+- title: 'Connor McGarr: Investigating Kernel Mode Shadow Stacks on Windows'
+  url: https://connormcgarr.github.io/km-shadow-stacks/
+- title: 'Wikipedia: Indirect branch tracking'
+  url: https://en.wikipedia.org/wiki/Indirect_branch_tracking
+status: verified

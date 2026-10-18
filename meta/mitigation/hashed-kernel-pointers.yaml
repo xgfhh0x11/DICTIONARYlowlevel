@@ -1,0 +1,19 @@
+title: Hashed kernel pointers (%p hashing)
+slug: hashed-kernel-pointers
+category: mitigation
+summary: Since Linux 4.15 the `%p` printf specifier hashes kernel pointers with SipHash so raw kernel
+  addresses are not leaked through logs, sysfs or procfs; `%px` must be used to print a real address.
+prerequisites: []
+see_also:
+- kptr-restrict
+- dmesg-restrict
+- kallsyms-address-restriction
+- kernel-address-space-layout-randomization
+sources:
+- title: 'printk: hash addresses printed with %p — torvalds/linux@ad67b74'
+  url: https://github.com/torvalds/linux/commit/ad67b74d2469d9b82aaa572d76474c95bc484d57
+- title: hash addresses printed with %p (LWN.net)
+  url: https://lwn.net/Articles/740249/
+- title: printk-formats — The Linux Kernel documentation
+  url: https://docs.kernel.org/core-api/printk-formats.html
+status: verified

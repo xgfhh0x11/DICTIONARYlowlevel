@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/xgfhh0x11/DICTIONARYlowlevel/schema/entry.schema.json",
+  "title": "DICTIONARYlowlevel entry",
+  "description": "Structured metadata sidecar for one low-level security technique. One meta/<category>/<slug>.yaml accompanies one docs/<category>/<slug>.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "slug", "category", "summary", "prerequisites", "see_also", "sources", "status"],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Human-readable entry title (matches the docs H1)."
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Lower kebab-case identifier; must equal the filename stem."
+    },
+    "category": {
+      "type": "string",
+      "enum": ["mitigation", "etymology", "arch", "hypervisor", "kernel", "primitive", "sidechannel"],
+      "description": "Top-level grouping; must equal the parent directory name."
+    },
+    "platform": {
+      "type": "string",
+      "description": "Optional platform tag (e.g. linux, windows, apple, arm)."
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "description": "One- or two-sentence precis of the technique."
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+      "description": "Slugs of entries a reader should understand first. Must resolve within the repo."
+    },
+    "see_also": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+      "description": "Slugs of related entries. Must resolve within the repo."
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "url"],
+        "properties": {
+          "title": {"type": "string", "minLength": 1},
+          "url": {"type": "string", "pattern": "^https?://"}
+        }
+      },
+      "description": "Primary references. Every entry is source-backed."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["verified", "draft", "unverified", "deprecated"],
+      "description": "Editorial state. 'verified' = cross-checked against the cited sources."
+    },
+    "alias_of": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Optional: this entry is an alias/redirect to the given canonical slug."
+    },
+    "note": {"type": "string"},
+    "disclaimer": {"type": "string"}
+  }
+}

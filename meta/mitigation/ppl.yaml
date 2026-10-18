@@ -1,0 +1,22 @@
+title: PPL (Page Protection Layer)
+slug: ppl
+category: mitigation
+summary: PPL is a "kernel inside the kernel" in XNU that uses APRR to keep page tables and page-table-editing
+  code unreachable to ordinary kernel execution, so an attacker with kernel read/write/execute still cannot
+  rewrite page tables or process code.
+prerequisites:
+- aprr
+- ctrr
+see_also:
+- aprr
+- ctrr
+- amcc-rorgn
+- pointer-authentication
+- sptm
+- txm
+sources:
+- title: 'Project Zero - The core of Apple is PPL: Breaking the XNU kernel''s kernel'
+  url: https://projectzero.google/2020/07/the-core-of-apple-is-ppl-breaking-xnu.html
+- title: Siguza - APRR
+  url: https://siguza.github.io/APRR/
+status: verified

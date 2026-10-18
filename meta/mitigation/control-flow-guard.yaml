@@ -1,0 +1,19 @@
+title: Control Flow Guard (CFG)
+slug: control-flow-guard
+category: mitigation
+summary: 'CFG is Windows'' coarse-grained forward-edge CFI: indirect calls may only target addresses in
+  a compiler-generated bitmap of valid function entry points.'
+prerequisites: []
+see_also:
+- windows-control-flow-guard
+- extended-flow-guard
+- cet-hardware-enforced-stack-protection
+- data-execution-prevention
+- kernel-control-flow-guard
+sources:
+- title: Control Flow Guard (Microsoft Learn)
+  url: https://learn.microsoft.com/en-us/windows/win32/secbp/control-flow-guard
+- title: Exploit protection reference (Microsoft Learn)
+  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+status: verified
+alias_of: windows-control-flow-guard

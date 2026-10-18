@@ -1,0 +1,15 @@
+title: ARM Branch Target Identification
+slug: arm-branch-target-identification
+category: mitigation
+summary: 'Armv8.5 coarse-grained CFI: inside guarded pages, every indirect branch must land on a `BTI`
+  instruction or it raises a Branch Target Exception — killing JOP/ROP gadgets that start mid-function.'
+prerequisites: []
+see_also:
+- branch-target-identification
+sources:
+- title: 'Arm Community: Enabling PAC and BTI on AArch64 for Linux'
+  url: https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/enabling-pac-and-bti-on-aarch64
+- title: GCC AArch64 Options (-mbranch-protection)
+  url: https://gcc.gnu.org/onlinedocs/gcc/AArch64-Options.html
+status: verified
+alias_of: branch-target-identification

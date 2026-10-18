@@ -1,0 +1,15 @@
+title: /GS stack cookie
+slug: gs-stack-cookie
+category: mitigation
+summary: MSVC's compiler-inserted stack canary (`__security_cookie`) that detects return-address overwrites
+  from stack buffer overruns and aborts the process before the function returns.
+prerequisites: []
+see_also:
+- control-flow-guard
+- cet-hardware-enforced-stack-protection
+sources:
+- title: /GS (Buffer Security Check) — Microsoft Learn
+  url: https://learn.microsoft.com/en-us/cpp/build/reference/gs-buffer-security-check?view=msvc-170
+- title: GS cookie protection – effectiveness and limitations — MSRC
+  url: https://msrc-blog.microsoft.com/2009/03/16/gs-cookie-protection-effectiveness-and-limitations/
+status: verified

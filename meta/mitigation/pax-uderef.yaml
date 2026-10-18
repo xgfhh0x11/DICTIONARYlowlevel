@@ -1,0 +1,22 @@
+title: PaX UDEREF
+slug: pax-uderef
+category: mitigation
+summary: 'PaX/grsecurity mechanism enforcing user/kernel address-space separation in software: the kernel
+  cannot directly dereference userland pointers, defeating ret2usr/ret2dir even on CPUs without SMAP.'
+prerequisites: []
+see_also:
+- pax-kernexec
+- supervisor-mode-access-prevention
+- kpti
+- exclusive-page-frame-ownership
+- pax-grsecurity-rap
+sources:
+- title: PAX_MEMORY_UDEREF code analysis (grsecurity-101-tutorials, hardenedlinux)
+  url: https://github.com/hardenedlinux/grsecurity-101-tutorials/blob/master/grsec-code-analysis/PAX_MEMORY_UDEREF.md
+- title: 'PaX: Twelve Years of Securing Linux (grsecurity)'
+  url: https://pax.grsecurity.net/docs/PaXTeam-LATINOWARE12-PaX-linux-security.pdf
+- title: 'ret2dir: Rethinking Kernel Isolation (USENIX Security 2014)'
+  url: https://cs.brown.edu/~vpk/papers/ret2dir.sec14.pdf
+- title: grsecurity 4.12 Updates — UDEREF leverages upstream SMAP (Sept 2017)
+  url: https://grsecurity.net/grsecurity_4_12_updates
+status: verified

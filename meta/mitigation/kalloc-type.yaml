@@ -1,0 +1,21 @@
+title: kalloc_type
+slug: kalloc-type
+category: mitigation
+summary: XNU/iOS type-based kernel-heap zone segregation that constrains use-after-free reallocation by
+  isolating allocations of incompatible memory-layout signatures.
+prerequisites:
+- slab-freelist-randomization
+- kheap-segregation
+see_also:
+- pointer-array-isolation
+- kheap-segregation
+- randstruct-structure-layout-randomization
+- slab-freelist-randomization
+- grsecurity-autoslab
+- slab-freelist-hardening
+sources:
+- title: 'Towards the next generation of XNU memory safety: kalloc_type — Apple Security Research'
+  url: https://security.apple.com/blog/towards-the-next-generation-of-xnu-memory-safety/
+- title: xnu/osfmk/kern/kalloc.c — apple-oss-distributions/xnu
+  url: https://github.com/apple-oss-distributions/xnu/blob/main/osfmk/kern/kalloc.c
+status: verified

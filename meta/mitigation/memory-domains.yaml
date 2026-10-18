@@ -1,0 +1,17 @@
+title: Memory Domains (ARM emulated SMAP)
+slug: memory-domains
+category: mitigation
+summary: AArch32 partitions memory into 16 domains; the DACR gives each a 2-bit access type (No access
+  / Client / Manager), letting a kernel fault privileged access to a domain wholesale — a coarse, SMAP-like
+  control.
+prerequisites: []
+see_also:
+- supervisor-mode-access-prevention
+- arm-privileged-access-never
+- arm-privileged-execute-never
+sources:
+- title: 'ARM ARM (ARMv7-A/R): VMSA Memory access control — Domains'
+  url: https://developer.arm.com/documentation/ddi0406/b/System-Level-Architecture/Virtual-Memory-System-Architecture--VMSA-/Memory-access-control/Domains
+- title: DACR — Domain Access Control Register (Jon's Arm Reference)
+  url: https://arm.jonpalmisc.com/latest_sysreg/AArch32-dacr
+status: verified

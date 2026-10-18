@@ -1,0 +1,18 @@
+title: 'PACStack: an Authenticated Call Stack'
+slug: pacstack-an-authenticated-call-stack
+category: mitigation
+summary: A return-address protection that chains a Pointer Authentication Code (PAC) per stack frame,
+  so every return address is cryptographically bound to the entire call history — a software shadow-stack
+  equivalent without dedicated hardware.
+prerequisites:
+- arm-pointer-authentication
+- pac
+see_also:
+- parts-pointer-integrity-using-arm-pointer-authentication
+- pactight-tightly-seal-your-sensitive-pointers-with-pac
+sources:
+- title: 'PACStack: an Authenticated Call Stack (USENIX Security 2021)'
+  url: https://www.usenix.org/conference/usenixsecurity21/presentation/liljestrand
+- title: 'PACStack: an Authenticated Call Stack (arXiv:1905.10242)'
+  url: https://arxiv.org/abs/1905.10242
+status: verified

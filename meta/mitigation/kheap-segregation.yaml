@@ -1,0 +1,19 @@
+title: kheap segregation (KHEAP_DATA_BUFFERS / KHEAP_DEFAULT / KHEAP_KEXT / KHEAP_TEMP)
+slug: kheap-segregation
+category: mitigation
+summary: XNU partitions the kernel heap into separate namespaces so attacker-controlled data buffers can
+  never share virtual address space with kernel objects, defeating cross-type heap grooming and UAF reallocation.
+prerequisites:
+- strict-kernel-rwx
+- read-only-after-init
+see_also:
+- ktrr
+- arm-pointer-authentication
+- memory-integrity-enforcement-enhanced-mte
+- kalloc-type
+sources:
+- title: 'Towards the next generation of XNU memory safety: kalloc_type — Apple Security Research'
+  url: https://security.apple.com/blog/towards-the-next-generation-of-xnu-memory-safety/
+- title: xnu/osfmk/kern/kalloc.c — apple-oss-distributions/xnu
+  url: https://github.com/apple-oss-distributions/xnu/blob/main/osfmk/kern/kalloc.c
+status: verified

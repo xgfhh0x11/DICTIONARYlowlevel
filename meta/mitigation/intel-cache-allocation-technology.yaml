@@ -1,0 +1,18 @@
+title: Intel Cache Allocation Technology
+slug: intel-cache-allocation-technology
+category: mitigation
+summary: Intel RDT feature that partitions shared LLC (and L2) capacity per Class of Service via capacity
+  bitmasks, used defensively to isolate a victim's cache footprint and blunt contention- and eviction-based
+  side channels.
+prerequisites: []
+see_also:
+- scattercache
+- ceaser-randomized-cache
+sources:
+- title: 'The Linux Kernel: User Interface for Resource Control (resctrl)'
+  url: https://www.kernel.org/doc/Documentation/x86/resctrl.rst
+- title: 'Intel: Usage Models for Cache Allocation Technology (Xeon E5 v4)'
+  url: https://www.intel.com/content/www/us/en/developer/articles/technical/cache-allocation-technology-usage-models.html
+- title: 'LWN.net: Intel Cache Allocation Technology'
+  url: https://lwn.net/Articles/703657/
+status: verified

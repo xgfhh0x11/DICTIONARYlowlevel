@@ -1,0 +1,18 @@
+title: Kernel Control-Flow Integrity (kCFI)
+slug: kernel-control-flow-integrity
+category: mitigation
+summary: 'Compiler-enforced forward-edge CFI for the Linux kernel: every indirect call checks a type-id
+  hash stored before the target, so a corrupted function pointer can only reach functions of the matching
+  prototype.'
+prerequisites: []
+see_also:
+- clang-cfi
+- fineibt
+sources:
+- title: Control flow integrity in the kernel (KCFI) — Android Open Source Project
+  url: https://source.android.com/docs/security/test/kcfi
+- title: Control Flow Integrity — Clang documentation
+  url: https://clang.llvm.org/docs/ControlFlowIntegrity.html
+- title: Control-flow integrity for the kernel (LWN.net)
+  url: https://lwn.net/Articles/810077/
+status: verified

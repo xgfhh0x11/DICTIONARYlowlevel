@@ -1,0 +1,23 @@
+title: Indirect Target Selection mitigation
+slug: indirect-target-selection-mitigation
+category: mitigation
+summary: ITS (CVE-2024-28956, INTEL-SA-01153) is a 2025-disclosed Intel branch-predictor flaw where indirect-branch/RET
+  predictions for instructions in a cacheline's lower half can be selected from a different branch; the
+  kernel mitigates it with aligned thunks, retpolines and RSB stuffing.
+prerequisites:
+- indirect-branch-prediction-barrier
+- indirect-branch-restricted-speculation
+see_also:
+- indirect-branch-prediction-barrier
+- indirect-branch-restricted-speculation
+- enhanced-ibrs
+- retpoline
+- retbleed-return-thunk
+- call-depth-tracking
+- microcode-mitigations
+sources:
+- title: Indirect Target Selection (ITS) — The Linux Kernel documentation
+  url: https://docs.kernel.org/admin-guide/hw-vuln/indirect-target-selection.html
+- title: CVE-2024-28956 — Debian security tracker
+  url: https://security-tracker.debian.org/tracker/CVE-2024-28956
+status: verified

@@ -1,0 +1,18 @@
+title: init_on_free
+slug: init-on-free
+category: mitigation
+summary: Linux boot-time hardening that zeroes page-allocator and slab memory at free time, shrinking
+  the lifetime of freed data to defeat infoleaks, cold-boot recovery, and use-after-free reads.
+prerequisites: []
+see_also:
+- init-on-alloc
+- slab-freelist-hardening
+- hardened-usercopy
+- stack-variable-auto-init
+- structleak-structure-auto-init
+sources:
+- title: add init_on_alloc/init_on_free boot options (LWN.net)
+  url: https://lwn.net/Articles/791380/
+- title: CONFIG_INIT_ON_FREE_DEFAULT_ON (Linux Kernel Driver DataBase)
+  url: https://cateee.net/lkddb/web-lkddb/INIT_ON_FREE_DEFAULT_ON.html
+status: verified

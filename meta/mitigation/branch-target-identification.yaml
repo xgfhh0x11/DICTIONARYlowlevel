@@ -1,0 +1,25 @@
+title: Branch Target Identification (BTI)
+slug: branch-target-identification
+category: mitigation
+summary: ARMv8.5-A control-flow integrity that forces indirect branches in guarded pages to land only
+  on a `BTI` "landing pad", breaking jump-oriented programming.
+prerequisites: []
+see_also:
+- intel-cet-indirect-branch-tracking
+- control-flow-enforcement-for-indirect-branch
+- arm-pacbti
+- pointer-authentication
+- arm-branch-target-identification
+- fineibt
+- pacstack-an-authenticated-call-stack
+- shadowcallstack
+sources:
+- title: 'Arm A64 ISA — BTI: Branch Target Identification'
+  url: https://developer.arm.com/documentation/ddi0596/2021-03/Base-Instructions/BTI--Branch-Target-Identification-
+- title: 'LWN — arm64: Branch Target Identification support'
+  url: https://lwn.net/Articles/815116/
+- title: 'Arm Community: Enabling PAC and BTI on AArch64 for Linux'
+  url: https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/enabling-pac-and-bti-on-aarch64
+- title: GCC AArch64 Options (-mbranch-protection)
+  url: https://gcc.gnu.org/onlinedocs/gcc/AArch64-Options.html
+status: verified

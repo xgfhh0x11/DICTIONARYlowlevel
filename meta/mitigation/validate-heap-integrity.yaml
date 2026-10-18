@@ -1,0 +1,12 @@
+title: Validate heap integrity
+slug: validate-heap-integrity
+category: mitigation
+summary: Heap metadata corruption tespit edildiğinde bir process'i terminate eden, saldırganlara groom
+  edecek stabil bir heap vermeyen bir Windows exploit-protection mitigation'ı.
+prerequisites: []
+see_also:
+- guard-pages
+sources:
+- title: Exploit protection reference — Validate heap integrity (Microsoft Learn)
+  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+status: verified

@@ -1,0 +1,25 @@
+title: Windows Control Flow Guard
+slug: windows-control-flow-guard
+category: mitigation
+summary: Compiler + OS forward-edge control-flow integrity that constrains every indirect call to a precomputed
+  set of valid function-entry targets, so a corrupted function pointer can only reach a legal entry point
+  or terminate the process.
+prerequisites:
+- address-space-layout-randomization
+see_also:
+- windows-extended-flow-guard
+- windows-kernel-cfg
+- windows-hardware-enforced-stack-protection
+- clang-cfi
+- control-flow-guard
+- kernel-control-flow-guard
+sources:
+- title: 'Microsoft Learn: Control Flow Guard for platform security'
+  url: https://learn.microsoft.com/en-us/windows/win32/secbp/control-flow-guard
+- title: 'Microsoft Learn: /guard (Enable Control Flow Guard)'
+  url: https://learn.microsoft.com/en-us/cpp/build/reference/guard-enable-control-flow-guard?view=msvc-170
+- title: 'Microsoft Learn: /GUARD (Enable Guard Checks)'
+  url: https://learn.microsoft.com/en-us/cpp/build/reference/guard-enable-guard-checks?view=msvc-170
+- title: 'Microsoft Learn: Exploit protection reference'
+  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+status: verified

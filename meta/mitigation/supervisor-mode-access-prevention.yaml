@@ -1,0 +1,17 @@
+title: Supervisor Mode Access Prevention
+slug: supervisor-mode-access-prevention
+category: mitigation
+summary: Intel CPU feature (CR4.SMAP, bit 21) that faults when ring-0 *reads or writes* a user-accessible
+  page, unless the kernel opts in via EFLAGS.AC (STAC/CLAC).
+prerequisites: []
+see_also:
+- supervisor-mode-execution-prevention
+- pax-uderef
+- hardened-usercopy
+- arm-privileged-access-never
+sources:
+- title: 'x86: Supervisor Mode Access Prevention (LWN)'
+  url: https://lwn.net/Articles/517251/
+- title: Supervisor mode access prevention (LWN)
+  url: https://lwn.net/Articles/517475/
+status: verified

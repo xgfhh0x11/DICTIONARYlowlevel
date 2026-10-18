@@ -1,0 +1,20 @@
+title: Call Depth Tracking (RSB underflow)
+slug: call-depth-tracking
+category: mitigation
+summary: Linux Retbleed mitigation that accounts call depth per-CPU and stuffs the Return Stack Buffer
+  before it underflows, preventing speculative returns from falling back to the attacker-poisonable BTB
+  on Intel Skylake.
+prerequisites: []
+see_also:
+- retbleed-return-thunk
+- retpoline
+- enhanced-ibrs
+- indirect-branch-prediction-barrier
+sources:
+- title: 'LWN: x86/retbleed: Call depth tracking mitigation'
+  url: https://lwn.net/Articles/901712/
+- title: 'LWN: The Retbleed speculative execution vulnerabilities'
+  url: https://lwn.net/Articles/900917/
+- title: 'lkddb: CONFIG_MITIGATION_CALL_DEPTH_TRACKING'
+  url: https://cateee.net/lkddb/web-lkddb/MITIGATION_CALL_DEPTH_TRACKING.html
+status: verified

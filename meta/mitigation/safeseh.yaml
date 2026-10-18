@@ -1,0 +1,16 @@
+title: SafeSEH
+slug: safeseh
+category: mitigation
+summary: A compile/link-time Windows defense that embeds a read-only table of an image's legitimate exception-handler
+  entry points so the OS can reject a corrupted SEH handler pointer before dispatching to it.
+prerequisites:
+- gs-stack-cookie
+see_also:
+- sehop
+- data-execution-prevention
+sources:
+- title: /SAFESEH (Image has Safe Exception Handlers) — Microsoft Learn
+  url: https://learn.microsoft.com/en-us/cpp/build/reference/safeseh-image-has-safe-exception-handlers?view=msvc-170
+- title: Preventing the Exploitation of SEH Overwrites with SEHOP — Microsoft MSRC
+  url: https://www.microsoft.com/en-us/msrc/blog/2009/02/preventing-the-exploitation-of-structured-exception-handler-seh-overwrites-with-sehop
+status: verified

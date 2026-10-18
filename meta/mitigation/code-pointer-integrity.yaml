@@ -1,0 +1,22 @@
+title: Code-Pointer Integrity
+slug: code-pointer-integrity
+category: mitigation
+summary: Isolate all code pointers (and pointers that may reach them) into a protected safe region, giving
+  a guaranteed defense against control-flow hijacking; SafeStack is its shipped component.
+prerequisites: []
+see_also:
+- safestack
+- clang-cfi
+- cheri-capabilities
+- address-space-layout-randomization
+- pointer-authentication
+- shadowcallstack
+sources:
+- title: Code-Pointer Integrity (Kuznetsov et al., OSDI 2014)
+  url: https://dslab.epfl.ch/pubs/cpi.pdf
+- title: SafeStack — Clang documentation
+  url: https://clang.llvm.org/docs/SafeStack.html
+- title: 'Missing the Point(er): On the Effectiveness of Code Pointer Integrity (Evans et al., IEEE S&P
+    2015)'
+  url: https://www.ll.mit.edu/sites/default/files/publication/doc/2018-04/2015_5_18_OkhraviH_Oakland_FP.pdf
+status: verified

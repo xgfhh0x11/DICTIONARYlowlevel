@@ -1,0 +1,17 @@
+title: CTRR (Configurable Text Read-Only Region)
+slug: ctrr
+category: mitigation
+summary: 'CTRR is Apple''s A12+ hardware-enforced successor to KTRR: the memory controller locks the kernel
+  text/RO region so kernel code can never be modified, even by ring-0 attackers.'
+prerequisites: []
+see_also:
+- amcc-rorgn
+- arm-pointer-authentication
+- ktrr
+- ppl
+sources:
+- title: KTRR (Siguza)
+  url: https://siguza.github.io/KTRR/
+- title: KTRW - The journey to build a debuggable iPhone (Project Zero)
+  url: https://projectzero.google/2019/10/ktrw-journey-to-build-debuggable-iphone.html
+status: verified

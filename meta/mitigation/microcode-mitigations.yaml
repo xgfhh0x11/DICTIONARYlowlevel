@@ -1,0 +1,22 @@
+title: Microcode mitigations
+slug: microcode-mitigations
+category: mitigation
+summary: 'Many CPU-vulnerability mitigations need a microcode update first: the patch adds the primitive
+  (a buffer-clearing VERW, an extended IBPB) that kernel software then drives — without it the kernel
+  can only manage a best-effort or "Vulnerable: no microcode" state.'
+prerequisites: []
+see_also:
+- enhanced-ibrs
+- indirect-branch-prediction-barrier
+- mds-buffer-clear
+- srso-mitigation
+- processor-mmio-stale-data-clear
+- retbleed-return-thunk
+sources:
+- title: 'Linux kernel: MDS — Microarchitectural Data Sampling'
+  url: https://docs.kernel.org/admin-guide/hw-vuln/mds.html
+- title: 'Linux kernel: Speculative Return Stack Overflow (SRSO)'
+  url: https://docs.kernel.org/admin-guide/hw-vuln/srso.html
+- title: 'Linux kernel: Hardware vulnerabilities (index)'
+  url: https://docs.kernel.org/admin-guide/hw-vuln/index.html
+status: verified

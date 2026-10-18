@@ -1,0 +1,17 @@
+title: kptr_restrict
+slug: kptr-restrict
+category: mitigation
+summary: A sysctl that redacts kernel pointers printed via the `%pK` format specifier (to `0`), denying
+  unprivileged userspace the address leaks that derandomize KASLR.
+prerequisites:
+- kernel-address-space-layout-randomization
+see_also:
+- kallsyms-address-restriction
+- hashed-kernel-pointers
+- dmesg-restrict
+sources:
+- title: Documentation for /proc/sys/kernel/ — kptr_restrict (The Linux Kernel documentation)
+  url: https://docs.kernel.org/admin-guide/sysctl/kernel.html
+- title: proc(5) — Linux manual page
+  url: https://man7.org/linux/man-pages/man5/proc.5.html
+status: verified

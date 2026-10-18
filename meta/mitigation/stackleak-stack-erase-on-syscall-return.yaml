@@ -1,0 +1,18 @@
+title: STACKLEAK stack erase on syscall return
+slug: stackleak-stack-erase-on-syscall-return
+category: mitigation
+summary: A GCC-plugin hardening (ported from grsecurity/PaX) that poisons the used part of the kernel
+  stack on every return to userspace, killing uninitialized-stack infoleaks and shrinking the lifetime
+  of sensitive stack data.
+prerequisites: []
+see_also:
+- stack-variable-auto-init
+- structleak-structure-auto-init
+- hardened-usercopy
+- kernel-address-space-layout-randomization
+sources:
+- title: 'Linux kernel docs: Kernel Self-Protection (Memory poisoning, CONFIG_KSTACK_ERASE)'
+  url: https://docs.kernel.org/security/self-protection.html
+- title: 'LWN: Introduce the STACKLEAK feature and a test for it'
+  url: https://lwn.net/Articles/735584/
+status: verified

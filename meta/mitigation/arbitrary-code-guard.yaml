@@ -1,0 +1,19 @@
+title: Arbitrary Code Guard (ACG)
+slug: arbitrary-code-guard
+category: mitigation
+summary: 'A process mitigation that makes code pages immutable: existing executable memory cannot be made
+  writable, and new unsigned executable memory cannot be created.'
+prerequisites: []
+see_also:
+- control-flow-guard
+- code-integrity-guard
+sources:
+- title: PROCESS_MITIGATION_DYNAMIC_CODE_POLICY (winnt.h) - Microsoft Learn
+  url: https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_dynamic_code_policy
+- title: 'ProcessDynamicCodePolicy: Arbitrary Code Guard (ACG) - ired.team'
+  url: https://www.ired.team/offensive-security/defense-evasion/acg-arbitrary-code-guard-processdynamiccodepolicy
+- title: Mitigating arbitrary native code execution in Microsoft Edge - Microsoft Edge Blog
+  url: https://blogs.windows.com/msedgedev/2017/02/23/mitigating-arbitrary-native-code-execution/
+- title: Exploit protection reference - Microsoft Learn
+  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+status: verified

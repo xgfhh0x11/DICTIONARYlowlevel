@@ -1,0 +1,15 @@
+title: Control-flow Enforcement for indirect branch (CET IBT)
+slug: control-flow-enforcement-for-indirect-branch
+category: mitigation
+summary: Intel CET Indirect Branch Tracking requires every indirect-branch target to begin with an ENDBRANCH
+  instruction, enforcing forward-edge control flow in hardware.
+prerequisites: []
+see_also:
+- intel-cet-indirect-branch-tracking
+sources:
+- title: A Technical Look at Intel's Control-flow Enforcement Technology (Intel)
+  url: https://www.intel.com/content/www/us/en/developer/articles/technical/technical-look-control-flow-enforcement-technology.html
+- title: Understanding Hardware-enforced Stack Protection (Microsoft)
+  url: https://techcommunity.microsoft.com/blog/windowsosplatform/understanding-hardware-enforced-stack-protection/1247815
+status: verified
+alias_of: intel-cet-indirect-branch-tracking
