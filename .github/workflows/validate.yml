@@ -17,6 +17,8 @@ jobs:
         run: pip install -r requirements.txt
       - name: Validate entries against the schema
         run: python tools/validate.py
+      - name: Check the generated catalog is in sync
+        run: python tools/gen_catalog.py --check
 
   build:
     runs-on: ubuntu-latest

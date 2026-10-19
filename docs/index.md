@@ -26,6 +26,8 @@ for the full scope and the data model.
 
 ## Browse
 
+Start with the **[Catalog](catalog.md)** — a one-page, auto-generated overview of all 150 entries with their summaries, the cross-reference graph, and the most-referenced entries to read first.
+
 Use the navigation sidebar, or the search box, to move through the
 **mitigation** entries — from ASLR, DEP, CFI, CET, PAC, and MTE to the kernel
 hardening, speculative-execution mitigations, and platform integrity features.

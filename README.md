@@ -1,13 +1,20 @@
 # DICTIONARYlowlevel
 
-A source-backed encyclopedia of low-level security techniques — each entry a
+[![validate](https://github.com/xgfhh0x11/DICTIONARYlowlevel/actions/workflows/validate.yml/badge.svg)](https://github.com/xgfhh0x11/DICTIONARYlowlevel/actions/workflows/validate.yml)
+[![pages](https://github.com/xgfhh0x11/DICTIONARYlowlevel/actions/workflows/pages.yml/badge.svg)](https://xgfhh0x11.github.io/DICTIONARYlowlevel/)
+[![entries](https://img.shields.io/badge/entries-150-indigo)](https://xgfhh0x11.github.io/DICTIONARYlowlevel/catalog/)
+[![license CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-blue)](LICENSE)
+
+**ð Live site: <https://xgfhh0x11.github.io/DICTIONARYlowlevel/>** Â· [Full catalog](https://xgfhh0x11.github.io/DICTIONARYlowlevel/catalog/)
+
+A source-backed encyclopedia of low-level security techniques â each entry a
 short, cross-referenced, cited card over kernel, hypervisor, microarchitecture,
 and firmware security.
 
 This repository is the **public defensive sample**: it ships the framework (the
 entry schema, a validating CI, and the MkDocs site) together with the full
-**defense** half of the corpus. The complete corpus — which also contains
-offensive primitives, exploitation case studies, and bypass techniques — is
+**defense** half of the corpus. The complete corpus â which also contains
+offensive primitives, exploitation case studies, and bypass techniques â is
 maintained separately and is access-gated. Nothing here is a weaponized how-to.
 
 - **In this repo:** 150 hardening / mitigation / detection entries, plus the
@@ -34,6 +41,12 @@ and `status` records how far a claim has been verified. See
 [`schema/README.md`](schema/README.md) for the field reference and
 [`schema/entry.schema.json`](schema/entry.schema.json) for the formal schema.
 
+The [catalog](https://xgfhh0x11.github.io/DICTIONARYlowlevel/catalog/) renders that
+graph at a glance — the 623 cross-reference edges, the 274 distinct sources, and
+the most-referenced hub entries — all regenerated from the sidecars by
+`tools/gen_catalog.py`, which CI re-runs with `--check` so the page can never
+drift from the data.
+
 > Cross-references that point into the full (gated) corpus have been removed from
 > this sample so every shipped entry is self-contained and every internal link
 > resolves.
@@ -54,8 +67,14 @@ and `status` records how far a claim has been verified. See
 ```bash
 pip install -r requirements.txt
 python tools/validate.py      # schema + invariant check
+python tools/gen_catalog.py   # regenerate docs/catalog.md from meta/
 mkdocs serve                  # preview the site at http://127.0.0.1:8000
 ```
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry shape, the house rules, and
+the validator contract. Scope is the published defensive set only.
 
 ## License
 

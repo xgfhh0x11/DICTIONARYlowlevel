@@ -1,6 +1,7 @@
 site_name: DICTIONARYlowlevel
 site_description: A source-backed encyclopedia of low-level security techniques — public defensive sample.
 site_author: Utku Erol
+site_url: https://xgfhh0x11.github.io/DICTIONARYlowlevel/
 repo_url: https://github.com/xgfhh0x11/DICTIONARYlowlevel
 repo_name: xgfhh0x11/DICTIONARYlowlevel
 docs_dir: docs
@@ -17,6 +18,8 @@ theme:
     - navigation.top
     - search.highlight
     - content.code.copy
+    - navigation.indexes
+    - toc.follow
 
 markdown_extensions:
   - admonition
