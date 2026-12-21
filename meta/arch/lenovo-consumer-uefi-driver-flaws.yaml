@@ -1,0 +1,16 @@
+title: "Lenovo consumer UEFI driver flaws (CVE-2021-3970 / CVE-2021-3971 / CVE-2021-3972)"
+slug: lenovo-consumer-uefi-driver-flaws
+category: arch
+summary: ESET found three UEFI bugs in 100+ Lenovo consumer notebooks -- LenovoVariableSmm unvalidated-pointer SMRAM read/write, plus manufacturing drivers left active that disable SPI flash protection and UEFI Secure Boot via NVRAM variables.
+prerequisites:
+  - commbuffer-smm-pointer-not-in-smram
+see_also:
+  - insyde-int15servicesmm-smm-callout
+  - spi-flash-bios-write-protection-misconfig
+  - uefi-firmware-implant
+sources:
+  - title: 'ESET WeLiveSecurity: When "secure" isn''t secure at all -- UEFI vulnerabilities in Lenovo consumer laptops'
+    url: https://www.welivesecurity.com/2022/04/19/when-secure-isnt-secure-uefi-vulnerabilities-lenovo-consumer-laptops/
+  - title: "NVD: CVE-2021-3970"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-3970
+status: verified

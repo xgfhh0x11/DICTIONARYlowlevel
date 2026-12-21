@@ -1,0 +1,22 @@
+title: Many-sided Rowhammer
+slug: many-sided-rowhammer
+category: arch
+summary: >-
+  Hammer many aggressor rows (often 4-20+) in one bank to overflow the in-DRAM
+  Target Row Refresh sampler, so some aggressors escape mitigation and still
+  flip their victims, re-breaking TRR-protected DDR4.
+prerequisites:
+  - rowhammer
+  - double-sided-rowhammer
+  - dram-bank-row-addressing-reverse-engineering
+see_also:
+  - trrespass
+  - blacksmith
+  - half-double
+  - single-sided-rowhammer
+sources:
+  - title: "TRRespass: Exploiting the Many Sides of Target Row Refresh (IEEE S&P 2020)"
+    url: "https://download.vusec.net/papers/trrespass_sp20.pdf"
+  - title: "TRRespass (VUSec)"
+    url: "https://www.vusec.net/projects/trrespass/"
+status: verified

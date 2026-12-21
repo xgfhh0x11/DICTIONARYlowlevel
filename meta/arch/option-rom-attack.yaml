@@ -1,0 +1,12 @@
+title: Option ROM attack
+slug: option-rom-attack
+category: arch
+summary: Subverting the firmware on a PCI/PCIe expansion card so attacker code runs during boot, below the OS, with optional persistence into platform firmware.
+prerequisites: []
+see_also: [pcileech, firewire-dma-attack, iommu-bypass-via-device-hotplug]
+sources:
+  - title: "Hacking the Extensible Firmware Interface (Heasman, Black Hat USA 2007)"
+    url: https://blackhat.com/presentations/bh-usa-07/Heasman/Presentation/bh-usa-07-heasman.pdf
+  - title: "Malicious code execution in PCI expansion ROM (Infosec Institute)"
+    url: https://resources.infosecinstitute.com/topic/pci-expansion-rom/
+status: verified

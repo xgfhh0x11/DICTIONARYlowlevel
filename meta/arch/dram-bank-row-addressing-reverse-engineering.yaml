@@ -1,0 +1,23 @@
+title: DRAM bank/row addressing reverse-engineering
+slug: dram-bank-row-addressing-reverse-engineering
+category: arch
+summary: >-
+  Recover the undocumented memory-controller functions that map a physical
+  address to (channel, rank, bank, row) using only row-buffer conflict timing,
+  so attacks can place addresses in the same bank and adjacent rows.
+prerequisites:
+  - row-buffer-conflict-timing
+see_also:
+  - double-sided-rowhammer
+  - knock-knock
+  - rowhammer
+  - many-sided-rowhammer
+  - drammer
+sources:
+  - title: "DRAMA: Exploiting DRAM Addressing for Cross-CPU Attacks (USENIX Security 2016)"
+    url: "https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/pessl"
+  - title: "DRAMA preprint (arXiv:1511.08756)"
+    url: "https://arxiv.org/abs/1511.08756"
+  - title: "Knock-Knock: Black-Box, Platform-Agnostic DRAM Address-Mapping Reverse Engineering"
+    url: "https://arxiv.org/pdf/2509.19568"
+status: verified

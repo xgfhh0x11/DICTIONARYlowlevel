@@ -1,0 +1,18 @@
+title: Early-boot DMA attack on UEFI (pre-IOMMU window)
+slug: early-boot-dma-attack-on-uefi
+category: arch
+summary: A DMA-capable peripheral attacks RAM during the boot window where firmware claims DMA protection is active but the IOMMU/VT-d translation has not actually been programmed.
+prerequisites: []
+see_also:
+  - uefi-software-dma-attack-against-firmware-security
+  - s3-boot-script-tampering
+  - firewire-dma-attack
+  - iommu-bypass-via-device-hotplug
+sources:
+  - title: "CERT/CC VU#382314 - Vulnerability in UEFI firmware modules prevents IOMMU initialization"
+    url: https://kb.cert.org/vuls/id/382314
+  - title: "The Hacker News - New UEFI Flaw Enables Early-Boot DMA Attacks"
+    url: https://thehackernews.com/2025/12/new-uefi-flaw-enables-early-boot-dma.html
+  - title: "BleepingComputer - New UEFI flaw enables pre-boot attacks"
+    url: https://www.bleepingcomputer.com/news/security/new-uefi-flaw-enables-pre-boot-attacks-on-motherboards-from-gigabyte-msi-asus-asrock/
+status: verified

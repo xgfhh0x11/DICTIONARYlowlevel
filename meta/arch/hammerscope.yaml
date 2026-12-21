@@ -1,0 +1,20 @@
+title: HammerScope
+slug: hammerscope
+category: arch
+summary: >-
+  Turn Rowhammer into a power side channel: because bit-flip count correlates
+  with instantaneous DRAM power, counting flips lets an attacker measure memory
+  activity to break KASLR, build a covert channel, or fingerprint websites.
+prerequisites:
+  - rowhammer
+  - memory-templating
+see_also:
+  - spyhammer
+  - fp-rowhammer
+  - row-buffer-conflict-timing
+sources:
+  - title: "HammerScope: Observing DRAM Power Consumption Using Rowhammer (ACM CCS 2022)"
+    url: "https://dl.acm.org/doi/10.1145/3548606.3560688"
+  - title: "HammerScope (Oren Lab)"
+    url: "https://orenlab.sise.bgu.ac.il/p/HammerScope"
+status: verified

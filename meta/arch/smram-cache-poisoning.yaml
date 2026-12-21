@@ -1,0 +1,12 @@
+title: SMRAM cache-poisoning (CR0.CD attack)
+slug: smram-cache-poisoning
+category: arch
+summary: By reprogramming MTRRs to mark SMRAM as write-back cacheable, an attacker fills the cache with chosen bytes at SMBASE; the next SMI executes the poisoned cache lines instead of real SMRAM (SMM code exec).
+prerequisites: []
+see_also: [smrr-misconfiguration, smram-not-locked]
+sources:
+  - title: "Attacking SMM Memory via Intel CPU Cache Poisoning — Invisible Things Lab blog"
+    url: https://blog.invisiblethings.org/2009/03/19/attacking-smm-memory-via-intel-cpu.html
+  - title: "Attacking SMM memory via Intel CPU cache poisoning — Help Net Security"
+    url: https://www.helpnetsecurity.com/2009/03/19/attacking-smm-memory-via-intel-cpu-cache-poisoning/
+status: verified

@@ -1,0 +1,23 @@
+title: Branch Target Buffer Poisoning
+slug: branch-target-buffer-poisoning
+category: arch
+summary: >-
+  Train a CPU's indirect-branch predictor from attacker code so a victim's
+  indirect branch speculatively jumps to an attacker-chosen gadget — the core
+  primitive of Spectre v2 / Branch Target Injection (CVE-2017-5715).
+prerequisites:
+  - btb-collision
+  - branch-history-buffer-fingerprinting
+see_also:
+  - indirect-branch-predictor-mistraining
+  - spectre-btb
+  - spectre-v2-branch-target-injection
+  - flush-reload
+sources:
+  - title: "Spectre Attacks: Exploiting Speculative Execution (IEEE S&P 2019)"
+    url: https://www.cs.sfu.ca/~ashriram/Courses/CS7ARCH/papers/Kocher-security-2019.pdf
+  - title: "Spectre Side Channels — The Linux Kernel documentation"
+    url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
+  - title: "CVE-2017-5715 (Spectre, Variant 2) — WikiChip"
+    url: https://en.wikichip.org/wiki/cve/cve-2017-5715
+status: verified

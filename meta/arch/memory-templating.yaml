@@ -1,0 +1,12 @@
+title: Memory templating
+slug: memory-templating
+category: arch
+summary: Profiling a DRAM module ahead of time to map which exact bit offsets flip under Rowhammer and in which direction, making later exploitation deterministic.
+prerequisites: [double-sided-rowhammer]
+see_also: [flip-feng-shui, rambleed, drammer, mayhem, page-table-spraying-for-rowhammer]
+sources:
+  - title: "Drammer: Deterministic Rowhammer Attacks on Mobile Platforms (PDF)"
+    url: https://vvdveen.com/publications/drammer.pdf
+  - title: "Flip Feng Shui (USENIX Security 2016)"
+    url: https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/razavi
+status: verified

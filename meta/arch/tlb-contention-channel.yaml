@@ -1,0 +1,16 @@
+title: TLB Contention Channel
+slug: tlb-contention-channel
+category: arch
+summary: Co-located on a sibling hyperthread, time contention in the shared L1 dTLB / L2 sTLB to recover a victim's address-translation pattern even when caches are isolated.
+prerequisites:
+  - set-associative-cache-eviction
+  - cache-eviction-set-construction
+see_also:
+  - prefetch-side-channel
+  - cross-core-prefetcher-channel
+sources:
+  - title: "Translation Leak-aside Buffer: Defeating Cache Side-channel Protections with TLB Attacks (TLBleed, USENIX Security 2018)"
+    url: https://www.usenix.org/conference/usenixsecurity18/presentation/gras
+  - title: "TLBleed author preprint PDF (VUSec)"
+    url: https://www.vusec.net/wp-content/uploads/2018/07/tlbleed-author-preprint.pdf
+status: verified

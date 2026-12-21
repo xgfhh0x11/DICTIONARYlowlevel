@@ -1,0 +1,15 @@
+title: "5Ghoul: Qualcomm 5G modem vulnerabilities (CVE-2023-33042 / 33043 / 33044)"
+slug: 5ghoul-qualcomm-5g-modem-vulnerabilities
+category: arch
+summary: A rogue gNB injects malformed RRC, MAC/RLC, or NAS-carrying downlink frames pre-authentication to crash, deny service, or downgrade Qualcomm X55/X60 5G modems off 5G to 4G.
+prerequisites: []
+see_also:
+  - 5ghoul-mediatek-5g-modem-vulnerabilities
+  - baseband-attacks-remote-exploitation-of-memory-corruptions
+  - basespec-comparative-analysis-of-baseband-software-and
+sources:
+  - title: "5Ghoul disclosure (ASSET Research Group, NUS)"
+    url: https://asset-group.github.io/disclosures/5ghoul/disclosure.html
+  - title: "5ghoul-5g-nr-attacks (source / PoC)"
+    url: https://github.com/asset-group/5ghoul-5g-nr-attacks
+status: verified

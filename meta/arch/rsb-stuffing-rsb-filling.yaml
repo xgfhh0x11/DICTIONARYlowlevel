@@ -1,0 +1,14 @@
+title: RSB stuffing / RSB filling (FILL_RETURN_BUFFER)
+slug: rsb-stuffing-rsb-filling
+category: arch
+summary: Overwriting every Return Stack Buffer entry with controlled benign entries on context switch and VM-exit, so no attacker- or guest-controlled return prediction survives and the RSB never underflows into the BTB.
+prerequisites: [branch-target-buffer-poisoning]
+see_also: [post-barrier-spectre, branch-target-buffer-poisoning, indirect-branch-predictor-mistraining]
+sources:
+  - title: "linux/arch/x86/include/asm/nospec-branch.h (torvalds/linux)"
+    url: https://github.com/torvalds/linux/blob/master/arch/x86/include/asm/nospec-branch.h
+  - title: "ret2spec: Speculative Execution Using Return Stack Buffers (Maisuradze & Rossow, CCS 2018)"
+    url: https://christian-rossow.de/publications/ret2spec-ccs2018.pdf
+  - title: "Spectre Returns! Speculation Attacks using the Return Stack Buffer (Koruyeh et al., USENIX WOOT 2018)"
+    url: https://www.usenix.org/conference/woot18/presentation/koruyeh
+status: verified

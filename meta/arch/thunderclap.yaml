@@ -1,0 +1,16 @@
+title: Thunderclap
+slug: thunderclap
+category: arch
+summary: A malicious Thunderbolt/PCIe peripheral that emulates a real device defeats OS IOMMU protection through the shared memory it legitimately needs.
+prerequisites: []
+see_also:
+  - iommu-bypass-via-device-hotplug
+  - firewire-dma-attack
+  - pcileech
+  - thunderhammer
+sources:
+  - title: "Thunderclap: Exploring Vulnerabilities in Operating System IOMMU Protection via DMA from Untrustworthy Peripherals (NDSS 2019)"
+    url: https://www.ndss-symposium.org/ndss-paper/thunderclap-exploring-vulnerabilities-in-operating-system-iommu-protection-via-dma-from-untrustworthy-peripherals/
+  - title: "Thunderclap paper PDF (University of Cambridge)"
+    url: https://www.cl.cam.ac.uk/~atm26/pubs/thunderclap-paper-ndss2019.pdf
+status: verified

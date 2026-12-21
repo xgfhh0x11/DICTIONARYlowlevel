@@ -1,0 +1,20 @@
+title: Cache Coloring
+slug: cache-coloring
+category: arch
+summary: >-
+  Partition a physically-indexed cache by allocating physical pages whose
+  overlapping page-frame / set-index bits ("colors") differ, isolating security
+  domains into disjoint cache sets — a defense and a side-channel lens.
+prerequisites:
+  - cache-eviction-set-construction
+see_also:
+  - cache-slice-selection-reverse-engineering
+  - prime-probe
+  - set-associative-cache-eviction
+  - inclusive-llc-cross-core-eviction
+sources:
+  - title: "Mapping the Intel Last-Level Cache (IACR ePrint 2015/905)"
+    url: https://eprint.iacr.org/2015/905.pdf
+  - title: "Last-Level Cache Side-Channel Attacks are Practical (IEEE S&P 2015)"
+    url: https://www.cse.iitb.ac.in/~biswa/courses/CS773/lectures/primeprobe.pdf
+status: verified

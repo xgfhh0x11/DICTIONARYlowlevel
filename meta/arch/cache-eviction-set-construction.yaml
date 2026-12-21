@@ -1,0 +1,13 @@
+title: Cache Eviction Set Construction
+slug: cache-eviction-set-construction
+category: arch
+summary: >-
+  Build a minimal group of congruent addresses that all map to one cache set, so
+  you can evict a target line without clflush — the enabler for Prime+Probe.
+prerequisites: []
+see_also:
+  - flush-reload
+sources:
+  - title: "Theory and Practice of Finding Eviction Sets (IEEE S&P 2019)"
+    url: https://arxiv.org/abs/1810.01497
+status: verified

@@ -1,0 +1,12 @@
+title: SPI flash descriptor not protected (chipsec common.spi_desc)
+slug: spi-flash-descriptor-not-protected
+category: arch
+summary: If software can write the SPI Flash Descriptor region, it can rewrite the per-master read/write permissions for every flash region and thereby bypass all descriptor-based protection.
+prerequisites: []
+see_also: [spi-controller-not-locked, spi-controller-security-override-fdopss, spi-flash-bios-write-protection-misconfig]
+sources:
+  - title: "chipsec.modules.common.spi_desc module — CHIPSEC documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.spi_desc.html
+  - title: "chipsec.modules.common.spi_lock module — CHIPSEC documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.spi_lock.html
+status: verified

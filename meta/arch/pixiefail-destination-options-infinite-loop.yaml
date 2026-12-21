@@ -1,0 +1,16 @@
+title: "PixieFail: Destination Options infinite loop (CVE-2023-45232)"
+slug: pixiefail-destination-options-infinite-loop
+category: arch
+summary: Quarkslab's denial-of-service in TianoCore EDK II's IPv6 stack (CVE-2023-45232); an unknown option with zero Length in an IPv6 Destination Options header leaves the parse offset unchanged in Ip6IsOptionValid, trapping the firmware in an infinite loop during PXE boot.
+prerequisites: []
+see_also:
+  - pixiefail-dhcpv6-ia-na-ia-ta-integer-underflow
+  - pixiefail-dhcpv6-dns-servers-option-buffer-overflow
+sources:
+  - title: "PixieFail: Nine vulnerabilities in Tianocore's EDK II IPv6 network stack - Quarkslab"
+    url: https://blog.quarkslab.com/pixiefail-nine-vulnerabilities-in-tianocores-edk-ii-ipv6-network-stack.html
+  - title: "Tianocore EDK2 advisory GHSA-hc6x-cw6p-gj7h"
+    url: https://github.com/tianocore/edk2/security/advisories/GHSA-hc6x-cw6p-gj7h
+  - title: "VU#132380 - Vulnerabilities in EDK2 NetworkPkg IP stack implementation (CERT/CC)"
+    url: https://kb.cert.org/vuls/id/132380
+status: verified

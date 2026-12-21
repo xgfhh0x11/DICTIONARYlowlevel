@@ -1,0 +1,25 @@
+title: Double-sided Rowhammer
+slug: double-sided-rowhammer
+category: arch
+summary: >-
+  Hammer the two aggressor rows that bracket a victim row (N-1 and N+1),
+  concentrating disturbance on row N to flip its bits far faster and more
+  reliably than single-sided hammering.
+prerequisites:
+  - rowhammer
+  - dram-bank-row-addressing-reverse-engineering
+  - row-buffer-conflict-timing
+see_also:
+  - single-sided-rowhammer
+  - many-sided-rowhammer
+  - trrespass
+  - blacksmith
+  - rowhammer-js
+sources:
+  - title: "Exploiting the DRAM rowhammer bug to gain kernel privileges (Google Project Zero)"
+    url: "https://projectzero.google/2015/03/exploiting-dram-rowhammer-bug-to-gain.html"
+  - title: "Exploiting the DRAM Rowhammer Bug to Gain Kernel Privileges (Black Hat USA 2015)"
+    url: "https://blackhat.com/docs/us-15/materials/us-15-Seaborn-Exploiting-The-DRAM-Rowhammer-Bug-To-Gain-Kernel-Privileges.pdf"
+  - title: "Row hammer the short summary (cyber.wtf)"
+    url: "https://cyber.wtf/2016/06/27/row-hammer-the-short-summary/"
+status: verified

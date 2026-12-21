@@ -1,0 +1,12 @@
+title: PThammer
+slug: pthammer
+category: arch
+summary: A confused-deputy Rowhammer that hammers kernel page-table entries the attacker cannot access directly, by forcing implicit DRAM accesses during page-table walks.
+prerequisites: [memory-templating, page-table-spraying-for-rowhammer]
+see_also: [nethammer, one-location-hammering, phys-feng-shui]
+sources:
+  - title: "PThammer: Cross-User-Kernel-Boundary Rowhammer through Implicit Accesses (arXiv:2007.08707)"
+    url: https://arxiv.org/abs/2007.08707
+  - title: "SoftTRR: Protect Page Tables Against RowHammer Attacks (USENIX ATC 2022)"
+    url: https://www.usenix.org/system/files/atc22-zhang-zhi.pdf
+status: verified

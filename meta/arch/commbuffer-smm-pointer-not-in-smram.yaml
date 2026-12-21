@@ -1,0 +1,13 @@
+title: "CommBuffer / SMM pointer not-in-SMRAM (confused deputy)"
+slug: commbuffer-smm-pointer-not-in-smram
+category: arch
+summary: An SMI handler that fails to validate the CommBuffer - or a nested pointer inside it - against SMRAM lets ring-0 code coerce the handler into reading or writing its own protected memory, turning SMM into a confused deputy.
+prerequisites: []
+see_also:
+  - binarly-smm-callout-class
+sources:
+  - title: "NCC Group - A Race to Report a TOCTOU: Analysis of a Bug Collision in Intel SMM"
+    url: https://www.nccgroup.com/research-blog/a-race-to-report-a-toctou-analysis-of-a-bug-collision-in-intel-smm/
+  - title: "SentinelOne Labs - Zen and the Art of SMM Bug Hunting: Finding, Mitigating and Detecting UEFI Vulnerabilities"
+    url: https://www.sentinelone.com/labs/zen-and-the-art-of-smm-bug-hunting-finding-mitigating-and-detecting-uefi-vulnerabilities/
+status: verified

@@ -1,0 +1,17 @@
+title: "BIOS top-swap / boot block protection not set (chipsec common.bios_ts)"
+slug: bios-top-swap-boot-block-protection-not-set
+category: arch
+summary: When the BIOS Interface Lock and Top-Swap bits are left unlocked, ring-0 software can flip the Top-Swap bit and make the CPU fetch its first instructions from an attacker-controlled boot block.
+prerequisites: []
+see_also:
+  - spi-flash-bios-write-protection-misconfig
+  - s3-boot-script-tampering
+  - boot-guard-toctou-vulnerability
+sources:
+  - title: "CHIPSEC - chipsec.modules.common.bios_ts module documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.bios_ts.html
+  - title: "chipsec/chipsec - common/bios_ts.py source"
+    url: https://github.com/chipsec/chipsec/blob/main/chipsec/modules/common/bios_ts.py
+  - title: "Summary of Attacks Against BIOS and Secure Boot (DEF CON 22)"
+    url: https://www.c7zero.info/stuff/DEFCON22-BIOSAttacks.pdf
+status: verified

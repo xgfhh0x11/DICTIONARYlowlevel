@@ -1,0 +1,17 @@
+title: "Basebanheimer: Now I Am Become Death, The Destroyer Of Chains"
+slug: basebanheimer-now-i-am-become-death-the-destroyer-of-chains
+category: arch
+summary: Komaromy's hardwear.io 2023 research chains a remote MediaTek baseband RCE with a baseband-to-Android pivot through the CP/AP interface, turning "zero click" into a full device compromise.
+prerequisites: []
+see_also:
+  - baseband-attacks-remote-exploitation-of-memory-corruptions
+  - basesafe-baseband-sanitized-fuzzing-through-emulation
+  - over-the-air-baseband-exploit-gaining-remote-code-execution
+sources:
+  - title: "Basebanheimer: Now I Am Become Death, The Destroyer Of Chains - taszk.io labs"
+    url: https://labs.taszk.io/articles/post/basebanheimer_hwio/
+  - title: "CVE-2023-32888: MediaTek Baseband Heap Buffer Overflow When Parsing SIP P-Asserted-Identity Header - taszk.io labs"
+    url: https://labs.taszk.io/blog/post/99_mtk_sip_asserted_identity_heap_overflow/
+  - title: "Full Chain Baseband Exploits, Part 1 - taszk.io labs"
+    url: https://labs.taszk.io/articles/post/full_chain_bb_part1/
+status: verified

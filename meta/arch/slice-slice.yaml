@@ -1,0 +1,10 @@
+title: Slice+Slice (fast LLC eviction set generation)
+slug: slice-slice
+category: arch
+summary: Identifying which LLC slice an address maps to via a microarchitectural timing race, then using the slice function to propagate eviction sets across page offsets to build full eviction sets in under two seconds.
+prerequisites: [set-associative-cache-eviction, cache-slice-selection-reverse-engineering]
+see_also: [cache-eviction-set-construction, ctpp-eviction-set-search, inclusive-llc-cross-core-eviction]
+sources:
+  - title: "Slice+Slice Baby: Generating Last-Level Cache Eviction Sets in the Blink of an Eye (arXiv:2504.11208)"
+    url: https://arxiv.org/abs/2504.11208
+status: verified

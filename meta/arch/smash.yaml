@@ -1,0 +1,10 @@
+title: SMASH (Synchronized Many-sided Hammering from JavaScript)
+slug: smash
+category: arch
+summary: Synchronizing a many-sided hammering pattern with the memory controller's refresh commands so in-DRAM TRR samples the wrong rows, achieved entirely from JavaScript.
+prerequisites: [rowhammer, many-sided-rowhammer, cache-eviction-set-construction]
+see_also: [trrespass, rowhammer-js, double-sided-rowhammer, cache-slice-selection-reverse-engineering]
+sources:
+  - title: "SMASH: Synchronized Many-sided Rowhammer Attacks from JavaScript (USENIX Security 2021)"
+    url: https://www.usenix.org/system/files/sec21-de-ridder.pdf
+status: verified

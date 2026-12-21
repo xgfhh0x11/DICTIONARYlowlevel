@@ -1,0 +1,12 @@
+title: TOCTOU SMM via DMA (DMA against the communication buffer)
+slug: toctou-smm-via-dma
+category: arch
+summary: The DMA-driven variant of the SMM CommBuffer TOCTOU — a DMA-capable device rewrites the communication buffer in DRAM after the SMI handler validates it but before it uses it, winning the race without a second CPU thread.
+prerequisites: [toctou-race-against-smm-commbuffer]
+see_also: [toctou-race-against-smm-commbuffer, commbuffer-smm-pointer-not-in-smram, uefi-software-dma-attack-against-firmware-security, smrr-misconfiguration, early-boot-dma-attack-on-uefi]
+sources:
+  - title: "VU#434994 — Multiple race conditions due to TOCTOU flaws in various UEFI Implementations (CERT/CC)"
+    url: https://kb.cert.org/vuls/id/434994
+  - title: "NCC Group — A Race to Report a TOCTOU: Analysis of a Bug Collision in Intel SMM"
+    url: https://www.nccgroup.com/research-blog/a-race-to-report-a-toctou-analysis-of-a-bug-collision-in-intel-smm/
+status: verified

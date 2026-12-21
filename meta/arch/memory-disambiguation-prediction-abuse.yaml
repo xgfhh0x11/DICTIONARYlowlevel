@@ -1,0 +1,12 @@
+title: Memory Disambiguation Prediction Abuse (Spectre v4 / Speculative Store Bypass)
+slug: memory-disambiguation-prediction-abuse
+category: arch
+summary: Tricking the memory-disambiguation predictor into letting a load speculatively read stale data past an unresolved store, then leaking it via a cache channel.
+prerequisites: [cache-eviction-set-construction]
+see_also: [branch-target-buffer-poisoning, micro-op-cache-attack, post-barrier-spectre]
+sources:
+  - title: "Speculative Store Bypass (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Speculative_Store_Bypass
+  - title: "Red Hat: CVE-2018-3639 (SSBD)"
+    url: https://access.redhat.com/security/vulnerabilities/ssbd
+status: verified

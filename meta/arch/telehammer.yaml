@@ -1,0 +1,17 @@
+title: TeleHammer
+slug: telehammer
+category: arch
+summary: A formal model for implicit Rowhammer — make a benign privileged entity perform the DRAM accesses that hammer a row the attacker cannot touch.
+prerequisites:
+  - rowhammer
+  - double-sided-rowhammer
+see_also:
+  - pthammer
+  - cattmew
+  - many-sided-rowhammer
+sources:
+  - title: "TeleHammer: A Formal Model of Implicit Rowhammer (arXiv:1912.03076)"
+    url: https://arxiv.org/abs/1912.03076
+  - title: "PThammer: Cross-User-Kernel-Boundary Rowhammer through Implicit Accesses (arXiv:2007.08707)"
+    url: https://arxiv.org/abs/2007.08707
+status: verified

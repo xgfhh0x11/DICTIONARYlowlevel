@@ -1,0 +1,12 @@
+title: Mayhem
+slug: mayhem
+category: arch
+summary: Steering Rowhammer bit flips into register and stack variables so a victim's transient program state is corrupted.
+prerequisites: [memory-templating, double-sided-rowhammer]
+see_also: [flip-feng-shui, rambleed, drammer]
+sources:
+  - title: "Mayhem: Targeted Corruption of Register and Stack Variables (arXiv:2309.02545)"
+    url: https://arxiv.org/abs/2309.02545
+  - title: "Mayhem (author PDF)"
+    url: https://andrewadiletta.org/documents/mayhem.pdf
+status: verified

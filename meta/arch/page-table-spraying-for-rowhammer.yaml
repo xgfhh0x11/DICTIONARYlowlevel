@@ -1,0 +1,12 @@
+title: Page-table spraying for Rowhammer
+slug: page-table-spraying-for-rowhammer
+category: arch
+summary: Filling memory with page-table pages so a Rowhammer flip in a PFN redirects an attacker page onto another page table, yielding control of physical memory.
+prerequisites: [memory-templating, double-sided-rowhammer]
+see_also: [flip-feng-shui, pthammer, phys-feng-shui]
+sources:
+  - title: "Exploiting the DRAM rowhammer bug to gain kernel privileges (Seaborn & Dullien, Project Zero)"
+    url: https://googleprojectzero.blogspot.com/2015/03/exploiting-dram-rowhammer-bug-to-gain.html
+  - title: "Flip Feng Shui (USENIX Security 2016)"
+    url: https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/razavi
+status: verified

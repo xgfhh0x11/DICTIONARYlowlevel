@@ -1,0 +1,12 @@
+title: SledgeHammer (bank-level parallelism Rowhammer)
+slug: sledgehammer
+category: arch
+summary: Amplifying Rowhammer by hammering many DRAM banks in parallel, which parallelizes activations and prevents the memory subsystem from reordering repeated same-address reads.
+prerequisites: [rowhammer, many-sided-rowhammer, dram-bank-row-addressing-reverse-engineering]
+see_also: [trrespass, blacksmith, half-double, smash]
+sources:
+  - title: "SledgeHammer: Amplifying Rowhammer via Bank-level Parallelism (USENIX Security 2024)"
+    url: https://par.nsf.gov/servlets/purl/10532322
+  - title: "SledgeHammer (USENIX presentation page)"
+    url: https://www.usenix.org/conference/usenixsecurity24/presentation/kang
+status: verified

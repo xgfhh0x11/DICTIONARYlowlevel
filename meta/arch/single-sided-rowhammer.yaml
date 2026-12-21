@@ -1,0 +1,10 @@
+title: Single-sided Rowhammer
+slug: single-sided-rowhammer
+category: arch
+summary: Hammering one aggressor row without controlling victim adjacency, relying on chance to disturb whatever victim row happens to neighbour it.
+prerequisites: [rowhammer]
+see_also: [double-sided-rowhammer, many-sided-rowhammer, one-location-hammering]
+sources:
+  - title: "Exploiting the DRAM rowhammer bug to gain kernel privileges (Google Project Zero)"
+    url: https://projectzero.google/2015/03/exploiting-dram-rowhammer-bug-to-gain.html
+status: verified

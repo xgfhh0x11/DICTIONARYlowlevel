@@ -1,0 +1,18 @@
+title: "LogoFAIL UEFI image-parser bugs (CVE-2023-40238)"
+slug: logofail-uefi-image-parser-bugs
+category: arch
+summary: Binarly's class of firmware vulnerabilities (LogoFAIL) in UEFI DXE boot-logo image parsers; CVE-2023-40238 is the Insyde BmpDecoderDxe instance where a crafted RLE-compressed BMP triggers an integer signedness error and an arbitrary write during DXE, before Secure Boot can defend.
+prerequisites: []
+see_also:
+  - logofail-phoenix-image-parser
+  - logofail-additional-parser-cves
+  - spi-flash-bios-write-protection-misconfig
+  - uefi-firmware-implant
+sources:
+  - title: "Finding LogoFAIL: The Dangers of Image Parsing During System Boot - Binarly"
+    url: https://www.binarly.io/blog/finding-logofail-the-dangers-of-image-parsing-during-system-boot
+  - title: "CVE-2023-40238 - GitHub Advisory GHSA-5rp3-83j5-w2g4 (Insyde BmpDecoderDxe)"
+    url: https://github.com/advisories/GHSA-5rp3-83j5-w2g4
+  - title: "LogoFAIL - Wikipedia"
+    url: https://en.wikipedia.org/wiki/LogoFAIL
+status: verified

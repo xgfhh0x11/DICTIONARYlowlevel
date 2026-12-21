@@ -1,0 +1,10 @@
+title: Nethammer
+slug: nethammer
+category: arch
+summary: The first fully remote Rowhammer attack, inducing DRAM bit flips by flooding a target with crafted network requests, with no attacker code on the victim.
+prerequisites: [double-sided-rowhammer]
+see_also: [one-location-hammering, pthammer, memory-templating]
+sources:
+  - title: "Nethammer: Inducing Rowhammer Faults through Network Requests (arXiv:1805.04956)"
+    url: https://arxiv.org/abs/1805.04956
+status: verified

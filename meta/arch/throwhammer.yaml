@@ -1,0 +1,17 @@
+title: Throwhammer
+slug: throwhammer
+category: arch
+summary: Trigger Rowhammer bit flips on a remote server by sending network packets that an RDMA NIC DMAs straight into DRAM, with no code execution required.
+prerequisites:
+  - rowhammer
+  - memory-templating
+see_also:
+  - thunderhammer
+  - thunderclap
+  - zebram
+sources:
+  - title: "Throwhammer: Rowhammer Attacks over the Network and Defenses (USENIX ATC 2018)"
+    url: https://www.usenix.org/conference/atc18/presentation/tatar
+  - title: "Throwhammer paper PDF (VUSec)"
+    url: https://download.vusec.net/papers/throwhammer_atc18.pdf
+status: verified

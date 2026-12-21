@@ -1,0 +1,10 @@
+title: Phys Feng Shui
+slug: phys-feng-shui
+category: arch
+summary: Deterministically steering the buddy allocator so a victim page-table page lands on a Rowhammer-vulnerable physical location, making flips reliably exploitable.
+prerequisites: [memory-templating, page-table-spraying-for-rowhammer]
+see_also: [flip-feng-shui, drammer, double-sided-rowhammer]
+sources:
+  - title: "Drammer: Deterministic Rowhammer Attacks on Mobile Platforms (CCS 2016, PDF)"
+    url: https://vvdveen.com/publications/drammer.pdf
+status: verified

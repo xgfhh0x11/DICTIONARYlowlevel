@@ -1,0 +1,12 @@
+title: System Management Mode speculative execution / Spectre-SMM (CVE-2017-5715)
+slug: system-management-mode-speculative-execution-spectre-smm
+category: arch
+summary: A Spectre-style bounds-check-bypass gadget inside an SMI handler can transiently read SMRAM despite SMRR, leaking ring -2 secrets through a cache covert channel.
+prerequisites: [smrr-misconfiguration]
+see_also: [spectre-v1-bounds-check-bypass-kernel-gadget, spectre-v2-branch-target-injection, smram-cache-poisoning, smrr-misconfiguration, smram-not-locked]
+sources:
+  - title: "Eclypsium — System Management Mode Speculative Execution Attacks"
+    url: https://eclypsium.com/blog/system-management-mode-speculative-execution-attacks/
+  - title: "Intel — Host Firmware Speculative Execution Side Channel Mitigation"
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/host-firmware-speculative-side-channel-mitigation.html
+status: verified

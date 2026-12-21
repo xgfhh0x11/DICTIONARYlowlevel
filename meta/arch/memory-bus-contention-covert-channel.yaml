@@ -1,0 +1,12 @@
+title: Memory-bus contention covert channel
+slug: memory-bus-contention-covert-channel
+category: arch
+summary: Two non-cooperating tenants signal across cores by toggling global memory-bus contention with cache-line-spanning atomic (LOCK-prefix bus-lock) operations.
+prerequisites: []
+see_also: [inclusive-llc-cross-core-eviction]
+sources:
+  - title: "Understanding Contention-Based Channels and Using Them for Defense (HPCA)"
+    url: https://spark.ece.utexas.edu/pubs/HPCA-15-contention.pdf
+  - title: "Handling Split-Locked Access (Project ACRN)"
+    url: https://projectacrn.github.io/latest/developer-guides/hld/hld-splitlock.html
+status: verified

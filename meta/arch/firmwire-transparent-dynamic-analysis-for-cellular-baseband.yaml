@@ -1,0 +1,19 @@
+title: "FirmWire: Transparent Dynamic Analysis for Cellular Baseband Firmware"
+slug: firmwire-transparent-dynamic-analysis-for-cellular-baseband
+category: arch
+summary: An open-source, full-system emulation platform (NDSS 2022) that boots Samsung Shannon and MediaTek baseband firmware images for fuzzing, debugging, and root-cause analysis of cellular protocol bugs.
+prerequisites: []
+see_also:
+  - emulating-samsung-s-baseband-for-security-testing
+  - basesafe-baseband-sanitized-fuzzing-through-emulation
+  - exynos-modem-internet-to-baseband-rce-cve-2023-24033
+  - exynos-modem-internet-to-baseband-rce-cve-2023-26496-cve
+  - basespec-comparative-analysis-of-baseband-software-and
+sources:
+  - title: "FirmWire: Transparent Dynamic Analysis for Cellular Baseband Firmware (NDSS 2022)"
+    url: https://www.ndss-symposium.org/wp-content/uploads/2022-136-paper.pdf
+  - title: "FirmWire official documentation"
+    url: https://firmwire.github.io/docs/index.html
+  - title: "FirmWire/FirmWire GitHub repository"
+    url: https://github.com/FirmWire/FirmWire
+status: verified

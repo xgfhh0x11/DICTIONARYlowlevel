@@ -1,0 +1,12 @@
+title: Rowhammer.js
+slug: rowhammer-js
+category: arch
+summary: A remote, software-induced Rowhammer fault attack that drops clflush and hammers DRAM using only ordinary memory accesses, runnable from JavaScript in a browser.
+prerequisites: [rowhammer, cache-eviction-set-construction, set-associative-cache-eviction]
+see_also: [smash, double-sided-rowhammer, dram-bank-row-addressing-reverse-engineering]
+sources:
+  - title: "Rowhammer.js: A Remote Software-Induced Fault Attack in JavaScript (arXiv:1507.06955)"
+    url: https://arxiv.org/abs/1507.06955
+  - title: "Rowhammer.js (DIMVA 2016, Springer)"
+    url: https://link.springer.com/chapter/10.1007/978-3-319-40667-1_15
+status: verified
