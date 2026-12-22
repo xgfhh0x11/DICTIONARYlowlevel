@@ -1,0 +1,17 @@
+title: CR3-target value matching / CR3 load exiting
+slug: cr3-target-value-matching-cr3-load-exiting
+category: hypervisor
+summary: VT-x CR3-load exiting'i CR3-target value listesiyle kullanıp yalnızca whitelist'lenmemiş
+  guest CR3 load'larını trap etmek; process/address-space switch'lerini hypervisor'dan
+  verimli izleme.
+prerequisites:
+- cr-access-vm-exit
+see_also:
+- guest-cr3-kpgd-resolution
+- vm-exit-handler-interception
+- rdtsc-timing-detection
+- descriptor-table-exiting
+sources:
+- title: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1077.html
+  url: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1077.html
+status: verified

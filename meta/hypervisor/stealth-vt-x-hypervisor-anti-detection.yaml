@@ -1,0 +1,23 @@
+title: Stealth VT-x hypervisor anti-detection (CPUID/RDTSC spoofing)
+slug: stealth-vt-x-hypervisor-anti-detection
+category: hypervisor
+summary: Thin bir VT-x hypervisor'ın, CPUID exit'lerini intercept edip hypervisor-present
+  bit'ini ve vendor leaf'leri temizleyerek ve TSC offset/scaling ile VM-exit timing'ini
+  maskeleyerek kendini gizlemesi.
+prerequisites:
+- cpuid-hypervisor-present-bit-detection
+see_also:
+- cpuid-hypervisor-vendor-id-leaf-probing
+- rdtsc-timing-detection
+- red-pill
+- tsc-offset-tsc-scaling-emulation
+- cpu-errata-probing-for-vm-detection
+- descriptor-table-exiting
+sources:
+- title: http://theinvisiblethings.blogspot.com/2006/06/introducing-blue-pill.html
+  url: http://theinvisiblethings.blogspot.com/2006/06/introducing-blue-pill.html
+- title: https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2008/08/20084218/BH-US-06-Rutkowska.pdf
+  url: https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2008/08/20084218/BH-US-06-Rutkowska.pdf
+- title: http://www.c7zero.info/stuff/source-seattle-2015-generic_vmm_fingerprinting.pdf
+  url: http://www.c7zero.info/stuff/source-seattle-2015-generic_vmm_fingerprinting.pdf
+status: verified

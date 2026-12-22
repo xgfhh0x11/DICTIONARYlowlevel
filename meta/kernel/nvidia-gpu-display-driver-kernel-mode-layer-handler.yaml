@@ -1,0 +1,12 @@
+title: NVIDIA GPU Display Driver kernel mode layer handler vulnerabilities (CVE-2025-33217 / 33218 / 33219 / 33220)
+slug: nvidia-gpu-display-driver-kernel-mode-layer-handler
+category: kernel
+platform: windows
+summary: NVIDIA display-driver'ın kernel-mode katmanındaki bir grup açık (nvlddmkm.sys/nvidia.ko içinde use-after-free ve integer overflow ile bir vGPU manager bug'ı) her biri düşük yetkili local bir aktör tarafından code execution ve privilege escalation için ulaşılabilir.
+prerequisites: [integer-overflow-wraparound, pool-feng-shui]
+see_also: [attacking-the-windows-nvidia-driver, access-token-theft-via-arbitrary-kernel-r-w, pool-feng-shui, integer-overflow-wraparound]
+sources:
+  - {title: "Security Bulletin: NVIDIA GPU Display Driver — multiple vulnerabilities in the kernel mode layer handler (NVIDIA)", url: "https://nvidia.custhelp.com/app/answers/detail/a_id/4398"}
+  - {title: "NVIDIA GPU Display Driver Vulnerabilities Allows Code Execution and Privilege Escalation (Cyber Security News)", url: "https://cybersecuritynews.com/nvidia-gpu-display-driver-code-execution-vulnerability/"}
+  - {title: "CVE-2025-33217: NVIDIA Display Driver Use After Free Flaw (SentinelOne)", url: "https://www.sentinelone.com/vulnerability-database/cve-2025-33217/"}
+status: verified

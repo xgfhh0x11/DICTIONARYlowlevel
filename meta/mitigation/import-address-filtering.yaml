@@ -1,22 +1,11 @@
 title: Import Address Filtering (IAF)
 slug: import-address-filtering
 category: mitigation
-summary: IAF guards a process's Import Address Table entries for sensitive APIs so that shellcode/ROP
-  cannot reliably resolve or hijack them through the IAT.
-prerequisites:
-- emet
-- export-address-filtering
-see_also:
-- export-address-filtering
-- emet
-- control-flow-guard
-- data-execution-prevention
-- force-randomization-for-images
+summary: IAF, bir process'in hassas API'lere ait Import Address Table girdilerini korur; böylece shellcode/ROP bunları IAT üzerinden güvenilir biçimde resolve edemez veya hijack edemez.
+prerequisites: [emet, export-address-filtering]
+see_also: [export-address-filtering, emet, control-flow-guard, data-execution-prevention, force-randomization-for-images]
 sources:
-- title: 'Microsoft Learn: Exploit protection reference (Import address filtering)'
-  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
-- title: The Windows Security Journey — IAF (Import Address Filtering), Shlomi Boutnaru
-  url: https://medium.com/@boutnaru/the-windows-security-journey-iaf-import-address-filtering-164b4ef73798
-- title: Inside Import Address Filtering (yar-eb / big5-sec)
-  url: https://big5-sec.github.io/posts/inside-import-address-filtering/
+  - {title: "Microsoft Learn: Exploit protection reference (Import address filtering)", url: "https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference"}
+  - {title: "The Windows Security Journey — IAF (Import Address Filtering), Shlomi Boutnaru", url: "https://medium.com/@boutnaru/the-windows-security-journey-iaf-import-address-filtering-164b4ef73798"}
+  - {title: "Inside Import Address Filtering (yar-eb / big5-sec)", url: "https://big5-sec.github.io/posts/inside-import-address-filtering/"}
 status: verified

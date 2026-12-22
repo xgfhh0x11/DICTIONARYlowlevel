@@ -1,0 +1,16 @@
+title: VirtualBox E1000 e1kCSum16 out-of-bounds read (CVE-2020-2894)
+slug: virtualbox-e1000-e1kcsum16-out-of-bounds-read
+category: hypervisor
+summary: VirtualBox'ın E1000 TX checksum yolunda yetersiz validate edilmiş bir checksum-end alanı, bir guest'in packet buffer'ın ötesinden host belleğini okumasına izin verir.
+prerequisites: []
+see_also:
+  - information-leak-memory-disclosure
+  - virtualbox-e1000-out-of-bounds-read-info-disclosure
+  - virtualbox-e1000-integer-underflow-guest-to-host-write
+  - virtualbox-e1000-integer-underflow-heap-overflow
+sources:
+  - title: NVD — CVE-2020-2894
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-2894
+  - title: STAR Labs — Oracle VirtualBox e1kInsertChecksum Out-of-Bounds Read (CVE-2020-2894)
+    url: https://starlabs.sg/advisories/20/20-2894/
+status: verified

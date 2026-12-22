@@ -1,0 +1,19 @@
+title: Microarchitectural Store Buffer Data Sampling
+slug: microarchitectural-store-buffer-data-sampling
+category: sidechannel
+summary: "MSBDS / Fallout (CVE-2018-12126): yakın zamanda yazılmış store-buffer verisini store-to-load forwarding aracılığıyla sızdırır — saldırgana hangi byte'ların sızdığını kısmen seçtiren tek MDS leaf'i."
+prerequisites:
+  - microarchitectural-data-sampling
+  - flush-reload
+see_also:
+  - fallout
+  - microarchitectural-fill-buffer-data-sampling
+  - microarchitectural-load-port-data-sampling
+  - zombieload
+  - meltdown-kernel-memory-read
+sources:
+  - title: "Fallout / RIDL: MDS attacks (mdsattacks.com)"
+    url: https://mdsattacks.com/
+  - title: "Linux kernel admin-guide: MDS (CVE-2018-12126, MSBDS)"
+    url: https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/mds.html
+status: verified

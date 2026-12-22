@@ -1,0 +1,17 @@
+title: Data Bounce
+slug: data-bounce
+category: sidechannel
+summary: "Store edilen bir değerin store buffer üzerinden transient olarak geri forward edilip edilmediğini kontrol ederek bir virtual address'in geçerli olup olmadığını test eder ve KASLR'ı kırar (Fallout)."
+prerequisites:
+  - flush-reload
+  - microarchitectural-store-buffer-data-sampling
+see_also:
+  - microarchitectural-data-sampling
+  - jump-over-aslr
+  - meltdown-kernel-memory-read
+  - fallout
+  - tagbleed-tagged-tlb-kaslr-break
+sources:
+  - title: "Fallout: Leaking Data on Meltdown-resistant CPUs"
+    url: https://mdsattacks.com/files/fallout.pdf
+status: verified

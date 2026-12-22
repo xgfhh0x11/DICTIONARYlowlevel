@@ -1,0 +1,17 @@
+title: PigeonHole / page-fault sequence attack
+slug: pigeonhole-page-fault-sequence-attack
+category: sidechannel
+summary: >-
+  Güvenilmeyen bir işletim sisteminin korunan bir programın page'lerini unmap edip ortaya çıkan page-fault adres dizisini okuyarak control flow'u ve veriyi yeniden inşa ettiği bir controlled-channel saldırısı.
+prerequisites: []
+see_also:
+  - controlled-channel-attack
+  - sgx-step-single-stepping
+  - cachezoom
+  - sgx-lego-controlled-channel-attack
+sources:
+  - title: "Controlled-Channel Attacks: Deterministic Side Channels for Untrusted Operating Systems (Xu, Cui, Peinado, IEEE S&P 2015)"
+    url: https://www.microsoft.com/en-us/research/publication/controlled-channel-attacks-deterministic-side-channels-for-untrusted-operating-systems/
+  - title: "Preventing Your Faults From Telling Your Secrets: Defenses Against Pigeonhole Attacks (Shinde, Chua, Kuppusamy, Saxena, ASIA CCS 2016)"
+    url: https://arxiv.org/abs/1506.04832
+status: verified

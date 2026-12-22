@@ -1,0 +1,13 @@
+title: Freelist barrier objects
+slug: freelist-barrier-objects
+category: kernel
+platform: linux
+summary: Kontrollü ve free edilmesi zor objeleri (genellikle struct user_key_payload) önceden yerleştir; böylece bir freelist corruption sonrası per-CPU freelist, geçersiz pointer'lara dalıp crash etmek yerine bilinen-iyi bir chunk üzerinde sonlanır.
+prerequisites: [freelist-corruption, slab-grooming]
+see_also: [freelist-poisoning, fake-object-forgery, cross-cache-attack]
+sources:
+  - title: "CVE-2023-3390 lts/cos mitigation exploit write-up (google/security-research)"
+    url: https://github.com/google/security-research/blob/master/pocs/linux/kernelctf/CVE-2023-3390_lts_cos_mitigation/docs/exploit.md
+  - title: "CVE-2023-3390 exploit.c (google/security-research)"
+    url: https://raw.githubusercontent.com/google/security-research/master/pocs/linux/kernelctf/CVE-2023-3390_lts_cos_mitigation/exploit/extra-refined/exploit.c
+status: verified

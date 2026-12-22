@@ -1,0 +1,16 @@
+title: QEMU RTL8139 network device emulation overflow
+slug: qemu-rtl8139-network-device-emulation-overflow
+category: hypervisor
+summary: >-
+  QEMU RTL8139 C+ offload path'i (CVE-2015-5165) IP length'ini yanlış hesaplar ve
+  guest'e ~64 KB uninitialised host-process heap sızdırır — bir escape'in info-leak yarısı.
+prerequisites: []
+see_also:
+  - qemu-pcnet-network-device-emulation-overflow
+  - qemu-slirp-guest-to-host-escape-chain
+sources:
+  - title: "CVE-2015-5165 (NVD) — RTL8139 C+ mode offload uninitialised heap read"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2015-5165
+  - title: "Talbi & Fariello, VM escape — QEMU Case Study (Phrack 70:5)"
+    url: https://phrack.org/issues/70/5
+status: verified

@@ -1,13 +1,17 @@
 title: Intel Cache Allocation Technology
 slug: intel-cache-allocation-technology
 category: mitigation
-summary: Intel RDT feature that partitions shared LLC (and L2) capacity per Class of Service via capacity
-  bitmasks, used defensively to isolate a victim's cache footprint and blunt contention- and eviction-based
-  side channels.
+summary: Paylaşılan LLC (ve L2) kapasitesini Class of Service başına capacity bitmask'leriyle
+  bölen, bir victim'in cache footprint'ini izole etmek ve contention ile eviction
+  tabanlı side channel'ları köreltmek için savunma amaçlı kullanılan bir Intel RDT
+  özelliği.
 prerequisites: []
 see_also:
+- prime-probe
+- cache-eviction-set-construction
 - scattercache
 - ceaser-randomized-cache
+- flush-reload
 sources:
 - title: 'The Linux Kernel: User Interface for Resource Control (resctrl)'
   url: https://www.kernel.org/doc/Documentation/x86/resctrl.rst

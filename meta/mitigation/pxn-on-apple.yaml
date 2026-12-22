@@ -1,18 +1,18 @@
 title: PXN (Privileged Execute Never) on Apple
 slug: pxn-on-apple
 category: mitigation
-summary: The ARM page-attribute that forbids privileged (kernel/EL1) execution of user-mapped pages —
-  Apple's SMEP-equivalent that breaks the classic "redirect the kernel into a userspace payload" (ret2usr)
-  pattern.
+summary: User-map'li page'lerin privileged (kernel/EL1) yürütülmesini yasaklayan ARM page attribute'ü — ret2usr pattern'ini kıran Apple'ın SMEP-eşdeğeri.
 prerequisites:
-- arm-privileged-execute-never
-- data-execution-prevention
+  - arm-privileged-execute-never
+  - data-execution-prevention
 see_also:
-- arm-privileged-access-never
-- pan-on-apple
+  - arm-privileged-access-never
+  - pan-on-apple
+  - return-oriented-programming
+  - disable-smep-via-cr4-rop
 sources:
-- title: Apple Platform Security — Operating system integrity
-  url: https://support.apple.com/guide/security/operating-system-integrity-sec8b776536b/web
-- title: Kernel Self-Protection — The Linux Kernel documentation
-  url: https://www.kernel.org/doc/html/latest/security/self-protection.html
+  - title: "Apple Platform Security — Operating system integrity"
+    url: https://support.apple.com/guide/security/operating-system-integrity-sec8b776536b/web
+  - title: "Kernel Self-Protection — The Linux Kernel documentation"
+    url: https://www.kernel.org/doc/html/latest/security/self-protection.html
 status: verified

@@ -1,0 +1,9 @@
+title: "VMware ESXi arbitrary kernel write sandbox escape (CVE-2025-22225)"
+slug: vmware-esxi-arbitrary-kernel-write-sandbox-escape
+category: hypervisor
+summary: VMX process'i zaten kontrol eden bir attacker, keyfi bir VMkernel write tetikleyerek VMX sandbox'ından hypervisor kernel'ine kaçabilir.
+prerequisites: [out-of-bounds-write, vmware-esxi-vmx-privilege-escalation]
+see_also: [vmware-esxi-cd-rom-heap-overflow-guest-to-host, vmware-esxi-active-directory-integration-authentication, cross-domain-hypervisor-exploitation, function-pointer-overwrite, vmware-esxi-hgfs-out-of-bounds-read-info-disclosure, vmware-esxi-vmx-out-of-bounds-write-sandbox-escape]
+sources:
+  - {title: "NVD: CVE-2025-22225", url: "https://nvd.nist.gov/vuln/detail/CVE-2025-22225"}
+status: verified

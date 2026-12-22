@@ -1,4 +1,4 @@
-﻿# USB gadget dangling sysfs link (CVE-2026-31723)
+# USB gadget dangling sysfs link (CVE-2026-31723)
 
 > A USB gadget `f_subset` network device can outlive its sysfs parent, leaving a dangling sysfs symlink whose later traversal references freed memory â€” a lifetime/use-after-free bug class in the gadget subsystem.
 

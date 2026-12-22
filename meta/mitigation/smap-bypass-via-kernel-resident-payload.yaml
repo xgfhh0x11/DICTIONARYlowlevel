@@ -1,0 +1,22 @@
+title: SMAP Bypass via Kernel-Resident Payload
+slug: smap-bypass-via-kernel-resident-payload
+category: mitigation
+summary: SMAP, kernel'in user page'lerine dokunmasını yasakladığında, attacker'lar kontrol ettikleri data/kodu kernel'in erişebileceği memory'ye (physmap, module region) yerleştirir, böylece hiçbir SMAP fault'u oluşmaz.
+prerequisites: []
+see_also:
+  - exclusive-page-frame-ownership
+  - physmap-spraying
+  - stack-pivot-into-physmap-direct-map
+  - page-table-manipulation
+  - disable-smep-via-cr4-rop
+  - ret2dir
+  - ret2usr
+  - supervisor-mode-execution-prevention
+sources:
+  - title: "SMAP — ir0nstone binary exploitation notes"
+    url: https://ir0nstone.gitbook.io/notes/binexp/kernel/smap
+  - title: "Bypassing SMAP via physmap spray and page-table manipulation (kernel-exploit-practice)"
+    url: https://github.com/pr0cf5/kernel-exploit-practice/blob/master/bypass-smap/README.md
+  - title: "ret2dir: Deconstructing Kernel Isolation (Kemerlis et al., Black Hat EU 2014)"
+    url: https://blackhat.com/docs/eu-14/materials/eu-14-Kemerlis-Ret2dir-Deconstructing-Kernel-Isolation.pdf
+status: verified

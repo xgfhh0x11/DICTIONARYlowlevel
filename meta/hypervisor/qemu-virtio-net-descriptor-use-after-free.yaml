@@ -1,0 +1,26 @@
+title: QEMU virtio-net descriptor use-after-free (num_buffers after unmap)
+slug: qemu-virtio-net-descriptor-use-after-free
+category: hypervisor
+summary: >-
+  CVE-2021-3748: virtio_net_receive_rcu() mergeable num_buffers header field'ını
+  VirtQueueElement iov'u unmap edilip bounce buffer'ı free edildikten sonra set
+  ediyordu; bir guest bir RX descriptor'ını non-direct access region'a
+  yönlendirdiğinde erişilebilen host tarafı bir use-after-free.
+prerequisites:
+  - qemu-address-space-map-dma-reentrancy-reentry-into-device
+  - paravirtualized-device-descriptor-confusion
+see_also:
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+  - qemu-virtio-dma-reentrancy-double-free
+  - qemu-e1000e-dma-reentrancy-use-after-free
+  - qemu-virtio-net-error-path-memory-leak
+sources:
+  - title: Red Hat Bugzilla 1998514 — CVE-2021-3748 virtio-net heap use-after-free in virtio_net_receive_rcu
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1998514
+  - title: Upstream fix commit bedd7e93d01961fcb16a97ae45d93acf357e11f6
+    url: https://gitlab.com/qemu-project/qemu/-/commit/bedd7e93d01961fcb16a97ae45d93acf357e11f6
+  - title: NVD — CVE-2021-3748
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-3748
+  - title: QEMU commit abe300d9 — follow-up error-path fix referencing CVE-2021-3748
+    url: https://gitlab.com/qemu-project/qemu/-/commit/abe300d9d894f7138e1af7c8e9c88c04bfe98b37
+status: verified

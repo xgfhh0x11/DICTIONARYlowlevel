@@ -1,0 +1,23 @@
+title: DeepHammer
+slug: deephammer
+category: arch
+summary: >-
+  Hedefli Rowhammer bit flip'lerini quantized bir DNN'in weight'lerine
+  uygulayarak inference accuracy'sini rastgele-tahmin seviyesine düşürün ve
+  modelin zekasını dakikalar içinde tüketin.
+prerequisites:
+  - rowhammer
+  - memory-templating
+  - double-sided-rowhammer
+see_also:
+  - rowhammer
+  - memory-templating
+  - flip-feng-shui
+  - blacksmith
+  - trrespass
+sources:
+  - title: "DeepHammer: Depleting the Intelligence of Deep Neural Networks through Targeted Chain of Bit Flips (USENIX Security 2020)"
+    url: "https://www.usenix.org/conference/usenixsecurity20/presentation/yao"
+  - title: "DeepHammer preprint (arXiv:2003.13746)"
+    url: "https://arxiv.org/abs/2003.13746"
+status: verified

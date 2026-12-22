@@ -1,0 +1,12 @@
+title: SPI flash BIOS write-protection misconfig (BIOS_CNTL BLE / SMM_BWP)
+slug: spi-flash-bios-write-protection-misconfig
+category: arch
+summary: BIOS_CNTL, BLE temizlenmiş, SMM_BWP/EISS set edilmemiş ya da PR register'ları BIOS region'ı kapsamayacak şekilde bırakıldığında, ring-0 software SPI flash'ın BIOS region'ına yazabilir ve firmware implant edebilir.
+prerequisites: []
+see_also: [speed-racer-intel-flash-protection-race-condition, spi-controller-not-locked, spi-flash-descriptor-not-protected, uefi-firmware-implant-in-spi-flash, bios-top-swap-boot-block-protection-not-set]
+sources:
+  - title: "chipsec.modules.common.bios_wp module — CHIPSEC documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.bios_wp.html
+  - title: "Firmware Security Realizations Part 3 — SPI Write Protections (Eclypsium)"
+    url: https://eclypsium.com/blog/firmware-security-realizations-part-3-spi-write-protections/
+status: verified

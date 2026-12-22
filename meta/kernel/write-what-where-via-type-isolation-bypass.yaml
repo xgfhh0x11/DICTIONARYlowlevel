@@ -1,0 +1,11 @@
+title: Write-What-Where via Type Isolation bypass (Creators Update)
+slug: write-what-where-via-type-isolation-bypass
+category: kernel
+platform: windows
+summary: "Morten Schenk'in 2017 araştırması: generic write-what-where kernel bug'ları, type-isolation ve KASLR sertleştirmelerine rağmen Windows 10 Creators Update üzerinde nasıl hâlâ güvenilir R/W ve code execution'a dönüşüyor."
+prerequisites: [gdi-bitmap-arbitrary-r-w-primitive, convert-write-where-to-write-what-where-via-gdi-objects]
+see_also: [gdi-ring0-primitives, access-token-theft-via-arbitrary-kernel-r-w, cve-2016-7255-one-bit-pte-flip-privesc]
+sources:
+  - {title: "Black Hat USA 2017 whitepaper — Taking Windows 10 Kernel Exploitation to the Next Level (Schenk)", url: "https://blackhat.com/docs/us-17/wednesday/us-17-Schenk-Taking-Windows-10-Kernel-Exploitation-To-The-Next-Level%E2%80%93Leveraging-Write-What-Where-Vulnerabilities-In-Creators-Update-wp.pdf"}
+  - {title: "GitHub — MortenSchenk/BHUSA2017", url: "https://github.com/MortenSchenk/BHUSA2017"}
+status: verified

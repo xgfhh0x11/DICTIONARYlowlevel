@@ -1,0 +1,14 @@
+title: SMM callout (calling outside SMRAM)
+slug: smm-callout
+category: arch
+summary: SMRAM'in dışında bir fonksiyonu çağıran ya da bir pointer'ı dereference eden bir SMI handler, ring-0 software'in o adrese önceden saldırgan kodu yerleştirmesine imkân verir, ayrıcalıklı SMM çağrısını ele geçirir ve ring -2'ye yükseltir.
+prerequisites: []
+see_also: [binarly-smm-callout-class, ringhopper-smm-arbitrary-code-execution, smram-not-locked, smrr-misconfiguration, commbuffer-smm-pointer-not-in-smram, insyde-int15servicesmm-smm-callout, intel-nuc-smm-callout]
+sources:
+  - title: "SMM Callout Vulnerabilities in UEFI — Eclypsium"
+    url: https://eclypsium.com/blog/smm-callout-vulnerabilities-in-uefi/
+  - title: "Exploiting SMM callout vulnerabilities in Lenovo firmware — Cr4sh"
+    url: http://blog.cr4.sh/2016/02/exploiting-smm-callout-vulnerabilities.html
+  - title: "BRLY-2021-004 SMM callout in HP firmware — Binarly"
+    url: https://www.binarly.io/advisories/brly-2021-004
+status: verified

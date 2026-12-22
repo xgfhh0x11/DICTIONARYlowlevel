@@ -1,4 +1,4 @@
-﻿# UEFI firmware implant (CosmicStrand)
+# UEFI firmware implant (CosmicStrand)
 > A firmware-resident UEFI rootkit that hooks the boot-services and Windows loader chain to inject a kernel payload, surviving OS reinstalls and disk replacement.
 
 ## Mechanism

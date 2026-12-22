@@ -1,18 +1,22 @@
 title: init_on_alloc
 slug: init-on-alloc
 category: mitigation
-summary: Linux boot-time hardening that zeroes page-allocator and slab memory at allocation time, killing
-  a large class of uninitialized-heap-memory information leaks.
+summary: >-
+  Page-allocator ve slab belleğini allocation zamanında sıfırlayan ve
+  uninitialized-heap-memory information leak'lerinin büyük bir sınıfını ortadan
+  kaldıran Linux boot-time hardening'i (CONFIG_INIT_ON_ALLOC_DEFAULT_ON /
+  init_on_alloc=1).
 prerequisites: []
 see_also:
-- init-on-free
-- stack-variable-auto-init
-- structleak-structure-auto-init
-- slab-freelist-hardening
-- hardened-usercopy
+  - init-on-free
+  - stack-variable-auto-init
+  - structleak-structure-auto-init
+  - slab-freelist-hardening
+  - hardened-usercopy
+  - info-leak-pointer-leak-aslr-bypass
 sources:
-- title: add init_on_alloc/init_on_free boot options (LWN.net)
-  url: https://lwn.net/Articles/791380/
-- title: CONFIG_INIT_ON_ALLOC_DEFAULT_ON (Linux Kernel Driver DataBase)
-  url: https://cateee.net/lkddb/web-lkddb/INIT_ON_ALLOC_DEFAULT_ON.html
+  - title: "add init_on_alloc/init_on_free boot options (LWN.net)"
+    url: "https://lwn.net/Articles/791380/"
+  - title: "CONFIG_INIT_ON_ALLOC_DEFAULT_ON (Linux Kernel Driver DataBase)"
+    url: "https://cateee.net/lkddb/web-lkddb/INIT_ON_ALLOC_DEFAULT_ON.html"
 status: verified

@@ -1,0 +1,12 @@
+title: StackWarp (AMD SEV-SNP, CVE-2025-29943)
+slug: stackwarp
+category: sidechannel
+summary: Malicious bir hypervisor, state'i SMT sibling boyunca senkronize olmayan undocumented bir stack-engine control bit'ini toggle edebilir, bir SEV-SNP guest içindeki stack pointer'ı deterministik şekilde manipüle eder — AMD Zen 1-5'te yalnızca bir side channel değil, bir integrity break'i.
+prerequisites: [cipherleaks]
+see_also: [cipherleaks, sev-step, tlb-poisoning-attacks-on-amd-sev, squip, cachewarp]
+sources:
+  - title: "StackWarp: Breaking AMD SEV-SNP Integrity via Deterministic Stack-Pointer Manipulation through the CPU's Stack Engine (roots.ec)"
+    url: https://roots.ec/publications/zhang2026stackwarp/
+  - title: "New StackWarp Hardware Flaw Breaks AMD SEV-SNP Protections on Zen 1-5 CPUs (The Hacker News)"
+    url: https://thehackernews.com/2026/01/new-stackwarp-hardware-flaw-breaks-amd.html
+status: verified

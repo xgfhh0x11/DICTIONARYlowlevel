@@ -1,0 +1,13 @@
+title: "Samsung NPU double free (CVE-2022-22265)"
+slug: samsung-npu-double-free
+category: kernel
+platform: linux
+summary: Samsung'un NPU vision-buffer driver'ındaki (/dev/vertex10) format buffer'ının double free'i; unprivileged bir app'ten erişilebilir ve local privilege escalation için in-the-wild exploit edildi.
+prerequisites: [page-uaf]
+see_also: [samsung-npu-driver-privesc, dirty-pagetable-page-table-data-only-attack, cross-cache-attack, commit-creds, heap-spray, use-after-free]
+sources:
+  - title: "CVE-2022-22265: Samsung NPU device driver double free in Android (Project Zero 0day-in-the-wild RCA)"
+    url: https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2022/CVE-2022-22265.html
+  - title: "CVE-2022-22265 Samsung NPU driver analysis (javierprtd)"
+    url: https://soez.github.io/posts/CVE-2022-22265-Samsung-npu-driver/
+status: verified

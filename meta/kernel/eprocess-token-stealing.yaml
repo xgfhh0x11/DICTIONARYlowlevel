@@ -1,0 +1,11 @@
+title: EPROCESS token stealing (EX_FAST_REF copy)
+slug: eprocess-token-stealing
+category: kernel
+platform: windows
+summary: Klasik bir Windows kernel post-exploitation payload'ı — SYSTEM process'in EPROCESS.Token'ını attacker process'in token'ı üzerine kopyala, böylece SYSTEM'in security context'ini miras alsın.
+prerequisites: [arbitrary-overwrite-primitive-intro]
+see_also: [token-stealing-shellcode-smep-bypass, gdi-bitmap-arbitrary-r-w-primitive, win10-2004-eprocess-offset-changes-for-token-payloads]
+sources:
+  - title: "Exploit Development: Panic! At The Kernel - Token Stealing Payloads Revisited on Windows 10 x64 and Bypassing SMEP — Connor McGarr"
+    url: "https://connormcgarr.github.io/x64-Kernel-Shellcode-Revisited-and-SMEP-Bypass/"
+status: verified

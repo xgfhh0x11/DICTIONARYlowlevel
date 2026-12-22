@@ -1,0 +1,21 @@
+title: "AFD.sys arbitrary pointer deref -> R/W (Win11, post-patch class)"
+slug: afd-sys-arbitrary-pointer-deref-r-w
+category: kernel
+platform: windows
+summary: >-
+  Bir WinSock/AFD-class kernel driver'da kullanıcının verdiği bir pointer'ın
+  doğrulanmadan dereference edilmesi bir write-what/read-where seed verir; bu
+  seed sertleştirilmiş Windows 11'de (VBS/HVCI + kCFG) shellcode yerine IoRing
+  RegBuffers üzerinden data-only arbitrary kernel read/write'a dönüştürülür.
+prerequisites: []
+see_also: [afd-sys-afdnotifyremoveiocompletion-write-where, i-o-ring-regbuffers-arbitrary-r-w-primitive, windows-notification-facility-arbitrary-r-w-primitive, clfs-oob-write-increment-eop]
+sources:
+  - title: "HN Security — From arbitrary pointer dereference to arbitrary read/write in latest Windows 11"
+    url: https://hnsecurity.it/blog/from-arbitrary-pointer-dereference-to-arbitrary-read-write-in-latest-windows-11/
+  - title: "HN Security — Exploiting AMD atdcm64a.sys arbitrary pointer dereference (Part 1)"
+    url: https://hnsecurity.it/blog/exploiting-amd-atdcm64a-sys-arbitrary-pointer-dereference-part-1/
+  - title: "ZeroPath — Windows AFD.sys CVE-2025-49661 untrusted pointer dereference"
+    url: https://zeropath.com/blog/windows-afd-cve-2025-49661-pointer-dereference
+  - title: "NVD — CVE-2025-49661"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2025-49661
+status: verified

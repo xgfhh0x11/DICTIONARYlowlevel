@@ -1,0 +1,20 @@
+title: CacheOut
+slug: cacheout
+category: sidechannel
+summary: "L1D Eviction Sampling (CVE-2020-0549): seçilen L1-D cache line'larını, line-fill buffer üzerinden drain olurken sızdıran, yönlendirilmiş bir L1D Eviction Sampling transient attack'i."
+prerequisites:
+  - flush-reload
+  - microarchitectural-fill-buffer-data-sampling
+see_also:
+  - zombieload
+  - microarchitectural-data-sampling
+  - foreshadow-ng
+  - microarchitectural-load-port-data-sampling
+  - ridl-cacheout-variant-fill-buffer-stale-data
+  - sgaxe
+sources:
+  - title: "CacheOut: Leaking Data on Intel CPUs via Cache Evictions"
+    url: https://cacheoutattack.com/files/CacheOut.pdf
+  - title: "Intel L1D Eviction Sampling / CVE-2020-0549 (INTEL-SA-00329)"
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/l1d-eviction-sampling.html
+status: verified

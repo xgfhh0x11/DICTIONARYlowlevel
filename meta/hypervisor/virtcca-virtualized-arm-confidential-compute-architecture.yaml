@@ -1,0 +1,14 @@
+title: 'virtCCA: Virtualized Arm Confidential Compute Architecture with TrustZone'
+slug: virtcca-virtualized-arm-confidential-compute-architecture
+category: hypervisor
+summary: Arm'ın Confidential Compute Architecture'ını (CCA) mevcut TrustZone hardware'i üzerinde emüle eden bir research tasarımı; bugünün Arm SoC'lerinde confidential VM'leri mümkün kılar.
+prerequisites: []
+see_also:
+  - rezone-disarming-trustzone-with-tee-privilege-reduction
+  - trust-issues-exploiting-trustzone-tees
+  - cage-complementing-arm-cca-with-gpu-extensions
+  - heckler-breaking-confidential-vms-with-malicious-interrupts
+sources:
+  - title: 'arXiv:2306.11011 — virtCCA: Virtualized Arm Confidential Compute Architecture with TrustZone'
+    url: https://arxiv.org/abs/2306.11011
+status: verified

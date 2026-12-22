@@ -1,0 +1,10 @@
+title: "VMware ESXi Active Directory integration authentication bypass (CVE-2024-37085)"
+slug: vmware-esxi-active-directory-integration-authentication
+category: hypervisor
+summary: Domain'e katılmış ESXi host'ları, harfi harfine "ESX Admins" adındaki herhangi bir AD grubuna implicit olarak güvenir, yani böyle bir grubu oluşturabilen ya da yeniden adlandırabilen bir attacker kendine tam host admin verir.
+prerequisites: []
+see_also: [vmware-esxi-vmx-privilege-escalation, vmware-esxi-arbitrary-kernel-write-sandbox-escape]
+sources:
+  - {title: "NVD: CVE-2024-37085", url: "https://nvd.nist.gov/vuln/detail/CVE-2024-37085"}
+  - {title: "Microsoft: Ransomware operators exploit ESXi hypervisor vulnerability for mass encryption", url: "https://www.microsoft.com/en-us/security/blog/2024/07/29/ransomware-operators-exploit-esxi-hypervisor-vulnerability-for-mass-encryption/"}
+status: verified

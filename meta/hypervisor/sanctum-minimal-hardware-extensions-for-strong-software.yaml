@@ -1,0 +1,17 @@
+title: "Sanctum: Minimal Hardware Extensions for Strong Software Isolation (RISC-V)"
+slug: sanctum-minimal-hardware-extensions-for-strong-software
+category: hypervisor
+summary: SGX tarzı isolation eklerken cache-timing ve page-fault side channel'larını DRAM page coloring, per-enclave page table'ları ve küçük denetlenebilir bir security monitor ile kapatan açık bir RISC-V enclave tasarımı.
+prerequisites: []
+see_also:
+  - keystone-an-open-framework-for-architecting-tees
+  - dorami-privilege-separating-security-monitor-on-risc-v-tees
+  - rezone-disarming-trustzone-with-tee-privilege-reduction
+  - cache-coloring
+  - pigeonhole-page-fault-sequence-attack
+sources:
+  - title: "Sanctum: Minimal Hardware Extensions for Strong Software Isolation (USENIX Security '16)"
+    url: https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/costan
+  - title: "IACR ePrint 2015/564 — Sanctum technical report"
+    url: https://eprint.iacr.org/2015/564.pdf
+status: verified

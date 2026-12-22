@@ -1,0 +1,14 @@
+title: "Bypassing Isolated Execution on RISC-V with Fault Injection"
+slug: bypassing-isolated-execution-on-risc-v-with-fault-injection
+category: mitigation
+summary: TEE isolation'ını aşıp bir enclave'ın korumalı memory'sini okumak için RISC-V PMP enforcement'ını glitch'leyen bir black-box fault-injection saldırısı.
+prerequisites:
+  - keystone-an-open-framework-for-architecting-tees
+see_also:
+  - bypassing-isolated-execution-on-risc-v-using-side-channel
+  - physical-memory-please-memory-aliasing-attacks-on-risc-v-pmp
+  - voltjockey-breaching-trustzone-by-software-controlled
+sources:
+  - title: "IACR ePrint 2020/1193 — Bypassing Isolated Execution on RISC-V with Fault Injection"
+    url: https://eprint.iacr.org/2020/1193
+status: verified

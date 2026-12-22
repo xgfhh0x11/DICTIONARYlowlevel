@@ -1,0 +1,14 @@
+title: _IO_wfile_jumps
+slug: io-wfile-jumps
+category: primitive
+summary: Forge edilmiş bir FILE'ın vtable'ını in-range _IO_wfile_jumps'a ayarla ve _IO_wfile_overflow'u tetikle ki _IO_wdoallocbuf attacker-controlled bir _wide_data->_wide_vtable'ı dereference etsin (House of Apple 2).
+prerequisites: [io-vtable-check-bypass]
+see_also: [io-vtable-check-bypass, io-wstr-overflow, io-str-overflow, fsop-via-io-list-all-io-flush-all-lockp, house-of-apple-2, wide-vtable-bypass]
+sources:
+  - title: "glibc libio/wfileops.c (_IO_wfile_overflow, _wide_data)"
+    url: https://elixir.bootlin.com/glibc/latest/source/libio/wfileops.c
+  - title: "glibc libio/wgenops.c (_IO_wdoallocbuf, _IO_WDOALLOCATE)"
+    url: https://elixir.bootlin.com/glibc/latest/source/libio/wgenops.c
+  - title: "angry-FSROP: Bypassing vtable Check in glibc — kylebot"
+    url: https://blog.kylebot.net/2022/10/22/angry-FSROP/
+status: verified

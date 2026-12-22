@@ -1,0 +1,12 @@
+title: overlapping chunks
+slug: overlapping-chunks
+category: primitive
+summary: Free edilmiş bir chunk'ın size field'ını bozmak, böylece sonraki bir malloc hâlâ canlı bir allocation ile overlap eden bir chunk döndürür ve attacker'a başka bir nesne üzerinde ikinci, aliasing yapan bir görünüm verir.
+prerequisites: [heap-buffer-overflow, arbitrary-write-primitive]
+see_also: [mmap-overlapping-chunks, heap-grooming-feng-shui, out-of-bounds-write, top-chunk-extension]
+sources:
+  - title: "shellphish/how2heap — glibc_2.31/overlapping_chunks.c"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.31/overlapping_chunks.c
+  - title: "shellphish/how2heap — README"
+    url: https://github.com/shellphish/how2heap/blob/master/README.md
+status: verified

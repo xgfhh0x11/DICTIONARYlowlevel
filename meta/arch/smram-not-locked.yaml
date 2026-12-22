@@ -1,0 +1,10 @@
+title: SMRAM not locked (D_LCK / SMRAMC)
+slug: smram-not-locked
+category: arch
+summary: Firmware SMRAMC register'ındaki D_LCK'yi hiç set etmezse, compatibility SMRAM (CSEG) decode'u ring 0'dan yeniden açılabilir, SMM'de değilken OS'un SMM belleğini okuyup yazmasına imkân verir.
+prerequisites: []
+see_also: [smrr-misconfiguration, smram-cache-poisoning, smm-callout]
+sources:
+  - title: "chipsec common.smm module documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.smm.html
+status: verified

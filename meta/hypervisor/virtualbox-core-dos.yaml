@@ -1,0 +1,15 @@
+title: VirtualBox Core DoS (CVE-2021-2442)
+slug: virtualbox-core-dos
+category: hypervisor
+summary: Lokal, high-privileged bir guest, VirtualBox host NAT path'inde bir integer-underflow/out-of-bounds read sürebilir ve VirtualBox'ı hang ettirebilir ya da tekrarlanabilir biçimde crash ettirebilir.
+prerequisites: []
+see_also:
+  - virtualbox-core-info-disclosure
+  - access-of-uninitialized-pointer
+  - integer-underflow
+sources:
+  - title: NVD — CVE-2021-2442
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-2442
+  - title: NVD — CVE-2021-2475
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-2475
+status: verified

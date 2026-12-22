@@ -1,0 +1,18 @@
+title: QEMU eth_get_gso_type reachable assertion (CVE-2020-27617)
+slug: qemu-eth-get-gso-type-reachable-assertion
+category: hypervisor
+summary: QEMU'nun network helper katmanında guest-to-host bir denial of service; burada tanınan bir Layer-3 protokolünden yoksun bir paket eth_get_gso_type()'a ulaşır, bir g_assert'i tetikler ve host QEMU process'ini abort eder.
+prerequisites: []
+see_also:
+  - qemu-es1370-audio-oob-access
+  - qemu-arm-gic-oob-heap-access
+  - qemu-usb-ehci-reachable-assertion-dma-map-failure-dos
+  - qemu-e1000-tx-descriptor-infinite-loop
+sources:
+  - title: "QEMU launchpad bug 1878067 — assertion failure in eth_get_gso_type"
+    url: https://bugs.launchpad.net/qemu/+bug/1878067
+  - title: "oss-security — CVE-2020-27617 (assert failure via eth_get_gso_type)"
+    url: https://www.openwall.com/lists/oss-security/2020/11/02/1
+  - title: "Red Hat Bugzilla 1891668 — CVE-2020-27617"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1891668
+status: verified

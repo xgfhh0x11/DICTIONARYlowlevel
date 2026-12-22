@@ -1,0 +1,16 @@
+title: Constant-Embedded Gadget JIT Spray (partial-blinding bypass)
+slug: constant-embedded-gadget-jit-spray
+category: mitigation
+summary: Saldırgan byte'larını büyük immediate constant'lar olarak executable bir JIT page'ine kaçır, sonra instruction'ın ortasından gir ki NOP-sled-artı-gadget olarak yeniden decode olsunlar; partial constant blinding'i yener.
+prerequisites:
+  - jit-spray
+see_also:
+  - jit-spray
+  - lejit
+  - no-execute-data-execution-prevention
+sources:
+  - title: "JIT spraying — Wikipedia (byte-level disassembly)"
+    url: https://en.wikipedia.org/wiki/JIT_spraying
+  - title: "The Devil is in the Constants: Bypassing Defenses in Browser JIT Engines (NDSS 2015)"
+    url: https://www.ndss-symposium.org/ndss2015/ndss-2015-programme/devil-constants-bypassing-defenses-browser-jit-engines/
+status: verified

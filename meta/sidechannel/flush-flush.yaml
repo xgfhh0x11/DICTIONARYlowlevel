@@ -1,0 +1,20 @@
+title: Flush+Flush
+slug: flush-flush
+category: sidechannel
+summary: >-
+  clflush instruction'ın kendi execution süresini ölç — uncached bir line'da daha
+  hızlı, cached bir line'da daha yavaş — böylece hiç memory access yapmadan
+  victim'ın shared bir line'a dokunup dokunmadığını öğren.
+prerequisites:
+  - flush-reload
+see_also:
+  - evict-reload
+  - cache-occupancy-channel
+  - cache-template-attack
+  - prime-probe
+sources:
+  - title: "Flush+Flush: A Fast and Stealthy Cache Attack (arXiv 1511.04594, DIMVA 2016)"
+    url: https://arxiv.org/abs/1511.04594
+  - title: "IAIK/flush_flush reference code"
+    url: https://github.com/IAIK/flush_flush
+status: verified

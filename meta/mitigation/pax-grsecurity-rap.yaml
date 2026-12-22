@@ -1,21 +1,22 @@
 title: PaX/grsecurity RAP
 slug: pax-grsecurity-rap
 category: mitigation
-summary: 'RAP (Reuse Attack Protector) is grsecurity''s compiler-based CFI: a type-hash check on every
-  indirect call/jump (forward edge) plus a register-keyed XOR "encryption" of return addresses (backward
-  edge), defeating ROP/JOP without dedicated hardware.'
-prerequisites: []
+summary: RAP (Reuse Attack Protector), grsecurity'nin compiler tabanlı CFI'sıdır — her indirect call/jump'ta (forward edge) bir type-hash kontrolü, artı return address'lerin register-keyed XOR şifrelemesi (backward edge); özel hardware olmadan ROP/JOP'u yener.
+prerequisites:
+  - return-oriented-programming
+  - function-pointer-overwrite
 see_also:
-- kernel-control-flow-integrity
-- clang-cfi
-- intel-cet-shadow-stack
-- intel-cet-indirect-branch-tracking
-- fineibt
+  - kernel-control-flow-integrity
+  - clang-cfi
+  - intel-cet-shadow-stack
+  - intel-cet-indirect-branch-tracking
+  - fineibt
+  - out-of-control-call-site-reuse-out-of-control-kernel-writeup
 sources:
-- title: Frequently Asked Questions About RAP
-  url: https://grsecurity.net/rap_faq
-- title: 'RAP: RIP ROP (PaX Team, H2HC 2015)'
-  url: https://pax.grsecurity.net/docs/PaXTeam-H2HC15-RAP-RIP-ROP.pdf
-- title: The grsecurity "RAP" patch set (LWN.net)
-  url: https://lwn.net/Articles/713808/
+  - title: "Frequently Asked Questions About RAP"
+    url: https://grsecurity.net/rap_faq
+  - title: "RAP: RIP ROP (PaX Team, H2HC 2015)"
+    url: https://pax.grsecurity.net/docs/PaXTeam-H2HC15-RAP-RIP-ROP.pdf
+  - title: "The grsecurity \"RAP\" patch set (LWN.net)"
+    url: https://lwn.net/Articles/713808/
 status: verified

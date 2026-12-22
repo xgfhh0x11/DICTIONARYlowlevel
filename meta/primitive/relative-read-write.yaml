@@ -1,0 +1,10 @@
+title: Relative read/write
+slug: relative-read-write
+category: primitive
+summary: Bilinen bir base pointer'a attacker-etkili bir offset uygulanır; bu da hedeflenen object'in dışında base+offset'te bellek okuma ya da yazmaya izin verir - bounded ama konumlandırılabilir bir access; CWE-823.
+prerequisites: [improper-validation-of-array-index]
+see_also: [arbitrary-read-primitive, arbitrary-write-primitive, out-of-bounds-write, improper-validation-of-array-index, information-leak-memory-disclosure]
+sources:
+  - title: "CWE-823: Use of Out-of-range Pointer Offset (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/823.html
+status: verified

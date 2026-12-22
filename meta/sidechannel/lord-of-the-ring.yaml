@@ -1,0 +1,14 @@
+title: Lord of the Ring(s)
+slug: lord-of-the-ring
+category: sidechannel
+summary: Intel'in on-chip ring interconnect'i üzerindeki ilk pratik side-channel saldırıları; 4 Mbps'i aşan bir cross-core covert channel ve shared memory olmadan cryptographic key extraction elde eder.
+prerequisites: [ring-interconnect-contention, cache-slice-selection-reverse-engineering]
+see_also: [prime-probe, execution-port-contention]
+sources:
+  - title: "Lord of the Ring(s): Side Channel Attacks on the CPU On-Chip Ring Interconnect Are Practical (USENIX Security 2021)"
+    url: https://www.usenix.org/conference/usenixsecurity21/presentation/paccagnella
+  - title: "arXiv preprint 2103.03443"
+    url: https://arxiv.org/abs/2103.03443
+  - title: "Source code: FPSG-UIUC/lotr on GitHub"
+    url: https://github.com/FPSG-UIUC/lotr
+status: verified

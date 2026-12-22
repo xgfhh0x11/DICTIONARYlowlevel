@@ -1,0 +1,16 @@
+title: Xen Ouroboros hypercall vulnerabilities (Tearing Xen with the Snake)
+slug: xen-ouroboros-hypercall-vulnerabilities
+category: hypervisor
+summary: Black Hat USA 2016 Ouroboros araştırması, iki Xen x86 PV pagetable fast-path bug'ı (XSA-148/CVE-2015-7835 superpage'ler, XSA-182/CVE-2016-6258 writable self-reference) üzerine; bir PV guest'e keyfi machine R/W ve host escape verir.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-xsa-148-pv-pagetable-fast-path-validation-guest-to-host
+  - xen-xsa-182-pv-pagetable-qubes-escape
+  - xen-linear-pagetable-recursion
+sources:
+  - title: "Exploit Two Xen Hypervisor Vulnerabilities (Ouroboros, Black Hat USA 2016)"
+    url: https://blackhat.com/docs/us-16/materials/us-16-Luan-Ouroboros-Tearing-Xen-Hypervisor-With-The-Snake-wp.pdf
+  - title: "Xen Security Advisory 182 (CVE-2016-6258)"
+    url: https://xenbits.xen.org/xsa/advisory-182.html
+status: verified

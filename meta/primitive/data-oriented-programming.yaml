@@ -1,0 +1,12 @@
+title: Data-Oriented Programming (DOP)
+slug: data-oriented-programming
+category: primitive
+summary: "Turing-complete non-control-data saldırılar: yalnızca veriyi, bir loop içinde, tekrar tekrar corrupt et."
+prerequisites: [arbitrary-write-primitive]
+see_also: [counterfeit-object-oriented-programming, file-stream-oriented-programming, jump-oriented-programming, function-oriented-programming]
+sources:
+  - title: "Hu et al., Data-Oriented Programming, IEEE S&P 2016"
+    url: https://www.shwetashinde.org/publications/dop_oakland16.pdf
+  - title: "Advanced DOP project page"
+    url: https://huhong789.github.io/advanced-DOP/
+status: verified

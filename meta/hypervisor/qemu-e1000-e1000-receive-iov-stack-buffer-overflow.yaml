@@ -1,0 +1,14 @@
+title: QEMU e1000 e1000_receive_iov stack buffer overflow (loopback)
+slug: qemu-e1000-e1000-receive-iov-stack-buffer-overflow
+category: hypervisor
+summary: "CVE-2025-12464: e1000_receive_iov() içindeki e1000 loopback receive path'i, padding yapılmamış short bir frame'i işleyebilir ve on-stack bir minimum-frame buffer'ı taşırarak QEMU host process'ini crash'letebilir."
+prerequisites: []
+see_also:
+  - qemu-e1000e-dma-reentrancy-use-after-free
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+sources:
+  - title: "GitHub Advisory GHSA-59fq-gggw-pqjr (CVE-2025-12464)"
+    url: https://github.com/advisories/GHSA-59fq-gggw-pqjr
+  - title: "Red Hat Bugzilla 2408845 — CVE-2025-12464 e1000 stack overflow in loopback"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=2408845
+status: verified

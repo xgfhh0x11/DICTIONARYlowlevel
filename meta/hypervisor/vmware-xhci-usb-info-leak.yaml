@@ -1,0 +1,19 @@
+title: VMware XHCI USB info leak (CVE-2020-3965)
+slug: vmware-xhci-usb-info-leak
+category: hypervisor
+summary: VMware'in xHCI USB controller'ındaki bir information leak, local bir guest'in host vmware-vmx process'inden privileged hypervisor memory'sini bir out-of-bounds read üzerinden okumasına olanak tanır.
+prerequisites:
+  - information-leak-memory-disclosure
+see_also:
+  - vmware-xhci-usb-out-of-bounds-write
+  - usb-descriptor-parsing-bug-class
+  - vmware-uhci-usb-controller-bug
+  - vmware-workstation-guest-to-host-rce
+  - vmware-ehci-usb-info-leak
+  - vmware-xhci-uninitialized-memory-info-leak
+sources:
+  - title: VMSA-2020-0015 (VMware/Broadcom advisory)
+    url: https://vmware.com/security/advisories/VMSA-2020-0015.html
+  - title: NVD — CVE-2020-3965
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-3965
+status: verified

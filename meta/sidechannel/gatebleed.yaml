@@ -1,0 +1,19 @@
+title: GATEBLEED
+slug: gatebleed
+category: sidechannel
+summary: >-
+  On-core bir accelerator'ın (Intel AMX) agresif power-gating'ini suistimal et:
+  gated bir unit'i uyandırmak binlerce cycle'a mal olur, dolayısıyla wake-up
+  latency'si accelerator'ın kullanılıp kullanılmadığını ve ne kadar yakın zamanda
+  kullanıldığını leak eder — AI membership inference ve bir covert channel sağlar.
+prerequisites: []
+see_also:
+  - collide-power
+  - execution-port-contention
+  - hertzbleed
+sources:
+  - title: "GATEBLEED: Exploiting On-Core Accelerator Power Gating for High Performance & Stealthy Attacks on AI (arXiv 2507.17033)"
+    url: https://arxiv.org/abs/2507.17033
+  - title: "GateBleed — MICRO 2025, ACM Digital Library"
+    url: https://dl.acm.org/doi/full/10.1145/3725843.3756097
+status: verified

@@ -1,0 +1,11 @@
+title: Smith (kfd PUAF)
+slug: smith
+category: kernel
+platform: xnu
+summary: Public kfd projesinde WebContent'ten erişilebilen bir physical-use-after-free yöntemi; XNU VM integer overflow CVE-2023-32434 üzerine kurulu olup iOS/macOS'ta kernel R/W'ı bootstrap etmek için dangling PTE'ler bırakır.
+prerequisites: [puaf-primitive, use-after-free]
+see_also: [landa, kernel-task-port, page-protection-layer-bypass-via-debug-registers, physpuppet, trigon]
+sources:
+  - {title: "felix-pb/kfd — README", url: "https://github.com/felix-pb/kfd/blob/main/README.md"}
+  - {title: "felix-pb/kfd — exploiting-puafs writeup", url: "https://github.com/felix-pb/kfd/blob/main/writeups/exploiting-puafs.md"}
+status: verified

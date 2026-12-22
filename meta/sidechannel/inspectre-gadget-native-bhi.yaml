@@ -1,0 +1,14 @@
+title: InSpectre Gadget / Native BHI (CVE-2024-2201)
+slug: inspectre-gadget-native-bhi
+category: sidechannel
+summary: Native disclosure gadget'lar üzerinden Linux kernel'ine karşı cross-privilege Spectre-v2 süren Native (eBPF'siz) Branch History Injection; "unprivileged eBPF'i devre dışı bırak" mitigation'ını çökertir ve (Fine)IBT'den sağ çıkar.
+prerequisites: [branch-history-injection, spectre-btb, flush-reload]
+see_also: [branch-history-injection, spectre-btb, retbleed, inception, flush-reload]
+sources:
+  - title: "InSpectre Gadget / Native BHI (VUSec project page)"
+    url: https://www.vusec.net/projects/native-bhi/
+  - title: "InSpectre Gadget (USENIX Security 2024 PDF)"
+    url: https://www.usenix.org/system/files/usenixsecurity24-wiebing.pdf
+  - title: "CVE-2024-2201 (Tenable)"
+    url: https://www.tenable.com/cve/CVE-2024-2201
+status: verified

@@ -1,21 +1,14 @@
 title: SRSO mitigation (Speculative Return Stack Overflow)
 slug: srso-mitigation
 category: mitigation
-summary: SRSO / "Inception" (CVE-2023-20569) lets a non-architectural CALL plant a Return Address Predictor
-  entry that steers a later RET into an attacker-chosen gadget; the Linux mitigation forces every kernel
-  RET to speculate to a controlled "safe return".
-prerequisites:
-- retbleed-return-thunk
-see_also:
-- indirect-branch-prediction-barrier
-- retpoline
-- indirect-branch-restricted-speculation
-- call-depth-tracking
+summary: SRSO / Inception (CVE-2023-20569), non-architectural bir CALL'un bir Return Address Predictor entry'si ekmesine ve sonraki bir RET'i bir attacker gadget'ına yönlendirmesine izin verir; Linux mitigation'ı her kernel RET'ini kontrollü bir safe return'e speculate etmeye zorlar.
+prerequisites: [retbleed-return-thunk]
+see_also: [indirect-branch-prediction-barrier, retpoline, indirect-branch-restricted-speculation, call-depth-tracking]
 sources:
-- title: Speculative Return Stack Overflow (SRSO) — The Linux Kernel documentation
-  url: https://docs.kernel.org/admin-guide/hw-vuln/srso.html
-- title: 'AMD: A Note About the Potential Speculative Return Stack Overflow (SRSO) Vulnerability'
-  url: https://www.amd.com/en/blogs/2024/a-note-about-the-potential-speculative-return-stac.html
-- title: 'Phoronix: AMD Posts New Linux Mitigation Handling For SRSO/Inception'
-  url: https://www.phoronix.com/news/AMD-New-SRSO-Inception-Linux
+  - title: "Speculative Return Stack Overflow (SRSO) — The Linux Kernel documentation"
+    url: https://docs.kernel.org/admin-guide/hw-vuln/srso.html
+  - title: "AMD: A Note About the Potential Speculative Return Stack Overflow (SRSO) Vulnerability"
+    url: https://www.amd.com/en/blogs/2024/a-note-about-the-potential-speculative-return-stac.html
+  - title: "Phoronix: AMD Posts New Linux Mitigation Handling For SRSO/Inception"
+    url: https://www.phoronix.com/news/AMD-New-SRSO-Inception-Linux
 status: verified

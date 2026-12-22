@@ -1,0 +1,14 @@
+title: CrossTalk
+slug: crosstalk
+category: sidechannel
+summary: "RDRAND/RDSEED/EGETKEY çıktısını, dokümante edilmemiş paylaşılan bir offcore staging buffer üzerinden CPU core'ları arasında sızdırır (CVE-2020-0543, SRBDS)."
+prerequisites:
+  - microarchitectural-fill-buffer-data-sampling
+  - flush-reload
+see_also:
+  - crosstalk-srbds
+sources:
+  - title: "CROSSTalk — VUSec"
+    url: https://www.vusec.net/projects/crosstalk/
+status: verified
+alias_of: crosstalk-srbds

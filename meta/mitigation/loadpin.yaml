@@ -1,13 +1,12 @@
 title: LoadPin
 slug: loadpin
 category: mitigation
-summary: A Linux Security Module that forces every file the kernel loads (modules, firmware, etc.) to
-  come from a single, immutable read-only "pinned" filesystem.
+summary: Kernel'in yüklediği her dosyayı (module, firmware vb.) tek bir değiştirilemez read-only "pinned" filesystem'den gelmeye zorlayan bir Linux Security Module.
 prerequisites:
-- module-signature-enforcement
+  - module-signature-enforcement
 see_also:
-- module-signature-enforcement
+  - module-signature-enforcement
 sources:
-- title: LoadPin — The Linux Kernel documentation
-  url: https://docs.kernel.org/admin-guide/LSM/LoadPin.html
+  - title: "LoadPin — The Linux Kernel documentation"
+    url: https://docs.kernel.org/admin-guide/LSM/LoadPin.html
 status: verified

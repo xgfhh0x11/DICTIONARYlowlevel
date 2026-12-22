@@ -1,0 +1,16 @@
+title: Process hijacking for in-guest execution (DRAKVUF injector)
+slug: process-hijacking-for-in-guest-execution
+category: hypervisor
+summary: "VMI tekniği: mevcut bir guest process'ini bir CR3 context switch'te trap'le, CPU/stack state'ini kaydet, seçilen bir syscall/API'yi çalıştırmak için execution'ı yeniden yönlendir, sonra restore et — guest içinde agent olmadan keyfi kod çalıştır (DRAKVUF injector)."
+prerequisites: []
+see_also:
+  - drakvuf-stealth-int3-breakpoint-injection
+  - vmi-breakpoint-injection
+  - page-fault-injection-into-guest
+  - guest-state-reconstruction
+sources:
+  - title: "DRAKVUF — Black-box Binary Analysis System"
+    url: https://drakvuf.com/
+  - title: "CERT Polska — Linux Injector for automated malware analysis (GSoC)"
+    url: https://cert.pl/en/posts/2021/08/gsoc-linux-injector/
+status: verified

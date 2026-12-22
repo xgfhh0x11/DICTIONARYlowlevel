@@ -1,0 +1,10 @@
+title: BitWhisper
+slug: bitwhisper
+category: sidechannel
+summary: CPU/GPU ısısını modüle edip on-board thermal sensor'lar üzerinden okuyarak yan yana iki air-gapped bilgisayarı çift yönlü olarak köprüle.
+prerequisites: []
+see_also: [air-fi, airhopper, air-viber, brightness, magneto, odini, usbee]
+sources:
+  - title: "BitWhisper: Covert Signaling Channel between Air-Gapped Computers Using Thermal Manipulations (arXiv:1503.07919)"
+    url: https://arxiv.org/abs/1503.07919
+status: verified

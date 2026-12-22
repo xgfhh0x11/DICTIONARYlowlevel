@@ -1,0 +1,25 @@
+title: Meltdown-BND
+slug: meltdown-bnd
+category: sidechannel
+summary: "Meltdown-BR'ın MPX bnd-instruction (bndcl/bndcu) yaprağı: bir hardware bounds check #BR yükselttikten sonra ama exception handle edilmeden önceki window'da out-of-bounds data'yı transient olarak sızdırır — branch prediction'ın devreye girmediği Meltdown-type bir bounds-check bypass."
+prerequisites:
+  - flush-reload
+  - meltdown-br
+see_also:
+  - meltdown-br
+  - meltdown-kernel-memory-read
+  - meltdown-rw
+  - meltdown-pk
+  - spectre
+  - meltdown-gp
+  - meltdown-nm
+sources:
+  - title: "A Systematic Evaluation of Transient Execution Attacks and Defenses (Canella et al., USENIX Security 2019)"
+    url: https://gruss.cc/files/transientsok.pdf
+  - title: "arXiv:1811.05441 — A Systematic Evaluation of Transient Execution Attacks and Defenses"
+    url: https://arxiv.org/abs/1811.05441
+  - title: "Intel MPX Explained: A Cross-layer Analysis of the Intel MPX System Stack (Oleksenko et al., ACM POMACS 2018)"
+    url: https://dl.acm.org/doi/10.1145/3224423
+  - title: "transient.fail — classification tree and proofs-of-concept"
+    url: https://transient.fail/
+status: verified

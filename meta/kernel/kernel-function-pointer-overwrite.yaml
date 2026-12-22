@@ -1,0 +1,15 @@
+title: Kernel function pointer overwrite
+slug: kernel-function-pointer-overwrite
+category: kernel
+platform: linux
+summary: Bir kernel nesnesinin callback/ops pointer'ını (örn. bir seq_operations veya tty_operations entry'si) corrupt et, böylece üzerinden dispatch eden sonraki syscall attacker'ın seçtiği bir adrese atlasın, bir write primitive'i RIP control'üne çevir.
+prerequisites: [kernel-base-leak-via-ops-pointer, kmalloc-cache-feng-shui]
+see_also: [seq-operations-function-pointer-overwrite-leak, tty-operations-hijack, tty-struct-ops-overwrite-rip-control, arbitrary-call-via-uaf, commit-creds]
+sources:
+  - title: "The seq_file Interface — Linux kernel documentation"
+    url: https://www.kernel.org/doc/html/v5.8/filesystems/seq_file.html
+  - title: "kernel alchemy pt. 1: developing exploit primitives with CVE-2025-20741 (hyprblog)"
+    url: https://blog.coffinsec.com/0day/2026/04/02/kernel-alchemy-pt1.html
+  - title: "PAWNYABLE UAF Walkthrough (Holstein v3)"
+    url: https://h0mbre.github.io/PAWNYABLE_UAF_Walkthrough/
+status: verified

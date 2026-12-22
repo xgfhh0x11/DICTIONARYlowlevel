@@ -1,0 +1,12 @@
+title: PCILeech
+slug: pcileech
+category: arch
+summary: Bir FPGA ya da compromise olmuş bir PCIe device kullanarak PCIe üzerinden hedef physical memory'ye raw DMA read/write'lar göndermek; OS'i bypass ederek RAM dump'lamak, logon'u unlock etmek ve code inject etmek.
+prerequisites: []
+see_also: [firewire-dma-attack, iommu-bypass-via-device-hotplug, option-rom-attack, early-boot-dma-attack-on-uefi, uefi-software-dma-attack-against-firmware-security]
+sources:
+  - title: "PCILeech: Direct Memory Access (DMA) Attack Software (GitHub)"
+    url: https://github.com/ufrisk/pcileech
+  - title: "Public FPGA Based DMA Attacking (Ulf Frisk, 34C3)"
+    url: https://fahrplan.events.ccc.de/congress/2017/Fahrplan/system/event_attachments/attachments/000/003/434/original/34C3-Ulf-Frisk-Public-FPGA-Based-DMA-Attacking.pdf
+status: verified

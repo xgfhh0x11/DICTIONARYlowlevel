@@ -1,0 +1,19 @@
+title: 'CUDA Leaks: Information Leakage in GPU Architectures'
+slug: cuda-leaks-information-leakage-in-gpu-architectures
+category: arch
+summary: CUDA GPU'larının (Fermi, Kepler) context'ler arasında shared memory'yi, global
+  memory'yi ya da spilled register'ları sıfırlamadığını; böylece co-resident bir process'in
+  bir öncülün verisini kurtarabildiğini gösteren 2013 tarihli bir çalışma - bir GPU
+  AES implementasyonuna karşı, yalnızca standart CUDA API çağrıları kullanılarak gösterildi.
+prerequisites: []
+see_also:
+- leftoverlocals-listening-to-llm-responses-through-leaked
+- use-of-uninitialized-variable
+- information-leak-memory-disclosure
+sources:
+- title: 'arXiv:1305.7383 - CUDA Leaks: Information Leakage in GPU Architectures (Di
+    Pietro, Lombardi, Villani)'
+  url: https://arxiv.org/abs/1305.7383
+- title: 'ar5iv full text - CUDA Leaks: Information Leakage in GPU Architectures'
+  url: https://ar5iv.labs.arxiv.org/html/1305.7383
+status: verified

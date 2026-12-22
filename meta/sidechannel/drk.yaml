@@ -1,0 +1,18 @@
+title: DrK (De-randomizing Kernel ASLR with Intel TSX)
+slug: drk
+category: sidechannel
+summary: >-
+  Hangi kernel page'lerinin mapped/executable olduğunu probe etmek için Intel TSX
+  transactional abort'larını fault-suppressing bir oracle olarak kullan; hiçbir
+  kernel memory leak olmadan KASLR'ı milisaniyeler içinde kır.
+prerequisites: []
+see_also:
+  - flare-targeted-kaslr-breaks
+  - echoload
+  - entrybleed
+sources:
+  - title: "Breaking Kernel Address Space Layout Randomization with Intel TSX (CCS 2016)"
+    url: https://taesoo.kim/pubs/2016/jang:drk-bh.pdf
+  - title: "DrK — Microsoft Research publication page"
+    url: https://www.microsoft.com/en-us/research/publication/breaking-kernel-address-space-layout-randomization-with-intel-tsx/
+status: verified

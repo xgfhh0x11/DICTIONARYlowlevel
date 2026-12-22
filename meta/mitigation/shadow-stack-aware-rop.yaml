@@ -1,0 +1,14 @@
+title: Shadow-Stack-Aware ROP (BOP under shadow stack)
+slug: shadow-stack-aware-rop
+category: mitigation
+summary: Geçerli control-flow yolları boyunca bütün basic block'ları birbirine diken, return address'leri olduğu gibi bırakan ve böylece shadow stack'lerin ve CFI'ın asla ihlal edilmediği data-only / block-oriented code reuse.
+prerequisites: [block-oriented-programming]
+see_also: [block-oriented-programming, shadowcallstack, intel-cet-shadow-stack, code-pointer-integrity, clang-cfi, addresssanitizer, arm-memory-tagging-extension, cheri-capabilities, control-flow-bending, fineibt]
+sources:
+  - title: "Block Oriented Programming: Automating Data-Only Attacks (arXiv:1805.04767)"
+    url: https://arxiv.org/abs/1805.04767
+  - title: "Automating data-only attacks through Block Oriented Programming (BOP)"
+    url: https://nebelwelt.net/blog/20181231-BOP.html
+  - title: "Block Oriented Programming: Automating Data-Only Attacks (ACM CCS 2018)"
+    url: https://dl.acm.org/doi/10.1145/3243734.3243739
+status: verified

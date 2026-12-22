@@ -1,0 +1,13 @@
+title: cciss_ioctl32_passthru stack infoleak (CVE-2013-2147)
+slug: cciss-ioctl32-passthru-stack-infoleak
+category: kernel
+platform: linux
+summary: cciss driver'ındaki bir compat ioctl handler'ı initialize edilmemiş bir on-stack struct döndürüyor ve bir padding hole üzerinden stale kernel-stack byte'larını leak ediyor.
+prerequisites: []
+see_also: [stack-infoleak-to-kernel-pointer-leak, proc-kallsyms-symbol-address-leak, atyfb-ioctl-padding-byte-stack-infoleak, uninitialized-stack-variable-infoleak]
+sources:
+  - title: "LKML patch — cciss: info leak in cciss_ioctl32_passthru() (Dan Carpenter)"
+    url: https://lkml.rescloud.iu.edu/1309.1/01985.html
+  - title: "stable ChangeLog-3.2.52 (kernel.org, arsivlenmis kopya / archived copy)"
+    url: https://web.archive.org/web/20220926132156/http://cdn.kernel.org/pub/linux/kernel/v3.x/ChangeLog-3.2.52
+status: verified

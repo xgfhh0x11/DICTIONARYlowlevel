@@ -1,0 +1,13 @@
+title: Qualcomm Adreno GPU UAF rooting GPUAF (CVE-2024-23380)
+slug: qualcomm-adreno-gpu-uaf-rooting-gpuaf
+category: kernel
+alias_of: cve-2024-23380-qualcomm-adreno-gpu-kgsl-vbo-mapping-race
+platform: linux
+summary: Qualcomm Adreno KGSL driver'ının VBO map/unmap path'indeki bir race condition, bir page use-after-free üretir; (CVE-2024-23373 ile) arbitrary kernel read/write'a ve Android root'a zincirlenir — GPUAF tekniği.
+prerequisites: [use-after-free, cross-cache-attack]
+see_also: [cve-2024-23380-qualcomm-adreno-gpu-kgsl-vbo-mapping-race]
+sources:
+  - {title: "A Technical Deep Dive into CVE-2024-23380 — SIT-CyberSecurity", url: "https://sit-cybersecurity.com/a-technical-deep-dive-into-cve-2024-23380-exploiting-gpu-memory-corruption-to-android-root/"}
+  - {title: "The Way to Android Root: Exploiting Your GPU on Smartphone — Black Hat USA 2024 (PDF)", url: "https://i.blackhat.com/BH-US-24/Presentations/REVISED02-US24-Gong-The-Way-to-Android-Root-Wednesday.pdf"}
+  - {title: "GPUAF: Two Methods to Root Qualcomm-Based Android Phones — GBHackers", url: "https://gbhackers.com/two-methods-to-root-qualcomm-based-android-phones/"}
+status: verified

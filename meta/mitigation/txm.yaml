@@ -1,19 +1,12 @@
 title: TXM (Trusted Execution Monitor)
 slug: txm
 category: mitigation
-summary: A monitor on Apple silicon that enforces code-signing and trust policy — deciding what may become
-  executable — while SPTM holds the page-table write capability.
-prerequisites:
-- hypervisor-protected-code-integrity
-see_also:
-- sptm
-- ppl
-- ktrr
-- ctrr
-- arm-pointer-authentication
+summary: Apple silicon'da, neyin executable olabileceğine karar vererek code-signing ve trust policy'sini zorlayan bir monitor — bu sırada page-table write yeteneğini SPTM tutar.
+prerequisites: [hypervisor-protected-code-integrity]
+see_also: [sptm, ppl, ktrr, ctrr, arm-pointer-authentication]
 sources:
-- title: Apple Platform Security — Operating system integrity
-  url: https://support.apple.com/guide/security/operating-system-integrity-sec8b776536b/web
-- title: Apple Platform Security — Apple SoC security
-  url: https://support.apple.com/guide/security/apple-soc-security-sec87716a080/web
+  - title: Apple Platform Security — Operating system integrity
+    url: https://support.apple.com/guide/security/operating-system-integrity-sec8b776536b/web
+  - title: Apple Platform Security — Apple SoC security
+    url: https://support.apple.com/guide/security/apple-soc-security-sec87716a080/web
 status: verified

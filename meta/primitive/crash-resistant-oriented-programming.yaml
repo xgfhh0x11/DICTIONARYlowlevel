@@ -1,0 +1,10 @@
+title: Crash-Resistant Oriented Programming
+slug: crash-resistant-oriented-programming
+category: primitive
+summary: Belleği probe etmek ve gerçek fonksiyonları fault-tolerant şekilde chain'lemek için legitimate exception handling'i (SEH/VEH + VirtualQuery) bir crash-resistance primitive olarak kullan; ASLR'yi, re-randomization'ı ve information-hiding savunmalarını yen.
+prerequisites: []
+see_also: [return-oriented-programming, ret2plt-aslr-bypass, format-string-read, memory-leak-oracle]
+sources:
+  - title: "Enabling Client-Side Crash-Resistance to Overcome Diversification and Information Hiding — Gawlik et al., NDSS 2016"
+    url: https://www.ndss-symposium.org/wp-content/uploads/2017/09/enabling-client-side-crash-resistance-overcome-diversification-information-hiding.pdf
+status: verified

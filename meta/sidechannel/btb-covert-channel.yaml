@@ -1,0 +1,12 @@
+title: BTB Covert Channel
+slug: btb-covert-channel
+category: sidechannel
+summary: Branch Target Buffer collision'larından kurulan covert channel — sender bit'leri branch eviction olarak encode eder, receiver onları branch-misprediction timing üzerinden okur.
+prerequisites: []
+see_also: [branchscope, jump-over-aslr, spectre-btb, pattern-history-table-collision, branch-history-injection]
+sources:
+  - title: "Covert Channels Through Branch Predictors: A Feasibility Study (Evtyushkin & Ponomarev, HASP 2015)"
+    url: https://dl.acm.org/doi/10.1145/2768566.2768571
+  - title: "Jump Over ASLR: Attacking Branch Predictors to Bypass ASLR (MICRO 2016)"
+    url: https://www.cs.wm.edu/~dmitry/publications/
+status: verified

@@ -1,0 +1,22 @@
+title: GPUHammer
+slug: gpuhammer
+category: arch
+summary: >-
+  Bir discrete GPU üzerinde ilk peer-reviewed Rowhammer bit flip'leri; NVIDIA'nın
+  belgelenmemiş GDDR6 address mapping'ini timing ile reverse-engineer et, sonra
+  GPU DRAM'inde bit'leri flip etmek için hammer'la, bir ML modelinin accuracy'sini
+  ~%80'den %0.1'e düşürür.
+prerequisites:
+  - rowhammer
+  - dram-bank-row-addressing-reverse-engineering
+  - row-buffer-conflict-timing
+see_also:
+  - glitch
+  - zenhammer
+  - many-sided-rowhammer
+sources:
+  - title: "GPUHammer: Rowhammer Attacks on GPU Memories are Practical (USENIX Security 2025)"
+    url: "https://www.usenix.org/system/files/usenixsecurity25-lin-shaopeng.pdf"
+  - title: "GPUHammer project page"
+    url: "https://gpuhammer.com/"
+status: verified

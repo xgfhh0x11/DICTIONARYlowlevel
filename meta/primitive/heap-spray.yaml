@@ -1,0 +1,14 @@
+title: Heap spray
+slug: heap-spray
+category: primitive
+summary: Heap'i kontrol edilen data/object'lerin birçok kopyasıyla doldurarak bir corruption primitive'inin güvenilir biçimde attacker byte'larına denk gelmesini sağlamak.
+prerequisites: []
+see_also: [heap-grooming-feng-shui, use-after-free, controlled-size-allocation, allocation-primitive-shaping, pointer-spraying, vad-spraying, virtualalloc-heap-spraying]
+sources:
+  - title: "Heap spraying (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Heap_spraying
+  - title: "Break heap spraying needed for exploiting use-after-free (LWN.net)"
+    url: https://lwn.net/Articles/832977/
+  - title: "Per-call-site slab caches for heap-spraying protection (LWN.net)"
+    url: https://lwn.net/Articles/965837/
+status: verified

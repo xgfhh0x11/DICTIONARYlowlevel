@@ -1,0 +1,19 @@
+title: LeJIT (JIT spray extended to ARM)
+slug: lejit
+category: mitigation
+summary: >-
+  "Too LeJIT to Quit": JIT spraying'i x86'dan ARM'ın fixed-width ISA'sına taşıyan ve
+  x86 saldırısını durduran constant-blinding savunmalarını yenen bir gadget-chaining
+  JIT-spray tekniği.
+prerequisites:
+  - jit-spray
+see_also:
+  - constant-embedded-gadget-jit-spray
+  - asm-js-asm-js-targeted-jit-spray
+  - no-execute-data-execution-prevention
+sources:
+  - title: "Too LeJIT to Quit: Extending JIT Spraying to ARM (NDSS 2015)"
+    url: https://www.ndss-symposium.org/ndss2015/ndss-2015-programme/too-lejit-quit-extending-jit-spraying-arm/
+  - title: "Too LeJIT to Quit: Extending JIT Spraying to ARM (full paper PDF)"
+    url: https://hovav.net/ucsd/dist/lejit.pdf
+status: verified

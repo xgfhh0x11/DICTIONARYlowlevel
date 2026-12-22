@@ -1,0 +1,15 @@
+title: race-condition UAF LPE (CVE-2020-27786)
+slug: race-condition-uaf-lpe
+category: kernel
+platform: linux
+summary: ALSA rawmidi ioctl buffer-resize path'indeki bir race, eşzamanlı bir read/write hâlâ kullanırken runtime buffer'ı free eder; local root'a yükselen bir use-after-free doğurur.
+prerequisites: [use-after-free, slab-grooming]
+see_also: [alsa-sequencer-uaf, double-fetch-user-kernel-toctou, fuse-based-exploitation, arbitrary-write-primitive, userfaultfd-exploitation, userfaultfd-race-window-widening]
+sources:
+  - title: CVE-2020-27786 — Race Condition & Use-After-Free write-up (ii4gsp)
+    url: https://ii4gsp.github.io/cve-2020-27786/
+  - title: oss-security — ALSA use-after-free Write in snd_rawmidi_kernel_write1
+    url: https://www.openwall.com/lists/oss-security/2020/12/03/1
+  - title: CVE-2020-27786 — CVE Details
+    url: https://www.cvedetails.com/cve/CVE-2020-27786/
+status: verified

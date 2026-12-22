@@ -1,0 +1,11 @@
+title: "Generic and Automated Drive-by GPU Cache Attacks from the Browser"
+slug: generic-and-automated-drive-by-gpu-cache-attacks-from-the
+category: sidechannel
+summary: WebGPU compute shader'ların içinde inşa edilen self-configuring eviction-set primitive'leri, sıradan bir web page'i bir GPU cache side-channel platformuna dönüştürür ve native code olmadan keystroke timing'lerini ve AES key'lerini leak eder.
+prerequisites: [prime-probe, evict-reload]
+see_also: [gpu-cache-side-channel-attack, webgpu-spy, rendered-insecure-gpu-side-channel-attacks-are-practical, website-fingerprinting, flush-reload]
+sources:
+  - {title: "Generic and Automated Drive-by GPU Cache Attacks from the Browser (AsiaCCS 2024, ACM DL)", url: "https://doi.org/10.1145/3634737.3656283"}
+  - {title: "Paper PDF (gruss.cc)", url: "https://gruss.cc/files/WebGPUAttacks.pdf"}
+  - {title: "TU Graz publication page", url: "https://graz.elsevierpure.com/en/publications/generic-and-automated-drive-by-gpu-cache-attacks-from-the-browser"}
+status: verified

@@ -1,0 +1,11 @@
+title: "GhostWrite (CVE-2024-44067)"
+slug: ghostwrite
+category: sidechannel
+summary: T-Head XuanTie C910/C920 RISC-V core'larındaki hatalı bir vector instruction doğrudan physical address'ler üzerinde çalışır, MMU ve cache'leri bypass eder ve unprivileged attacker'lara keyfi physical-memory read/write yetkisi verir.
+prerequisites: []
+see_also: [badram, physical-memory-please-memory-aliasing-attacks-on-risc-v-pmp]
+sources:
+  - {title: "GhostWrite attack site", url: "https://ghostwriteattack.com/"}
+  - {title: "GhostWrite (CISPA Helmholtz Center)", url: "https://cispa.de/en/ghostwrite"}
+  - {title: "CVE-2024-44067 (NVD)", url: "https://nvd.nist.gov/vuln/detail/CVE-2024-44067"}
+status: verified

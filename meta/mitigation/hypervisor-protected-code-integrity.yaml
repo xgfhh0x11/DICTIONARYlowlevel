@@ -1,23 +1,11 @@
 title: Hypervisor-Protected Code Integrity (HVCI)
 slug: hypervisor-protected-code-integrity
 category: mitigation
-summary: HVCI (Memory Integrity) uses VBS to enforce signed-only, W^X kernel code by moving the code-integrity
-  decision into a hypervisor-isolated VTL1 that assumes the VTL0 kernel can be compromised.
-prerequisites:
-- data-execution-prevention
-- code-integrity-guard
-see_also:
-- hyperguard
-- windows-kernel-cfg
-- kernel-data-protection
-- credential-guard
-- intel-cet-supervisor-shadow-stack
-- virtualization-based-security
+summary: HVCI (Memory Integrity), code-integrity kararını VTL0 kernel'inin compromise olabileceğini varsayan, hypervisor-izole bir VTL1'e taşıyarak signed-only, W^X kernel kodunu uygulamak için VBS kullanır.
+prerequisites: [data-execution-prevention, code-integrity-guard]
+see_also: [hyperguard, windows-kernel-cfg, kernel-data-protection, credential-guard, vulnerable-signed-firmware-access-drivers, intel-cet-supervisor-shadow-stack, virtualization-based-security]
 sources:
-- title: 'Microsoft Learn: Enable memory integrity (HVCI / VBS)'
-  url: https://learn.microsoft.com/en-us/windows/security/hardware-security/enable-virtualization-based-protection-of-code-integrity
-- title: 'Microsoft Learn: Memory integrity enablement (OEM)'
-  url: https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-hvci-enablement
-- title: 'Microsoft Learn: Driver compatibility with HVCI'
-  url: https://learn.microsoft.com/en-us/windows-hardware/test/hlk/testref/driver-compatibility-with-device-guard
+  - {title: "Microsoft Learn: Enable memory integrity (HVCI / VBS)", url: "https://learn.microsoft.com/en-us/windows/security/hardware-security/enable-virtualization-based-protection-of-code-integrity"}
+  - {title: "Microsoft Learn: Memory integrity enablement (OEM)", url: "https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-hvci-enablement"}
+  - {title: "Microsoft Learn: Driver compatibility with HVCI", url: "https://learn.microsoft.com/en-us/windows-hardware/test/hlk/testref/driver-compatibility-with-device-guard"}
 status: verified

@@ -1,0 +1,14 @@
+title: Xen 2-level event channel 32-bit limit corruption (CVE-2020-25600)
+slug: xen-2-level-event-channel-32-bit-limit-corruption
+category: hypervisor
+summary: 32-bit bir domain, 1023 limitinin ötesinde event channel allocate edebilir ve shared-info yapısının komşu alanlarını bozarak sistem geneli bir DoS'a yol açabilir.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-evtchn-reset-fifo-unbounded-preemption
+  - xen-xsa-107-fifo-event-channel-control-block-mishandling-dos
+  - out-of-bounds-write
+sources:
+  - title: Xen Security Advisory XSA-342
+    url: https://xenbits.xen.org/xsa/advisory-342.html
+status: verified

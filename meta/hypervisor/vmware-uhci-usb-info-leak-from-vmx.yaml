@@ -1,0 +1,10 @@
+title: VMware UHCI USB info leak from VMX (CVE-2024-22255)
+slug: vmware-uhci-usb-info-leak-from-vmx
+category: hypervisor
+summary: UHCI USB controller'ındaki bir information-disclosure hatası, bir admin guest'in host VMX process'inden bellek leak etmesine izin verir.
+prerequisites: [info-leak-pointer-leak-aslr-bypass]
+see_also: [vmware-uhci-usb-uaf-guest-to-host-rce, vmware-uhci-usb-double-fetch, vmware-xhci-usb-info-leak, vmware-xhci-uninitialized-memory-info-leak]
+sources:
+  - {title: "VMSA-2024-0006", url: "https://www.vmware.com/security/advisories/VMSA-2024-0006.html"}
+  - {title: "Rapid7: CVE-2024-22255", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2024-0006-cve-2024-22255/"}
+status: verified

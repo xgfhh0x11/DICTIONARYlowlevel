@@ -1,0 +1,17 @@
+title: Xen p2m query lock leak (CVE-2018-19964)
+slug: xen-p2m-query-lock-leak
+category: hypervisor
+summary: Xen XSA-277 / CVE-2018-19964 — x86 p2m query helper'ının failure path'leri p2m lock'unu serbest bırakmadan döner ve bir HVM/PVH guest'in tüm host'u deadlock'a sokmasına olanak tanır (DoS).
+prerequisites:
+  - guest-page-table-walk
+see_also:
+  - xen-pv-unbounded-pagetable-iteration-dos
+  - xen-superpage-coalesce-race-write-to-freed
+  - xen-itlb-multihit-machine-check
+  - xen-vlapic-error-recursive-lock-deadlock
+sources:
+  - title: "Xen Security Advisory 277 (CVE-2018-19964) — p2m lock not released on failure paths"
+    url: https://xenbits.xen.org/xsa/advisory-277.html
+  - title: "NVD - CVE-2018-19964"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2018-19964
+status: verified

@@ -1,0 +1,17 @@
+title: CPUID hypervisor-present bit detection
+slug: cpuid-hypervisor-present-bit-detection
+category: hypervisor
+summary: CPUID leaf 1 ECX bit 31'i (konvansiyonel "hypervisor present" bit'i) okuyarak
+  kodun bir virtual machine içinde çalıştığını belirlemek.
+prerequisites: []
+see_also:
+- cpuid-hypervisor-vendor-id-leaf-probing
+- rdtsc-timing-detection
+- red-pill
+- stealth-vt-x-hypervisor-anti-detection
+sources:
+- title: https://www.kernel.org/doc/html/latest/virt/kvm/x86/cpuid.html
+  url: https://www.kernel.org/doc/html/latest/virt/kvm/x86/cpuid.html
+- title: http://www.c7zero.info/stuff/source-seattle-2015-generic_vmm_fingerprinting.pdf
+  url: http://www.c7zero.info/stuff/source-seattle-2015-generic_vmm_fingerprinting.pdf
+status: verified

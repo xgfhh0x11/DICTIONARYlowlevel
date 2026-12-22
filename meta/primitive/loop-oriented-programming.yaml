@@ -1,0 +1,19 @@
+title: Loop-Oriented Programming (LOP)
+slug: loop-oriented-programming
+category: primitive
+summary: >-
+  Tüm meşru function'ları attacker-controlled bir dispatcher loop üzerinden
+  zincirleyen bir code-reuse saldırısı; call/return deseni normal göründüğü için
+  ROP/JOP'u durduran coarse-grained CFI ve shadow-stack savunmalarını bypass eder.
+prerequisites: []
+see_also:
+  - jump-oriented-programming
+  - call-oriented-programming
+  - return-oriented-programming
+  - function-oriented-programming
+sources:
+  - title: "Loop-Oriented Programming: A New Code Reuse Attack to Bypass Modern Defenses (IEEE TrustCom 2015)"
+    url: https://ieeexplore.ieee.org/document/7345282/
+  - title: Loop-Oriented Programming — Semantic Scholar paper record (Lan/Li et al.)
+    url: https://www.semanticscholar.org/paper/Loop-Oriented-Programming:-A-New-Code-Reuse-Attack-Lan-Li/36508544e6958679733d9dcfe67c32dbc3313cf8
+status: verified

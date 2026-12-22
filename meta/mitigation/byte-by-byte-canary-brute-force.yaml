@@ -1,0 +1,20 @@
+title: Byte-by-Byte Canary Brute Force (forking servers)
+slug: byte-by-byte-canary-brute-force
+category: mitigation
+summary: >-
+  Forking bir server'a karşı bir stack canary'yi byte byte recover et: child'lar
+  parent'ın canary'sini paylaşır, dolayısıyla tek bir byte'ı overwrite ettikten
+  sonra crash-vs-survive, memory leak etmeden onu açığa çıkarır.
+prerequisites:
+  - stack-canaries-stack-protector
+see_also:
+  - aslr-brute-force
+  - stack-canary-leak
+  - stack-reading
+  - master-tls-canary-overwrite
+sources:
+  - title: "bananamafia: Brute-Forcing x86 Stack Canaries"
+    url: https://bananamafia.dev/post/binary-canary-bruteforce/
+  - title: "CTF101: Stack Canaries"
+    url: https://ctf101.org/binary-exploitation/stack-canaries/
+status: verified

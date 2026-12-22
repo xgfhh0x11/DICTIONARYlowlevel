@@ -1,0 +1,12 @@
+title: ret2vdso
+slug: ret2vdso
+category: primitive
+summary: Execution'ı kernel'in sağladığı vDSO page'ine pivot et - her zaman map'li, executable bir shared object - ve NX'i (zayıf randomize edilmiş config'lerde ASLR'yi de) bypass etmek için ROP gadget'ları ve syscall stub'ları için onu maden gibi tara.
+prerequisites: [return-oriented-programming, stack-buffer-overflow]
+see_also: [ret2syscall, ret2libc, address-leak, address-space-layout-randomization, data-execution-prevention]
+sources:
+  - title: Return to VDSO using ELF Auxiliary Vectors - voidsecurity
+    url: https://www.voidsecurity.in/2014/12/return-to-vdso-using-elf-auxiliary.html
+  - title: Ret2vDSO - HackTricks
+    url: https://book.hacktricks.xyz/binary-exploitation/rop-return-oriented-programing/ret2vdso
+status: verified

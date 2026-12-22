@@ -1,0 +1,21 @@
+title: JIT Spray (DEP+ASLR bypass)
+slug: jit-spray
+category: mitigation
+summary: >-
+  Bir just-in-time compiler'ı suistimal ederek attacker'ın seçtiği constant'ları
+  executable page'lere olduğu gibi emit ettir, sonra instruction-ortasına atla;
+  böylece o constant byte'lar bir NOP sled artı shellcode olarak decode olur — bir
+  leak veya ROP chain olmadan DEP/W^X ve ASLR'yi yener (Blazakis, 2010).
+prerequisites:
+  - no-execute-data-execution-prevention
+  - address-space-layout-randomization
+see_also:
+  - asm-js-asm-js-targeted-jit-spray
+  - constant-embedded-gadget-jit-spray
+  - lejit
+sources:
+  - title: "Dion Blazakis: Interpreter Exploitation: Pointer Inference and JIT Spraying (2010)"
+    url: "https://github.com/emintham/Papers/blob/master/Blazakis-%20Interpreter%20Exploitation:%20Pointer%20Inference%20and%20JIT%20Spraying.pdf"
+  - title: "Wikipedia: JIT spraying"
+    url: https://en.wikipedia.org/wiki/JIT_spraying
+status: verified

@@ -1,0 +1,21 @@
+title: ret2dir (Return-to-direct-mapped memory)
+slug: ret2dir
+category: kernel
+platform: linux
+summary: >-
+  SMEP/SMAP/PXN tarzı no-kernel-to-user savunmalarını, attacker-controlled
+  user page'lere physmap içindeki kernel alias'ları üzerinden erişerek aş.
+prerequisites:
+  - supervisor-mode-execution-prevention
+  - supervisor-mode-access-prevention
+see_also:
+  - kpti
+  - exclusive-page-frame-ownership
+  - physmap-spraying
+  - stack-pivot-into-physmap-direct-map
+sources:
+  - title: "ret2dir: Rethinking Kernel Isolation (USENIX Security 2014)"
+    url: https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/kemerlis
+  - title: "ret2dir paper PDF (Columbia)"
+    url: https://www.cs.columbia.edu/~vpk/papers/ret2dir.sec14.pdf
+status: verified

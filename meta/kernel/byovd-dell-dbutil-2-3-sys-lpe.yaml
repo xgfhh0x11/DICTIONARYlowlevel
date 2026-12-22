@@ -1,0 +1,22 @@
+title: "BYOVD - Dell dbutil_2_3.sys LPE (CVE-2021-21551)"
+slug: byovd-dell-dbutil-2-3-sys-lpe
+category: kernel
+platform: windows
+summary: Dell firmware-update driver'ı, herhangi bir user'ın attacker-controlled kernel pointer'larıyla memmove çağırmasına izin veren unguarded IOCTL'ler (0x9B0C1EC4/0x9B0C1EC8) expose eder; bu da arbitrary kernel R/W ve SYSTEM'e local privilege escalation sağlar (CVE-2021-21551).
+prerequisites: []
+see_also:
+  - access-token-theft-via-arbitrary-kernel-r-w
+  - eprocess-token-stealing
+  - haldispatchtable-hijack-via-ntqueryintervalprofile
+  - byovd-rtcore64-sys-arbitrary-kernel-r-w
+  - byovd-lenovo-driver-arbitrary-r-w
+sources:
+  - title: "SentinelLabs – CVE-2021-21551: Hundreds of Millions of Dell Computers At Risk"
+    url: "https://www.sentinelone.com/labs/cve-2021-21551-hundreds-of-millions-of-dell-computers-at-risk-due-to-multiple-bios-driver-privilege-escalation-flaws/"
+  - title: "Connor McGarr – CVE-2021-21551 Dell dbutil_2_3.sys Kernel Exploit Writeup"
+    url: "https://connormcgarr.github.io/cve-2020-21551-sploit/"
+  - title: "LOLDrivers – dbutil_2_3.sys"
+    url: "https://www.loldrivers.io/drivers/a4eabc75-edf6-4b74-9a24-6a26187adabf/"
+  - title: "CrowdStrike – Detects Dell Driver Vulnerability CVE-2021-21551"
+    url: "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-detects-dell-driver-vulnerability-cve-2021-21551/"
+status: verified

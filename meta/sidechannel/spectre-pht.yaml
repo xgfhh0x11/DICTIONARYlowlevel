@@ -1,0 +1,11 @@
+title: "Spectre-PHT (Variant 1, CVE-2017-5753)"
+slug: spectre-pht
+category: sidechannel
+summary: Bounds Check Bypass — conditional-branch predictor'ı (Pattern History Table) mistrain etmek, bir victim'in başarısız bir bounds check'in ötesinde speculative execute etmesine ve bir cache covert channel üzerinden out-of-bounds memory okumasına yol açar.
+prerequisites: [flush-reload, prime-probe]
+see_also: [spectre, spectre-variant-1-on-arm, spectre-btb, spectre-stl, spectre-pht-same-address-space-in-place]
+sources:
+  - {title: "Spectre Attack — official site (Kocher et al.)", url: "https://spectreattack.com/"}
+  - {title: "Canella et al. — A Systematic Evaluation of Transient Execution Attacks and Defenses", url: "https://arxiv.org/abs/1811.05441"}
+  - {title: "Linux kernel — Spectre Side Channels", url: "https://docs.kernel.org/admin-guide/hw-vuln/spectre.html"}
+status: verified

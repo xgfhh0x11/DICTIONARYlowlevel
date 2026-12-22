@@ -1,0 +1,15 @@
+title: "Achilles: Qualcomm Hexagon DSP vulnerabilities (CVE-2020-11201/11202/11206/11207/11208/11209)"
+slug: achilles-qualcomm-hexagon-dsp-vulnerabilities
+category: arch
+summary: Check Point'in "Achilles" araştırması, Qualcomm Hexagon DSP'sini ve onun SDK-generated kodunu fuzz ederek, privilege'siz bir Android app'in daha düşük güven seviyesindeki DSP coprocessor'üne saldırmak için ulaşabileceği flaw'ları buldu.
+prerequisites: []
+see_also:
+  - pwn2own-qualcomm-compute-dsp-hexagon-exploitation
+  - qualcomm-mobile-station-modem-heap-overflow-cve-2020-11292
+  - qualpwn-exploiting-qualcomm-wlan-and-modem-over-the-air
+sources:
+  - title: "Achilles: Small chip, big peril (Check Point Blog)"
+    url: https://blog.checkpoint.com/2020/08/06/achilles-small-chip-big-peril/
+  - title: "Vulnerabilities in Qualcomm Chips Expose Billions of Devices (SecurityWeek)"
+    url: https://www.securityweek.com/vulnerabilities-qualcomm-chips-expose-billions-devices-attacks/
+status: verified

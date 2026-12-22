@@ -1,21 +1,11 @@
 title: Validate exception chains (SEHOP exploit-protection)
 slug: validate-exception-chains
 category: mitigation
-summary: 'The Exploit-Protection-surfaced form of SEHOP: the exception dispatcher walks the SEH linked
-  list to confirm its integrity and terminal record, defeating SEH-overwrite exploitation.'
-prerequisites:
-- emet
-- sehop
-see_also:
-- gs-stack-cookie
-- control-flow-guard
-- windows-hardware-enforced-stack-protection
-- intel-cet-shadow-stack
+summary: SEHOP'un Exploit-Protection üzerinden sunulan biçimi; exception dispatcher, integrity'yi ve terminal record'u doğrulamak için SEH linked list'i walk eder ve SEH-overwrite istismarını yener.
+prerequisites: [emet, sehop]
+see_also: [gs-stack-cookie, control-flow-guard, windows-hardware-enforced-stack-protection, intel-cet-shadow-stack]
 sources:
-- title: Exploit protection reference — Validate exception chains (SEHOP) — Microsoft Learn
-  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
-- title: Customize exploit protection (SEHOP / SEHOPTelemetry) — Microsoft Learn
-  url: https://learn.microsoft.com/en-us/defender-endpoint/customize-exploit-protection
-- title: Structured Exception Handling — Microsoft Learn
-  url: https://learn.microsoft.com/en-us/windows/win32/debug/structured-exception-handling
+  - {title: "Exploit protection reference — Validate exception chains (SEHOP) — Microsoft Learn", url: "https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference"}
+  - {title: "Customize exploit protection (SEHOP / SEHOPTelemetry) — Microsoft Learn", url: "https://learn.microsoft.com/en-us/defender-endpoint/customize-exploit-protection"}
+  - {title: "Structured Exception Handling — Microsoft Learn", url: "https://learn.microsoft.com/en-us/windows/win32/debug/structured-exception-handling"}
 status: verified

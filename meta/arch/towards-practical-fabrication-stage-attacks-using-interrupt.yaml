@@ -1,0 +1,20 @@
+title: Towards Practical Fabrication Stage Attacks Using Interrupt-Resilient Hardware
+  Trojans
+slug: towards-practical-fabrication-stage-attacks-using-interrupt
+category: arch
+summary: Deterministik olarak ateşlemek için interrupt/context-switch izlemeyi kullanan
+  bir hardware-trojan tasarımı (IRT'ler); bir RISC-V CPU'da fabrication aşamasındaki
+  bir MMU exception-suppression trojan'ını güvenilir şekilde sömürülebilir bir privilege-escalation
+  backdoor'u haline getirir.
+prerequisites: []
+see_also:
+- power-side-channel-analysis-of-the-cva6-risc-v-core-at-rtl
+- recovering-information-on-cva6-risc-v-via-a-baremetal-micro
+- tpm-genie-interposer-attacks-against-the-trusted-platform
+sources:
+- title: Towards Practical Fabrication Stage Attacks Using Interrupt-Resilient Hardware
+    Trojans (arXiv:2403.10659)
+  url: https://arxiv.org/abs/2403.10659
+- title: HOST 2024 publication (PDF)
+  url: https://angelosk.github.io/Papers/2024/HOST2024_publication.pdf
+status: verified

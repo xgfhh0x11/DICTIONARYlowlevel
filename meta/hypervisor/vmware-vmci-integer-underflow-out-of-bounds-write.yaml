@@ -1,0 +1,15 @@
+title: VMware VMCI integer underflow out-of-bounds write (VMX escape)
+slug: vmware-vmci-integer-underflow-out-of-bounds-write
+category: hypervisor
+summary: VMware'in VMCI host backend'inde guest tarafından tetiklenebilir bir integer underflow (CVE-2025-41237); bir size'ı VMX process'inde bir out-of-bounds write'a wrap ederek VMX/host code execution verir; Pwn2Own Berlin 2025'te raporlandı.
+prerequisites: []
+see_also:
+  - vmware-vmxnet3-integer-overflow-host-code-execution
+  - vmware-esxi-openslp-heap-overflow-remote-rce
+  - vmware-esxi-vmci-heap-overflow-toctou-escape
+sources:
+  - title: "Rapid7: VMSA-2025-0013 / CVE-2025-41237 (VMCI integer-underflow)"
+    url: https://www.rapid7.com/db/vulnerabilities/vmsa-2025-0013-cve-2025-41237-workstation/
+  - title: "GitHub Advisory GHSA-6hwj-h56x-jhh3 (CVE-2025-41237)"
+    url: https://github.com/advisories/GHSA-6hwj-h56x-jhh3
+status: verified

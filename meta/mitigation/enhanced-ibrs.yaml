@@ -1,19 +1,19 @@
 title: Enhanced IBRS
 slug: enhanced-ibrs
 category: mitigation
-summary: 'Intel''s "set once" hardware Spectre v2 mitigation (IBRS_ALL): set `IA32_SPEC_CTRL.IBRS=1` once
-  at boot and the CPU restricts indirect-branch prediction across privilege levels in hardware.'
+summary: Intel'in indirect-branch prediction'ı privilege mode'ları arasında hardware'de izole eden set-once hardware Spectre v2 mitigation'ı (IBRS_ALL); sonradan Retbleed ve BHI ile zayıflatıldı.
 prerequisites:
-- indirect-branch-restricted-speculation
+  - indirect-branch-restricted-speculation
 see_also:
-- indirect-branch-restricted-speculation
-- retpoline
-- retbleed-return-thunk
-- indirect-branch-prediction-barrier
-- single-thread-indirect-branch-predictors
+  - indirect-branch-restricted-speculation
+  - retpoline
+  - retbleed-return-thunk
+  - branch-history-injection
+  - indirect-branch-prediction-barrier
+  - single-thread-indirect-branch-predictors
 sources:
-- title: Spectre Side Channels — The Linux Kernel documentation
-  url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
-- title: chipsec.modules.common.cpu.spectre_v2 — CHIPSEC documentation
-  url: https://chipsec.github.io/modules/chipsec.modules.common.cpu.spectre_v2.html
+  - title: "Spectre Side Channels — The Linux Kernel documentation"
+    url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
+  - title: "chipsec.modules.common.cpu.spectre_v2 — CHIPSEC documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.cpu.spectre_v2.html
 status: verified

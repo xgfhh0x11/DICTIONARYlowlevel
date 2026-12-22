@@ -1,0 +1,10 @@
+title: "VMware ESXi VMX out-of-bounds write sandbox escape (CVE-2024-22254)"
+slug: vmware-esxi-vmx-out-of-bounds-write-sandbox-escape
+category: hypervisor
+summary: vmx (VMX) process'i içinden erişilebilir bir out-of-bounds write, VMX-process ayrıcalıkları tutan bir attacker'ın VMware ESXi'de device-emulation sandbox'ından kaçmasına izin verir (VMSA-2024-0006, CVSS 7.9).
+prerequisites: [out-of-bounds-write, vmware-esxi-vmx-privilege-escalation]
+see_also: [vmware-esxi-arbitrary-kernel-write-sandbox-escape, vmware-esxi-vmci-heap-overflow-toctou-escape]
+sources:
+  - {title: "GitHub Advisory GHSA-mw76-72hw-4357 (CVE-2024-22254)", url: "https://github.com/advisories/GHSA-mw76-72hw-4357"}
+  - {title: "Rapid7: VMSA-2024-0006 CVE-2024-22254 out-of-bounds write", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2024-0006-cve-2024-22254/"}
+status: verified

@@ -1,0 +1,10 @@
+title: VMware SVGA device use-after-free guest-to-host RCE (CVE-2020-3962)
+slug: vmware-svga-device-use-after-free-guest-to-host-rce
+category: hypervisor
+summary: SVGA virtual graphics device'ındaki bir use-after-free, 3D-enabled bir guest'in host üzerinde kod çalıştırmasına izin verir (kritik guest escape).
+prerequisites: [use-after-free, heap-spray]
+see_also: [vmware-svga-out-of-bounds-write-guest-to-host-rce, vmware-svga-off-by-one-heap-overflow, vmware-pvnvram-use-after-free, vmware-svga-3d-guest-to-host]
+sources:
+  - {title: "VMSA-2020-0015 (VMware advisory, Broadcom portal)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23581"}
+  - {title: "BleepingComputer: VMware fixes critical Workstation/Fusion flaw", url: "https://www.bleepingcomputer.com/news/security/vmware-fixes-critical-vulnerability-in-workstation-and-fusion/"}
+status: verified

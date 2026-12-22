@@ -1,0 +1,11 @@
+title: House of Muney
+slug: house-of-muney
+category: primitive
+summary: Bir mmap'd chunk size'ını corrupt et ki munmap libc'nin bir kısmını unmap etsin, onu remap et ve .gnu.hash/.dynsym'i forge edip symbol resolution'ı leakless hijack et.
+prerequisites: [heap-buffer-overflow]
+see_also: [address-leak, function-pointer-overwrite, house-of-orange, mmap-overlapping-chunks, ret2dlresolve]
+sources:
+  - {title: "mdulin2/house-of-muney (PoC + README)", url: "https://github.com/mdulin2/house-of-muney"}
+  - {title: "House of Muney - Leakless Heap Exploitation (Maxwell Dulin)", url: "https://maxwelldulin.com/BlogPost/House-of-Muney-Heap-Exploitation"}
+  - {title: "House of Muney - Axura", url: "https://4xura.com/binex/heap/house-of-muney/"}
+status: verified

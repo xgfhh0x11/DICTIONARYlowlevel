@@ -1,0 +1,16 @@
+title: Xen linear pagetable refcount reset on resume (CVE-2019-19578)
+slug: xen-linear-pagetable-refcount-reset-on-resume
+category: hypervisor
+summary: Xen XSA-309 / CVE-2019-19578 — kısmen valide edilmiş bir PV page table'ının validation'ını resume etmek linear_pt_entry count'larını düşürür ve bir guest'in yasaklanmış linear-pagetable zincirleri kurup host'u crash etmesine olanak tanır.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-linear-pagetable-recursion
+  - xen-restartable-pv-type-change-privesc
+  - xen-pv-early-tlb-flush-type-ref-race-privesc
+sources:
+  - title: "Xen Security Advisory 309 (CVE-2019-19578) — linear pagetable entry miscount on resumed validation"
+    url: https://xenbits.xen.org/xsa/advisory-309.html
+  - title: "NVD - CVE-2019-19578"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2019-19578
+status: verified

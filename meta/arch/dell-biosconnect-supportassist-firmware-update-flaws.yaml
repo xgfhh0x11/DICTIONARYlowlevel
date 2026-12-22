@@ -1,0 +1,21 @@
+title: Dell BIOSConnect / SupportAssist firmware update flaws (CVE-2021-21571)
+slug: dell-biosconnect-supportassist-firmware-update-flaws
+category: arch
+summary: Dell'in BIOSConnect pre-boot özelliğindeki dört açıktan oluşan bir zincir
+  — herhangi bir geçerli wildcard certificate'i kabul eden güvensiz bir TLS check'i
+  artı üç BIOS overflow'u — privileged-network konumundaki bir saldırganın Dell.com'u
+  taklit etmesine ve UEFI/BIOS içinde kod çalıştırmasına izin veriyor; böylece ~129
+  modelde Secure Boot bypass ediliyor.
+prerequisites: []
+see_also:
+- secure-boot-bypass
+- pixiefail-dhcpv6-server-id-buffer-overflow
+- bios-top-swap-boot-block-protection-not-set
+sources:
+- title: Eclypsium - Multiple Vulnerabilities in Dell BIOSConnect / Remote OS Recovery
+    & Firmware Update (CVE-2021-21571/21572/21573/21574)
+  url: https://eclypsium.com/blog/eclypsium-discovers-multiple-vulnerabilities-affecting-129-dell-models-via-dell-remote-os-recovery-and-firmware-update-capabilities/
+- title: Qualys ThreatPROTECT - Dell Client Platform BIOSConnect and HTTPS Boot Multiple
+    Vulnerabilities (DSA-2021-106)
+  url: https://threatprotect.qualys.com/2021/06/28/dell-client-platform-biosconnect-and-https-boot-multiple-vulnerabilities-dsa-2021-106-cve-2021-21571-cve-2021-21572-cve-2021-21573-cve-2021-21574/
+status: verified

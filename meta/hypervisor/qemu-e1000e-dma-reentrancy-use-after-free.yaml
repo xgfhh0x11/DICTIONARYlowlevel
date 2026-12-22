@@ -1,0 +1,16 @@
+title: QEMU e1000e DMA reentrancy use-after-free
+slug: qemu-e1000e-dma-reentrancy-use-after-free
+category: hypervisor
+summary: QEMU'nun emüle e1000e NIC'inde guest-to-host bir use-after-free (CVE-2023-3019); burada guest-programlanan DMA, device'ın kendi MMIO/işleme path'ine (e1000e_write_packet_to_guest) re-enter ederek operasyon ortasında emulator state'ini free edip yeniden kullanır.
+prerequisites: []
+see_also:
+  - qemu-address-space-map-dma-reentrancy-reentry-into-device
+  - qemu-virtio-dma-reentrancy-double-free
+  - qemu-tulip-device-dma-reentrancy
+  - qemu-nvme-dma-reentrancy-use-after-free
+sources:
+  - title: "linuxpatch — CVE-2023-3019 (e1000e DMA reentrancy UAF) (arşiv kopyası)"
+    url: https://web.archive.org/web/20260309092906/https://linuxpatch.com/cve/CVE-2023-3019
+  - title: "SUSE — CVE-2023-3019"
+    url: https://www.suse.com/security/cve/CVE-2023-3019.html
+status: verified

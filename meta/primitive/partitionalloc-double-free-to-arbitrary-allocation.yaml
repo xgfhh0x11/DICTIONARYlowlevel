@@ -1,0 +1,14 @@
+title: PartitionAlloc double-free to arbitrary allocation
+slug: partitionalloc-double-free-to-arbitrary-allocation
+category: primitive
+summary: Bir PartitionAlloc slot'unu iki kez free et (ya da free iken freelist next'ini yaz), böylece bucket freelist'i attacker-seçimli bir adrese yönlendirilir ve sonraki aynı-boyutlu bir allocation oraya düşer.
+prerequisites: [double-free, use-after-free, partitionalloc-freelist-pointer-encoding-bypass]
+see_also: [fastbin-dup, tcache-poisoning, partitionalloc-freelist-pointer-encoding-bypass, partitionalloc-threadcache-freelist-corruption, backuprefptr-bypass]
+sources:
+  - title: "PartitionAlloc design (freelist, double-free detection) — chromium.googlesource.com"
+    url: https://chromium.googlesource.com/chromium/src/+/main/base/allocator/partition_allocator/PartitionAlloc.md
+  - title: "PartitionAlloc freelist entry checks — chromium/src partition_freelist_entry.h"
+    url: https://chromium.googlesource.com/chromium/src/+/main/base/allocator/partition_allocator/src/partition_alloc/partition_freelist_entry.h
+  - title: "The Journey from exploiting PartitionAlloc to escaping the sandbox — blog.perfect.blue"
+    url: https://blog.perfect.blue/Chromium-Fullchain
+status: verified

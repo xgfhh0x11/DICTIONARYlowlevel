@@ -1,0 +1,13 @@
+title: openvswitch reserve_sfa_size integer coercion OOB (CVE-2022-2639)
+slug: openvswitch-reserve-sfa-size-integer-coercion-oob
+category: kernel
+platform: linux
+summary: "Open vSwitch'in reserve_sfa_size() fonksiyonundaki bir integer coercion hatası (Red Hat sınıfıyla: integer underflow) büyük bir action list'in -EMSGSIZE reddini atlamasına izin verir ve sw_flow_actions buffer'ının ötesine kontrollü bir out-of-bounds write üretir."
+prerequisites: [integer-coercion-error]
+see_also: [integer-underflow, legitimize-path-slab-oob-write, heap-overflow-to-arbitrary-read-write]
+sources:
+  - title: "CVE-2022-2639 — Red Hat Bugzilla #2084479"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=2084479
+  - title: "RHSA-2022:8809 — Red Hat security advisory"
+    url: https://access.redhat.com/errata/RHSA-2022:8809
+status: verified

@@ -1,0 +1,19 @@
+title: ECCploit
+slug: eccploit
+category: arch
+summary: >-
+  Rowhammer'a karşı kullanılan ECC DRAM'i, ECC correction latency'sini bir timing
+  side channel olarak kullanarak bypass et; böylece sessiz ve tespit edilemeyen bir
+  bozulma üreten üç adet aynı-word bit flip'i nereye yerleştireceğini keşfet.
+prerequisites:
+  - rowhammer
+  - memory-templating
+  - double-sided-rowhammer
+see_also:
+  - many-sided-rowhammer
+  - trrespass
+  - hammerscope
+sources:
+  - title: "ECCploit: ECC Memory Vulnerable to Rowhammer Attacks After All (VUSec)"
+    url: "https://www.vusec.net/projects/eccploit/"
+status: verified

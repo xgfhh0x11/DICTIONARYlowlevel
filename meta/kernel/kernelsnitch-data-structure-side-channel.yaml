@@ -1,0 +1,15 @@
+title: KernelSnitch data-structure side-channel
+slug: kernelsnitch-data-structure-side-channel
+category: kernel
+platform: linux
+summary: Variable-length kernel container'ları (hash-table bucket chain'leri, red-black tree'ler) yürüyen syscall'ların süresini ölç; access latency'si occupancy'yi açığa çıkarır ve unprivileged, hardware-agnostic bir attacker'dan bir covert channel, kernel heap pointer'ları ve cross-process aktivitesini leak eder.
+prerequisites: []
+see_also: [kernel-base-leak-via-ops-pointer, kaslr-bruteforce, cross-cache-attack, entrybleed-kpti-kaslr-bypass, prefetch-timing-kaslr-bypass]
+sources:
+  - title: "KernelSnitch: Side-Channel Attacks on Kernel Data Structures (NDSS 2025)"
+    url: https://www.ndss-symposium.org/ndss-paper/kernelsnitch-side-channel-attacks-on-kernel-data-structures/
+  - title: "isec-tugraz/KernelSnitch — reference artifacts"
+    url: https://github.com/isec-tugraz/KernelSnitch
+  - title: "KernelSnitch - A New Side-Channel Attack Targeting Data Structures (Cyber Security News)"
+    url: https://cybersecuritynews.com/a-new-side-channel-attack-targeting-data-structures/
+status: verified

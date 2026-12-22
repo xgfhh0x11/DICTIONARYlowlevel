@@ -1,0 +1,15 @@
+title: CTRL-ALT-LED
+slug: ctrl-alt-led
+category: sidechannel
+summary: "Caps/Num/Scroll-Lock klavye LED'lerini yakıp söndürerek data encode eden, yakındaki bir kamera veya light sensor tarafından okunan bir air-gap optical exfiltration."
+prerequisites: []
+see_also:
+  - led-it-go-optical-led-exfiltration
+  - brightness
+  - air-jumper
+  - diskfiltration
+  - etherled
+sources:
+  - title: "CTRL-ALT-LED: Leaking Data from Air-Gapped Computers via Keyboard LEDs (arXiv:1907.05851)"
+    url: https://arxiv.org/abs/1907.05851
+status: verified

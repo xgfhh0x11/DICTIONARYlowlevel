@@ -1,0 +1,17 @@
+title: Differential Power Analysis
+slug: differential-power-analysis
+category: sidechannel
+summary: "Anlık power-consumption trace'lerini key-dependent intermediate değerleriyle istatistiksel olarak korele ederek secret key'leri çıkarır (Kocher, Jaffe, Jun, CRYPTO 1999)."
+prerequisites:
+  - simple-power-analysis
+see_also:
+  - correlation-power-analysis
+  - differential-electromagnetic-analysis
+  - template-attack
+  - platypus
+sources:
+  - title: "Differential Power Analysis — Kocher, Jaffe, Jun (CRYPTO 1999)"
+    url: https://link.springer.com/chapter/10.1007/3-540-48405-1_25
+  - title: "dblp record (KocherJJ99)"
+    url: https://dblp.org/rec/conf/crypto/KocherJJ99.html
+status: verified

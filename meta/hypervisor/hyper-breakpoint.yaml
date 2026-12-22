@@ -1,0 +1,24 @@
+title: Hyper-breakpoint (EPT-backed VMI breakpoint)
+slug: hyper-breakpoint
+category: hypervisor
+summary: >-
+  EPT permission'ları/trap-and-restore yoluyla enforce edilen, in-guest bir int3'ün
+  aksine guest-visible bir 0xCC bırakmadan hypervisor'a trap eden bir breakpoint.
+prerequisites:
+  - ept-violation-handling
+  - guest-single-stepping
+see_also:
+  - ept-switch-single-step
+  - instruction-repair-hyper-breakpoint
+  - instruction-emulation-hyper-breakpoint
+  - drakvuf-stealth-int3-breakpoint-injection
+  - execute-only-ept-page
+  - altp2m-views
+sources:
+  - title: "EPT Switching vs. Instruction Repair vs. Instruction Emulation: Hyper-Breakpoint Variants"
+    url: https://www.mdpi.com/2673-4117/6/10/278
+  - title: "HyperDbg: Reinventing Hardware-Assisted Debugging (CCS '22)"
+    url: https://misc0110.net/files/hyperdbg_ccs22.pdf
+  - title: "Hypervisors for Memory Introspection and Reverse Engineering (secret.club)"
+    url: https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html
+status: verified

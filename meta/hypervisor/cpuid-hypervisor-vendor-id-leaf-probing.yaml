@@ -1,0 +1,18 @@
+title: CPUID hypervisor vendor-ID leaf probing (0x40000000)
+slug: cpuid-hypervisor-vendor-id-leaf-probing
+category: hypervisor
+summary: Leaf 0x40000000'daki synthetic CPUID aralığını okuyup bir hypervisor'ın 12-byte
+  vendor signature'ını geri elde ederek host'layan hypervisor'ı belirlemek.
+prerequisites:
+- cpuid-hypervisor-present-bit-detection
+see_also:
+- hyper-v-enlightenments
+- tsc-offset-tsc-scaling-emulation
+- rdtsc-timing-detection
+- generic-vmm-fingerprinting
+sources:
+- title: https://www.kernel.org/doc/html/latest/virt/kvm/x86/cpuid.html
+  url: https://www.kernel.org/doc/html/latest/virt/kvm/x86/cpuid.html
+- title: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/nested-virtualization
+  url: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/nested-virtualization
+status: verified

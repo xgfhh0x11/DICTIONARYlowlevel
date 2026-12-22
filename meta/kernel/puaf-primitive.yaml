@@ -1,0 +1,11 @@
+title: PUAF (Physical Use-After-Free) primitive
+slug: puaf-primitive
+category: kernel
+platform: xnu
+summary: Physical page'lerin free edilip userspace'in hâlâ onları map'leyen dangling R/W PTE'leri tuttuğu bir primitive; o page'lere reallocate edilen her kernel object üzerinde read/write verir.
+prerequisites: []
+see_also: [physpuppet, landa, kernel-task-port, mach-port-use-after-free, iosurface-property-spray]
+sources:
+  - title: "felix-pb, kfd repository (PUAF exploits)"
+    url: https://github.com/felix-pb/kfd
+status: verified

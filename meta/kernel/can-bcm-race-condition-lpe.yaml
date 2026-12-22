@@ -1,0 +1,13 @@
+title: CAN BCM race-condition LPE (CVE-2021-3609)
+slug: can-bcm-race-condition-lpe
+category: kernel
+platform: linux
+summary: net/can/bcm.c'deki bcm_release() ile bcm_rx_handler() arasındaki race condition, kullanımdaki bcm_op/bcm_sock'u free ederek bir UAF ve local root verir.
+prerequisites: []
+see_also: [can-bcm-uaf, can-isotp-uaf-lpe, use-after-free-heap-grooming, cross-cache-attack]
+sources:
+  - title: "oss-security: CVE-2021-3609 — Race condition in net/can/bcm.c leads to local privilege escalation (Norbert Slusarek)"
+    url: https://www.openwall.com/lists/oss-security/2021/06/19/1
+  - title: "Ubuntu CVE-2021-3609 tracker"
+    url: https://ubuntu.com/security/CVE-2021-3609
+status: verified

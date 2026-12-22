@@ -1,0 +1,16 @@
+title: QEMU SDHCI ineffective-patch OOB r/w (CVE-2021-3409)
+slug: qemu-sdhci-ineffective-patch-oob-r-w
+category: hypervisor
+summary: SDHCI SDMA/ADMA overflow'ları (CVE-2020-17380/25085) için yazılan orijinal fix eksikti; özenle hazırlanmış input hâlâ sahte bir transfer başlatıp host process'inde out-of-bounds read/write'lar sürebiliyordu.
+prerequisites: []
+see_also:
+  - out-of-bounds-write
+  - heap-buffer-overflow
+  - qemu-sdhci-blksize-heap-overflow
+  - qemu-sdhci-multi-block-sdma-heap-overflow
+sources:
+  - title: oss-security — CVE-2021-3409
+    url: https://www.openwall.com/lists/oss-security/2021/03/09/1
+  - title: GitLab commit b263d8f9 — SDHCI timeout fix
+    url: https://gitlab.com/qemu-project/qemu/-/commit/b263d8f928001b5cfa2a993ea43b7a5b3a1811e8
+status: verified

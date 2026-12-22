@@ -1,0 +1,11 @@
+title: user_key_payload spray
+slug: user-key-payload-spray
+category: kernel
+platform: linux
+summary: "\"user\" key tipiyle add_key syscall'unu kullanarak saldırgan kontrolündeki struct user_key_payload nesnelerini kmalloc cache'leri boyunca spray'le, sonra corrupt edilmiş içerikleri leak'lemek için onları KEYCTL_READ ile geri oku."
+prerequisites: [universal-heap-spray, slab-grooming]
+see_also: [elastic-objects, msg-msgseg-spray, simple-xattr-spray, kmalloc-cache-feng-shui]
+sources:
+  - title: "Settlers of Netlink: Exploiting a limited UAF in nf_tables (CVE-2022-32250) — NCC Group"
+    url: https://www.nccgroup.com/research/settlers-of-netlink-exploiting-a-limited-uaf-in-nf_tables-cve-2022-32250/
+status: verified

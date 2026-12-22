@@ -1,0 +1,13 @@
+title: commit_creds(prepare_kernel_cred(0))
+slug: commit-creds
+category: kernel
+platform: linux
+summary: Kernel fonksiyonlarını çağırabildiğin anda mevcut task'a taze bir root credential kuran klasik credential-swap finalizer'ı.
+prerequisites: [kernel-function-pointer-overwrite, ret2usr]
+see_also: [cred-struct-overwrite, modprobe-path-overwrite, call-usermodehelper-privesc, dirtycred-credential-swap]
+sources:
+  - title: "Learning Linux Kernel Exploitation - Part 3 (lkmidas)"
+    url: https://lkmidas.github.io/posts/20210205-linux-kernel-pwn-part-3/
+  - title: "cred: Do not default to init_cred in prepare_kernel_cred() (LKML)"
+    url: https://lkml.kernel.org/linux-cifs/20221026232943.never.775-kees@kernel.org/
+status: verified

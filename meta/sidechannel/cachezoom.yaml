@@ -1,0 +1,20 @@
+title: CacheZoom
+slug: cachezoom
+category: sidechannel
+summary: "Intel SGX'e karşı, neredeyse her enclave memory access'ini izleyen ve AES key'lerini ~10 ölçümden geri kazanan high-resolution bir L1 Prime+Probe channel'ı."
+prerequisites:
+  - prime-probe
+see_also:
+  - controlled-channel-attack
+  - copycat
+  - sgx-step-single-stepping
+  - cache-template-attack
+  - frontal-attack
+  - memjam
+  - sgx-step-a-practical-attack-framework-for-precise-enclave
+sources:
+  - title: "CacheZoom: How SGX Amplifies The Power of Cache Attacks (arXiv:1703.06986)"
+    url: https://arxiv.org/abs/1703.06986
+  - title: "CacheZoom (IACR ePrint 2017/618)"
+    url: https://eprint.iacr.org/2017/618.pdf
+status: verified

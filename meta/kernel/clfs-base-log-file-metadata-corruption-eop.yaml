@@ -1,0 +1,11 @@
+title: CLFS base log file (.BLF) metadata corruption EoP (CVE-2022-37969)
+slug: clfs-base-log-file-metadata-corruption-eop
+category: kernel
+platform: windows
+summary: Windows CLFS driver'ında, .BLF base-block metadata'sını corrupt ederek ulaşılan bir out-of-bounds write; in the wild bir 0day olarak kullanılıp standart user'dan SYSTEM'e privilege escalation sağladı.
+prerequisites: [out-of-bounds-write, pool-feng-shui]
+see_also: [clfs-oob-write-increment-eop, clfs-zero-day-eop, eprocess-token-stealing]
+sources:
+  - title: "Technical Analysis of Windows CLFS Zero-Day Vulnerability CVE-2022-37969 (Part 1) — Zscaler"
+    url: "https://www.zscaler.com/blogs/security-research/technical-analysis-windows-clfs-zero-day-vulnerability-cve-2022-37969-part"
+status: verified

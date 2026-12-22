@@ -1,0 +1,17 @@
+title: CR access VM-exit (control register exiting)
+slug: cr-access-vm-exit
+category: hypervisor
+summary: VT-x/SVM'i guest CR0/CR3/CR4 access'leri VM-exit doğuracak şekilde yapılandırıp
+  hypervisor'ın guest'in privileged machine state'indeki değişiklikleri incelemesine
+  ya da veto etmesine izin vermek.
+prerequisites:
+- vm-exit-handler-interception
+see_also:
+- cr3-target-value-matching-cr3-load-exiting
+- vmcs-manipulation
+- msr-bitmap-interception
+- descriptor-table-exiting
+sources:
+- title: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1077.html
+  url: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1077.html
+status: verified

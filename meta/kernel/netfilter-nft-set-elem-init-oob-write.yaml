@@ -1,0 +1,16 @@
+title: netfilter nft_set_elem_init OOB write (CVE-2022-34918)
+slug: netfilter-nft-set-elem-init-oob-write
+category: kernel
+alias_of: nf-tables-oob-write
+platform: linux
+summary: Bir verdict-vs-value type confusion, nft_set_elem_init()'in bir heap set-element buffer'ını ~48 byte'a kadar overflow etmesine yol açar; root'a escalate edildi.
+prerequisites: [slab-grooming]
+see_also: [nf-tables-oob-write]
+sources:
+  - title: "CVE-2022-34918: A crack in the Linux firewall (RandoriSec)"
+    url: https://blog.randorisec.fr/fr/crack-linux-firewall/
+  - title: "Red Hat Bugzilla 2104423 — heap overflow in nft_set_elem_init()"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=2104423
+  - title: "GitHub Advisory GHSA-9v26-h3ph-p8v7 (CVE-2022-34918)"
+    url: https://github.com/advisories/GHSA-9v26-h3ph-p8v7
+status: verified

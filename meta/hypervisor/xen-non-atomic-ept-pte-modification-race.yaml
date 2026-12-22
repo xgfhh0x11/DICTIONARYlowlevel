@@ -1,0 +1,19 @@
+title: Xen non-atomic EPT PTE modification race (CVE-2020-15567)
+slug: xen-non-atomic-ept-pte-modification-race
+category: hypervisor
+summary: Xen XSA-328 / CVE-2020-15567 — Xen canlı Intel EPT PTE'lerini non-atomic bitfield write'larla günceller ve geçici olarak kısmi bir PTE'yi maruz bırakır; bir guest bunu DoS, data corruption ya da privilege escalation için race edebilir.
+prerequisites:
+  - ept-violation-handling
+  - race-condition
+see_also:
+  - altp2m-views
+  - xen-itlb-multihit-machine-check
+  - xen-superpage-coalesce-race-write-to-freed
+  - atomicity-violation
+  - double-fetch-shared-memory-ring-toctou-from-guest-memory
+sources:
+  - title: "Xen Security Advisory 328 — Non-atomic modification of live EPT PTE"
+    url: https://xenbits.xen.org/xsa/advisory-328.html
+  - title: "NVD - CVE-2020-15567"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-15567
+status: verified

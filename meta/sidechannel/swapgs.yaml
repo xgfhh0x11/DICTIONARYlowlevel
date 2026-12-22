@@ -1,0 +1,10 @@
+title: SWAPGS (CVE-2019-1125)
+slug: swapgs
+category: sidechannel
+summary: Kernel entry path'inde SWAPGS'in çalışıp çalışmayacağını mis-speculate eden, kernel memory access'leri için kısa süreliğine yanlış GS base'i kullanan Spectre-v1-tarzı bir speculative side channel.
+prerequisites: [spectre-pht, flush-reload]
+see_also: [meltdown-us, spectre-btb, foreshadow-l1-terminal-fault, retbleed]
+sources:
+  - {title: "Red Hat — CVE-2019-1125: Spectre SWAPGS gadget vulnerability", url: "https://access.redhat.com/articles/4329821"}
+  - {title: "The Hacker News — SWAPGS Attack", url: "https://thehackernews.com/2019/08/swapgs-speculative-execution.html"}
+status: verified

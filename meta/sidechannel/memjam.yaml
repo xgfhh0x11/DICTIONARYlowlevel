@@ -1,0 +1,21 @@
+title: MemJam
+slug: memjam
+category: sidechannel
+summary: >-
+  4K-aliasing'e dayalı sahte read-after-write bağımlılıklarını (store-to-load
+  forwarding stall'larını) suistimal ederek sub-cache-line, byte granülerliğinde
+  erişim kalıplarını sızdıran ve SGX'te constant-time crypto'yu kıran bir
+  intra-cache-line side channel.
+prerequisites:
+  - flush-reload
+see_also:
+  - cachebleed
+  - flush-reload
+  - membuster
+  - spectre-stl
+sources:
+  - title: "MemJam: A False Dependency Attack against Constant-Time Crypto Implementations (arXiv:1711.08002 / CT-RSA 2018)"
+    url: https://arxiv.org/abs/1711.08002
+  - title: "MemJam (CT-RSA 2018) — SpringerLink"
+    url: https://link.springer.com/chapter/10.1007/978-3-319-76953-0_2
+status: verified

@@ -1,0 +1,10 @@
+title: VMware shader translator multiple OOB reads (CVE-2019-5517)
+slug: vmware-shader-translator-multiple-oob-reads
+category: hypervisor
+summary: 3D shader translator'daki birden fazla out-of-bounds read, authenticated bir guest'in bilgi sızdırmasına ya da bir guest-VM DoS tetiklemesine izin verir.
+prerequisites: []
+see_also: [vmware-shader-translator-out-of-bounds-read, vmware-shader-out-of-bounds-read, vmware-3d-shader-out-of-bounds-read-dos-info-leak]
+sources:
+  - {title: "VMSA-2019-0006", url: "https://www.vmware.com/security/advisories/VMSA-2019-0006.html"}
+  - {title: "Rapid7: CVE-2019-5517", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2019-0006-cve-2019-5517/"}
+status: verified

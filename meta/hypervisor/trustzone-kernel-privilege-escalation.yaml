@@ -1,0 +1,18 @@
+title: TrustZone Kernel Privilege Escalation (CVE-2016-2431)
+slug: trustzone-kernel-privilege-escalation
+category: hypervisor
+summary: Unvalidated syscall pointer'ları üzerinden compromise olmuş bir QSEE trustlet'inden (CVE-2015-6639) Qualcomm TrustZone secure-world kernel'ine (CVE-2016-2431) yükselen iki aşamalı bir Android chain.
+prerequisites:
+  - trust-issues-exploiting-trustzone-tees
+see_also:
+  - trust-issues-exploiting-trustzone-tees
+  - breaking-samsung-s-arm-trustzone
+  - the-road-to-qualcomm-trustzone-apps-fuzzing
+sources:
+  - title: 'Bits, Please! — TrustZone Kernel Privilege Escalation (CVE-2016-2431)'
+    url: http://bits-please.blogspot.com/2016/06/trustzone-kernel-privilege-escalation.html
+  - title: 'Bits, Please! — QSEE privilege escalation and exploit (CVE-2015-6639)'
+    url: http://bits-please.blogspot.com/2016/05/qsee-privilege-escalation-vulnerability.html
+  - title: NVD — CVE-2016-2431
+    url: https://nvd.nist.gov/vuln/detail/CVE-2016-2431
+status: verified

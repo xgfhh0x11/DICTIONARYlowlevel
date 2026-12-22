@@ -1,0 +1,10 @@
+title: QEMU OHCI USB stack over-read (CVE-2020-25624)
+slug: qemu-ohci-usb-stack-over-read
+category: hypervisor
+summary: QEMU'nun OHCI USB controller'ı, guest driver tarafından sağlanan isochronous transfer-descriptor field'larını bound etmeden okuyor; sabit boyutlu, stack üzerindeki bir array'i range dışında index'liyor — host QEMU process'ini crash'leyebilen stack tabanlı bir buffer over-read.
+prerequisites: [information-leak-memory-disclosure]
+see_also: [qemu-usb-uas-stream-number-oob-write, qemu-xhci-trb-ring-infinite-loop, qemu-usb-ehci-mmio-overlap-uaf]
+sources:
+  - {title: "CVE-2020-25624 — NVD", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-25624"}
+  - {title: "qemu-devel: OHCI check len and frame_number patch (CVE-2020-25624)", url: "https://lists.nongnu.org/archive/html/qemu-devel/2020-09/msg05492.html"}
+status: verified

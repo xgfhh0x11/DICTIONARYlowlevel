@@ -1,0 +1,18 @@
+title: "Insyde Int15ServiceSmm SMM callout (CVE-2021-42060)"
+slug: insyde-int15servicesmm-smm-callout
+category: arch
+summary: InsydeH2O'daki bir Int15ServiceSmm SW SMI handler'ı, attacker'ın etkileyebildiği bir pointer üzerinden SMRAM dışına çağrı yaparak ring 0'ı ring -2'ye (SMM) yükseltiyor.
+prerequisites:
+  - smm-callout
+see_also:
+  - insyde-swsmi-commbuffer-pointer-not-validated
+  - insydeh2o-smm-memory-corruption-cluster
+  - binarly-smm-callout-class
+sources:
+  - title: "Insyde Security Advisory SA-2022007 (CVE-2021-42060)"
+    url: https://www.insyde.com/security-pledge/SA-2022007
+  - title: "NVD: CVE-2021-42060"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-42060
+  - title: "CERT/CC VU#796611: InsydeH2O UEFI software impacted by multiple vulnerabilities in SMM"
+    url: https://kb.cert.org/vuls/id/796611
+status: verified

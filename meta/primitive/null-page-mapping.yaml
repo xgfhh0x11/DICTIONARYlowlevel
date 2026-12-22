@@ -1,0 +1,14 @@
+title: NULL-page mapping (mmap NULL page)
+slug: null-page-mapping
+category: primitive
+summary: Virtual adres 0'ı map'le, böylece bir kernel (ya da program) NULL-pointer dereference'i fault vermek yerine attacker-controlled veri ve kod okusun.
+prerequisites: [null-pointer-dereference]
+see_also: [heap-spray, fake-object, function-pointer-overwrite]
+sources:
+  - title: "cr0 blog: Bypassing Linux' NULL pointer dereference exploit prevention (mmap_min_addr)"
+    url: https://blog.cr0.org/2009/06/bypassing-linux-null-pointer.html
+  - title: "Project Zero: Exploiting null-dereferences in the Linux kernel"
+    url: https://projectzero.google/2023/01/exploiting-null-dereferences-in-linux.html
+  - title: "Red Hat: SELinux policy and the mmap_min_addr protection (CVE-2009-2695)"
+    url: https://access.redhat.com/articles/17995
+status: verified

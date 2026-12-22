@@ -1,0 +1,19 @@
+title: Enlightened VMCS (eVMCS) for nested Hyper-V
+slug: enlightened-vmcs-for-nested-hyper-v
+category: hypervisor
+summary: VMREAD/VMWRITE'ı memory-mapped bir enlightened VMCS artı clean-field tracking
+  ile değiştiren bir Hyper-V paravirtual interface'i; nested L1 hypervisor'ın L2 guest'leri
+  per-field VM-exit olmadan yapılandırması.
+prerequisites:
+- nested-virtualization
+- vmcs-manipulation
+see_also:
+- vmcs-shadowing
+- vmcs-multiplexing-for-nesting
+- hyper-v-enlightenments
+- cpuid-hypervisor-vendor-id-leaf-probing
+- nested-virtualization
+sources:
+- title: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/nested-virtualization
+  url: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/nested-virtualization
+status: verified

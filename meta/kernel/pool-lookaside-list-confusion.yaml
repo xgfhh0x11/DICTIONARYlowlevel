@@ -1,0 +1,15 @@
+title: "Pool lookaside list confusion (BlockSize corruption)"
+slug: pool-lookaside-list-confusion
+category: kernel
+platform: windows
+summary: POOL_HEADER.BlockSize'ı (x64'te 16 byte'lık block unit) corrupt ederek free edilmiş bir kernel chunk'ının yanlış size-indexed lookaside/free list üzerine dosyalanmasını ve oradan servis edilmesini sağlamak — bir boyut için yapılan isteğin, sistemin geri kalanının başka boyutta takip ettiği bir chunk'ı döndürdüğü ve overlapping allocation'lar yaratan bir size confusion ortaya çıkar. Güncel offset'ler build'e bağlı; konsept Mandt'ın pool internals'ına dayanıyor.
+prerequisites: [pool-feng-shui]
+see_also:
+  - pool-feng-shui
+  - non-paged-pool-overflow-exploitation
+  - kernel-pool-overflow-from-restrictive-chunk-size
+  - hevd-pool-buffer-overflow-scenario
+sources:
+  - {title: "Tarjei Mandt — Kernel Pool Exploitation on Windows 7 (Black Hat DC 2011)", url: "https://media.blackhat.com/bh-dc-11/Mandt/BlackHat_DC_2011_Mandt_kernelpool-wp.pdf"}
+  - {title: "j00ru — Exploiting a Windows 10 PagedPool off-by-one (WCTF 2018)", url: "https://j00ru.vexillium.org/2018/07/exploiting-a-windows-10-pagedpool-off-by-one/"}
+status: verified

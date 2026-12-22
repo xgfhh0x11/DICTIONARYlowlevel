@@ -1,0 +1,21 @@
+title: net/sched sch_hfsc UAF (CVE-2023-4623)
+slug: net-sched-sch-hfsc-uaf
+category: kernel
+platform: linux
+summary: HFSC qdisc'inde bir use-after-free — curve'süz bir parent altında link-sharing-curve'lü bir class, init_vf()'i vt-tree'ye insert ettirir ama update_vf() removal'ı atlar, local privilege escalation için dangling bir pointer bırakır.
+prerequisites:
+  - use-after-free
+  - heap-grooming-feng-shui
+see_also:
+  - net-sched-cls-tcindex-uaf
+  - net-sched-cake-qdisc-oob-write
+  - cls-tcindex-traffic-control-uaf
+  - modprobe-path-overwrite
+sources:
+  - title: "Ubuntu Security — CVE-2023-4623"
+    url: https://ubuntu.com/security/CVE-2023-4623
+  - title: "Amazon Linux Security — CVE-2023-4623"
+    url: https://explore.alas.aws.amazon.com/CVE-2023-4623.html
+  - title: "Rapid7 Vulnerability DB — CVE-2023-4623: net/sched sch_hfsc UAF"
+    url: https://www.rapid7.com/db/vulnerabilities/redhat_linux-cve-2023-4623/
+status: verified

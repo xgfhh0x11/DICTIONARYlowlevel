@@ -1,0 +1,16 @@
+title: QEMU SLIRP ip_reass use-after-free (CVE-2019-15890)
+slug: qemu-slirp-ip-reass-use-after-free
+category: hypervisor
+summary: SLIRP üzerinden gönderilen özenle hazırlanmış fragmente bir IPv4 paketi, bir mbuf'u dequeue etmeden önce free eden libslirp'in IP reassembly drop path'inde bir use-after-free'ye yol açar.
+prerequisites: []
+see_also:
+  - use-after-free
+  - qemu-slirp-ip-reass-heap-overflow
+  - qemu-slirp-guest-to-host-escape-chain
+  - qemu-slirp-tcp-emu-heap-buffer-overflow
+sources:
+  - title: NVD — CVE-2019-15890
+    url: https://nvd.nist.gov/vuln/detail/CVE-2019-15890
+  - title: qemu-devel — ip_reass UAF patch
+    url: https://lists.nongnu.org/archive/html/qemu-devel/2019-10/msg00498.html
+status: verified

@@ -1,0 +1,10 @@
+title: VMware SVGA out-of-bounds write guest-to-host RCE (CVE-2017-4924)
+slug: vmware-svga-out-of-bounds-write-guest-to-host-rce
+category: hypervisor
+summary: SVGA/shader implementation'ındaki bir out-of-bounds write, düşük ayrıcalıklı bir guest'in bir buffer'ın ötesine yazmasına ve host üzerinde kod çalıştırmasına izin verir.
+prerequisites: [out-of-bounds-write]
+see_also: [vmware-svga-heap-overflow-pwn2own-escape, vmware-svga-off-by-one-heap-overflow, vmware-svga-device-use-after-free-guest-to-host-rce, vmware-svga-out-of-bounds-read-guest-to-host-rce, vmware-svga-3d-shader-heap-buffer-overflow, vmware-svga-ii-3d-modern-shader-exploitation]
+sources:
+  - {title: "VMSA-2017-0015 (Rapid7)", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2017-0015-cve-2017-4924/"}
+  - {title: "SecurityWeek: VMware patches critical SVGA flaw", url: "https://www.securityweek.com/vmware-patches-critical-svga-code-execution-flaw/"}
+status: verified

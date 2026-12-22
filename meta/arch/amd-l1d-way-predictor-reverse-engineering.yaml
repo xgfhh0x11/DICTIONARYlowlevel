@@ -1,0 +1,20 @@
+title: AMD L1D Way Predictor Reverse Engineering
+slug: amd-l1d-way-predictor-reverse-engineering
+category: arch
+summary: >-
+  AMD'nin bir adresin hangi L1D way'inde tutulduğunu tahmin etmek için kullandığı
+  belgelenmemiş µTag hash'ini recover et; bu, güç tasarrufu sağlayan predictor'ı bir
+  side channel'a (Collide+Probe / Load+Reload) dönüştürür.
+prerequisites: []
+see_also:
+  - flush-reload
+  - prime-probe
+  - cache-eviction-set-construction
+  - collide-probe
+  - load-reload
+sources:
+  - title: "Take A Way: Exploring the Security Implications of AMD's Cache Way Predictors (AsiaCCS 2020)"
+    url: https://gruss.cc/files/takeaway.pdf
+  - title: "Making a Hash Of AMD's L1D cache way predictor (PC Perspective)"
+    url: https://pcper.com/2020/03/amds-l1d-vulnerability/
+status: verified

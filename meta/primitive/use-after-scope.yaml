@@ -1,0 +1,10 @@
+title: Use-after-scope
+slug: use-after-scope
+category: primitive
+summary: Bir local'in adresini, onu tanımlayan lexical block bittikten sonra kullanmak; function henüz return etmemiş olsa bile o variable'ın storage'ı aynı frame'deki diğer local'ler tarafından geri kazanılabilir.
+prerequisites: [dangling-pointer]
+see_also: [use-after-return, use-after-free, type-confusion, uninitialized-stack-variable-infoleak]
+sources:
+  - title: "AddressSanitizer (Clang documentation)"
+    url: https://clang.llvm.org/docs/AddressSanitizer.html
+status: verified

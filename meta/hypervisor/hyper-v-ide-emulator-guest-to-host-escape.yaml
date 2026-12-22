@@ -1,0 +1,19 @@
+title: Hyper-V IDE emulator guest-to-host escape
+slug: hyper-v-ide-emulator-guest-to-host-escape
+category: hypervisor
+summary: "CVE-2018-0959: Hyper-V'nin vmwp.exe içindeki emulated IDE/ATAPI storage controller'ında bir guest-to-host escape; guest-controlled I/O-port data'sının yetersiz validation'ından kaynaklanır; Joe Bialek (MSRC) tarafından Black Hat 2019'da detaylandırıldı."
+prerequisites: [hyper-v-enlightenments]
+see_also:
+  - hyper-v-guest-to-host-with-poc
+  - hyper-v-elevation-of-privilege
+  - hyper-v-reverse-rdp-synthetic-device-attack
+  - paravirtualized-device-descriptor-confusion
+  - hyper-v-ide-storage-emulator-guest-to-host-rce
+sources:
+  - title: "MSRC blog — Attacking the VM Worker Process"
+    url: "https://www.microsoft.com/en-us/msrc/blog/2019/09/attacking-the-vm-worker-process"
+  - title: "Black Hat USA 2018 — A Dive into Hyper-V Architecture & Vulnerabilities (slides)"
+    url: "https://github.com/microsoft/MSRC-Security-Research/blob/master/presentations/2018_08_BlackHatUSA/A%20Dive%20in%20to%20Hyper-V%20Architecture%20and%20Vulnerabilities.pdf"
+  - title: "Talk — Exploiting the Hyper-V IDE Emulator to Escape the Virtual Machine (Joe Bialek)"
+    url: "https://www.conferencecast.tv/talk-20274-exploiting-the-hyper-v-ide-emulator-to-escape-the-virtual-machine"
+status: verified

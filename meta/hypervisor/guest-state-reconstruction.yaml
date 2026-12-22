@@ -1,0 +1,21 @@
+title: Guest state reconstruction (semantic gap bridging)
+slug: guest-state-reconstruction
+category: hypervisor
+summary: >-
+  OS seviyesindeki object'leri (process list'leri, module'ler, page table'lar) ham
+  guest RAM ve register'lardan kernel symbol/offset bilgisiyle yeniden inşa etmek —
+  semantic gap'i köprülemek.
+prerequisites:
+  - memory-introspection
+  - guest-page-table-walk
+see_also:
+  - guest-cr3-kpgd-resolution
+  - guest-single-stepping
+  - hyper-breakpoint
+  - memory-introspection
+sources:
+  - title: "Virtual machine introspection / semantic gap (overview)"
+    url: https://en.wikipedia.org/wiki/Virtual_machine_introspection
+  - title: "Virtuoso: Narrowing the Semantic Gap in Virtual Machine Introspection"
+    url: https://sites.cc.gatech.edu/~brendan/virtuoso.pdf
+status: verified

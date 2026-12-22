@@ -1,0 +1,19 @@
+title: GhostRace (Speculative Race Condition / SCUAF)
+slug: ghostrace-speculative-race-condition
+category: sidechannel
+summary: >-
+  Bir synchronization primitive'inin conditional branch'ini speculatively bypass
+  et, böylece iki context transient path üzerinde aynı critical section'a girsin
+  ve zararsız bir locked section bir Speculative Concurrent Use-After-Free'e
+  dönüşsün.
+prerequisites:
+  - flush-reload
+see_also:
+  - ghostrace
+sources:
+  - title: "GhostRace — VUSec project page (CVE-2024-2193)"
+    url: https://www.vusec.net/projects/ghostrace/
+  - title: "GhostRace — VUSec project page (mirror)"
+    url: https://vusec.net/projects/ghostrace/
+status: verified
+alias_of: ghostrace

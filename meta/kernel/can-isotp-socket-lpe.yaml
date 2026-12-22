@@ -1,0 +1,13 @@
+title: CAN ISOTP socket LPE (CVE-2021-32606)
+slug: can-isotp-socket-lpe
+category: kernel
+platform: linux
+summary: isotp_setsockopt() ile isotp_bind() arasındaki race, freed bir socket üzerinde bir CAN receiver bırakır; bu da isotp_rcv() içinde UAF ve local root sağlar.
+prerequisites: []
+see_also: [can-isotp-uaf-lpe, can-bcm-uaf, use-after-free-heap-grooming, modprobe-path-overwrite, double-fetch-user-kernel-toctou, fuse-race-window-widening-primitive]
+sources:
+  - title: "nrb547/kernel-exploitation: CVE-2021-32606 CAN ISOTP local privilege escalation writeup"
+    url: https://github.com/nrb547/kernel-exploitation/blob/main/cve-2021-32606/cve-2021-32606.md
+  - title: "oss-security: net/can/isotp race condition leads to local privilege escalation (Norbert Slusarek)"
+    url: https://www.openwall.com/lists/oss-security/2021/05/11/16
+status: verified

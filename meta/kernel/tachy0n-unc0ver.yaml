@@ -1,0 +1,20 @@
+title: "tachy0n / unc0ver (LightSpeed)"
+slug: tachy0n-unc0ver
+category: kernel
+platform: xnu
+summary: LightSpeed'i geri getiren regression — CVE-2020-9859, XNU lio_listio()'da bir double-free; unc0ver 5.0.0'da (iOS 13.0-13.5) bir 0-day olarak yayınlandı, Apple tarafından iOS 13.5.1'de patch'lendi.
+prerequisites: [spice-treadm1ll, double-free]
+see_also:
+  - fake-mach-port-fakeport
+  - kernel-task-port
+  - iosurface-property-spray
+  - mach-port-use-after-free
+  - spice-treadm1ll
+sources:
+  - title: "Siguza — tachy0n writeup"
+    url: https://blog.siguza.net/tachy0n/
+  - title: "Synacktiv — The fix for CVE-2020-9859 and the LightSpeed vulnerability"
+    url: https://www.synacktiv.com/en/publications/the-fix-for-cve-2020-9859-and-the-lightspeed-vulnerability
+  - title: "CERT/CC VU#127371 — XNU lio_listio() double-free"
+    url: https://www.kb.cert.org/vuls/id/127371
+status: verified

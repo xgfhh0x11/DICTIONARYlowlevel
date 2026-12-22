@@ -1,0 +1,17 @@
+title: io_uring DirtyCred UAF (CVE-2022-2602)
+slug: io-uring-dirtycred-uaf
+category: kernel
+platform: linux
+summary: io_uring registered file'ları ile AF_UNIX SCM garbage collector'ı arasındaki bir race, io_uring'in hâlâ kullandığı bir struct file'ı free eder ve DirtyCred file exploitation ile root'a dönüştürülen bir UAF verir.
+prerequisites: [dirtycred-file-exploitation, slab-grooming]
+see_also: [dirtycred-credential-swap, dirtycred-file-object-swap, fuse-based-exploitation, io-uring-uaf, io-uring-dirtycred-file-exploitation]
+sources:
+  - title: "oss-sec: CVE-2022-2602 — Linux kernel io_uring UAF"
+    url: https://seclists.org/oss-sec/2022/q4/30
+  - title: "CVE-2022-2602: DirtyCred File Exploitation applied on an io_uring UAF (Hacktive Security)"
+    url: https://www.hacktivesecurity.com/blog/2022/12/21/cve-2022-2602-dirtycred-file-exploitation-applied-on-an-io_uring-uaf/
+  - title: "Linux Kernel DirtyCred File Exploitation applied on an io_uring UAF (1day.dev, arşivlenmiş kopya)"
+    url: https://web.archive.org/web/20260316090306/https://1day.dev/notes/Linux-Kernel-DirtyCred-File-Exploitation-applied-on-an-io_uring-UAF-CVE-2022-2602/
+  - title: "NVD — CVE-2022-2602"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2022-2602
+status: verified

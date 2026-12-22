@@ -1,0 +1,14 @@
+title: tcmalloc Arbitrary Address Return
+slug: tcmalloc-arbitrary-address-return
+category: primitive
+summary: Bir tcmalloc size-class free list'indeki free edilmiş bir objenin next link'ini (overflow, UAF ya da double free üzerinden) corrupt ederek, sonraki bir malloc'un attacker'ın seçtiği bir adresi döndürmesini sağlamak — tcmalloc'un fastbin-dup / tcache poisoning analoğu.
+prerequisites: [double-free, use-after-free, heap-buffer-overflow]
+see_also: [tcmalloc-exploitation, tcmalloc-insert-to-freelist-x, tcache-poisoning, fastbin-dup, arbitrary-write-primitive]
+sources:
+  - title: "Automatic Techniques to Systematically Discover New Heap Exploitation Primitives — Yun, Kapil, Kim (USENIX Security 2020)"
+    url: https://www.usenix.org/conference/usenixsecurity20/presentation/yun
+  - title: "ArcHeap paper PDF (arXiv:1903.00503)"
+    url: https://arxiv.org/pdf/1903.00503
+  - title: "sslab-gatech/ArcHeap (GitHub)"
+    url: https://github.com/sslab-gatech/ArcHeap
+status: verified

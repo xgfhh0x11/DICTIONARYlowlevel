@@ -1,0 +1,17 @@
+title: "Pool Feng Shui (kernel pool grooming)"
+slug: pool-feng-shui
+category: kernel
+platform: windows
+summary: Windows kernel pool'unu aynı boyutta çok sayıda object (örn. Event'ler) spray'leyip strided bir pattern'i free'leyerek tek-object'lik hole'lar açmak suretiyle deterministik şekilde şekillendirmek; böylece vulnerable bir allocation seçilen bir victim object'in yanına düşer ve ayrı bir overflow/UAF primitive'i güvenilir hale gelir.
+prerequisites: []
+see_also:
+  - hevd-pool-buffer-overflow-scenario
+  - non-paged-pool-overflow-exploitation
+  - low-fragmentation-heap-grooming
+  - named-pipe-non-paged-pool-grooming
+  - pool-lookaside-list-confusion
+sources:
+  - {title: "Tarjei Mandt — Kernel Pool Exploitation on Windows 7 (Black Hat DC 2011)", url: "https://media.blackhat.com/bh-dc-11/Mandt/BlackHat_DC_2011_Mandt_kernelpool-wp.pdf"}
+  - {title: "rootkits.xyz — Windows Kernel Exploitation Tutorial Part 4: Pool Feng-Shui -> Pool Overflow", url: "https://rootkits.xyz/blog/2017/11/kernel-pool-overflow/"}
+  - {title: "j00ru — Exploiting a Windows 10 PagedPool off-by-one (WCTF 2018)", url: "https://j00ru.vexillium.org/2018/07/exploiting-a-windows-10-pagedpool-off-by-one/"}
+status: verified

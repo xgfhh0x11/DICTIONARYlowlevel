@@ -1,0 +1,23 @@
+title: Microarchitectural Data Sampling
+slug: microarchitectural-data-sampling
+category: sidechannel
+summary: "MDS şemsiyesi (RIDL / Fallout / ZombieLoad): cache'lerden değil, dahili CPU buffer'larından (store buffer, line-fill buffer, load port'lar) bayat, in-flight veriyi örnekleyen Intel transient-execution saldırıları ailesi."
+prerequisites:
+  - flush-reload
+  - meltdown-kernel-memory-read
+see_also:
+  - microarchitectural-fill-buffer-data-sampling
+  - microarchitectural-store-buffer-data-sampling
+  - microarchitectural-load-port-data-sampling
+  - microarchitectural-data-sampling-uncacheable-memory
+  - zombieload
+sources:
+  - title: "RIDL and Fallout: MDS attacks (mdsattacks.com)"
+    url: https://mdsattacks.com/
+  - title: "ZombieLoad attack site"
+    url: https://zombieloadattack.com/
+  - title: "Intel MDS advisory (INTEL-SA-00233)"
+    url: https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00233.html
+  - title: "Linux kernel admin-guide: MDS"
+    url: https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/mds.html
+status: verified

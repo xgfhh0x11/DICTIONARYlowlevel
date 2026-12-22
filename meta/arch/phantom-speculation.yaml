@@ -1,0 +1,14 @@
+title: Phantom Speculation
+slug: phantom-speculation
+category: arch
+summary: CPU'yu, hiç branch içermeyen bir program konumunda bir indirect branch'i speculative olarak çalıştırmaya zorlamak; böylece attacker-controlled bir transient pencere açılır.
+prerequisites: [branch-target-buffer-poisoning]
+see_also: [post-barrier-spectre, indirect-branch-predictor-mistraining, branch-privilege-injection, rsb-stuffing-rsb-filling]
+sources:
+  - title: "Phantom: Exploiting Decoder-detectable Mispredictions (MICRO 2023)"
+    url: https://comsec.ethz.ch/wp-content/files/phantom_micro23.pdf
+  - title: "INCEPTION: Training in Transient Execution (USENIX 2023)"
+    url: https://comsec.ethz.ch/wp-content/files/inception_sec23.pdf
+  - title: "AMD CPU Branch Type Confusion (AMD-SB-1037, CVE-2022-23825)"
+    url: https://www.amd.com/en/resources/product-security/bulletin/amd-sb-1037.html
+status: verified

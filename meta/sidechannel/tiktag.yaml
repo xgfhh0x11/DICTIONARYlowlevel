@@ -1,0 +1,22 @@
+title: TikTag (MTE tag leak via speculation)
+slug: tiktag
+category: sidechannel
+summary: >-
+  Bir address'in ARM MTE tag'ini speculative olarak probe et ve guess'i cache'ten
+  oku — MTE'nin probabilistic 4-bit tag'ini deterministik şekilde leak
+  edilebilir bir oracle'a dönüştürür.
+prerequisites:
+  - flush-reload
+  - spectre
+see_also:
+  - pacman
+  - spectre
+  - cache-speculation-side-channels
+  - spectre-stl
+  - spectre-variant-4-on-arm
+sources:
+  - title: "TikTag: Breaking ARM's Memory Tagging Extension with Speculative Execution (Kim et al., 2024)"
+    url: https://arxiv.org/abs/2406.08719
+  - title: "TikTag — arXiv HTML full text"
+    url: https://arxiv.org/html/2406.08719v1
+status: verified

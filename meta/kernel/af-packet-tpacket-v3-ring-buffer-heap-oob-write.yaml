@@ -1,0 +1,11 @@
+title: "AF_PACKET TPACKET_V3 ring buffer heap OOB write (CVE-2017-7308)"
+slug: af-packet-tpacket-v3-ring-buffer-heap-oob-write
+category: kernel
+platform: linux
+summary: packet_set_ring()'in block-size validation'ındaki bir signedness error, attacker'ın oversized bir tp_sizeof_priv geçirmesine izin vererek controlled-offset, controlled-size bir heap out-of-bounds write üretir.
+prerequisites: [heap-spray]
+see_also: [af-packet-version-toggle-signedness-oob, af-packet-tpacket-v3-ring-heap-oob-write, commit-creds, universal-heap-spray, af-packet-tpacket-v2-v3-lpe, packet-socket-exploitation]
+sources:
+  - {title: "Project Zero — Exploiting the Linux kernel via packet sockets", url: "https://projectzero.google/2017/05/exploiting-linux-kernel-via-packet.html"}
+  - {title: "NVD: CVE-2017-7308", url: "https://nvd.nist.gov/vuln/detail/CVE-2017-7308"}
+status: verified

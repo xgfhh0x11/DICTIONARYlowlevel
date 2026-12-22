@@ -1,0 +1,19 @@
+title: Xen XSA-182 PV pagetable / Qubes escape
+slug: xen-xsa-182-pv-pagetable-qubes-escape
+category: hypervisor
+summary: Xen XSA-182 / CVE-2016-6258 — PV pagetable fast-path'indeki fazla geniş bit-safety, bir PV guest'in read-only self-referential bir entry'i writable'a çevirmesine ve host kontrolü kazanmasına izin verir (Qubes "bunker buster" escape'i).
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-ouroboros-hypercall-vulnerabilities
+  - xen-xsa-148-pv-pagetable-fast-path-validation-guest-to-host
+sources:
+  - title: "Xen Security Advisory 182 (CVE-2016-6258)"
+    url: https://xenbits.xen.org/xsa/advisory-182.html
+  - title: "NVD - CVE-2016-6258"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2016-6258
+  - title: "Xen exploitation part 3: XSA-182, Qubes escape (Quarkslab)"
+    url: https://blog.quarkslab.com/xen-exploitation-part-3-xsa-182-qubes-escape.html
+  - title: "Qubes Security Bulletin QSB-024"
+    url: https://github.com/QubesOS/qubes-secpack/blob/master/QSBs/qsb-024-2016.txt
+status: verified

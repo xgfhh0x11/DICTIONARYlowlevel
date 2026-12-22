@@ -1,0 +1,11 @@
+title: QEMU intel-hda DMA-reentrancy stack overflow (CVE-2021-3611)
+slug: qemu-intel-hda-stack-oob-write
+category: hypervisor
+summary: Kötü niyetli bir guest, emüle Intel HD Audio controller'ını DMA yoluyla kendi command processor'una re-enter ettirip host stack'ini tüketebilir ve QEMU'yu crash'letebilir (guest-to-host DoS).
+prerequisites: []
+see_also: [qemu-memoryregionops-null-deref-mmio, out-of-bounds-write, qemu-address-space-map-dma-reentrancy-reentry-into-device, qemu-eepro100-dma-reentry-stack-overflow]
+sources:
+  - {title: "QEMU GitLab issue #542 — Stack-overflow in ldl_le_dma through intel-hda", url: "https://gitlab.com/qemu-project/qemu/-/issues/542"}
+  - {title: "SUSE CVE-2021-3611", url: "https://www.suse.com/security/cve/CVE-2021-3611.html"}
+  - {title: "NVD CVE-2021-3611", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-3611"}
+status: verified

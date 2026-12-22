@@ -1,0 +1,16 @@
+title: VMI breakpoint injection (int3 trap to hypervisor)
+slug: vmi-breakpoint-injection
+category: hypervisor
+summary: Guest koduna int3 (0xCC) yazan ve ortaya çıkan #BP'nin hypervisor'a bir VM-exit'e yol açmasını sağlayan, out-of-guest bir tool'un yürütmeyi gözlemlemesine/kontrol etmesine izin veren bir VMI tekniği; stealth altp2m/EPT execute-read split aracılığıyla.
+prerequisites:
+  - guest-page-table-walk
+see_also:
+  - hyper-breakpoint
+  - drakvuf-stealth-int3-breakpoint-injection
+  - vmi-based-evasive-monitoring
+sources:
+  - title: "Cyberus Technology: Measuring the Cost of Virtual Machine Introspection (VMI breakpoints)"
+    url: https://cyberus-technology.de/en/articles/vmi-breakpoint-performance/
+  - title: "Xen Project: Improving the Stealthiness of Virtual Machine Introspection on Xen"
+    url: https://xenproject.org/blog/improving-the-stealthiness-of-virtual-machine-introspection-on-xen/
+status: verified

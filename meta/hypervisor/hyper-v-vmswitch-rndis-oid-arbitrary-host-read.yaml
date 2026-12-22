@@ -1,0 +1,10 @@
+title: Hyper-V vmswitch RNDIS OID arbitrary host read (Azure region takedown)
+slug: hyper-v-vmswitch-rndis-oid-arbitrary-host-read
+category: hypervisor
+summary: Guest-supplied bir RNDIS OID request, vmswitch.sys'te doğrulanmamış bir pointer dereference'e ulaşır ve bir VM'in host kernel belleğini okumasına/çökertmesine izin verir — tüm bir Azure region'ını çökertebilecek bir CVSS 9.9 guest-to-host bug'ı (CVE-2021-28476).
+prerequisites: []
+see_also: [hyper-v-vmswitch-vmsmpcommonpvthandlemulticastoids-kernel, hyper-v-vmbus-ring-buffer-persistent-dos, snapshot-based-greybox-hypervisor-fuzzing]
+sources:
+  - {title: "Critical 9.9 Vulnerability in Hyper-V Allowed Attackers to Exploit Azure — Akamai", url: "https://www.akamai.com/blog/security/critical-vulnerability-in-hyper-v-allowed-attackers-to-exploit-azure"}
+  - {title: "0vercl0k/CVE-2021-28476 — PoC and crash analysis (GitHub)", url: "https://github.com/0vercl0k/CVE-2021-28476/blob/main/README.md"}
+status: verified

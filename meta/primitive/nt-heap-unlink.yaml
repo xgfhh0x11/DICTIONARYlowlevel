@@ -1,0 +1,16 @@
+title: NT Heap unlink
+slug: nt-heap-unlink
+category: primitive
+summary: Eski Windows NT heap'inde bir free chunk'ın Flink/Blink pointer'larını overwrite et, böylece freelist unlink işlemi attacker-controlled bir write-what-where yapsın.
+prerequisites: [heap-buffer-overflow]
+see_also: [heap-entry-unlink, unsafe-unlink, arbitrary-write-primitive, low-fragmentation-heap-grooming, segment-heap-exploitation, safe-linking-bypass, windows-freelist-0-insert-attack]
+sources:
+  - title: "FuzzySecurity — Heap Overflows For Humans 103 (NT heap freelist exploitation)"
+    url: https://fuzzysecurity.com/tutorials/mr_me/5.html
+  - title: "heap-exploitation (dhavalkapil) — Unlink Exploit"
+    url: https://heap-exploitation.dhavalkapil.com/attacks/unlink_exploit
+  - title: "Windows Heap Exploitation — From Heap Overflow to Arbitrary R/W"
+    url: https://mrt4ntr4.github.io/Windows-Heap-Exploitation-dadadb/
+  - title: "Practical Windows XP/2003 Heap Exploitation — McDonald & Valasek, Black Hat USA 2009"
+    url: https://blackhat.com/presentations/bh-usa-09/MCDONALD/BHUSA09-McDonald-WindowsHeap-PAPER.pdf
+status: verified

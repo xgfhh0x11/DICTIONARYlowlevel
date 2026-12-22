@@ -1,0 +1,17 @@
+title: "Trident / Pegasus kernel chain (CVE-2016-4657, CVE-2016-4655, CVE-2016-4656)"
+slug: trident-pegasus-kernel-chain
+category: kernel
+platform: xnu
+summary: NSO Group'un Trident iOS zero-day chain'inin (Pegasus) kernel yarısı - bir kernel information leak, KASLR'ı yenmek ve cihazı sessizce jailbreak etmek için bir kernel memory-corruption bug'ını besler.
+prerequisites: [information-leak-memory-disclosure, kernel-address-space-layout-randomization]
+see_also: [extra-recipe, async-wake, predator-ios-kernel-exploitation-engine, operation-triangulation-kernel-exploit, use-after-free]
+sources:
+  - title: "The Million Dollar Dissident: NSO Group's iPhone Zero-Days Used Against a UAE Human Rights Defender - Citizen Lab"
+    url: https://citizenlab.ca/research/million-dollar-dissident-iphone-zero-day-nso-group-uae/
+  - title: "Trident Vulnerabilities: All the Technical Details in One Place - Lookout"
+    url: https://www.lookout.com/threat-intelligence/article/trident-pegasus-technical-details
+  - title: "CVE-2016-4656 - NVD"
+    url: https://nvd.nist.gov/vuln/detail/cve-2016-4656
+  - title: "CVE-2016-4655 - NVD"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2016-4655
+status: verified

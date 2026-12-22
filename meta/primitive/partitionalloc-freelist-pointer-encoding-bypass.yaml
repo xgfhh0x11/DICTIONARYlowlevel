@@ -1,0 +1,14 @@
+title: PartitionAlloc freelist pointer encoding bypass
+slug: partitionalloc-freelist-pointer-encoding-bypass
+category: primitive
+summary: PartitionAlloc'un encoded/shadowed freelist next pointer'larını bertaraf et, böylece transform ve IsWellFormed check'lerine rağmen bozulmuş bir free slot yine de attacker-seçimli bir allocation adresi verir.
+prerequisites: [use-after-free, freelist-poisoning]
+see_also: [partitionalloc-double-free-to-arbitrary-allocation, tcache-poisoning, freelist-poisoning, backuprefptr-bypass, partitionalloc-threadcache-freelist-corruption]
+sources:
+  - title: "PartitionAlloc freelist entry encoding & IsWellFormed — chromium/src partition_freelist_entry.h"
+    url: https://chromium.googlesource.com/chromium/src/+/main/base/allocator/partition_allocator/src/partition_alloc/partition_freelist_entry.h
+  - title: "PartitionAlloc design — chromium.googlesource.com"
+    url: https://chromium.googlesource.com/chromium/src/+/main/base/allocator/partition_allocator/PartitionAlloc.md
+  - title: "The Journey from exploiting PartitionAlloc to escaping the sandbox — blog.perfect.blue"
+    url: https://blog.perfect.blue/Chromium-Fullchain
+status: verified

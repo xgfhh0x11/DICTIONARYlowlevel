@@ -1,0 +1,12 @@
+title: Double free
+slug: double-free
+category: primitive
+summary: Aynı chunk'ı iki kez free ederek allocator'ın freelist'ini corrupt etmek.
+prerequisites: [dangling-pointer]
+see_also: [use-after-free, tcache-dup, fastbin-dup, tcache-key-bypass, tcache-poisoning]
+sources:
+  - title: "CWE-415: Double Free"
+    url: https://cwe.mitre.org/data/definitions/415.html
+  - title: "ir0nstone: tcache keys"
+    url: https://ir0nstone.gitbook.io/notes/binexp/heap/tcache-keys
+status: verified

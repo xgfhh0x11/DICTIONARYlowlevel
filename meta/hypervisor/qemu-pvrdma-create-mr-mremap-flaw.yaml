@@ -1,0 +1,11 @@
+title: QEMU PVRDMA CREATE_MR mremap flaw (CVE-2021-3582)
+slug: qemu-pvrdma-create-mr-mremap-flaw
+category: hypervisor
+summary: PVRDMA_CMD_CREATE_MR gönderen kötü niyetli bir guest, QEMU'nun pvrdma_map_to_pdir()'ini allocate edilenden daha fazla page'i mremap etmeye sürer; host buffer'ının ötesine yürüyerek host QEMU process'ini crash'ler/corrupt eder.
+prerequisites: [out-of-bounds-write]
+see_also: [qemu-pvrdma-reg-dsrhigh-uninit-pointer, qemu-pvrdma-shared-buffer-use-after-free, qemu-device-emulation-mmio-pio-callback-memory-corruption]
+sources:
+  - {title: "Red Hat Bugzilla — CVE-2021-3582 pvrdma mremap in pvrdma_map_to_pdir()", url: "https://bugzilla.redhat.com/show_bug.cgi?id=1966266"}
+  - {title: "NVD — CVE-2021-3582", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-3582"}
+  - {title: "Ubuntu security — CVE-2021-3582", url: "https://ubuntu.com/security/CVE-2021-3582"}
+status: verified

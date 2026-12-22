@@ -1,0 +1,10 @@
+title: _IO_str_overflow
+slug: io-str-overflow
+category: primitive
+summary: "Forge edilmiş bir string-stream FILE üzerinde _IO_str_overflow'u sür; böylece onun buffer-grow path'i, kontrollü bir size argümanıyla attacker-kontrollü bir function pointer'ı çağırır (FSOP string-stream arbitrary call; House of Orange-türevi, modern in-range-vtable varyantı)."
+prerequisites: [io-vtable-check-bypass]
+see_also: [io-str-overflow-io-str-jumps-abuse, io-wfile-jumps, io-vtable-check-bypass, fsop-via-io-list-all-io-flush-all-lockp, house-of-orange, fake-vtable, file-stream-oriented-programming]
+sources:
+  - title: "glibc libio/strops.c (_IO_str_overflow, _IO_str_finish, _IO_str_jumps)"
+    url: https://elixir.bootlin.com/glibc/latest/source/libio/strops.c
+status: verified

@@ -1,0 +1,16 @@
+title: Xen FIFO event-channel use-after-free
+slug: xen-fifo-event-channel-use-after-free
+category: hypervisor
+summary: Xen XSA-188 / CVE-2016-7154 FIFO event-channel kodundaki use-after-free; bir error path bir control structure'ı pointer'ı null'lamadan free eder, dolayısıyla daha sonraki bir operasyon free edilmiş hypervisor memory'sini kullanır.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-xsa-107-fifo-event-channel-control-block-mishandling-dos
+  - xen-xsa-359-fifo-event-channel-reordered-read-null-deref
+  - xen-2-level-event-channel-32-bit-limit-corruption
+sources:
+  - title: "Xen Security Advisory 188 — Use after free in FIFO event channel code"
+    url: https://xenbits.xen.org/xsa/advisory-188.html
+  - title: "NVD - CVE-2016-7154"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2016-7154
+status: verified

@@ -1,0 +1,20 @@
+title: "SoK: Understanding the Prevailing Security Vulnerabilities in TrustZone-assisted TEE Systems"
+slug: sok-understanding-the-prevailing-security-vulnerabilities
+category: kernel
+platform: linux
+summary: Arm TrustZone TEE'lerini (Qualcomm, Trustonic, Huawei, Nvidia, Linaro) ele geçiren tekrar eden bug sınıflarının sistematizasyonu ve secure world'ün over-privilege'inin neden küçük bug'ları topyekûn ele geçirmeye çevirdiği.
+prerequisites: [trust-issues-exploiting-trustzone-tees]
+see_also:
+  - rezone-disarming-trustzone-with-tee-privilege-reduction
+  - trust-dies-in-darkness-shedding-light-on-samsung-s
+  - breaking-samsung-s-arm-trustzone
+  - teedfuzzer-fuzzing-the-trusted-execution-environment
+  - heap-buffer-overflow
+sources:
+  - title: "SoK: Understanding the Prevailing Security Vulnerabilities in TrustZone-assisted TEE Systems (PDF)"
+    url: https://oaklandsok.github.io/papers/cerdeira2020.pdf
+  - title: "IEEE Xplore: SoK paper (IEEE S&P 2020)"
+    url: https://ieeexplore.ieee.org/document/9152801/
+  - title: "ReZone: Disarming TrustZone with TEE Privilege Reduction (arXiv 2203.01025)"
+    url: https://arxiv.org/pdf/2203.01025
+status: verified

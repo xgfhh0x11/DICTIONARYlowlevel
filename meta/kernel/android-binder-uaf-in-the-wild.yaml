@@ -1,0 +1,15 @@
+title: "Android Binder UAF in-the-wild (CVE-2019-2215)"
+slug: android-binder-uaf-in-the-wild
+category: kernel
+platform: linux
+summary: "Bad Binder — epoll hâlâ embedded wait queue'sine işaret ederken bir binder_thread'i free etmek, gerçek in-the-wild Android privilege escalation'da kullanılan bir list-unlink primitive'i doğurur."
+prerequisites: [use-after-free, refcount-imbalance-uaf]
+see_also: [commit-creds, addr-limit-overwrite-arbitrary-r-w, slab-grooming]
+sources:
+  - title: "Project Zero: CVE-2019-2215 Root Cause Analysis"
+    url: https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2019/CVE-2019-2215.html
+  - title: "Project Zero: Bad Binder — Android In-The-Wild Exploit"
+    url: https://projectzero.google/2019/11/bad-binder-android-in-wild-exploit.html
+  - title: "Analyzing Android's CVE-2019-2215 (/dev/binder UAF) — dayzerosec"
+    url: https://dayzerosec.com/blog/2019/11/07/analyzing-androids-cve-2019-2215-dev-binder-uaf.html
+status: verified

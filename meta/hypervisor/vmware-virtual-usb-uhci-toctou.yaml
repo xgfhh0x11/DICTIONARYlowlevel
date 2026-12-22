@@ -1,0 +1,16 @@
+title: "VMware virtual USB UHCI TOCTOU (CVE-2019-5519)"
+slug: vmware-virtual-usb-uhci-toctou
+category: hypervisor
+summary: VMware'in emüle ettiği USB 1.1 UHCI controller'daki bir time-of-check/time-of-use race, bir guest'in bir descriptor field'ı validation ile use arasında değiştirmesine olanak tanıyarak host VMX memory'sini bozar ve guest-to-host code execution'a yol açar.
+prerequisites:
+  - time-of-check-time-of-use
+  - double-fetch-shared-memory-ring-toctou-from-guest-memory
+see_also:
+  - vmware-virtual-usb-uhci-oob-read-write-guest-to-host
+  - vmware-uhci-usb-controller-bug
+  - race-condition
+sources:
+  - {title: "NVD: CVE-2019-5519", url: "https://nvd.nist.gov/vuln/detail/CVE-2019-5519"}
+  - {title: "Rapid7: VMSA-2019-0005 / CVE-2019-5519 (Workstation)", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2019-0005-cve-2019-5519-workstation/"}
+  - {title: "Broadcom KB: workaround for CVE-2019-5518 and CVE-2019-5519", url: "https://knowledge.broadcom.com/external/article/318679/vmware-vsphere-esxi-workstation-and-fusi.html"}
+status: verified

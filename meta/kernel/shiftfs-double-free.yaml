@@ -1,0 +1,15 @@
+title: shiftfs double free (CVE-2021-3492)
+slug: shiftfs-double-free
+category: kernel
+platform: linux
+summary: Ubuntu'nun out-of-tree shiftfs'i, btrfs ioctl'lerini alttaki filesystem'e geçirirken bir copy fault'u yanlış ele alır; cleanup path'ini iki kez çalıştırır ve local privilege escalation için kernel object'lerini double-free eder.
+prerequisites: [double-free, use-after-free, slab-grooming]
+see_also: [cross-cache-attack, overlayfs-privilege-escalation, dirtycred-file-exploitation, arbitrary-write-primitive]
+sources:
+  - title: Ubuntu Security — CVE-2021-3492
+    url: https://ubuntu.com/security/CVE-2021-3492
+  - title: Core Research Team — CVE-2021-3492 analysis
+    url: https://core-research-team.github.io/2021-08-01/CVE-2021-3492
+  - title: CVE-2021-3492 — CVE Details
+    url: https://www.cvedetails.com/cve/CVE-2021-3492/
+status: verified

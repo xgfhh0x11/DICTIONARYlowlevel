@@ -1,0 +1,10 @@
+title: VMware shader translator out-of-bounds read (CVE-2019-5516)
+slug: vmware-shader-translator-out-of-bounds-read
+category: hypervisor
+summary: Vertex-shader fonksiyonalitesindeki bir out-of-bounds koşulu, hazırlanmış bir shader'ın denial of service (ve potansiyel info disclosure) tetiklemesine izin verir.
+prerequisites: []
+see_also: [vmware-shader-translator-multiple-oob-reads, vmware-shader-out-of-bounds-read, vmware-3d-shader-out-of-bounds-read-dos-info-leak]
+sources:
+  - {title: "VMSA-2019-0006", url: "https://www.vmware.com/security/advisories/VMSA-2019-0006.html"}
+  - {title: "Cisco Talos TALOS-2019-0762", url: "https://talosintelligence.com/vulnerability_reports/TALOS-2019-0762"}
+status: verified

@@ -1,0 +1,14 @@
+title: CacheWarp (CVE-2023-20592)
+slug: cachewarp
+category: sidechannel
+summary: Kötü niyetli bir hypervisor'ın INVD instruction'ını suistimal ederek bir guest'in dirty cache line'larını dropladığı, SEV-ES/SEV-SNP VM belleğini architectural olarak stale bir state'e geri döndüren software tabanlı bir fault-injection attack.
+prerequisites: []
+see_also: [cipherleaks, sev-step, sevurity, crossline, systematic-ciphertext-side-channels-on-sev-snp, stackwarp]
+sources:
+  - title: "CacheWarp official site"
+    url: https://cachewarpattack.com/
+  - title: "cispa/CacheWarp PoC (GitHub)"
+    url: https://github.com/cispa/CacheWarp
+  - title: "AMD Security Bulletin AMD-SB-3005: INVD Instruction Security Vulnerability"
+    url: https://www.amd.com/en/resources/product-security/bulletin/amd-sb-3005.html
+status: verified

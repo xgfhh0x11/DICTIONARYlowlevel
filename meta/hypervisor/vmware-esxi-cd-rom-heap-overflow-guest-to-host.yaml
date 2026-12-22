@@ -1,0 +1,10 @@
+title: "VMware ESXi CD-ROM heap overflow guest-to-host (CVE-2021-22045)"
+slug: vmware-esxi-cd-rom-heap-overflow-guest-to-host
+category: hypervisor
+summary: VMware'in emule edilmiş CD-ROM device'ındaki bir heap overflow, guest'in diğer sorunlarla birlikte hypervisor üzerinde kod çalıştırmasına izin verir.
+prerequisites: [heap-buffer-overflow, out-of-bounds-write]
+see_also: [heap-grooming-feng-shui, info-leak-pointer-leak-aslr-bypass, vmware-esxi-arbitrary-kernel-write-sandbox-escape, vmware-vmci-integer-underflow-out-of-bounds-write]
+sources:
+  - {title: "NVD: CVE-2021-22045", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-22045"}
+  - {title: "VMSA-2022-0001", url: "https://www.vmware.com/security/advisories/VMSA-2022-0001.html"}
+status: verified

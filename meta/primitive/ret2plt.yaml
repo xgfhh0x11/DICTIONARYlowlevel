@@ -1,0 +1,14 @@
+title: ret2plt
+slug: ret2plt
+category: primitive
+summary: Bir binary'nin Procedure Linkage Table'ına dönerek import edilmiş bir libc fonksiyonunu (örn. system, puts) bilinen rastgeleleştirilmemiş PLT stub'ında çağır; libc base'ini önce leak etmeden libc çağırmak.
+prerequisites: [return-oriented-programming]
+see_also: [ret2libc, ret2plt-aslr-bypass, ret2got, ret2dlresolve, got-overwrite, ret2csu]
+sources:
+  - title: "Ret2PLT (manjoos pwn notes)"
+    url: https://manjoos.gitbook.io/pwn/.text/stack/ret2plt
+  - title: "ret2plt - ASLR Bypass via PLT/GOT Leak (Ian.nl)"
+    url: https://ian.nl/blog/ret2plt-advanced-aslr-bypass
+  - title: "sharkmoos - Binary Exploitation: Exploiting Ret2Libc"
+    url: https://sharkmoos.medium.com/binary-exploitation-exploiting-ret2libc-328eefb0421b
+status: verified

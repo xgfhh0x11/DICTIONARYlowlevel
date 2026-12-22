@@ -1,0 +1,15 @@
+title: Ret2page dedicated-cache UAF
+slug: ret2page-dedicated-cache-uaf
+category: kernel
+platform: linux
+summary: Escalate a use-after-free on an object in an isolated dedicated kmem_cache to a page-level UAF by freeing the whole slab back to the buddy allocator, reclaiming the page as a user page table, then corrupting PTEs for arbitrary physical read/write.
+prerequisites: [page-uaf, cross-cache-attack, slab-grooming]
+see_also: [page-level-cross-cache-attack, pagejack-page-level-uaf, dirty-pagetable-page-table-data-only-attack, page-table-manipulation-attack, modprobe-path-overwrite]
+sources:
+  - title: "Ret2page: The Art of Exploiting Use-After-Free Vulnerabilities in the Dedicated Cache (Wang, Black Hat USA 2022, slides)"
+    url: https://i.blackhat.com/USA-22/Thursday/US-22-WANG-Ret2page-The-Art-of-Exploiting-Use-After-Free-Vulnerabilities-in-the-Dedicated-Cache.pdf
+  - title: "Ret2page (Black Hat USA 2022, talk video)"
+    url: https://www.youtube.com/watch?v=HZk2egYDXxg
+  - title: "Kernel Exploitation Techniques: Turning The (Page) Tables (sam4k)"
+    url: https://sam4k.com/page-table-kernel-exploitation/
+status: verified

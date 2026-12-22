@@ -1,0 +1,15 @@
+title: Vulnerable signed firmware-access drivers (Screwed Drivers / BYOVD)
+slug: vulnerable-signed-firmware-access-drivers
+category: arch
+summary: >-
+  Raw hardware primitive'lerini (MSR/CR/DR, physical memory, PCI config,
+  MMIO/IO port'ları) expose eden, düzgün imzalanmış vendor driver'ları;
+  Bring-Your-Own-Vulnerable-Driver ile abuse edilir.
+prerequisites: []
+see_also: [byovd-capcom-sys-smep-disable-code-exec, byovd-rtcore64-sys-arbitrary-kernel-r-w, byovd-dell-dbutil-2-3-sys-lpe, app-control-for-business-wdac]
+sources:
+  - title: "Screwed Drivers — Signed, Sealed, Delivered (Eclypsium research)"
+    url: https://eclypsium.com/research/screwed-drivers-signed-sealed-delivered/
+  - title: "eclypsium/Screwed-Drivers — vulnerable driver list (DRIVERS.md)"
+    url: https://github.com/eclypsium/Screwed-Drivers/blob/master/DRIVERS.md
+status: verified

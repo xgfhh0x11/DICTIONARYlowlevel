@@ -1,0 +1,13 @@
+title: Trigon (CVE-2023-32434)
+slug: trigon
+category: kernel
+platform: xnu
+summary: XNU'nun mach_make_memory_entry_64 memory-entry bounds check'indeki, Operation Triangulation'da kullanılan ve iOS/macOS'ta deterministik bir PUAF-tarzı kernel read/write primitive'i veren bir integer overflow.
+prerequisites: [integer-overflow-wraparound, puaf-primitive, page-uaf]
+see_also: [kernel-task-port, voucher-swap, mach-port-use-after-free, operation-triangulation-kernel-exploit, smith]
+sources:
+  - title: "NVD — CVE-2023-32434"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2023-32434
+  - title: "Trigon: developing a deterministic kernel exploit for iOS (part 1) — alfiecg_dev"
+    url: https://alfiecg.uk/2025/03/01/Trigon.html
+status: verified

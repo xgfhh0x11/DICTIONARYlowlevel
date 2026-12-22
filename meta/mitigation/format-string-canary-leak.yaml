@@ -1,0 +1,18 @@
+title: Format-String Canary Leak
+slug: format-string-canary-leak
+category: mitigation
+summary: Bir printf(user_input) format-string bug'ı %p/%N$p aracılığıyla stack canary'sini okur, sonra onu bir overflow içinde replay eder, böylece __stack_chk_fail asla tetiklenmez.
+prerequisites:
+  - stack-canaries-stack-protector
+see_also:
+  - stack-canaries-stack-protector
+  - stack-canary-leak
+  - byte-by-byte-canary-brute-force
+  - fortify-source
+  - format-string-bug
+  - format-string-read
+  - uncontrolled-format-string
+sources:
+  - title: "Stack Canaries — ir0nstone Cybersecurity Notes"
+    url: https://ir0nstone.gitbook.io/notes/binexp/stack/canaries
+status: verified

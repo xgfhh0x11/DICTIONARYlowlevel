@@ -1,0 +1,16 @@
+title: Stack Reading (BROP byte-by-byte canary/return leak)
+slug: stack-reading
+category: mitigation
+summary: Forking bir server'a karşı bir crash oracle kullanıp canary'yi, saved RBP'yi ve return address'i bir seferde bir byte overwrite et — 2^64'lük bir aramayı byte başına en fazla 256 denemeye indirir ve canary'ler + 64-bit ASLR/PIE'yi yener.
+prerequisites: [stack-canaries-stack-protector, address-space-layout-randomization]
+see_also: [byte-by-byte-canary-brute-force, aslr-brute-force, block-oriented-programming, stack-canary-leak, generalized-brop-stop-found-gadget-scan]
+sources:
+  - title: "Hacking Blind (BROP paper PDF) — Bittau et al., IEEE S&P 2014"
+    url: https://www.scs.stanford.edu/brop/bittau-brop.pdf
+  - title: "Blind Return Oriented Programming (BROP) — project page"
+    url: https://www.scs.stanford.edu/brop/
+  - title: "CTF Recipes — Blind Return Oriented Programming (BROP)"
+    url: https://www.ctfrecipes.com/pwn/stack-exploitation/arbitrary-code-execution/code-reuse-attack/blind-return-oriented-programming-brop
+  - title: "HackTricks — BROP"
+    url: https://raw.githubusercontent.com/HackTricks-wiki/hacktricks/master/src/binary-exploitation/rop-return-oriented-programing/brop-blind-return-oriented-programming.md
+status: verified

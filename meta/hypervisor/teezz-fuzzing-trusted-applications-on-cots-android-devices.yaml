@@ -1,0 +1,16 @@
+title: "TEEzz: Fuzzing Trusted Applications on COTS Android Devices"
+slug: teezz-fuzzing-trusted-applications-on-cots-android-devices
+category: hypervisor
+summary: Stok Android telefonlarda gerçek trusted application'ları in situ süren, naive fuzzing'in ulaşamadığı fault'lara ulaşmak için type-aware mutation, state-aware interaction sequence'leri, dependency resolution ve state reset kullanan TEE-aware bir black-box fuzzer.
+prerequisites:
+  - trust-issues-exploiting-trustzone-tees
+see_also:
+  - the-road-to-qualcomm-trustzone-apps-fuzzing
+  - teedfuzzer-fuzzing-the-trusted-execution-environment
+  - trustzone-kernel-privilege-escalation
+sources:
+  - title: "TEEzz: Fuzzing Trusted Applications on COTS Android Devices (IEEE S&P 2023, author PDF)"
+    url: https://sites.cs.ucsb.edu/~chris/research/doc/oakland23_teezz.pdf
+  - title: "TEEzz (IEEE Xplore)"
+    url: https://ieeexplore.ieee.org/document/10179302/
+status: verified

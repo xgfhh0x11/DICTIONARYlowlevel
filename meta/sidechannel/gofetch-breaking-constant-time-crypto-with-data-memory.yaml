@@ -1,0 +1,11 @@
+title: "GoFetch: Breaking Constant-Time Crypto with Data Memory-Dependent Prefetchers"
+slug: gofetch-breaking-constant-time-crypto-with-data-memory
+category: sidechannel
+summary: Apple silicon'ın Data Memory-Dependent Prefetcher'ı, pointer'a benzeyen cached value'ları dereference eder, secret-dependent data'yı leak eder ve M1/M2 üzerinde constant-time cryptographic implementation'ları kırar (end-to-end M1'de; M2/M3'te aynı DMP davranışı, M3'te DIT ile disable edilebilir).
+prerequisites: [prime-probe, flush-reload]
+see_also: [augury-using-data-memory-dependent-prefetchers-to-leak-data, slap-data-speculation-attacks-via-load-address-prediction, flop-breaking-the-apple-m3-cpu-via-false-load-output, ileakage-timerless-speculative-execution-attacks-on-apple]
+sources:
+  - {title: "GoFetch project site", url: "https://gofetch.fail/"}
+  - {title: "GoFetch paper PDF (USENIX Security 2024)", url: "https://gofetch.fail/files/gofetch.pdf"}
+  - {title: "GoFetch artifact (FPSG-UIUC, GitHub)", url: "https://github.com/FPSG-UIUC/GoFetch"}
+status: verified

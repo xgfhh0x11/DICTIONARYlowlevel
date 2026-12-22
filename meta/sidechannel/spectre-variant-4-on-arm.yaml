@@ -1,0 +1,11 @@
+title: "Spectre Variant 4 (Speculative Store Bypass) on Arm"
+slug: spectre-variant-4-on-arm
+category: sidechannel
+summary: Arm core'ları, daha eski, address'i örtüşen bir store resolve olmadan önce bir load'a stale bir değeri speculative olarak forward edebilir ve store'un üzerine yazacağı data'yı transient olarak açığa çıkarabilir (CVE-2018-3639).
+prerequisites: [flush-reload, prime-probe]
+see_also: [spectre-stl, speculative-store-bypass-disable, spectre-variant-2-on-arm, spectre-variant-1-on-arm]
+sources:
+  - {title: "Arm — Cache Speculation Side-channels whitepaper (v2.5)", url: "https://documentation-service.arm.com/static/61f904cafa8173727a1b7286?token="}
+  - {title: "LWN — arm64 SSBD (Spectre-v4) mitigation", url: "https://lwn.net/Articles/755211/"}
+  - {title: "Linux kernel — Spectre Side Channels", url: "https://docs.kernel.org/admin-guide/hw-vuln/spectre.html"}
+status: verified

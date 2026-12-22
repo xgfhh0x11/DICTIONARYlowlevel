@@ -1,0 +1,12 @@
+title: House of Apple 3
+slug: house-of-apple-3
+category: primitive
+summary: Aralık içindeki _IO_cookie_jumps vtable'ı ile bir cookie FILE forge et ki handler'ı attacker-controlled _IO_cookie_io_functions_t pointer'ları üzerinden çağrı yapsın; bu da kontrollü bir call verir.
+prerequisites: [file-stream-oriented-programming, arbitrary-write-primitive]
+see_also: [house-of-apple-2, house-of-apple, house-of-emma, io-vtable-check-bypass, fsop-via-io-list-all-io-flush-all-lockp]
+sources:
+  - title: "House of Emma (explains _IO_cookie_jumps cookie io-functions) — 4xura"
+    url: https://4xura.com/binex/pwn-heap-exploitation-house-of-emma/
+  - title: "关于 House of Apple 的学习总结 — ZIKH26"
+    url: https://zikh26.github.io/posts/19609dd.html
+status: verified

@@ -1,0 +1,10 @@
+title: "Bluethunder (SGX branch predictor)"
+slug: bluethunder
+category: sidechannel
+summary: CPU'nun 2-level (history tabanlı) directional branch predictor'ını suistimal ederek, BranchScope gibi yalnızca PHT'ye dayanan saldırılardan çok daha az training overhead'iyle bir SGX enclave içindeki input'a bağlı control flow'u leak et.
+prerequisites: [branchscope]
+see_also: [branch-shadowing, controlled-channel-attack, sgx-step-single-stepping]
+sources:
+  - title: "Bluethunder: A 2-level Directional Predictor Based Side-Channel Attack against SGX (TCHES 2020, Issue 1)"
+    url: https://tches.iacr.org/index.php/TCHES/article/view/8401
+status: verified

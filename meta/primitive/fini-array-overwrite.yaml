@@ -1,0 +1,13 @@
+title: fini_array overwrite
+slug: fini-array-overwrite
+category: primitive
+summary: Bir .fini_array destructor pointer'ını overwrite et ki program çıkışında çağrılsın.
+prerequisites: [arbitrary-write-primitive]
+see_also: [dtors-fini-array-overwrite]
+sources:
+  - title: "ian.nl: Arbitrary write via .fini_array"
+    url: https://ian.nl/blog/arbitrary-write-fini-array
+  - title: "Introduction to the ELF Format Part V"
+    url: http://blog.k3170makan.com/2018/10/introduction-to-elf-format-part-v.html
+status: verified
+alias_of: dtors-fini-array-overwrite

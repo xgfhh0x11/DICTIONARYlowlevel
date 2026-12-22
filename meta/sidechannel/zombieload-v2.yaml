@@ -1,0 +1,14 @@
+title: ZombieLoad v2
+slug: zombieload-v2
+category: sidechannel
+summary: Zaten hardware MDS mitigation'ı taşıyan Intel CPU'larda (Cascade Lake dahil) stale in-flight buffer verisini sample eden, ZombieLoad'un bir TSX Asynchronous Abort (TAA) varyantı (CVE-2019-11135).
+prerequisites: [flush-reload, zombieload]
+see_also: [microarchitectural-fill-buffer-data-sampling, tsx-asynchronous-abort-mitigation, mds-buffer-clear]
+sources:
+  - title: "ZombieLoad / TAA (zombieloadattack.com)"
+    url: https://zombieloadattack.com/
+  - title: "RIDL / MDS family — TAA variant (mdsattacks.com)"
+    url: https://mdsattacks.com/
+  - title: "Microarchitectural Data Sampling (TAA) — Wikipedia"
+    url: https://en.wikipedia.org/wiki/Microarchitectural_Data_Sampling
+status: verified

@@ -1,0 +1,16 @@
+title: Stack infoleak to kernel-pointer leak (CVE-2016-5244)
+slug: stack-infoleak-to-kernel-pointer-leak
+category: kernel
+platform: linux
+summary: Bir kernel routine'i, stack'te yerleşik bir struct'ı tek bir field'ı initialize etmeden userspace'e kopyalar ve stale kernel-stack byte'larını sızdırır — RDS'teki struct rds_info_message'ın sondaki flags member'ı (CVE-2016-5244).
+prerequisites: []
+see_also:
+  - uninitialized-stack-variable-infoleak
+  - stack-spraying
+  - kaslr-bruteforce
+sources:
+  - title: "rds: fix an infoleak in rds_inc_info_copy (kernel commit)"
+    url: https://github.com/torvalds/linux/commit/4116def2337991b39919f3b448326e21c40e0dbb
+  - title: "Exploiting Uses of Uninitialized Stack Variables in Linux Kernels (WOOT'20)"
+    url: https://sefcom.asu.edu/publications/leak-kptr-woot20.pdf
+status: verified

@@ -1,0 +1,16 @@
+title: Xen XSA-317 (event-channel/hypercall) guest DoS
+slug: xen-xsa-317-guest-dos
+category: hypervisor
+summary: Xen XSA-317 / CVE-2020-15566 — event-channel port allocation'daki hatalı error handling invalid bir port döndürebilir; sonraki bir erişim host'u crash eder (guest-to-host DoS).
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-xsa-107-fifo-event-channel-control-block-mishandling-dos
+  - xen-fifo-event-channel-use-after-free
+  - xen-2-level-event-channel-32-bit-limit-corruption
+sources:
+  - title: "Xen Security Advisory 317"
+    url: https://xenbits.xen.org/xsa/advisory-317.html
+  - title: "NVD - CVE-2020-15566"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-15566
+status: verified

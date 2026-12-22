@@ -1,0 +1,11 @@
+title: simple_xattr spray
+slug: simple-xattr-spray
+category: kernel
+platform: linux
+summary: tmpfs dosyaları üzerinde extended attribute'lar ayarlayarak kalıcı, attacker-boyutlu simple_xattr object'leri spray'le; düz setxattr'ın aksine bunlar resident kalır ve memory-disclosure oracle'ı olarak da iş görür.
+prerequisites: [slab-grooming]
+see_also: [setxattr-spray, setxattr-userfaultfd-universal-heap-spray, msg-msg-arbitrary-read-write-object, kmalloc-cache-feng-shui, elastic-objects, poll-list-object-spray]
+sources:
+  - title: "A Race Within A Race: Exploiting CVE-2025-38617 in Linux Packet Sockets (calif.io)"
+    url: https://blog.calif.io/p/a-race-within-a-race-exploiting-cve
+status: verified

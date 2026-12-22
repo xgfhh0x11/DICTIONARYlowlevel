@@ -1,0 +1,14 @@
+title: "VMware Workstation/Fusion vmnetdhcp DHCP use-after-free (CVE-2020-3947)"
+slug: vmware-workstation-fusion-com1-serial-port-escape
+category: hypervisor
+summary: "VMware Workstation/Fusion guest-to-host UAF (CVE-2020-3947) host vmnetdhcp virtual DHCP server'ında; eski \"COM1 serial-port escape\" adı bir misattribution'dı (slug alias olarak korunur), birincil kaynaklar (ZDI, VMSA-2020-0004) gerçek primitive'i vmnetdhcp DHCP UAF olarak belgeler."
+prerequisites: []
+see_also:
+  - vmware-workstation-guest-to-host-rce
+  - qemu-e1000e-dma-reentrancy-use-after-free
+sources:
+  - title: "CVE-2020-3947: Use-After-Free in the VMware Workstation DHCP Component (ZDI)"
+    url: https://www.thezdi.com/blog/2020/4/1/cve-2020-3947-use-after-free-vulnerability-in-the-vmware-workstation-dhcp-component
+  - title: "VMSA-2020-0004.1 (Broadcom/VMware Security Advisory)"
+    url: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23571
+status: verified

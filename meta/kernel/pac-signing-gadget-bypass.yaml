@@ -1,0 +1,26 @@
+title: PAC signing-gadget bypass (data PAC bypass)
+slug: pac-signing-gadget-bypass
+category: kernel
+platform: xnu
+summary: >-
+  kernel read/write'a sahip bir attacker, pointer'ları imzalayan in-kernel kodu
+  (bir signing gadget) yeniden kullanarak PAC key'lerini recover etmeden geçerli
+  PAC-signed pointer'lar forge eder.
+prerequisites:
+  - arbitrary-read-primitive
+  - arbitrary-write-primitive
+  - pac
+see_also:
+  - pac-signing-oracle-reuse
+  - arm-pacbti
+  - mach-port-oriented-programming
+  - arm-pointer-authentication
+  - examining-pointer-authentication-on-the-iphone-xs
+sources:
+  - title: "iOS Kernel PAC, One Year Later (Black Hat USA 2020) - Brandon Azad"
+    url: https://bazad.github.io/presentations/BlackHat-USA-2020-iOS_Kernel_PAC_One_Year_Later.pdf
+  - title: "Examining Pointer Authentication on the iPhone XS (Project Zero)"
+    url: https://projectzero.google/2019/02/examining-pointer-authentication-on.html
+  - title: "A survey of recent iOS kernel exploits (Project Zero)"
+    url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+status: verified

@@ -1,0 +1,13 @@
+title: PreviousMode (KTHREAD.PreviousMode) overwrite primitive
+slug: previousmode-overwrite-primitive
+category: kernel
+platform: windows
+summary: KTHREAD.PreviousMode byte'ını sıfırlamak NtReadVirtualMemory/NtWriteVirtualMemory'nin ProbeForRead/ProbeForWrite'ı atlamasını sağlar; tek bir kontrollü write'ı temiz arbitrary kernel read/write'a çevirir.
+prerequisites: []
+see_also: [eprocess-token-stealing, access-token-theft-via-arbitrary-kernel-r-w, haldispatchtable-hijack-via-ntqueryintervalprofile, i-o-ring-regbuffers-arbitrary-r-w-primitive]
+sources:
+  - title: "Connor McGarr — Windows Kernel Exploitation: Arbitrary Overwrites (Write-What-Where)"
+    url: https://connormcgarr.github.io/Kernel-Exploitation-2/
+  - title: "PreviousMode — Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/previousmode
+status: verified

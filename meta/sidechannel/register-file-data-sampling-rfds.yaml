@@ -1,0 +1,10 @@
+title: Register File Data Sampling / RFDS (CVE-2023-28746)
+slug: register-file-data-sampling-rfds
+category: sidechannel
+summary: Intel Atom core'larında, context geçişleri boyunca stale integer, floating-point ve vector register-file değerlerini çıkarsayan bir domain-bypass transient-execution saldırısı.
+prerequisites: [microarchitectural-data-sampling, flush-reload]
+see_also: [ridl, crosstalk-srbds, meltdown-us, vector-register-sampling]
+sources:
+  - {title: "Intel — Register File Data Sampling (INTEL-SA-00898)", url: "https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/register-file-data-sampling.html"}
+  - {title: "Linux kernel docs — Register File Data Sampling (RFDS)", url: "https://docs.kernel.org/admin-guide/hw-vuln/reg-file-data-sampling.html"}
+status: verified

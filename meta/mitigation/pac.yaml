@@ -1,18 +1,24 @@
 title: PAC (arm64e Pointer Authentication)
 slug: pac
 category: mitigation
-summary: 'Apple''s arm64e use of Armv8.3 Pointer Authentication: return addresses and function/data pointers
-  are signed with a keyed cryptographic code (PAC) stored in a pointer''s unused upper bits, and authenticated
-  before use — so a corrupted pointer faults instead of redirecting control flow.'
+summary: >-
+  Apple arm64e platformunda Armv8.3 Pointer Authentication kullanımı: return
+  address'ler ve function/data pointer'lar kullanılmayan pointer bitlerinde key'li
+  bir PAC ile imzalanır ve kullanılmadan önce authenticate edilir, böylece bozulmuş
+  bir pointer yönlendirme yapmak yerine fault verir.
 prerequisites:
-- arm-pointer-authentication
+  - arm-pointer-authentication
+  - return-oriented-programming
 see_also:
-- pointer-authentication
-- arm-branch-target-identification
-- operating-system-integrity-os-integrity-protections
+  - pointer-authentication
+  - pacman
+  - pac-signing-oracle-reuse
+  - examining-pointer-authentication-on-the-iphone-xs
+  - arm-branch-target-identification
+  - operating-system-integrity-os-integrity-protections
 sources:
-- title: Project Zero — Examining Pointer Authentication on the iPhone XS
-  url: https://projectzero.google/2019/02/examining-pointer-authentication-on.html
-- title: Arm — Enabling PAC and BTI on AArch64 for Linux
-  url: https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/enabling-pac-and-bti-on-aarch64
+  - title: "Project Zero — Examining Pointer Authentication on the iPhone XS"
+    url: https://projectzero.google/2019/02/examining-pointer-authentication-on.html
+  - title: "Arm — Enabling PAC and BTI on AArch64 for Linux"
+    url: https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/enabling-pac-and-bti-on-aarch64
 status: verified

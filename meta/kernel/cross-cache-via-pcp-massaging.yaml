@@ -1,0 +1,17 @@
+title: Cross-cache via PCP massaging
+slug: cross-cache-via-pcp-massaging
+category: kernel
+platform: linux
+summary: Per-CPU page (PCP) freelist'ini şekillendir ki freed bir slab page'i seçilmiş bir victim cache'e deterministik olarak geri verilsin; böylece olasılıksal cross-cache'i kesin bir hâle getir.
+prerequisites: [cross-cache-attack, slab-grooming]
+see_also: [cross-x-cross-cache-attack, cross-cpu-allocation-to-exploit-preempt-disabled-paths, page-spray, pipe-buffer-hijack, page-level-cross-cache-attack, proc-slabinfo-allocator-state-oracle, slubstick-software-cross-cache-arbitrary-write]
+sources:
+  - title: "Game of Cross Cache (BH Asia 2024, Wu)"
+    url: https://i.blackhat.com/Asia-24/Presentations/Asia-24-Wu-Game-of-Cross-Cache.pdf
+  - title: "A Quick Dive Into The Linux Kernel Page Allocator (syst3mfailure)"
+    url: https://syst3mfailure.io/linux-page-allocator/
+  - title: "Cross-Cache Attacks via PCP Massaging (NDSS)"
+    url: https://www.ndss-symposium.org/ndss-paper/cross-cache-attacks-for-the-linux-kernel-via-pcp-massaging/
+  - title: "PCPLOST: Cross-Cache Attacks for the Linux Kernel via PCP Massaging (NDSS 2026 PDF)"
+    url: https://www.ndss-symposium.org/wp-content/uploads/2026-f862-paper.pdf
+status: verified

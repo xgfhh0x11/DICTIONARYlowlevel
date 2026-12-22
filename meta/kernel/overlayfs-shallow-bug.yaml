@@ -1,0 +1,13 @@
+title: nftables nft_byteorder OOB (CVE-2023-35001)
+slug: overlayfs-shallow-bug
+category: kernel
+platform: linux
+summary: CVE-2023-35001 — nftables jumpstack'ine bir netfilter nft_byteorder_eval() out-of-bounds read/write'ı (2-byte op üzerinde 4-byte stride); Synacktiv tarafından Pwn2Own Vancouver 2023'te Ubuntu'yu root'lamak için exploit edildi.
+prerequisites: [integer-overflow-wraparound]
+see_also: [nf-tables-nft-set-uaf, netfilter-nft-payload-bitwise-validation-flaw, arbitrary-write-primitive]
+sources:
+  - title: "Old bug, shallow bug: Exploiting Ubuntu at Pwn2Own Vancouver 2023 — Synacktiv"
+    url: https://www.synacktiv.com/en/publications/old-bug-shallow-bug-exploiting-ubuntu-at-pwn2own-vancouver-2023
+  - title: "CVE-2023-35001 — Red Hat Bugzilla #2220892"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=2220892
+status: verified

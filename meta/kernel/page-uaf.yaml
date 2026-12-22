@@ -1,0 +1,19 @@
+title: Page UAF
+slug: page-uaf
+category: kernel
+platform: linux
+summary: Dangling reference'ın freed bir slab object yerine freed bir page'i gösterdiği bir use-after-free; yani reclaim eden allocation herhangi bir page-backed object olabilir — bu da bug'ı type'tan bağımsız ve per-cache hardening'e karşı bağışık kılar.
+prerequisites:
+  - cross-cache-attack
+see_also:
+  - page-spray
+  - pagejack-page-level-uaf
+  - udmabuf-driver-page-uaf
+  - page-level-cross-cache-attack
+  - dirty-pagetable-page-table-data-only-attack
+sources:
+  - title: "A novel page-UAF exploit strategy (Phrack 71:13)"
+    url: https://phrack.org/issues/71/13
+  - title: "Take a Step Further: Understanding Page Spray in Linux Kernel Exploitation (USENIX Security 2024)"
+    url: https://www.usenix.org/system/files/usenixsecurity24-guo-ziyi.pdf
+status: verified

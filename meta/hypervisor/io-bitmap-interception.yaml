@@ -1,0 +1,18 @@
+title: IO bitmap interception (port I/O trapping)
+slug: io-bitmap-interception
+category: hypervisor
+summary: Guest'in IN/OUT port I/O'sunu VMCS I/O bitmap'leri (0x2000/0x2002 field'leri) ile port bazında trap'leyip, hypervisor'ın incelediği ya da emule ettiği bir I/O-instruction VM-exit (exit reason 30) üretmek.
+prerequisites:
+  - vmcs-manipulation
+  - vm-exit-handler-interception
+see_also:
+  - msr-bitmap-interception
+  - cr-access-vm-exit
+  - descriptor-table-exiting
+  - ept-violation-handling
+sources:
+  - title: "VMCS field encodings (wbenny gist)"
+    url: https://gist.github.com/wbenny/d0fdb53425de2641e207b8c4ef672cbc
+  - title: "VMX — OSDev Wiki"
+    url: https://wiki.osdev.org/VMX
+status: verified

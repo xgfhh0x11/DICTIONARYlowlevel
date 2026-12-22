@@ -1,18 +1,22 @@
-title: 'PACStack: an Authenticated Call Stack'
+title: "PACStack: an Authenticated Call Stack"
 slug: pacstack-an-authenticated-call-stack
 category: mitigation
-summary: A return-address protection that chains a Pointer Authentication Code (PAC) per stack frame,
-  so every return address is cryptographically bound to the entire call history — a software shadow-stack
-  equivalent without dedicated hardware.
+summary: >-
+  Her stack frame'i için bir Pointer Authentication Code zincirleyen, her return
+  address'i tüm call history'sine bağlayan bir return-address koruması — özel
+  hardware olmadan bir software shadow-stack eşdeğeri.
 prerequisites:
-- arm-pointer-authentication
-- pac
+  - arm-pointer-authentication
+  - pac
 see_also:
-- parts-pointer-integrity-using-arm-pointer-authentication
-- pactight-tightly-seal-your-sensitive-pointers-with-pac
+  - parts-pointer-integrity-using-arm-pointer-authentication
+  - pactight-tightly-seal-your-sensitive-pointers-with-pac
+  - return-oriented-programming
+  - pacman
+  - pac-signing-oracle-reuse
 sources:
-- title: 'PACStack: an Authenticated Call Stack (USENIX Security 2021)'
-  url: https://www.usenix.org/conference/usenixsecurity21/presentation/liljestrand
-- title: 'PACStack: an Authenticated Call Stack (arXiv:1905.10242)'
-  url: https://arxiv.org/abs/1905.10242
+  - title: "PACStack: an Authenticated Call Stack (USENIX Security 2021)"
+    url: https://www.usenix.org/conference/usenixsecurity21/presentation/liljestrand
+  - title: "PACStack: an Authenticated Call Stack (arXiv:1905.10242)"
+    url: https://arxiv.org/abs/1905.10242
 status: verified

@@ -1,0 +1,11 @@
+title: Convert Write-Where to Write-What-Where via GDI objects
+slug: convert-write-where-to-write-what-where-via-gdi-objects
+category: kernel
+platform: windows
+summary: Sınırlı bir write-where / arbitrary-increment primitive'ini, GDI bitmap veya palette object'lerini corrupt ederek tam arbitrary read/write'a yükselten bir Windows kernel tekniği.
+prerequisites: [arbitrary-overwrite-primitive-intro, pool-feng-shui]
+see_also: [gdi-bitmap-arbitrary-r-w-primitive, gdi-palette-object-arbitrary-r-w-primitive, gdi-ring0-primitives, eprocess-token-stealing, access-token-theft-via-arbitrary-kernel-r-w, win32k-type-isolation-mitigation]
+sources:
+  - title: "Kernel Exploitation: GDI Bitmap Abuse (Win7-10 32/64bit) — fuzzysecurity"
+    url: "https://fuzzysecurity.com/tutorials/expDev/21.html"
+status: verified

@@ -1,0 +1,14 @@
+title: tcache stashing unlink attack
+slug: tcache-stashing-unlink-attack
+category: primitive
+summary: calloc artakalan smallbin chunk'larını tcache'e istiflediğinde, kontrolsüz stash döngüsü corrupt edilmiş bir bk üzerinden bir libc adresi yazar ve sonraki bir malloc'un bir fake chunk döndürmesine izin verir.
+prerequisites: [smallbin-corruption, heap-buffer-overflow]
+see_also: [house-of-lore, large-bin-attack, tcache-poisoning, arbitrary-write-primitive]
+sources:
+  - title: "how2heap — tcache_stashing_unlink_attack.c (glibc 2.31)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.31/tcache_stashing_unlink_attack.c
+  - title: "glibc 2.35 malloc.c (smallbin stash loop in _int_malloc)"
+    url: https://github.com/bminor/glibc/blob/glibc-2.35/malloc/malloc.c
+  - title: "CTF-Wiki — tcache attack"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/heap/ptmalloc2/tcache-attack/
+status: verified

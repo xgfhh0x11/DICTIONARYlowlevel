@@ -1,0 +1,10 @@
+title: driver privilege escalation (CVE-2023-32832)
+slug: driver-privilege-escalation
+category: kernel
+platform: linux
+summary: MediaTek'in video kernel driver'ındaki bir race condition, unprivileged bir context'ten erişilebilen memory corruption'a yol açar; ek execution privilege ve user interaction gerektirmeden local privilege escalation'a izin verir.
+prerequisites: [cred-struct-overwrite]
+see_also: [cred-struct-overwrite, commit-creds]
+sources:
+  - {title: "MediaTek November 2023 Product Security Bulletin (CVE-2023-32832)", url: "https://corp.mediatek.com/product-security-bulletin/November-2023"}
+status: verified

@@ -1,0 +1,10 @@
+title: "SGX-LEGO controlled-channel attack"
+slug: sgx-lego-controlled-channel-attack
+category: sidechannel
+summary: "Enclave içindeki kodu parmak izine bağlayan (bir Version IDentification saldırısı), instruction-granularity seviyesinde fine-grained bir SGX controlled-channel attack; yanına da bir execution-polymorphism karşı önlemi ekliyor."
+prerequisites: [controlled-channel-attack, sgx-step-single-stepping]
+see_also: [controlled-channel-attack, sgx-step-single-stepping]
+sources:
+  - {title: "SGX-LEGO: Fine-grained SGX controlled-channel attack and its countermeasure (ACM / Computers & Security 2019)", url: "https://dl.acm.org/doi/10.1016/j.cose.2018.12.001"}
+  - {title: "SGX-LEGO (ScienceDirect, Computers & Security Vol. 82)", url: "https://www.sciencedirect.com/science/article/abs/pii/S0167404818302347"}
+status: verified

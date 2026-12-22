@@ -1,0 +1,19 @@
+title: BlindSide (speculative probing)
+slug: blindside
+category: kernel
+platform: linux
+summary: Corrupt code pointer'ları yalnızca speculatively-executed path'lerde dereference ederek KASLR-randomized bir kernel'i crash'lemeden probe et; bu, Spectre döneminde BROP tarzı blind exploitation'ı mümkün kılar.
+prerequisites: []
+see_also:
+  - kaslr-bruteforce
+  - spectre-v2-branch-target-injection
+  - spectre-v1-bounds-check-bypass-kernel-gadget
+  - blind-return-oriented-programming
+  - flush-reload
+  - memory-leak-oracle
+sources:
+  - title: "BlindSide — Speculative Probing (VUSec)"
+    url: https://www.vusec.net/projects/blindside/
+  - title: "Speculative Probing: Hacking Blind in the Spectre Era (writeup)"
+    url: https://topicsec.github.io/posts/hacking-blind/
+status: verified

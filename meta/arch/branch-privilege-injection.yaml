@@ -1,0 +1,23 @@
+title: Branch Privilege Injection (Spectre v2 hardware bypass)
+slug: branch-privilege-injection
+category: arch
+summary: >-
+  Intel'in asynchronous branch-predictor güncellemeleri ile privilege geçişleri
+  arasındaki bir race'i (BPRC) istismar ederek user'da mistrain edilmiş prediction'ları
+  kernel olarak etiketlenmiş şekilde inject et — yedi yıldır düzeltilmiş donanımda
+  Spectre-BTI'yi canlandırır. CVE-2024-45332.
+prerequisites:
+  - indirect-branch-predictor-mistraining
+  - branch-target-buffer-poisoning
+see_also:
+  - spectre-btb
+  - spectre-v2-branch-target-injection
+  - branch-history-buffer-fingerprinting
+sources:
+  - title: "Branch Privilege Injection: Compromising Spectre v2 Hardware Mitigations (USENIX Security 2025)"
+    url: https://comsec.ethz.ch/wp-content/files/bprc_sec25.pdf
+  - title: "Branch Privilege Injection - COMSEC ETH Zürich project page"
+    url: https://comsec.ethz.ch/research/microarch/branch-privilege-injection/
+  - title: "CVE-2024-45332 (Ubuntu Security)"
+    url: https://ubuntu.com/security/CVE-2024-45332
+status: verified

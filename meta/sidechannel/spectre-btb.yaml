@@ -1,0 +1,12 @@
+title: Spectre-BTB
+slug: spectre-btb
+category: sidechannel
+summary: Spectre Variant 2 / Branch Target Injection — Branch Target Buffer'ı poison'la ki bir victim'in indirect branch'i attacker'ın seçtiği bir gadget'a speculatively atlasın.
+prerequisites: [spectre, flush-reload]
+see_also: [spectre, spectre-btb-cross-address-space-in-place, spectre-btb-cross-address-space-out-of-place, branch-history-injection, retbleed, spectre-pht]
+sources:
+  - title: "Kocher et al., Spectre Attacks: Exploiting Speculative Execution (IEEE S&P 2019 / arXiv:1801.01203)"
+    url: https://arxiv.org/abs/1801.01203
+  - title: "Canella, Van Bulck, Schwarz et al., A Systematic Evaluation of Transient Execution Attacks and Defenses (USENIX Security 2019 / arXiv:1811.05441)"
+    url: https://arxiv.org/abs/1811.05441
+status: verified

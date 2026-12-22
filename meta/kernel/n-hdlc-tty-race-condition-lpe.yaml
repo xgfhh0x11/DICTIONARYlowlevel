@@ -1,0 +1,15 @@
+title: n_hdlc TTY race-condition LPE (CVE-2017-2636)
+slug: n-hdlc-tty-race-condition-lpe
+category: kernel
+platform: linux
+summary: n_hdlc TTY line discipline'inde, herhangi bir unprivileged kullanıcının TIOCSETD ile ulaşabildiği bir double-free; bir SMEP bypass ile kernel code execution'a dönüştürüldü.
+prerequisites: [scheduler-based-race-exploitation, sk-buff-spray]
+see_also: [tty-struct-spray, commit-creds, n-gsm-tty-use-after-free]
+sources:
+  - title: "Alexander Popov - CVE-2017-2636: Exploit the race condition in the n_hdlc Linux kernel driver"
+    url: https://a13xp0p0v.github.io/2017/03/24/CVE-2017-2636.html
+  - title: "oss-security - CVE-2017-2636: local privilege escalation flaw in n_hdlc"
+    url: https://www.openwall.com/lists/oss-security/2017/03/07/6
+  - title: "NVD - CVE-2017-2636"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2017-2636
+status: verified

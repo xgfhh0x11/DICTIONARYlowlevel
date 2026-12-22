@@ -1,0 +1,11 @@
+﻿title: "Spectre Variant 2 (Branch Target Injection) on Arm"
+slug: spectre-variant-2-on-arm
+category: sidechannel
+summary: Arm core'larında indirect-branch ve return target'larının branch-predictor poisoning'i, victim speculation'ını bir cache channel üzerinden sızdıran, attacker'ın seçtiği bir gadget'a yönlendirir (CVE-2017-5715).
+prerequisites: [flush-reload, prime-probe]
+see_also: [spectre-btb, spectre-v2-branch-target-injection, retpoline, branch-history-injection, spectre-btb-cross-address-space-out-of-place, spectre-rsb, spectre-variant-1-on-arm]
+sources:
+  - {title: "Arm â€” Cache Speculation Side-channels whitepaper (v2.5)", url: "https://documentation-service.arm.com/static/61f904cafa8173727a1b7286?token="}
+  - {title: "Trusted Firmware-A â€” Advisory TFV-6", url: "https://trustedfirmware-a.readthedocs.io/en/latest/security_advisories/security-advisory-tfv-6.html"}
+  - {title: "Linux kernel â€” Spectre Side Channels", url: "https://docs.kernel.org/admin-guide/hw-vuln/spectre.html"}
+status: verified

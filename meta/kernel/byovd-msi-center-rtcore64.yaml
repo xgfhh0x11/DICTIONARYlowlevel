@@ -1,0 +1,21 @@
+title: "BYOVD - MSI Center RTCore64 (CVE-2022-22077)"
+slug: byovd-msi-center-rtcore64
+category: kernel
+platform: windows
+summary: MSI Center ve Dragon Center ile dağıtılan RTCore64.sys, Afterburner varyantıyla aynı arbitrary kernel R/W IOCTL arayüzünü sunar; CVE-2022-22077'nin bu driver sınıfına eşlenmesi community research'te öne sürülmüş, ancak hiçbir resmi vendor advisory'sinde doğrulanmamıştır — NVD, CVE-2022-22077'yi ayrı bir Qualcomm Snapdragon sorunu olarak kaydeder.
+prerequisites: []
+see_also:
+  - byovd-rtcore64-sys-arbitrary-kernel-r-w
+  - access-token-theft-via-arbitrary-kernel-r-w
+  - eprocess-token-stealing
+  - byovd-dell-dbutil-2-3-sys-lpe
+sources:
+  - title: "Cisco Talos – Exploring vulnerable Windows drivers"
+    url: "https://blog.talosintelligence.com/exploring-vulnerable-windows-drivers/"
+  - title: "Sophos – BlackByte Ransomware Disables EDR Via RTCore64.sys Abuse"
+    url: "https://www.sophos.com/en-us/blog/blackbyte-ransomware-returns"
+  - title: "CyberBit – Exploring real-world MSI Afterburner RTCore driver exploitation"
+    url: "https://www.cyberbit.com/campaign/msi-afterburner-rtcore-driver-exploitation/"
+  - title: "NVD – CVE-2022-22077 (Qualcomm – not MSI)"
+    url: "https://nvd.nist.gov/vuln/detail/CVE-2022-22077"
+status: unverified

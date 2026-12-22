@@ -1,0 +1,10 @@
+title: Transient Execution of Non-Canonical Accesses
+slug: transient-execution-of-non-canonical-accesses
+category: sidechannel
+summary: AMD Zen+/Zen 2 üzerinde, belirli software sequence'leri load/store'ların transient olarak sadece alt 48 address bit'ini kullanmasına izin verir; non-canonical fault'u görmezden gelip kısa süreliğine farklı bir canonical adrese erişir — Meltdown-style bir transient leak.
+prerequisites: [meltdown-us, flush-reload]
+see_also: [spectre-pht, microarchitectural-data-sampling, foreshadow-l1-terminal-fault, prime-probe]
+sources:
+  - {title: "Transient Execution of Non-Canonical Accesses (arXiv 2108.10771)", url: "https://arxiv.org/abs/2108.10771"}
+  - {title: "Paper PDF (AMD NCTE)", url: "https://saidganim.github.io/pdfs/AMD_NCTE.pdf"}
+status: verified

@@ -1,0 +1,10 @@
+title: "VMware EHCI USB heap overflow (CVE-2020-3967)"
+slug: vmware-ehci-usb-heap-overflow
+category: hypervisor
+summary: Guest-controlled USB 2.0 (EHCI) transfer descriptor'ları, VMware VMX userworld'ünde bir out-of-bounds heap write'ı sürer ve guest-to-host code execution'ı mümkün kılar.
+prerequisites: [heap-buffer-overflow, out-of-bounds-write]
+see_also: [vmware-ehci-usb-heap-overflow-race, vmware-ehci-usb-info-leak, vmware-xhci-usb-use-after-free, heap-grooming-feng-shui, vmware-virtual-usb-uhci-oob-read-write-guest-to-host]
+sources:
+  - {title: "VMSA-2020-0015 (VMware/Broadcom advisory)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23581"}
+  - {title: "NVD: CVE-2020-3967", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-3967"}
+status: verified

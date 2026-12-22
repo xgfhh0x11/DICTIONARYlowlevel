@@ -1,0 +1,15 @@
+title: Collide+Probe
+slug: collide-probe
+category: sidechannel
+summary: "Reverse-engineer edilmiş L1D way-predictor µTag hash'ini suistimal ederek bir victim'in memory access'lerini shared memory ya da bilinen physical address olmadan izleyen, AMD'ye özgü bir attack (Take A Way)."
+prerequisites:
+  - flush-reload
+see_also:
+  - flush-flush
+  - prime-probe
+  - cache-template-attack
+  - squip
+sources:
+  - title: "Take A Way: Exploring the Security Implications of AMD's Cache Way Predictors"
+    url: https://mlq.me/download/takeaway.pdf
+status: verified

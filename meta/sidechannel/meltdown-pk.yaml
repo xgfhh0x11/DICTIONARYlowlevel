@@ -1,0 +1,18 @@
+title: Meltdown-PK
+slug: meltdown-pk
+category: sidechannel
+summary: "Intel Memory Protection Keys for Userspace'i (PKU/MPK) transient olarak bypass eder: key korumalı bir page'e faulting bir access yine de data'sını speculative olarak forward eder ve attacker wrpkru çalıştıramadığında bile PKRU read- ve write-disable bit'lerini çürütür."
+prerequisites:
+  - flush-reload
+  - meltdown-kernel-memory-read
+see_also:
+  - meltdown-p
+  - meltdown-br
+  - meltdown-rw
+  - spectre
+sources:
+  - title: "Canella et al., A Systematic Evaluation of Transient Execution Attacks and Defenses (USENIX Security 2019)"
+    url: https://www.usenix.org/conference/usenixsecurity19/presentation/canella
+  - title: "Canella et al. (arXiv:1811.05441), Sec. 4.6 Meltdown-PK"
+    url: https://arxiv.org/abs/1811.05441
+status: verified

@@ -1,0 +1,13 @@
+title: QEMU tulip DMA-reentrancy overflow (CVE-2022-2962)
+slug: qemu-tulip-dma-reentrancy-overflow
+category: hypervisor
+summary: Bir guest, emüle tulip NIC'in DMA descriptor'larını device'ın kendi MMIO'suna yöneltir ve özyinelemeli re-entry ile host stack exhaustion'a yol açar.
+prerequisites: []
+see_also: [qemu-tulip-device-dma-reentrancy]
+sources:
+  - title: GitLab issue #1171 — tulip DMA reentrancy
+    url: https://gitlab.com/qemu-project/qemu/-/issues/1171
+  - title: GitLab commit 36a894ae — Restrict DMA engine to memories
+    url: https://gitlab.com/qemu-project/qemu/-/commit/36a894aeb64a2e02871016da1c37d4a4ca109182
+status: verified
+alias_of: qemu-tulip-device-dma-reentrancy

@@ -1,0 +1,12 @@
+title: Controlled-size allocation
+slug: controlled-size-allocation
+category: primitive
+summary: Bir chunk'ı belirli bir bin / slab cache'e yönlendirmek için allocation size'ını seçmek.
+prerequisites: []
+see_also: [heap-grooming-feng-shui, house-of-spirit, fake-object]
+sources:
+  - title: "shellphish/how2heap"
+    url: https://github.com/shellphish/how2heap
+  - title: "house_of_spirit.c (glibc_2.31)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.31/house_of_spirit.c
+status: verified

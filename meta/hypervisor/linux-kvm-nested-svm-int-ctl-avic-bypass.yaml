@@ -1,0 +1,17 @@
+title: Linux KVM nested SVM int_ctl AVIC bypass (CVE-2021-3653)
+slug: linux-kvm-nested-svm-int-ctl-avic-bypass
+category: hypervisor
+summary: "KVM nested-SVM, L1-supplied int_ctl VMCB field'ından desteklenmeyen AVIC bit'lerini inherit eder (CVE-2021-3653) ve malicious bir L1'in L2 için AVIC'i enable etmesine ve host-physical write erişimi kazanmasına izin verir."
+prerequisites:
+  - nested-virtualization
+  - l2-to-l1-escape
+see_also:
+  - linux-kvm-nested-svm-virt-ext-intercept-bypass
+  - kvm-nested-svm-nested-svm-vmrun-host-msr-control
+  - kvm-amd-nested-interrupt-shadow-int-ctl-desync
+sources:
+  - title: "oss-security — [CVE-2021-3653, CVE-2021-3656] SVM nested virtualization issues in KVM"
+    url: https://www.openwall.com/lists/oss-security/2021/08/16/1
+  - title: "Red Hat Bugzilla 1983686 — CVE-2021-3653 (AVIC support)"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1983686
+status: verified

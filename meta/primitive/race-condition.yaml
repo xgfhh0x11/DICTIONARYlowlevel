@@ -1,0 +1,10 @@
+title: Race condition
+slug: race-condition
+category: primitive
+summary: İki veya daha fazla code sequence, paylaşılan bir resource'a zorunlu exclusivity/atomicity olmadan erişir ve bir timing window birinin diğerine müdahale etmesine izin verir - CWE-362.
+prerequisites: []
+see_also: [atomicity-violation, signal-handler-race-condition, use-after-free, double-free]
+sources:
+  - title: "CWE-362: Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition') (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/362.html
+status: verified

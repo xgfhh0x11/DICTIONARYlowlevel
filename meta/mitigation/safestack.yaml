@@ -1,19 +1,12 @@
 title: SafeStack
 slug: safestack
 category: mitigation
-summary: LLVM `-fsanitize=safe-stack` (from Code-Pointer Integrity, Kuznetsov et al. OSDI'14) splits each
-  thread's stack into a *safe stack* holding return addresses and a separate *unsafe stack* holding overflowable
-  buffers, so a stack buffer overflow can never reach a return address.
-prerequisites: []
-see_also:
-- code-pointer-integrity
-- shadowcallstack
-- stack-canaries-stack-protector
-- intel-cet-shadow-stack
-- address-space-layout-randomization
+summary: LLVM -fsanitize=safe-stack (Code-Pointer Integrity'den, Kuznetsov vd. OSDI'14), her thread'in stack'ini return address tutan bir safe stack ve overflow edilebilir buffer'lar tutan ayrı bir unsafe stack olarak böler; böylece bir stack buffer overflow asla bir return address'e ulaşamaz.
+prerequisites: [stack-buffer-overflow]
+see_also: [code-pointer-integrity, shadowcallstack, stack-canaries-stack-protector, intel-cet-shadow-stack, address-space-layout-randomization]
 sources:
-- title: SafeStack — Clang documentation
-  url: https://clang.llvm.org/docs/SafeStack.html
-- title: Code-Pointer Integrity (OSDI'14)
-  url: https://www.usenix.org/conference/osdi14/technical-sessions/presentation/kuznetsov
+  - title: "SafeStack — Clang documentation"
+    url: https://clang.llvm.org/docs/SafeStack.html
+  - title: "Code-Pointer Integrity (OSDI'14)"
+    url: https://www.usenix.org/conference/osdi14/technical-sessions/presentation/kuznetsov
 status: verified

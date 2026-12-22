@@ -1,0 +1,19 @@
+title: Page spray
+slug: page-spray
+category: kernel
+platform: linux
+summary: Free edilmiş bir kernel slab page'ine (veya page-level UAF) konup victim'i overwrite etmek için controlled page allocation'ları spray'leyen, victim object'in type'ından bağımsız page-granular bir reclaim tekniği.
+prerequisites: []
+see_also:
+  - page-uaf
+  - page-spray-exploitation
+  - page-level-cross-cache-attack
+  - cross-cache-attack
+sources:
+  - title: "Take a Step Further: Understanding Page Spray in Linux Kernel Exploitation (USENIX Security 2024)"
+    url: https://www.usenix.org/system/files/usenixsecurity24-guo-ziyi.pdf
+  - title: "Page Spray — arXiv HTML version"
+    url: https://arxiv.org/html/2406.02624v1
+  - title: "A novel page-UAF exploit strategy (Phrack 71)"
+    url: https://phrack.org/issues/71/13
+status: verified

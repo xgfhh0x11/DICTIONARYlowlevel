@@ -1,0 +1,10 @@
+title: VMware PVNVRAM use-after-free (CVE-2020-3963)
+slug: vmware-pvnvram-use-after-free
+category: hypervisor
+summary: Paravirtual NVRAM (PVNVRAM) backing'indeki bir use-after-free, bir guest'in ayrıcalıklı hypervisor belleğini okumasına izin verir.
+prerequisites: [use-after-free]
+see_also: [vmware-svga-device-use-after-free-guest-to-host-rce, vmware-xhci-usb-info-leak, info-leak-pointer-leak-aslr-bypass]
+sources:
+  - {title: "VMSA-2020-0015", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23581"}
+  - {title: "Tenable: CVE-2020-3963", url: "https://www.tenable.com/cve/CVE-2020-3963"}
+status: verified

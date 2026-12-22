@@ -1,0 +1,16 @@
+title: "BootHole: GRUB2 config buffer overflow (CVE-2020-10713)"
+slug: boothole-grub2-config-buffer-overflow
+category: mitigation
+summary: Unsigned bir grub.cfg, GRUB2'nin flex tarafından üretilmiş parser buffer'ını overflow eder ve UEFI Secure Boot'u aşan boot-time code execution verir.
+prerequisites:
+  - secure-boot-bypass
+see_also:
+  - grub2-shim-bootloader-secure-boot-bypass-cluster
+  - blacklotus-secure-boot-bypass
+  - baton-drop-windows-boot-manager-rollback
+sources:
+  - title: "Eclypsium — There's a Hole in the Boot (BootHole, CVE-2020-10713)"
+    url: https://eclypsium.com/blog/theres-a-hole-in-the-boot/
+  - title: "NVD — CVE-2020-10713"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-10713
+status: verified

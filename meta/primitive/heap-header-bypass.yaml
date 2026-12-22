@@ -1,0 +1,12 @@
+title: Heap header (cookie/encoding) bypass
+slug: heap-header-bypass
+category: primitive
+summary: XOR-encoded Windows NT-heap _HEAP_ENTRY header'ını (ve freelist/LFH cookie'lerini), genellikle per-heap Encoding değerini leak ederek, boşa çıkar, böylece sahte bir chunk header'ı free/coalesce sırasındaki validation'dan sağ çıksın.
+prerequisites: [heap-buffer-overflow, information-leak-memory-disclosure]
+see_also: [nt-heap-unlink, low-fragmentation-heap-grooming, segment-heap-exploitation, heap-entry-unlink, safe-linking-bypass]
+sources:
+  - title: "Windows 10 x86/wow64 userland heap — Corelan"
+    url: https://www.corelan.be/index.php/2016/07/05/windows-10-x86wow64-userland-heap/
+  - title: "LazyFragmentationHeap (WCTF 2019) writeup — null2root"
+    url: http://blog.null2root.org/blog/2020/02/07/LazyFragmentationHeap-WCTF2019-writeup.html
+status: verified

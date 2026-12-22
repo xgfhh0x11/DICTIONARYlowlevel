@@ -1,0 +1,16 @@
+title: Cache Speculation Side-channels (Arm whitepaper)
+slug: cache-speculation-side-channels
+category: sidechannel
+summary: "Arm'ın temel whitepaper'ı: speculative execution'ın Arm core'larında cache state üzerinden nasıl veri sızdırdığını ve bunu hafifleten CSDB/SB barrier dizilerini anlatır."
+prerequisites: [flush-reload, prime-probe]
+see_also: [spectre, spectre-variant-1-on-arm, spectre-btb, meltdown-kernel-memory-read, meltdown-us]
+sources:
+  - title: "Arm Whitepaper: Cache Speculation Side-channels (v2.4, Sept 2018)"
+    url: https://www.readkong.com/page/whitepaper-cache-speculation-side-channels-date-september-3097626
+  - title: "Arm Whitepaper: Cache Speculation Side-channels (v2.5, June 2020, PDF)"
+    url: https://documentation-service.arm.com/static/61f904cafa8173727a1b7286
+  - title: "Arm: Cache Speculation Side-channels — Linux kernel mitigations (PDF)"
+    url: https://developer.arm.com/-/media/Arm%20Developer%20Community/PDF/Kernel_Mitigations_Detail_v1.5.pdf
+  - title: "Arm CPU Security Bulletin: Spectre/Meltdown"
+    url: https://developer.arm.com/documentation/110280/3-0/
+status: verified

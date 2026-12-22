@@ -1,0 +1,13 @@
+title: CAN BCM UAF (CVE-2023-52922)
+slug: can-bcm-uaf
+category: kernel
+platform: linux
+summary: CAN Broadcast Manager'daki bir teardown-ordering bug'ı, per-op objelerini procfs file'larını unregister etmeden önce free ediyor; bu da bir use-after-free read üzerinden kernel memory'sini sızdırıyor.
+prerequisites: [double-fetch-user-kernel-toctou]
+see_also: [can-isotp-uaf-lpe, refcount-imbalance-uaf, proc-kallsyms-symbol-address-leak]
+sources:
+  - title: "Use-after-free in CAN BCM subsystem (allelesecurity)"
+    url: https://allelesecurity.com/use-after-free-vulnerability-in-can-bcm-subsystem-leading-to-information-disclosure-cve-2023-52922/
+  - title: "commit 55c3b96074f3 — can: bcm: Fix UAF in bcm_proc_show()"
+    url: https://github.com/torvalds/linux/commit/55c3b96074f3f9b0aee19bf93cd71af7516582bb
+status: verified

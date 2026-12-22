@@ -1,0 +1,13 @@
+title: PrintNightmare RpcAddPrinterDriverEx code exec (CVE-2021-34527)
+slug: printnightmare-rpcaddprinterdriverex-code-exec
+category: kernel
+platform: windows
+summary: Windows Print Spooler, authenticate edilmiş bir user'ın uzak bir path'ten printer "driver" DLL'i kurmasına izin verir; spoolsv.exe onu SYSTEM olarak yükler, LPE ve RCE doğurur.
+prerequisites: []
+see_also: [alpc-task-scheduler-schrpcsetsecurity-lpe, driver-privilege-escalation, app-control-for-business-wdac]
+sources:
+  - title: "Microsoft Security Update Guide — CVE-2021-34527"
+    url: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34527
+  - title: "Rapid7 — CVE-2021-1675/34527 PrintNightmare analysis"
+    url: https://www.rapid7.com/blog/post/2021/06/30/cve-2021-1675-printnightmare-patch-does-not-remediate-vulnerability/
+status: verified

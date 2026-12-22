@@ -1,22 +1,23 @@
 title: Windows eXtended Flow Guard
 slug: windows-extended-flow-guard
 category: mitigation
-summary: 'A type-aware hardening of Control Flow Guard: each indirect call must reach a function whose
-  prototype hash matches the hash the compiler recorded at the call site, shrinking the "any valid entry
-  point" target set to "entry points of the right type."'
+summary: >-
+  Control Flow Guard'ın type-aware bir hardening'i: her indirect call,
+  prototype hash'i call site'ta kaydedilen hash ile eşleşen bir fonksiyona
+  ulaşmalıdır; valid-target kümesini doğru tipteki entry point'lere daraltır.
 prerequisites:
-- windows-control-flow-guard
+  - windows-control-flow-guard
 see_also:
-- windows-control-flow-guard
-- windows-hardware-enforced-stack-protection
-- clang-cfi
-- fineibt
-- extended-flow-guard
+  - windows-control-flow-guard
+  - windows-hardware-enforced-stack-protection
+  - clang-cfi
+  - fineibt
+  - extended-flow-guard
 sources:
-- title: 'Connor McGarr: Exploit Development: Examining XFG'
-  url: https://connormcgarr.github.io/examining-xfg/
-- title: 'Quarkslab: How the MSVC Compiler Generates XFG Function Prototype Hashes'
-  url: https://blog.quarkslab.com/how-the-msvc-compiler-generates-xfg-function-prototype-hashes.html
-- title: 'OffSec: eXtended Flow Guard Under The Microscope'
-  url: https://www.offsec.com/blog/extended-flow-guard/
+  - title: "Connor McGarr: Exploit Development: Examining XFG"
+    url: https://connormcgarr.github.io/examining-xfg/
+  - title: "Quarkslab: How the MSVC Compiler Generates XFG Function Prototype Hashes"
+    url: https://blog.quarkslab.com/how-the-msvc-compiler-generates-xfg-function-prototype-hashes.html
+  - title: "OffSec: eXtended Flow Guard Under The Microscope"
+    url: https://www.offsec.com/blog/extended-flow-guard/
 status: verified

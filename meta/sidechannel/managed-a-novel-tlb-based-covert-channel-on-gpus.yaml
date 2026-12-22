@@ -1,0 +1,12 @@
+title: "(Mis)managed: A Novel TLB-based Covert Channel on GPUs"
+slug: managed-a-novel-tlb-based-covert-channel-on-gpus
+category: sidechannel
+summary: NVIDIA GPU'lardaki programlanabilirlik özellikleri (Unified Virtual Memory ve Multi-Process Service), co-resident iki process'in GPU'nun paylaşılan TLB hierarchy'si üzerindeki contention aracılığıyla data sızdırmasına olanak tanır.
+prerequisites: [tlb-contention-channel, prime-probe]
+see_also: [tlbleed, gpu-cache-side-channel-attack, constructing-and-characterizing-covert-channels-on-gpgpus, tagbleed-tagged-tlb-kaslr-break, spy-in-the-gpu-box-covert-and-side-channel-attacks-on-multi]
+sources:
+  - title: "Project page: (Mis)managed: A Novel TLB-based Covert Channel on GPUs (IISc)"
+    url: https://www.csa.iisc.ac.in/~vg/papers/asiaccs2021/
+  - title: "(Mis)managed: A Novel TLB-based Covert Channel on GPUs — Paper PDF (AsiaCCS 2021)"
+    url: https://www.csa.iisc.ac.in/~vg/papers/asiaccs2021/asiaccs2021.pdf
+status: verified

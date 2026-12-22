@@ -1,0 +1,13 @@
+title: Pipe buffer grooming
+slug: pipe-buffer-grooming
+category: kernel
+platform: linux
+summary: Linux pipe'ları ring'lerini boyutu fcntl(F_SETPIPE_SZ) üzerinden attacker tarafından seçilebilen, kmalloc'lanmış bir struct pipe_buffer array'iyle destekler ve bu, pipe'ları kernel heap feng shui için kesin, spray'lenebilir, reclaim edilebilir bir object kılar.
+prerequisites: []
+see_also: [pipe-buffer-hijack, pipe-buf-operations-hijack, pipe-buffer-ops-overwrite-data-only-attack, arbitrary-read-write-via-pipe-buffer, heap-grooming-feng-shui, slab-grooming]
+sources:
+  - title: "Alexander Popov — Some notes on the security properties of the pipe_buffer kernel object"
+    url: https://a13xp0p0v.github.io/2026/04/20/pipe-buffer-experiments.html
+  - title: "xairy — Linux kernel exploitation resources"
+    url: https://github.com/xairy/linux-kernel-exploitation
+status: verified

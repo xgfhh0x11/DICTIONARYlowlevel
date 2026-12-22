@@ -1,0 +1,19 @@
+title: "Loop Gadget / Main-Loop Gauge (ML-G): COOP dispatch'e karşı precise forward-edge CFI"
+slug: loop-gadget-main-loop-gauge
+category: mitigation
+summary: "COOP'in kalbindeki dispatcher vfgadget (ML-G) — saldırganın düzenlediği counterfeit object container'ını dolaşan ve her birinde bir virtual function çağıran gerçek bir loop, return address forge etmeden bütün method'ları zincirler. Defender açısından çıkarım: coarse CFI bunu kısıtlamaz, yalnızca type/signature-checked precise forward-edge CFI dispatch'i bozar."
+prerequisites:
+  - clang-cfi
+see_also:
+  - coop-for-intel-cet-bypass
+  - fineibt
+  - clang-cfi
+  - control-flow-bending
+  - intel-cet-shadow-stack-bypass-via-counterfeit-objects
+  - block-oriented-programming
+sources:
+  - title: "Counterfeit Object-oriented Programming (Schuster et al., IEEE S&P 2015)"
+    url: https://www.ieee-security.org/TC/SP2015/papers-archived/6949a745.pdf
+  - title: "Bypassing Intel CET with Counterfeit Objects"
+    url: https://www.matteomalvica.com/blog/2022/09/22/bypassing-intel-cet-counterfeit-objects/
+status: verified

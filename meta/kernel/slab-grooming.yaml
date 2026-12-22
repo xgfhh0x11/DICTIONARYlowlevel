@@ -1,0 +1,11 @@
+title: Slab grooming
+slug: slab-grooming
+category: kernel
+platform: linux
+summary: Kontrollü alloc/free aracılığıyla SLUB slab ve page-allocator layout'unu deterministik olarak düzenle; böylece bir victim object attacker-kontrollü bir object'e komşu düşer ya da onun slot'unu yeniden kullanır.
+prerequisites: [kmalloc-cache-feng-shui]
+see_also: [cross-cache-attack, page-spray, sendmsg-ancillary-data-spray, setxattr-spray, sk-buff-spray]
+sources:
+  - title: "Exploiting the Linux kernel via packet sockets (Project Zero, CVE-2017-7308)"
+    url: https://projectzero.google/2017/05/exploiting-linux-kernel-via-packet.html
+status: verified

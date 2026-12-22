@@ -1,0 +1,11 @@
+title: msg_msgseg spray
+slug: msg-msgseg-spray
+category: kernel
+platform: linux
+summary: DATALEN_MSG'den büyük mesajlar, load_msg'in msg_msgseg continuation chunk'larından oluşan bir chain allocate etmesine yol açar; bu chunk'ların gövdesi (8-byte'lık next header'dan sonraki her şey) attacker-controlled'dır ve herhangi bir kmalloc cache'inde high-fidelity bir heap spray verir.
+prerequisites: [slab-grooming, elastic-objects]
+see_also: [msg-msg-arbitrary-read-write-object, arbitrary-read-via-msg-msg, kmalloc-cache-feng-shui, mqueue-object-spray]
+sources:
+  - {title: "corCTF 2021 Wall Of Perdition: msg_msg/msg_msgseg arbitrary read/write (syst3mfailure)", url: "https://syst3mfailure.io/wall-of-perdition/"}
+  - {title: "corCTF 2021 Fire of Salvation: msg_msg arbitrary read/write (Will's Root)", url: "https://www.willsroot.io/2021/08/corctf-2021-fire-of-salvation-writeup.html"}
+status: verified

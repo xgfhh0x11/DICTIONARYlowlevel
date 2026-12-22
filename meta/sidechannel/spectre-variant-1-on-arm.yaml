@@ -1,0 +1,12 @@
+title: Spectre Variant 1 (Bounds Check Bypass) on Arm
+slug: spectre-variant-1-on-arm
+category: sidechannel
+summary: Speculative execution'lı Arm core'ları bir bounds-check branch'ini mispredict eder ve transient olarak out-of-bounds data load eder; secret'ları sızdıran bir cache izi bırakır, data-dependent bir speculation barrier (CSDB) ile ele alınabilir.
+prerequisites: [spectre, spectre-pht]
+see_also: [flush-reload, prime-probe, spectre-variant-2-on-arm, spectre-variant-4-on-arm, software-mitigation-of-risc-v-spectre-attacks, bounds-check-bypass-store]
+sources:
+  - title: "Arm Whitepaper: Addressing Spectre Variant 1 (CVE-2017-5753) in Software"
+    url: https://documentation-service.arm.com/static/6227498d8804d00769e9b32f
+  - title: "Arm CPU Security Bulletin: Spectre/Meltdown"
+    url: https://developer.arm.com/documentation/110280/3-0/
+status: verified

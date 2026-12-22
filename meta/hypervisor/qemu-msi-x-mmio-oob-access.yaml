@@ -1,0 +1,11 @@
+title: QEMU MSI-X MMIO OOB access (CVE-2020-13754)
+slug: qemu-msi-x-mmio-oob-access
+category: hypervisor
+summary: Bir MSI-X MMIO operation'ında crafted bir address, guest'in hw/pci/msix.c içindeki emule edilen MSI-X region'ının dışına ulaşmasına izin veriyor; bir out-of-bounds access ve host tarafında bir denial of service üretiyor.
+prerequisites: [out-of-bounds-write]
+see_also: [qemu-msi-x-memory-region-cache-oob-write, qemu-device-emulation-mmio-pio-callback-memory-corruption, qemu-memoryregionops-null-deref-mmio]
+sources:
+  - {title: "CVE-2020-13754 — NVD", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-13754"}
+  - {title: "Red Hat Bugzilla 1842363 — CVE-2020-13754 msix OOB access", url: "https://bugzilla.redhat.com/show_bug.cgi?id=1842363"}
+  - {title: "Debian LTS DLA-2288-1 qemu security update", url: "https://lists.debian.org/debian-lts-announce/2020/07/msg00020.html"}
+status: verified

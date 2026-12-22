@@ -1,0 +1,18 @@
+title: Memory Bus Covert Channel
+slug: memory-bus-covert-channel
+category: sidechannel
+summary: >-
+  Bus locking üzerine kurulu cross-core / cross-VM bir covert channel:
+  cache-line-split (exotic) adresler üzerindeki atomik işlemler global bir
+  memory-bus lock'u (ya da modern CPU'larda coherence-directory contention'ı)
+  assert eder ve bu, başka bir core tarafından memory-latency olarak gözlemlenir.
+prerequisites: []
+see_also:
+  - drama
+  - memory-bus-contention-covert-channel
+sources:
+  - title: "Whispers in the Hyper-space: High-speed Covert Channel Attacks in the Cloud (USENIX Security 2012)"
+    url: https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/wu
+  - title: "Whispers in the Hyper-space — paper PDF"
+    url: https://www.eecis.udel.edu/~hnw/paper/HyperWhisper.pdf
+status: verified

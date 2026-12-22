@@ -1,0 +1,10 @@
+title: _IO_wstr_overflow
+slug: io-wstr-overflow
+category: primitive
+summary: "_IO_str_overflow'un wide-string analogu: bir wide string-stream (_IO_wstr_jumps) forge et ki grow/finish path'i attacker-controlled bir buffer function pointer'ı çağırsın."
+prerequisites: [io-vtable-check-bypass, io-str-overflow]
+see_also: [io-str-overflow, io-wfile-jumps, io-vtable-check-bypass, fsop-via-io-list-all-io-flush-all-lockp, house-of-apple-2]
+sources:
+  - title: "glibc libio/wstrops.c (_IO_wstr_jumps, _IO_wstr_overflow, _IO_wstr_finish)"
+    url: https://elixir.bootlin.com/glibc/latest/source/libio/wstrops.c
+status: verified

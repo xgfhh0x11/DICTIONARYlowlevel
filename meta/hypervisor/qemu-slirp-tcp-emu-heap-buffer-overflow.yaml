@@ -1,0 +1,15 @@
+title: QEMU slirp tcp_emu() heap buffer overflow
+slug: qemu-slirp-tcp-emu-heap-buffer-overflow
+category: hypervisor
+summary: >-
+  slirp application-layer protocol emülasyonunda (tcp_emu(), CVE-2019-6778), QEMU
+  user-mode networking kullanan bir guest'ten erişilebilen heap buffer overflow.
+prerequisites: []
+see_also:
+  - qemu-slirp-guest-to-host-escape-chain
+  - qemu-slirp-ip-reass-heap-overflow
+  - qemu-slirp-ip-reass-use-after-free
+sources:
+  - title: "CVE-2019-6778 (NVD) — heap buffer overflow in tcp_emu() in slirp/tcp_subr.c"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2019-6778
+status: verified

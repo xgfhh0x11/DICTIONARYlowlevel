@@ -1,0 +1,10 @@
+title: Out-of-bounds write
+slug: out-of-bounds-write
+category: primitive
+summary: Amaçlanan bir buffer'ın sonundan sonrasına (ya da başından öncesine) veri yazmak, allocator ya da compiler'ın oraya yerleştirdiği komşu memory'yi bozar.
+prerequisites: [improper-validation-of-array-index, integer-overflow-wraparound]
+see_also: [heap-buffer-overflow, off-by-one-error, off-by-null-poison-null-byte, arbitrary-write-primitive, stack-buffer-overflow]
+sources:
+  - title: "CWE-787: Out-of-bounds Write (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/787.html
+status: verified

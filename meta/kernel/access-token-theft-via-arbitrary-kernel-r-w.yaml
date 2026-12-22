@@ -1,0 +1,11 @@
+title: Access token theft via arbitrary kernel R/W (hasherezade)
+slug: access-token-theft-via-arbitrary-kernel-r-w
+category: kernel
+platform: windows
+summary: Walk the _EPROCESS list to the SYSTEM process (PID 4), read its Token, and overwrite your own process's Token pointer with it — a data-only swap that hands an unprivileged process a SYSTEM security context.
+prerequisites: [addr-limit-overwrite-arbitrary-r-w]
+see_also: [token-privilege-bitmap-overwrite, commit-creds, cred-struct-overwrite, eprocess-token-stealing]
+sources:
+  - {title: "hasherezade Starting with Windows Kernel Exploitation part 3: stealing the Access Token", url: "https://hshrzd.wordpress.com/2017/06/22/starting-with-windows-kernel-exploitation-part-3-stealing-the-access-token/"}
+  - {title: "ired.team How kernel exploits abuse tokens for privilege escalation", url: "https://www.ired.team/miscellaneous-reversing-forensics/windows-kernel-internals/how-kernel-exploits-abuse-tokens-for-privilege-escalation"}
+status: verified

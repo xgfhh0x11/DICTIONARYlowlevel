@@ -1,0 +1,10 @@
+title: CacheBleed
+slug: cachebleed
+category: sidechannel
+summary: OpenSSL'in scatter-gather "constant-time" RSA'sını kırmak ve private key'i geri kazanmak için L1 cache-bank conflict'lerini (sub-line granülerlik) exploit et.
+prerequisites: []
+see_also: [memjam, flush-reload, prime-probe, cachezoom, acoustic-cryptanalysis]
+sources:
+  - title: "CacheBleed: A Timing Attack on OpenSSL Constant-Time RSA (CHES 2016, IACR ePrint 2016/224)"
+    url: https://eprint.iacr.org/2016/224
+status: verified

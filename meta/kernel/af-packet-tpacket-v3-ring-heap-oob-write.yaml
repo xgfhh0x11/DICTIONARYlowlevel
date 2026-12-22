@@ -1,0 +1,13 @@
+title: AF_PACKET TPACKET_V3 ring heap OOB write (CVE-2017-7308)
+slug: af-packet-tpacket-v3-ring-heap-oob-write
+category: kernel
+alias_of: af-packet-tpacket-v3-ring-buffer-heap-oob-write
+platform: linux
+summary: packet_set_ring() içindeki bir signedness bug'ı, özel hazırlanmış bir tp_sizeof_priv değerinin block-size validation'ını bypass etmesine izin verir ve bir TPACKET_V3 ring'ten kontrol edilebilir bir heap out-of-bounds write üretir.
+prerequisites: []
+see_also:
+  - af-packet-tpacket-v3-ring-buffer-heap-oob-write
+sources:
+  - title: "Exploiting the Linux kernel via packet sockets (Project Zero)"
+    url: https://projectzero.google/2017/05/exploiting-linux-kernel-via-packet.html
+status: verified

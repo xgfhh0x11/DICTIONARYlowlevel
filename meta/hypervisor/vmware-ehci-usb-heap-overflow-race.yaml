@@ -1,0 +1,10 @@
+title: "VMware EHCI USB heap overflow race (CVE-2020-3966)"
+slug: vmware-ehci-usb-heap-overflow-race
+category: hypervisor
+summary: VMware USB 2.0 (EHCI) controller emülasyonundaki bir race condition, bir guest'in transfer-descriptor state'ini validation ile use arasında değiştirmesine izin verir ve bir host heap overflow'u ile guest-to-host code execution üretir.
+prerequisites: [race-condition, heap-buffer-overflow, double-fetch-shared-memory-ring-toctou-from-guest-memory]
+see_also: [vmware-ehci-usb-heap-overflow, vmware-ehci-usb-info-leak, out-of-bounds-write]
+sources:
+  - {title: "VMSA-2020-0015 (VMware/Broadcom advisory)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23581"}
+  - {title: "NVD: CVE-2020-3966", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-3966"}
+status: verified

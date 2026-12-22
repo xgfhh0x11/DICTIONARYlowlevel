@@ -1,0 +1,21 @@
+title: Microarchitectural Fill Buffer Data Sampling
+slug: microarchitectural-fill-buffer-data-sampling
+category: sidechannel
+summary: "MFBDS (CVE-2018-12130): RIDL ve ZombieLoad'un çekirdeğindeki Line Fill Buffer (LFB) sızıntısı — fault veren/assert eden bir load, fill buffer'dan geçen bayat veriyi transient olarak forward eder."
+prerequisites:
+  - microarchitectural-data-sampling
+  - flush-reload
+see_also:
+  - zombieload
+  - cacheout
+  - microarchitectural-load-port-data-sampling
+  - microarchitectural-store-buffer-data-sampling
+  - microarchitectural-data-sampling-uncacheable-memory
+sources:
+  - title: "RIDL: Rogue In-Flight Data Load (mdsattacks.com)"
+    url: https://mdsattacks.com/
+  - title: "ZombieLoad attack site"
+    url: https://zombieloadattack.com/
+  - title: "Linux kernel admin-guide: MDS (CVE-2018-12130, MFBDS)"
+    url: https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/mds.html
+status: verified

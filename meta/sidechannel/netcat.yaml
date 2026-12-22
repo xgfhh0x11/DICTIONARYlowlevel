@@ -1,0 +1,12 @@
+title: NetCAT (CVE-2019-11184)
+slug: netcat
+category: sidechannel
+summary: "Intel DDIO ve RDMA'yı suistimal ederek LLC'yi uzaktan Prime+Probe eden ve hedefte kod olmadan SSH keystroke timing'ini recover eden network tabanlı cache side channel."
+prerequisites: [prime-probe, flush-reload]
+see_also: [flush-reload, prime-probe, netspectre, keystroke-timing-attack]
+sources:
+  - title: "NetCAT - VUSec project page"
+    url: https://www.vusec.net/projects/netcat/
+  - title: "NetCAT: Practical Cache Attacks from the Network (S&P 2020 slides)"
+    url: https://download.vusec.net/slides/netcat_sp20.pdf
+status: verified

@@ -1,0 +1,17 @@
+title: Xen grant v2-to-v1 BUG() host crash (CVE-2018-7541)
+slug: xen-grant-v2-to-v1-bug-host-crash
+category: hypervisor
+summary: Grant table'ları v2->v1'e geçirmek outstanding mapping'leri error return yerine BUG() ile kontrol eder ve guest tarafından tetiklenebilen bir host crash verir (eski Xen'de UAF).
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-grant-table-misaligned-l1-pagetable-update
+  - xen-hypercall-create-continuation-bug-crash
+  - xen-vmfunc-emulation-null-deref-crash
+  - use-after-free
+  - xen-grant-table-excessive-iteration-dos
+  - xen-xsa-218-grant-table-concurrent-unmap-false-mapping-info
+sources:
+  - title: Xen Security Advisory XSA-255
+    url: https://xenbits.xen.org/xsa/advisory-255.html
+status: verified

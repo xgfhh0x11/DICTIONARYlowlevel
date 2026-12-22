@@ -1,0 +1,10 @@
+title: Hyper-V VMBus ring-buffer persistent DoS
+slug: hyper-v-vmbus-ring-buffer-persistent-dos
+category: hypervisor
+summary: Authenticated bir guest, host'un doğrulayamadığı malformed VMBus packet'leri gönderir ve Hyper-V host'unu, host yeniden başlatılana kadar her VM'i asan bir resource exhaustion'a sürer (CVE-2011-1872, MS11-047).
+prerequisites: []
+see_also: [hyper-v-vmswitch-rndis-oid-arbitrary-host-read, hyper-v-vmswitch-vmsmpcommonpvthandlemulticastoids-kernel, hyper-v-vmswitch-rndis-over-vmbus-guest-to-host-rce]
+sources:
+  - {title: "Microsoft Security Bulletin MS11-047 (CVE-2011-1872)", url: "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-047"}
+  - {title: "Microsoft Hyper-V Persistent Denial of Service (MS11-047) — Exploit-DB 17401", url: "https://www.exploit-db.com/exploits/17401"}
+status: verified

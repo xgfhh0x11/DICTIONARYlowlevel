@@ -1,0 +1,11 @@
+title: Linux KVM shadow-page permission miscompute (CVE-2021-38198)
+slug: linux-kvm-shadow-page-permission-miscompute
+category: hypervisor
+summary: "KVM'in shadow MMU'su, yanlış inherit edilmiş access permission'larıyla bir shadow page'i yeniden kullandı, böylece ateşlemesi gereken bir guest protection fault'u sessizce eksik kaldı."
+prerequisites: [shadow-page-mapping]
+see_also: [nested-ept, linux-kvm-invpcid-cr0-pg-0-null-deref, kvm-nested-ept-npt-tlb-flush-state-confusion, slat-based-w-x-enforcement]
+sources:
+  - {title: "NVD — CVE-2021-38198", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-38198"}
+  - {title: "torvalds/linux commit b1bd5cba3306 — KVM: X86: MMU: Use the correct inherited permissions to get shadow page", url: "https://github.com/torvalds/linux/commit/b1bd5cba3306691c771d558e94baa73e8b0b96b7"}
+  - {title: "Linux 5.12.11 ChangeLog", url: "https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.12.11"}
+status: verified

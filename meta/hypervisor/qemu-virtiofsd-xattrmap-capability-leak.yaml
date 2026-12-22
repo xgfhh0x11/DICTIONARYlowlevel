@@ -1,0 +1,10 @@
+title: "QEMU virtiofsd xattrmap capability leak (CVE-2021-20263)"
+slug: qemu-virtiofsd-xattrmap-capability-leak
+category: hypervisor
+summary: virtiofsd'nin xattrmap seçeneği kullanımdayken, bir dosya değiştirildiğinde security.capability drop edilmiyordu; bu da bir guest'in yeniden yazılmış bir executable üzerinde file capability'lerini korumasına izin veriyordu — bir privilege-retention primitive'i.
+prerequisites: []
+see_also: [qemu-virtiofsd-sgid-file-ownership-flaw, overlayfs-userns-capability-privesc]
+sources:
+  - {title: "NVD — CVE-2021-20263", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-20263"}
+  - {title: "Red Hat — CVE-2021-20263", url: "https://access.redhat.com/security/cve/cve-2021-20263"}
+status: verified

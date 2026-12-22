@@ -1,0 +1,20 @@
+title: Frontal Attack
+slug: frontal-attack
+category: sidechannel
+summary: >-
+  Bir SGX enclave'i instruction-by-instruction interrupt ederek ve CPU
+  frontend'inin instruction'ları nasıl fetch/issue ettiğini time'layarak içindeki
+  control flow'u leak et — instruction açısından bile birbirinin aynısı olan
+  branch'leri ayırt ederek.
+prerequisites: []
+see_also:
+  - controlled-channel-attack
+  - branchscope
+  - branch-shadowing
+  - sgx-step-single-stepping
+sources:
+  - title: "Frontal Attack: Leaking Control-Flow in SGX via the CPU Frontend (USENIX Security 2021)"
+    url: https://www.usenix.org/conference/usenixsecurity21/presentation/puddu
+  - title: "Frontal Attack paper PDF (arXiv 2005.11516)"
+    url: https://arxiv.org/pdf/2005.11516
+status: verified

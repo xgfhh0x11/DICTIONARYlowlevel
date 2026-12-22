@@ -1,0 +1,16 @@
+title: Registry hive corruption LPE (CVE-2023-23423)
+slug: registry-hive-corruption-lpe
+category: kernel
+platform: windows
+summary: Project Zero'nun Windows Registry Adventure'ından dört transacted-key-rename registry güvenlik açığından biri; kardeşleri gibi, bir KTM transaction'ının prepare/commit makinesi üzerinden hive cell'lerini corrupt eder ve SYSTEM'e yükselen hive memory corruption'ı verir.
+prerequisites: []
+see_also:
+  - registry-hive-cell-corruption-lpe
+  - registry-hive-memory-corruption-arbitrary-r-w
+  - registry-hive-double-fetch-under-memory-pressure
+sources:
+  - title: "The Windows Registry Adventure #1: Introduction and research results"
+    url: https://projectzero.google/2024/04/the-windows-registry-adventure-1.html
+  - title: "The Windows Registry Adventure #8: Practical exploitation of hive memory corruption"
+    url: https://projectzero.google/2025/05/the-windows-registry-adventure-8-exploitation.html
+status: verified

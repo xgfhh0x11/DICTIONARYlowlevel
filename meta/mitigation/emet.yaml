@@ -1,22 +1,12 @@
 title: EMET (Enhanced Mitigation Experience Toolkit)
 slug: emet
 category: mitigation
-summary: EMET was Microsoft's bolt-on toolkit that retrofitted exploit mitigations (DEP, ASLR, SEHOP,
-  EAF, anti-ROP heuristics) onto legacy apps without recompilation; its features were folded into Windows
-  Exploit Protection.
+summary: EMET, Microsoft'un legacy app'lere recompilation olmadan exploit mitigation'larını (DEP, ASLR, SEHOP, EAF, anti-ROP heuristic'leri) sonradan ekleyen bolt-on toolkit'iydi; özellikleri Windows Exploit Protection'a dahil edildi.
 prerequisites: []
-see_also:
-- data-execution-prevention
-- address-space-layout-randomization
-- export-address-filtering
-- control-flow-guard
-- attack-surface-reduction
-- arbitrary-code-guard
-- code-integrity-guard
-- sehop
+see_also: [data-execution-prevention, address-space-layout-randomization, export-address-filtering, control-flow-guard, attack-surface-reduction, arbitrary-code-guard, code-integrity-guard, sehop]
 sources:
-- title: Moving Beyond EMET II - Windows Defender Exploit Guard (Microsoft MSRC)
-  url: https://msrc.microsoft.com/blog/2017/08/moving-beyond-emet-ii-windows-defender-exploit-guard/
-- title: Life Beyond Microsoft EMET (SEI / Carnegie Mellon)
-  url: https://www.sei.cmu.edu/blog/life-beyond-microsoft-emet/
+  - title: Moving Beyond EMET II - Windows Defender Exploit Guard (Microsoft MSRC)
+    url: https://msrc.microsoft.com/blog/2017/08/moving-beyond-emet-ii-windows-defender-exploit-guard/
+  - title: Life Beyond Microsoft EMET (SEI / Carnegie Mellon)
+    url: https://www.sei.cmu.edu/blog/life-beyond-microsoft-emet/
 status: verified

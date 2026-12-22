@@ -1,0 +1,14 @@
+title: musl mallocng Cycling Offset
+slug: musl-mallocng-cycling-offset
+category: primitive
+summary: Bir slot'un altında saklanan in-band offset alanını yeniden yaz, böylece get_meta() attacker-chosen bir group base'i çözsün.
+prerequisites: [heap-buffer-overflow, musl-mallocng-exploitation]
+see_also: [musl-mallocng-fake-group-construction, musl-mallocng-fake-meta-construction, musl-mallocng-meta-unlink-attack, address-leak]
+sources:
+  - title: "DEF CON Quals 2021 mooosl write-up (cscosu)"
+    url: https://github.com/cscosu/ctf-writeups/tree/master/2021/def_con_quals/mooosl
+  - title: "Pumping Iron on the Musl Heap — CVE-2022-24834 (NCC Group / Fox-IT)"
+    url: https://www.nccgroup.com/research-blog/pumping-iron-on-the-musl-heap-real-world-cve-2022-24834-exploitation-on-an-alpine-mallocng-heap/
+  - title: "musl mallocng source — malloc.c"
+    url: https://git.musl-libc.org/cgit/musl/tree/src/malloc/mallocng/malloc.c
+status: verified

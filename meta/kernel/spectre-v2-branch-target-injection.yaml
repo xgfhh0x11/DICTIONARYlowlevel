@@ -1,0 +1,11 @@
+title: Spectre v2 branch-target injection
+slug: spectre-v2-branch-target-injection
+category: kernel
+platform: linux
+summary: Branch-target buffer / indirect-branch predictor'ı poison'la (CVE-2017-5715), böylece bir kernel indirect branch'i, attacker'ın seçtiği bir gadget'ı speculatively execute etsin ve kernel belleğini bir cache side channel üzerinden sızdırsın.
+prerequisites: []
+see_also: [spectre-v1-bounds-check-bypass-kernel-gadget, branch-target-buffer-poisoning, indirect-branch-predictor-mistraining, rsb-stuffing-rsb-filling, retpoline, flush-reload, prefetch-timing-kaslr-bypass]
+sources:
+  - title: "Spectre Side Channels — Linux kernel documentation"
+    url: https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/spectre.html
+status: verified

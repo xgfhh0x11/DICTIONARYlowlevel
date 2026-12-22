@@ -1,0 +1,10 @@
+title: "A Side Journey to Titan (CVE-2021-3011) - cloning Google Titan Security Keys"
+slug: a-side-journey-to-titan-cloning-google-titan-security-keys
+category: sidechannel
+summary: NinjaLab, Google'ın Titan Security Key'i içindeki NXP A700X secure element'ten uzun ömürlü ECDSA private key'i, U2F signature'lar sırasındaki electromagnetic emanation'ları yakalayarak çıkardı ve second factor'ün bir clone'unu mümkün kıldı.
+prerequisites: [differential-electromagnetic-analysis, template-attack]
+see_also: [simple-power-analysis, differential-power-analysis, correlation-power-analysis, eucleak-side-channel-attack-on-the-yubikey-5-series, hardware-backed-heist-extracting-ecdsa-keys-from-qualcomm-s, tpm-fail-tpm-meets-timing-and-lattice-attacks]
+sources:
+  - title: "A Side Journey to Titan — NinjaLab (Victor Lomné, Thomas Roche)"
+    url: https://ninjalab.io/a-side-journey-to-titan/
+status: verified

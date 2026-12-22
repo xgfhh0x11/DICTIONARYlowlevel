@@ -1,17 +1,16 @@
 title: Block low integrity images
 slug: block-low-integrity-images
 category: mitigation
-summary: A Windows process-mitigation policy that refuses to map any executable image whose file carries
-  a Low mandatory integrity label, cutting off DLL-loading from low-IL-writable locations.
+summary: Dosyası Low mandatory integrity label taşıyan herhangi bir executable image'ı map etmeyi reddeden ve low-IL-yazılabilir konumlardan DLL-loading'i kesen bir Windows process-mitigation policy'si.
 prerequisites: []
 see_also:
-- block-remote-images
-- code-integrity-guard
-- arbitrary-code-guard
-- app-control-for-business-wdac
+  - block-remote-images
+  - code-integrity-guard
+  - arbitrary-code-guard
+  - app-control-for-business-wdac
 sources:
-- title: PROCESS_MITIGATION_IMAGE_LOAD_POLICY (winnt.h) - Microsoft Learn
-  url: https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_image_load_policy
-- title: SetProcessMitigationPolicy (processthreadsapi.h) - Microsoft Learn
-  url: https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setprocessmitigationpolicy
+  - title: "PROCESS_MITIGATION_IMAGE_LOAD_POLICY (winnt.h) - Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_image_load_policy
+  - title: "SetProcessMitigationPolicy (processthreadsapi.h) - Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setprocessmitigationpolicy
 status: verified

@@ -1,0 +1,11 @@
+title: Kernel task port (tfp0)
+slug: kernel-task-port
+category: kernel
+platform: xnu
+summary: iOS/macOS kernel_task'in Mach port'una (task_for_pid(0)) arbitrary kernel read/write veren bir send right — kanonik post-exploitation kazanım primitive'i.
+prerequisites: [mach-port-use-after-free]
+see_also: [kalloc-zone-grooming, page-table-manipulation-attack, pac-signing-gadget-bypass]
+sources:
+  - {title: "Kernel Task (The iPhone Wiki)", url: "https://www.theiphonewiki.com/wiki/Kernel_Task"}
+  - {title: "A survey of recent iOS kernel exploits (Brandon Azad, Project Zero)", url: "https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html"}
+status: verified

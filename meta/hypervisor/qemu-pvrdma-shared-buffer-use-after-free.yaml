@@ -1,0 +1,11 @@
+title: QEMU PVRDMA shared-buffer use-after-free (CVE-2022-1050)
+slug: qemu-pvrdma-shared-buffer-use-after-free
+category: hypervisor
+summary: Crafted bir PVRDMA guest driver'ı, Device Shared Region buffer'ı allocate edilmeden önce hardware command'lerini execute eder; böylece pvrdma_exec_cmd() backing'i olmayan/dangling bir shared buffer üzerinde işlem yapar — host QEMU process'inde bir use-after-free.
+prerequisites: [use-after-free]
+see_also: [qemu-pvrdma-reg-dsrhigh-uninit-pointer, qemu-pvrdma-page-table-oob-read-dos, qemu-pvrdma-create-mr-mremap-flaw]
+sources:
+  - {title: "Red Hat Bugzilla — CVE-2022-1050 pvrdma use-after-free in pvrdma_exec_cmd()", url: "https://bugzilla.redhat.com/show_bug.cgi?id=2069625"}
+  - {title: "qemu-devel — [PATCH v3] hw/pvrdma: Protect against buggy or malicious guest driver", url: "https://lists.nongnu.org/archive/html/qemu-devel/2022-04/msg00273.html"}
+  - {title: "QEMU commit 31c4b6fb0293 — hw/pvrdma DSR allocation guard", url: "https://gitlab.com/qemu-project/qemu/-/commit/31c4b6fb0293e359f9ef8a61892667e76eea4c99"}
+status: verified

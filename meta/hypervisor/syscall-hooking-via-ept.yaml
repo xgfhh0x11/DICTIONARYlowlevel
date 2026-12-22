@@ -1,0 +1,18 @@
+title: Syscall hooking via EPT (LSTAR/SSDT trap)
+slug: syscall-hooking-via-ept
+category: hypervisor
+summary: SYSCALL entry'sini (LSTAR) ya da SSDT'yi execute-only EPT shadow page'leri üzerinden takan, in-guest integrity check'lerinden kaçmak için read'te orijinal byte'ları sunan hypervisor-level syscall interception'ı.
+prerequisites:
+  - ept-violation-handling
+  - ept-based-stealth-hooking
+see_also:
+  - ept-based-stealth-hooking
+  - ia32-lstar-msr-write-interception
+  - execute-only-ept-page
+  - msr-bitmap-interception
+  - ept-switch-single-step
+  - vmfunc-eptp-switching
+sources:
+  - title: "Rayanfam — Hypervisor From Scratch Part 8"
+    url: https://rayanfam.com/topics/hypervisor-from-scratch-part-8/
+status: verified

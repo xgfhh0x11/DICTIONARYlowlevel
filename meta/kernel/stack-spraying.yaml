@@ -1,0 +1,17 @@
+title: Stack spraying
+slug: stack-spraying
+category: kernel
+platform: linux
+summary: Önce controlled bir spray syscall'ı çalıştırarak, bir victim syscall'ın daha sonra uninitialized okuyacağı tam kernel-stack offset'ine attacker'ın seçtiği byte'ları yerleştir; bir use-before-initialization bug'ını controlled bir değere ya da fake-object pointer'ına çevirerek.
+prerequisites: []
+see_also:
+  - uninitialized-stack-variable-infoleak
+  - stack-infoleak-to-kernel-pointer-leak
+  - fake-object-forgery
+  - sendmsg-ancillary-data-spray
+sources:
+  - title: "Unleashing Use-Before-Initialization Vulnerabilities in the Linux Kernel Using Targeted Stack Spraying (NDSS 2017)"
+    url: https://www.ndss-symposium.org/ndss2017/ndss-2017-programme/unleashing-use-initialization-vulnerabilities-linux-kernel-using-targeted-stack-spraying/
+  - title: "Targeted Stack Spraying — full paper PDF (Lu et al.)"
+    url: https://www-users.cse.umn.edu/~kjlu/papers/tss.pdf
+status: verified

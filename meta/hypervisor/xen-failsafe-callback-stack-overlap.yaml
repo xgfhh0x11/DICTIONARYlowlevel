@@ -1,0 +1,14 @@
+title: Xen failsafe callback stack overlap (CVE-2017-8905)
+slug: xen-failsafe-callback-stack-overlap
+category: hypervisor
+summary: failsafe-callback stack-range kontrolü dört saved-segment slot'unu atladı ve 64-bit bir PV guest'in kendi page'inin ötesine, sahibi olmadığı memory'ye yazmasına olanak tanıdı.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-iret-in-multicall-pv-mode-confusion
+  - xen-db-movss-shadow-syscall-privesc
+  - out-of-bounds-write
+sources:
+  - title: Xen Security Advisory XSA-215
+    url: https://xenbits.xen.org/xsa/advisory-215.html
+status: verified

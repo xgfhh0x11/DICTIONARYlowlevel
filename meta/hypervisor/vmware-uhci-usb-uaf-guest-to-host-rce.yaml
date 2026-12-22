@@ -1,0 +1,10 @@
+title: VMware UHCI USB UAF guest-to-host RCE (CVE-2024-22253)
+slug: vmware-uhci-usb-uaf-guest-to-host-rce
+category: hypervisor
+summary: UHCI USB controller'ındaki bir use-after-free, ayrıcalıklı bir guest'in host VMX process'i olarak kod çalıştırmasına izin verir (guest-to-host escape).
+prerequisites: [use-after-free, heap-spray]
+see_also: [vmware-uhci-usb-info-leak-from-vmx, vmware-uhci-usb-double-fetch, vmware-xhci-usb-uaf-guest-to-host-rce, vmware-xhci-usb-use-after-free]
+sources:
+  - {title: "VMSA-2024-0006", url: "https://www.vmware.com/security/advisories/VMSA-2024-0006.html"}
+  - {title: "Rapid7: CVE-2024-22253", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2024-0006-cve-2024-22253/"}
+status: verified

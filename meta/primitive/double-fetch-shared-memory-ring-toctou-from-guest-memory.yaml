@@ -1,0 +1,14 @@
+title: Double-fetch / shared-memory ring TOCTOU from guest memory
+slug: double-fetch-shared-memory-ring-toctou-from-guest-memory
+category: primitive
+summary: Bir device model, guest ile paylaşılan bir değeri iki kez okur; guest aradaki süreçte onu mutate eder.
+prerequisites: [time-of-check-time-of-use]
+see_also: [race-condition, atomicity-violation]
+sources:
+  - title: "CWE-367: TOCTOU Race Condition"
+    url: https://cwe.mitre.org/data/definitions/367.html
+  - title: "Void Security: CVE-2018-2844 VirtualBox VBVA/VDMA double-fetch"
+    url: https://www.voidsecurity.in/2018/08/from-compiler-optimization-to-code.html
+  - title: "QEMU Secure Coding Practices"
+    url: https://www.qemu.org/docs/master/devel/secure-coding-practices.html
+status: verified

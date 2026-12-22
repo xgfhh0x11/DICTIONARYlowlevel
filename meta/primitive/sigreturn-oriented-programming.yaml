@@ -1,0 +1,14 @@
+title: Sigreturn-Oriented Programming (SROP)
+slug: sigreturn-oriented-programming
+category: primitive
+summary: Stack'te sahte bir signal frame forge et ve rt_sigreturn çağır ki kernel her register'ı attacker data'sından yeniden yüklesin ve tek bir gadget'tan arbitrary bir syscall çalıştırsın.
+prerequisites: [stack-buffer-overflow, stack-pivot, ret2syscall]
+see_also: [return-oriented-programming, ret2syscall, address-leak]
+sources:
+  - title: "Bosman & Bos, Framing Signals - A Return to Portable Shellcode (IEEE S&P 2014)"
+    url: https://www.cs.vu.nl/~herbertb/papers/srop_sp14.pdf
+  - title: "Sigreturn-oriented programming - Wikipedia"
+    url: https://en.wikipedia.org/wiki/Sigreturn-oriented_programming
+  - title: "pwntools - SigreturnFrame (rop.srop)"
+    url: https://docs.pwntools.com/en/stable/rop/srop.html
+status: verified

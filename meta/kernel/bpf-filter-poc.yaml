@@ -1,0 +1,18 @@
+title: "bpf-filter-poc (CVE-2018-4150)"
+slug: bpf-filter-poc
+category: kernel
+platform: xnu
+summary: XNU'nun BPF subsystem'inde BIOCSDLT ve BIOCSBLEN ioctl'leri arasındaki race condition, reallocate etmeden kaydedilen capture-buffer length'inin şişirilmesine olanak tanır; bu, iOS/macOS'ta kernel code execution için fake Mach port'ları üzerinden exploit edilebilen linear bir heap overflow üretir.
+prerequisites: []
+see_also:
+  - async-wake
+  - fake-mach-port-fakeport
+  - mach-port-use-after-free
+sources:
+  - title: "NVD: CVE-2018-4150"
+    url: https://nvd.nist.gov/vuln/detail/cve-2018-4150
+  - title: "littlelailo/incomplete-exploit-for-CVE-2018-4150-bpf-filter-poc (GitHub)"
+    url: https://github.com/littlelailo/incomplete-exploit-for-CVE-2018-4150-bpf-filter-poc-
+  - title: "Jailbreaks/CVE-2018-4150 PoC source"
+    url: https://github.com/Jailbreaks/CVE-2018-4150/blob/master/CVE-2018-4150.c
+status: verified

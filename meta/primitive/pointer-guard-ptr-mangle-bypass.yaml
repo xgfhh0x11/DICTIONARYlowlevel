@@ -1,0 +1,13 @@
+title: Pointer Guard / PTR_MANGLE bypass
+slug: pointer-guard-ptr-mangle-bypass
+category: primitive
+summary: glibc'in pointer-mangling secret'ını geri kazanmak ya da etkisizleştirmek, böylece mangle edilmiş saklanan function pointer'ları (atexit handler'ları, jmp_buf) attacker-seçimli target'lara forge edilebilir.
+prerequisites: [address-leak, arbitrary-read-primitive]
+see_also: [ptr-mangle-pointer-guard-bypass]
+sources:
+  - title: "Notes on abusing exit handlers, bypassing pointer mangling and glibc ptmalloc hooks (m101)"
+    url: https://m101.github.io/binholic/2017/05/20/notes-on-abusing-exit-handlers.html
+  - title: "CVE-2013-4788 - eglibc PTR_MANGLE vulnerability (Hector Marco)"
+    url: https://hmarco.org/bugs/CVE-2013-4788.html
+status: verified
+alias_of: ptr-mangle-pointer-guard-bypass

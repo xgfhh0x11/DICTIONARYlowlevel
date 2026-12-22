@@ -1,0 +1,23 @@
+title: USMA (User-Space Mapping Attack)
+slug: usma
+category: kernel
+platform: linux
+summary: >-
+  pg_vec'i corrupt ederek bir heap UAF/OOB/double-free'yi arbitrary read/write'a çevir;
+  böylece packet_mmap, attacker-chosen kernel page'lerini userspace'e map'ler.
+prerequisites:
+  - page-table-manipulation-attack
+see_also:
+  - dirty-pagetable-page-table-data-only-attack
+  - physmap-spraying
+  - cross-cache-attack
+  - commit-creds
+  - page-uaf
+  - af-packet-fanout-uaf
+  - af-packet-tpacket-v2-v3-lpe
+sources:
+  - title: "USMA: Share Kernel Code with Me (Black Hat Asia 2022, whitepaper)"
+    url: https://i.blackhat.com/Asia-22/Thursday-Materials/AS-22-YongLiu-USMA-Share-Kernel-Code-wp.pdf
+  - title: "USMA: Share Kernel Code with Me (Black Hat Asia 2022, slides)"
+    url: https://i.blackhat.com/Asia-22/Thursday-Materials/AS-22-YongLiu-USMA-Share-Kernel-Code.pdf
+status: verified

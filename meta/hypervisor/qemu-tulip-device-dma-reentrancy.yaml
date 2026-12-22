@@ -1,0 +1,16 @@
+title: QEMU Tulip device DMA reentrancy
+slug: qemu-tulip-device-dma-reentrancy
+category: hypervisor
+summary: Device'ın kendi MMIO region'ına geri işaret eden, guest tarafından programlanan Tulip (DEC 21143) descriptor/buffer adresleri, QEMU'nun emüle DMA'sının device write handler'ına özyinelemeli olarak re-enter etmesine yol açar ve host'ta stack exhaustion veya memory corruption'a sebep olur.
+prerequisites: [qemu-device-emulation-mmio-pio-callback-memory-corruption, qemu-address-space-map-dma-reentrancy-reentry-into-device]
+see_also: [qemu-tulip-dma-reentrancy-overflow, qemu-e1000e-dma-reentrancy-use-after-free, qemu-pcnet-network-device-emulation-overflow, qemu-rtl8139-network-device-emulation-overflow, snapshot-based-greybox-hypervisor-fuzzing]
+sources:
+  - title: QEMU GitLab issue #1171 — tulip DMA reentrancy leads to stack overflow
+    url: https://gitlab.com/qemu-project/qemu/-/issues/1171
+  - title: QEMU GitLab commit 36a894ae — net tulip Restrict DMA engine to memories (CVE-2022-2962 fix)
+    url: https://gitlab.com/qemu-project/qemu/-/commit/36a894aeb64a2e02871016da1c37d4a4ca109182
+  - title: CVE-2021-3416 — NVD (related NIC loopback infinite-loop class)
+    url: https://nvd.nist.gov/vuln/detail/cve-2021-3416
+  - title: Red Hat Bugzilla 1932827 — CVE-2021-3416 QEMU net infinite loop in loopback mode
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1932827
+status: verified

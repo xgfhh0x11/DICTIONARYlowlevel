@@ -1,0 +1,16 @@
+title: "VMware vmxnet3 heap overflow (CVE-2020-3971)"
+slug: vmware-vmxnet3-heap-overflow
+category: hypervisor
+summary: VMware'in emüle ettiği vmxnet3 network adapter'ındaki bir heap-overflow sınıfı bug, bir guest'in bir emulation buffer'a komşu privileged host physical memory'sini okumasına olanak tanır — bir guest-to-host information disclosure.
+prerequisites:
+  - heap-overflow-to-arbitrary-read-write
+  - information-leak-memory-disclosure
+see_also:
+  - vmware-vmxnet3-integer-overflow-host-code-execution
+  - out-of-bounds-write
+  - integer-overflow-to-buffer-overflow
+sources:
+  - {title: "NVD: CVE-2020-3971", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-3971"}
+  - {title: "VMSA-2020-0015 (Broadcom support portal)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23581"}
+  - {title: "Rapid7: VMSA-2020-0015 / CVE-2020-3971", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2020-0015-cve-2020-3971/"}
+status: verified

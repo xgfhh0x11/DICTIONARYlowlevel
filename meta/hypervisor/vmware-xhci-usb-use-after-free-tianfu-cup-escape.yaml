@@ -1,0 +1,11 @@
+title: VMware XHCI USB use-after-free Tianfu Cup escape (CVE-2020-4004)
+slug: vmware-xhci-usb-use-after-free-tianfu-cup-escape
+category: hypervisor
+summary: VMware'in emüle edilen XHCI (USB 3.x) controller'ında Tianfu Cup 2020'de gösterilen kritik bir use-after-free; bir guest'in host vmware-vmx process'i olarak code çalıştırmasına izin verir (VMSA-2020-0026).
+prerequisites: [use-after-free, usb-descriptor-parsing-bug-class]
+see_also: [vmware-xhci-usb-use-after-free, vmware-xhci-usb-uaf-guest-to-host-rce, vmware-uhci-usb-controller-bug, use-after-free-heap-grooming]
+sources:
+  - {title: "VMSA-2020-0026 (Broadcom advisory)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23583"}
+  - {title: "Rapid7: VMSA-2020-0026 / CVE-2020-4004 (Workstation)", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2020-0026-cve-2020-4004-workstation/"}
+  - {title: "Vulmon: CVE-2020-4004", url: "https://vulmon.com/vulnerabilitydetails?qid=CVE-2020-4004"}
+status: verified

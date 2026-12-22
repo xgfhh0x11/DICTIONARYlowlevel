@@ -1,0 +1,14 @@
+title: Xen grant table excessive iteration DoS (CVE-2021-28698)
+slug: xen-grant-table-excessive-iteration-dos
+category: hypervisor
+summary: Grant-table maptrack hesaplaması kullanılmamış olanlar dahil tüm entry'ler üzerinde iterate eder ve bir guest'in sistem geneli bir DoS için CPU-bound taramalara zorlamasına olanak tanır.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-grant-table-misaligned-l1-pagetable-update
+  - xen-evtchn-reset-fifo-unbounded-preemption
+  - xen-pv-unbounded-pagetable-iteration-dos
+sources:
+  - title: Xen Security Advisory XSA-380
+    url: https://xenbits.xen.org/xsa/advisory-380.html
+status: verified

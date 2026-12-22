@@ -1,0 +1,11 @@
+title: Linux KVM nested x2APIC MSR access flaw (CVE-2019-3887)
+slug: linux-kvm-nested-x2apic-msr-access-flaw
+category: hypervisor
+summary: "CVE-2019-3887: L2 MSR bitmap'ini kurarken, nested KVM x2APIC MSR intercept'lerini VMCS12'nin virtualize x2APIC mode control'üne gate etmeyi başaramaz ve bir L2 guest'in L0 host'un APIC MSR'larını read/write etmesine izin verir."
+prerequisites: [nested-virtualization, l2-to-l1-escape]
+see_also: [linux-kvm-nested-vmx-l2-to-l1-emulation-leak, linux-kvm-lapic-incomplete-cleanup-on-vcpu-init, kvm-amd-nested-virtualization-dos, msr-bitmap-interception, vmcs-multiplexing-for-nesting]
+sources:
+  - {title: "NVD: CVE-2019-3887", url: "https://nvd.nist.gov/vuln/detail/CVE-2019-3887"}
+  - {title: "LKML: KVM: x86: nVMX: close leak of L0's x2APIC MSRs (CVE-2019-3887)", url: "https://lkml.iu.edu/hypermail/linux/kernel/1904.0/06997.html"}
+  - {title: "kernel.org ChangeLog-4.19.35 (archived copy)", url: "https://web.archive.org/web/20251207215141/https://cdn.kernel.org/pub/linux/kernel/v4.x/ChangeLog-4.19.35"}
+status: verified

@@ -1,0 +1,12 @@
+title: _IO_2_1_stdout leak
+slug: io-2-1-stdout-leak
+category: primitive
+summary: stdout FILE struct'ını corrupt et; böylece bir sonraki puts/printf bitişik libc memory'sini flush'lar ve ASLR'ı yenmek için bir libc pointer'ı leak eder.
+prerequisites: [relative-read-write, off-by-null-poison-null-byte]
+see_also: [address-leak, file-stream-oriented-programming, house-of-apple, ret2libc]
+sources:
+  - title: "File Stream Oriented Programming: SECCON CTF 2020 (faraz.faith)"
+    url: https://faraz.faith/2020-10-13-FSOP-lazynote/
+  - title: Using IO_FILE to leak libc (Angelboy technique, HackMD)
+    url: https://hackmd.io/@y198/HkR3Bz1-s
+status: verified

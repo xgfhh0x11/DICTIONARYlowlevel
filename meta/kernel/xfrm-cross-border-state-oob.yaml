@@ -1,0 +1,18 @@
+title: xfrm cross-border state OOB (CVE-2017-7184)
+slug: xfrm-cross-border-state-oob
+category: kernel
+platform: linux
+summary: Linux IPsec (XFRM) replay-state güncellemesindeki eksik bir bounds check,
+  CAP_NET_ADMIN yetkisine sahip bir kullanıcının replay state buffer'ının ötesine
+  okuma ve yazma yapmasına izin verir; bildirildiğine göre Pwn2Own 2017'de gösterilmiştir.
+prerequisites: []
+see_also:
+- slab-grooming
+- overlayfs-userns-capability-privesc
+- xfrm-esp-in-tcp-skbfl-shared-frag-privesc
+sources:
+- title: 'oss-sec — CVE-2017-7184: Local privilege escalation in XFRM framework'
+  url: https://seclists.org/oss-sec/2017/q1/694
+- title: SUSE — CVE-2017-7184 advisory
+  url: https://www.suse.com/security/cve/CVE-2017-7184.html
+status: verified

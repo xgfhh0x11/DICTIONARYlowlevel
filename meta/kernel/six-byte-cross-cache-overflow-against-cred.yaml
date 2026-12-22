@@ -1,0 +1,13 @@
+title: Six-byte cross-cache overflow against cred
+slug: six-byte-cross-cache-overflow-against-cred
+category: kernel
+platform: linux
+summary: Küçük (6-byte) bir out-of-bounds write'ı, açık veren object'e komşu bir struct cred page'ini cross-cache grooming yapıp uid'inin düşük byte'larını sıfırlayarak root'a çevir — leak'siz, data-only bir escalation.
+prerequisites: [cross-cache-attack, slab-grooming]
+see_also: [cred-struct-overwrite, page-level-cross-cache-attack, cross-cache-via-pcp-massaging, commit-creds, dirtycred-credential-swap]
+sources:
+  - title: "Reviving Exploits Against Cred Structs — Six Byte Cross Cache Overflow (Will Liu)"
+    url: https://www.willsroot.io/2022/08/reviving-exploits-against-cred-struct.html
+  - title: "corCTF 2022 Cache of Castaways writeup (n132)"
+    url: https://n132.github.io/2024/06/28/Castaways.html
+status: verified

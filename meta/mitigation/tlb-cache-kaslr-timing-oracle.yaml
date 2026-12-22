@@ -1,0 +1,14 @@
+title: TLB/Cache KASLR Timing Oracle
+slug: tlb-cache-kaslr-timing-oracle
+category: mitigation
+summary: Mapped ve unmapped kernel page'leri arasındaki access/fault latency farklarını süreölçerek randomize edilmiş kernel base'i kurtar.
+prerequisites: [kernel-address-space-layout-randomization, address-space-layout-randomization]
+see_also: [kpti, prefetch-side-channel-kaslr-break, prefetch-timing-kaslr-bypass, entrybleed]
+sources:
+  - title: Practical Timing Side Channel Attacks Against Kernel Space ASLR (Hund, Willems, Holz, IEEE S&P 2013)
+    url: https://www.ieee-security.org/TC/SP2013/papers/4977a191.pdf
+  - title: NDSS programme page - Practical Timing Side Channel Attacks Against Kernel Space ASLR
+    url: https://www.ndss-symposium.org/ndss2013/ndss-2013-programme/practical-timing-side-channel-attacks-against-kernel-space-aslr/
+  - title: "Prefetch Side-Channel Attacks: Bypassing SMAP and Kernel ASLR (Gruss et al., CCS 2016)"
+    url: https://gruss.cc/files/prefetch.pdf
+status: verified

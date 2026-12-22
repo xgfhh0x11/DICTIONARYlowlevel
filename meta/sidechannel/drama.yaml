@@ -1,0 +1,19 @@
+title: DRAMA (DRAM Addressing side channel)
+slug: drama
+category: sidechannel
+summary: >-
+  Cross-CPU bir covert channel ve shared-memory gerektirmeyen bir side channel
+  kurmak için paylaşılan, bank başına DRAM row buffer'ını kullan; row hit'ler ile
+  row conflict'leri time'la.
+prerequisites:
+  - dram-bank-row-addressing-reverse-engineering
+see_also:
+  - flush-reload
+  - cache-occupancy-channel
+  - memory-bus-covert-channel
+sources:
+  - title: "DRAMA: Exploiting DRAM Addressing for Cross-CPU Attacks (USENIX Security 2016)"
+    url: https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/pessl
+  - title: "DRAMA paper PDF (arXiv 1511.08756)"
+    url: https://arxiv.org/pdf/1511.08756
+status: verified

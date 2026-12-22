@@ -1,18 +1,18 @@
 title: Glibc Safe-Linking
 slug: glibc-safe-linking
 category: mitigation
-summary: glibc 2.32+ XORs the `fd` pointers in tcache/fastbin singly-linked lists with `(&pos >> 12)`,
-  so an attacker who corrupts a freelist pointer must already know the heap's page address.
+summary: glibc 2.32+ PROTECT_PTR/REVEAL_PTR makroları tcache/fastbin fd pointer'larını (&pos >> 12) ile XOR'lar, böylece freelist-pointer corruption bir heap-address leak gerektirir.
 prerequisites:
-- address-space-layout-randomization
+  - address-space-layout-randomization
 see_also:
-- glibc-tcache-double-free-key
-- pointer-mangling
-- address-space-layout-randomization
-- slab-freelist-hardening
+  - glibc-tcache-double-free-key
+  - pointer-mangling
+  - address-space-layout-randomization
+  - slab-freelist-hardening
+  - info-leak-pointer-leak-aslr-bypass
 sources:
-- title: Safe-Linking — Eliminating a 20-year-old malloc() exploit primitive (Check Point Research)
-  url: https://research.checkpoint.com/2020/safe-linking-eliminating-a-20-year-old-malloc-exploit-primitive/
-- title: 'glibc patch: Add Safe-Linking to fastbins and tcache (libc-alpha)'
-  url: https://sourceware.org/pipermail/libc-alpha/2020-March/112021.html
+  - title: Safe-Linking — Eliminating a 20-year-old malloc() exploit primitive (Check Point Research)
+    url: https://research.checkpoint.com/2020/safe-linking-eliminating-a-20-year-old-malloc-exploit-primitive/
+  - title: "glibc patch: Add Safe-Linking to fastbins and tcache (libc-alpha)"
+    url: https://sourceware.org/pipermail/libc-alpha/2020-March/112021.html
 status: verified

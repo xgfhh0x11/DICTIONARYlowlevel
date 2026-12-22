@@ -1,0 +1,16 @@
+title: "TeeDFuzzer: Fuzzing the Trusted Execution Environment (SMC/syscall fuzzing)"
+slug: teedfuzzer-fuzzing-the-trusted-execution-environment
+category: hypervisor
+summary: TEE Trusted Kernel için, system-call sequence'lerini özel bir Client/Trusted-Application çifti üzerinden süren, analizi secure-world critical path'inin dışına offload ederken OP-TEE'de crash'leri ortaya çıkaran dependency- ve taint-aware bir fuzzer.
+prerequisites:
+  - trust-issues-exploiting-trustzone-tees
+see_also:
+  - teezz-fuzzing-trusted-applications-on-cots-android-devices
+  - the-road-to-qualcomm-trustzone-apps-fuzzing
+  - trustzone-kernel-privilege-escalation
+sources:
+  - title: "TeeDFuzzer: Fuzzing Trusted Execution Environment (Electronics, MDPI, 2025, 14(8):1674)"
+    url: https://www.mdpi.com/2079-9292/14/8/1674
+  - title: "TeeDFuzzer (ResearchGate listing)"
+    url: https://www.researchgate.net/publication/390978292_TeeDFuzzer_Fuzzing_Trusted_Execution_Environment
+status: verified

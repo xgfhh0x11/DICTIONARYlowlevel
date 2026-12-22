@@ -1,0 +1,10 @@
+title: WireTap (DDR4 interposer SGX, 2025)
+slug: wiretap
+category: sidechannel
+summary: Intel SGX'in deterministic DDR4 ciphertext'ini pasif olarak yakalayan ve ciphertext-to-plaintext sözlükleri inşa ederek Quoting Enclave'in ECDSA attestation key'ini recover eden — SGX remote attestation'ı kıran — fiziksel bir memory-bus interposer saldırısı.
+prerequisites: [cipherleaks]
+see_also: [systematic-ciphertext-side-channels-on-sev-snp, cipherleaks, voltpillager, membuster]
+sources:
+  - {title: "TEE.fail / WireTap project site", url: "https://tee.fail/"}
+  - {title: "The Hacker News — WireTap extracts Intel SGX ECDSA key via DDR4 interposer", url: "https://thehackernews.com/2025/10/new-wiretap-attack-extracts-intel-sgx.html"}
+status: verified

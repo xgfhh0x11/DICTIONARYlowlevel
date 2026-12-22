@@ -1,0 +1,23 @@
+title: MTE Tag Brute Force
+slug: mte-tag-brute-force
+category: mitigation
+summary: >-
+  ARM MTE'nin 4-bit tag'i 16 olası değer verir; biri reserve edildiği için pratikte
+  ~15 kullanılabilir kalır, bu yüzden tek bir illegal erişimin tespit edilmeden geçme
+  şansı kabaca 1/15'tir — saldırganların tag'leri tahmin ederek ya da öğrenerek
+  büyütmeye çalıştığı probabilistik limit.
+prerequisites:
+  - arm-memory-tagging-extension
+see_also:
+  - arm-memory-tagging-extension
+  - address-space-layout-randomization
+  - memory-integrity-enforcement-enhanced-mte
+  - mte-as-implemented
+sources:
+  - title: "Project Zero: MTE As Implemented, Part 2 — Mitigation Case Studies"
+    url: https://projectzero.google/2023/08/mte-as-implemented-part-2-mitigation.html
+  - title: "Linux kernel: Memory Tagging Extension (MTE) in AArch64 Linux"
+    url: https://docs.kernel.org/arch/arm64/memory-tagging-extension.html
+  - title: "TikTag: Breaking ARM's Memory Tagging Extension with Speculative Execution"
+    url: https://arxiv.org/html/2406.08719v1
+status: verified

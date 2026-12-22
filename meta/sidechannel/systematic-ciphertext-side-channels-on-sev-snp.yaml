@@ -1,0 +1,10 @@
+title: Systematic Ciphertext Side Channels on SEV-SNP (CVE-2021-46744, AMD-SB-1033)
+slug: systematic-ciphertext-side-channels-on-sev-snp
+category: sidechannel
+summary: AMD SEV(-SNP)'deki deterministic memory encryption, privileged bir host'un sabit guest physical address'lerinde ciphertext değişikliklerini gözlemlemesine ve SNP integrity protection olsa bile secret-dependent plaintext'i çıkarsamasına izin verir.
+prerequisites: [cipherleaks]
+see_also: [cachewarp, heracles-chosen-plaintext-attack-on-amd-sev-snp, sev-step]
+sources:
+  - {title: "A Systematic Look at Ciphertext Side Channels on AMD SEV-SNP (IEEE S&P 2022)", url: "https://yinqian.org/papers/sp22b.pdf"}
+  - {title: "AMD-SB-1033 — Ciphertext Side Channels on AMD SEV", url: "https://vulners.com/amd/AMD-SB-1033"}
+status: verified

@@ -1,0 +1,17 @@
+title: AF_ALG crypto socket attack surface
+slug: af-alg-crypto-socket-attack-surface
+category: kernel
+platform: linux
+summary: AF_ALG (algif) socket ailesi, kernel'in tüm crypto subsystem'ini unprivileged userspace'e açar; bu da karmaşık ve bug açısından zengin, erişilebilir bir attack surface oluşturur.
+prerequisites: []
+see_also:
+  - kmalloc-cache-feng-shui
+  - af-alg-page-cache-write-copy-fail
+sources:
+  - title: "Linux Kernel Crypto API Security: algif_aead Attack Surface (systemshardening)"
+    url: https://www.systemshardening.com/articles/linux/linux-kernel-crypto-api-security/
+  - title: "CVE-2026-31431 'Copy Fail' lets local users gain root in seconds (Sysdig)"
+    url: https://www.sysdig.com/blog/cve-2026-31431-copy-fail-linux-kernel-flaw-lets-local-users-gain-root-in-seconds
+  - title: "CVE-2026-31431 Copy Fail vulnerability enables Linux root privilege escalation (Microsoft Security Blog)"
+    url: https://www.microsoft.com/en-us/security/blog/2026/05/01/cve-2026-31431-copy-fail-vulnerability-enables-linux-root-privilege-escalation/
+status: verified

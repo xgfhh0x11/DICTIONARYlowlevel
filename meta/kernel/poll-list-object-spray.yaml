@@ -1,0 +1,19 @@
+title: poll_list object spray (CoRJail)
+slug: poll-list-object-spray
+category: kernel
+platform: linux
+summary: poll()/ppoll()'un slow path'inde allocate edilen değişken boyutlu struct poll_list'i, next pointer'ı corrupt edildiğinde bir arbitrary-free primitive sağlayan sprayable bir elastic object olarak kötüye kullan (CoRJail Docker escape'i).
+prerequisites:
+  - elastic-objects
+  - slab-grooming
+  - slab-oob-write-via-mount-option-parsing
+see_also:
+  - elastic-objects
+  - setxattr-spray
+  - msg-msg-arbitrary-read-write-object
+  - cross-cache-attack
+  - pipe-buffer-hijack
+sources:
+  - title: "CoRJail: From Null Byte Overflow To Docker Escape Exploiting poll_list Objects In The Linux Kernel (syst3mfailure)"
+    url: https://syst3mfailure.io/corjail/
+status: verified

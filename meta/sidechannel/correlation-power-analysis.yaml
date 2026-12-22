@@ -1,0 +1,17 @@
+title: Correlation Power Analysis
+slug: correlation-power-analysis
+category: sidechannel
+summary: "Ölçülen power trace'lerini her key hypothesis için Hamming-weight/distance tahminleriyle korele ederek bir cryptographic key'i geri çıkarır (Brier, Clavier, Olivier, CHES 2004)."
+prerequisites:
+  - differential-power-analysis
+  - simple-power-analysis
+see_also:
+  - differential-electromagnetic-analysis
+  - template-attack
+  - platypus
+sources:
+  - title: "Brier, Clavier, Olivier — Correlation Power Analysis with a Leakage Model (CHES 2004)"
+    url: https://doi.org/10.1007/978-3-540-28632-5_2
+  - title: "Introduction to Power Analysis — CPA on AES"
+    url: https://coastalwhite.github.io/intro-power-analysis/aes/cpa.html
+status: verified

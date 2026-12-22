@@ -1,0 +1,11 @@
+title: _TOKEN privilege bitmap overwrite (data-only privesc)
+slug: token-privilege-bitmap-overwrite
+category: kernel
+platform: windows
+summary: Tüm access token'ı swap etmek yerine, mevcut _TOKEN içindeki Enabled privilege bitmap'ini flip et; böylece SeDebugPrivilege/SeTcbPrivilege gibi gizli privilege'lar aktif hale gelir — minimal, data-only bir Windows privilege escalation'ı.
+prerequisites: []
+see_also: [commit-creds, cred-struct-overwrite, access-token-theft-via-arbitrary-kernel-r-w, data-only-kernel-exploit-technique-ported-to-24h2, eprocess-token-stealing]
+sources:
+  - {title: "ired.team How kernel exploits abuse tokens for privilege escalation", url: "https://www.ired.team/miscellaneous-reversing-forensics/windows-kernel-internals/how-kernel-exploits-abuse-tokens-for-privilege-escalation"}
+  - {title: "hasherezade Starting with Windows Kernel Exploitation part 3: stealing the Access Token", url: "https://hshrzd.wordpress.com/2017/06/22/starting-with-windows-kernel-exploitation-part-3-stealing-the-access-token/"}
+status: verified

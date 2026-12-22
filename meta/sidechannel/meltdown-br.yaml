@@ -1,0 +1,22 @@
+title: Meltdown-BR
+slug: meltdown-br
+category: sidechannel
+summary: "Bound Range Exceeded (#BR) leak: bir hardware bound check (IA-32 bound ya da Intel MPX) #BR yükselttikten sonra ama exception retire olmadan önceki window'da out-of-bounds secret'ları transient olarak encode eden, exception güdümlü bir bounds-check bypass."
+prerequisites:
+  - flush-reload
+see_also:
+  - meltdown-bnd
+  - meltdown-kernel-memory-read
+  - meltdown-rw
+  - meltdown-pk
+  - spectre
+  - meltdown-us
+sources:
+  - title: "A Systematic Evaluation of Transient Execution Attacks and Defenses (Canella et al., USENIX Security 2019)"
+    url: https://gruss.cc/files/transientsok.pdf
+  - title: "arXiv:1811.05441 — A Systematic Evaluation of Transient Execution Attacks and Defenses"
+    url: https://arxiv.org/abs/1811.05441
+  - title: "transient.fail — classification tree and proofs-of-concept"
+    url: https://transient.fail/
+status: unverified
+# unverified: serializing-instruction mitigation'ın ARM'a genellenmesi Canella et al.'a karşı doğrulanamadı; ARM x86 bound/MPX'i implemente etmez, ARM ibaresi Intel'e daraltıldı.

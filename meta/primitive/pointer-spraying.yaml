@@ -1,0 +1,12 @@
+title: Pointer spraying
+slug: pointer-spraying
+category: primitive
+summary: Heap'i crafted bir pointer'ın (ya da pointer-şekilli bir değerin) birçok kopyasıyla doldurmak, böylece bir out-of-bounds read, UAF ya da dangling reference'ın attacker-kontrollü veriye düşmesi ezici biçimde olası olur.
+prerequisites: [heap-spray, heap-grooming-feng-shui]
+see_also: [use-after-free, controlled-size-allocation, safe-linking-bypass]
+sources:
+  - title: "Heap spraying (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Heap_spraying
+  - title: "Rethinking Misalignment to Raise the Bar for Heap Pointer Corruption (arXiv 1807.01023)"
+    url: https://arxiv.org/pdf/1807.01023
+status: verified

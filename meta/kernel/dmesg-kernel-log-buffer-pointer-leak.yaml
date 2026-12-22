@@ -1,0 +1,22 @@
+title: dmesg / kernel log buffer pointer leak
+slug: dmesg-kernel-log-buffer-pointer-leak
+category: kernel
+platform: linux
+summary: >-
+  KASLR'ı etkisizleştirmek için printk ring buffer'ındaki (dmesg, /dev/kmsg, syslog(2))
+  oops/WARN/BUG register dump'larından ham, hash'lenmemiş kernel adreslerini oku.
+prerequisites: []
+see_also:
+  - proc-kallsyms-symbol-address-leak
+  - proc-modules-and-sys-kernel-notes-kaslr-leak
+  - atyfb-ioctl-padding-byte-stack-infoleak
+sources:
+  - title: "Documentation for /proc/sys/kernel/ (sysctl/kernel.rst)"
+    url: https://www.kernel.org/doc/Documentation/admin-guide/sysctl/kernel.rst
+  - title: "syslog(2) man page"
+    url: https://man7.org/linux/man-pages/man2/syslog.2.html
+  - title: "Bug hunting — The Linux Kernel documentation"
+    url: https://www.kernel.org/doc/html/v5.0/admin-guide/bug-hunting.html
+  - title: "CVE-2018-7273 (floppy show_floppy KASLR leak)"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2018-7273
+status: verified

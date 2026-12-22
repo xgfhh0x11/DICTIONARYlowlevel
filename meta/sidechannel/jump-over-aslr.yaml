@@ -1,0 +1,9 @@
+title: Jump Over ASLR (BTB collision attack)
+slug: jump-over-aslr
+category: sidechannel
+summary: Bir victim'in branch instruction'larının nerede yaşadığını tespit etmek için CPU'nun Branch Target Buffer'ında collision'ları zorlayarak ASLR entropy'sini çökertmeye yetecek kadar address bit'i recover etmek.
+prerequisites: [btb-collision]
+see_also: [branch-target-buffer-poisoning, spectre, prime-probe]
+sources:
+  - {title: "Jump Over ASLR: Attacking Branch Predictors to Bypass ASLR (Evtyushkin, Ponomarev, Abu-Ghazaleh, MICRO 2016)", url: "https://www.cs.binghamton.edu/~dima/micro16.pdf"}
+status: verified

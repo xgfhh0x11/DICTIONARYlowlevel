@@ -1,0 +1,10 @@
+title: House of Cat
+slug: house-of-cat
+category: primitive
+summary: _IO_wfile_jumps üzerinden _IO_wfile_seekoff'a ulaşan modern-glibc FSOP'u; pointer guard'ı yenmeden arbitrary bir call verir.
+prerequisites: [file-stream-oriented-programming, arbitrary-write-primitive]
+see_also: [house-of-apple, house-of-emma, run-exit-handlers-abuse, sigreturn-oriented-programming, fake-vtable, io-vtable-check-bypass, io-wfile-jumps]
+sources:
+  - title: "House_of_cat — Ya0rk の Blog"
+    url: https://ya0rk.github.io/2024/08/01/House-of-cat/
+status: verified

@@ -1,0 +1,20 @@
+title: pipe_buffer ops overwrite data-only attack
+slug: pipe-buffer-ops-overwrite-data-only-attack
+category: kernel
+platform: linux
+summary: Freed/yeniden-spray'lenmiş bir pipe_buffer'ın ops pointer'ını forged bir pipe_buf_operations table'a yeniden yönlendir (ya da bir page UAF zincirle) ki pipe teardown attacker'ın seçtiği davranışı sürsün, kernel kodunu overwrite etmeden.
+prerequisites:
+  - page-uaf
+  - slab-grooming
+  - cross-cache-attack
+see_also:
+  - pipe-buffer-hijack
+  - pipe-buf-operations-hijack
+  - arbitrary-read-write-via-pipe-buffer
+  - kernel-base-leak-via-ops-pointer
+sources:
+  - title: "Some notes on the security properties of the pipe_buffer kernel object (Alexander Popov)"
+    url: https://a13xp0p0v.github.io/2026/04/20/pipe-buffer-experiments.html
+  - title: "pipe_buffer arbitrary read write (Interrupt Labs)"
+    url: https://www.interruptlabs.co.uk/articles/pipe-buffer
+status: verified

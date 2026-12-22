@@ -1,0 +1,14 @@
+title: Fake vtable
+slug: fake-vtable
+category: primitive
+summary: Bir vtable pointer'ını overwrite ederek bir sonraki virtual/handler call'unun attacker koduna dispatch olmasını sağlama.
+prerequisites: [arbitrary-write-primitive]
+see_also: [vtable-hijacking, file-stream-oriented-programming, counterfeit-object-oriented-programming, fake-object, file-vtable-hijack, io-vtable-check-bypass]
+sources:
+  - title: "CTF-Wiki: FSOP / FILE vtable hijack"
+    url: https://ctf-wiki.mahaloz.re/pwn/linux/io_file/fsop/
+  - title: "faraz.faith: FSOP & _IO_str_overflow walkthrough"
+    url: https://faraz.faith/2020-10-13-FSOP-lazynote/
+  - title: "glibc libio/libioP.h — IO_validate_vtable source"
+    url: https://raw.githubusercontent.com/bminor/glibc/master/libio/libioP.h
+status: verified

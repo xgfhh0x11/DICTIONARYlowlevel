@@ -1,0 +1,15 @@
+title: Sequoia size_t-to-int mountinfo path overflow (CVE-2021-33909)
+slug: sequoia-size-t-to-int-symlink-overflow
+category: kernel
+platform: linux
+summary: Linux'un seq_file path handling'indeki bir size_t-to-int dönüşümü, unprivileged bir user'ın çok-gigabyte'lık bir directory path'inin mount entry'sini okuyarak out-of-bounds bir kernel write sürmesine ve local root elde etmesine izin verir.
+prerequisites: [arbitrary-write-primitive, slab-grooming]
+see_also: [commit-creds, slab-freelist-hardening, slab-oob-write-via-mount-option-parsing]
+sources:
+  - title: "Qualys — Sequoia: A Local Privilege Escalation Vulnerability in Linux's Filesystem Layer (CVE-2021-33909)"
+    url: https://blog.qualys.com/vulnerabilities-threat-research/2021/07/20/sequoia-a-local-privilege-escalation-vulnerability-in-linuxs-filesystem-layer-cve-2021-33909
+  - title: "oss-security — CVE-2021-33909: size_t-to-int vulnerability in Linux's filesystem layer"
+    url: https://www.openwall.com/lists/oss-security/2021/07/20/1
+  - title: Sysdig — Mitigating CVE-2021-33909 Sequoia with Falco
+    url: https://www.sysdig.com/blog/cve-2021-33909-sequoia-falco-linux-filesystem
+status: verified

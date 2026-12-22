@@ -1,0 +1,12 @@
+title: musl dlmalloc Unbin Abuse
+slug: musl-dlmalloc-unbin-abuse
+category: primitive
+summary: Bir free chunk'ın prev/next'ini corrupt et, böylece 1.2.1 öncesi musl'un kontrolsüz unbin()'i attacker-controlled bir write yapsın.
+prerequisites: [heap-buffer-overflow, unsafe-unlink]
+see_also: [musl-mallocng-meta-unlink-attack, glibc-safe-linking, arbitrary-write-primitive]
+sources:
+  - title: "musl v1.1.24 source — unbin() in src/malloc/malloc.c"
+    url: https://git.musl-libc.org/cgit/musl/tree/src/malloc/malloc.c?h=v1.1.24
+  - title: "Safe-Linking — Eliminating a 20 year-old malloc() exploit primitive (Check Point Research)"
+    url: https://research.checkpoint.com/2020/safe-linking-eliminating-a-20-year-old-malloc-exploit-primitive/
+status: verified

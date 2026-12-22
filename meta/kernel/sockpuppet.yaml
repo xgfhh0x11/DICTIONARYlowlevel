@@ -1,0 +1,11 @@
+title: SockPuppet (CVE-2019-8605)
+slug: sockpuppet
+category: kernel
+platform: xnu
+summary: XNU in6_pcbdetach() bir dangling ip6_pktopts pointer'ı bırakır - sandbox'tan erişilebilen, kernel R/W'a çevrilebilen ve iOS 12.4'ü jailbreak'lemek için kullanılan bir socket-option use-after-free.
+prerequisites: [use-after-free, heap-grooming-feng-shui]
+see_also: [kernel-task-port, puaf-primitive, mach-port-use-after-free]
+sources:
+  - {title: "Project Zero: SockPuppet — A Walkthrough of a Kernel Exploit for iOS 12.4", url: "https://projectzero.google/2019/12/sockpuppet-walkthrough-of-kernel.html"}
+  - {title: "Project Zero: A survey of recent iOS kernel exploits", url: "https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html"}
+status: verified

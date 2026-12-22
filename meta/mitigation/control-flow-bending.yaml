@@ -1,0 +1,16 @@
+title: Control-Flow Bending (CFB)
+slug: control-flow-bending
+category: mitigation
+summary: Her transfer'in geçerli bir CFG edge'i olduğu ama trace'in benign olarak infeasible olduğu CFI bypass'ı; shadow stack olmadan fully-precise static CFI'nin kırık olduğunu, bir tane olsa bile printf-oriented programming'in Turing-complete olduğunu kanıtlar.
+prerequisites:
+  - clang-cfi
+see_also:
+  - control-jujutsu
+  - printf-oriented-programming
+  - intel-cet-shadow-stack
+sources:
+  - title: "Control-Flow Bending (Carlini et al., USENIX Security 2015)"
+    url: https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-carlini.pdf
+  - title: "Authors' mirror PDF"
+    url: https://nebelwelt.net/files/15SEC.pdf
+status: verified

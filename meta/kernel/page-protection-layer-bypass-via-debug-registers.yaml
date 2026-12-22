@@ -1,0 +1,12 @@
+title: Page Protection Layer (PPL) bypass via debug registers
+slug: page-protection-layer-bypass-via-debug-registers
+category: kernel
+platform: xnu
+summary: PPL-protected physical memory'ye yazmak için undocumented CPU/SoC MMIO debug register'larını istismar ederek Apple'ın hardware page-protection boundary'sini yenmek (Operation Triangulation, CVE-2023-38606).
+prerequisites: [arbitrary-write-primitive, arbitrary-read-primitive]
+see_also: [operation-triangulation-kernel-exploit, page-table-entry-overwrite-for-smep-nx-bypass, arbitrary-physical-mapping-primitive]
+sources:
+  - {title: "Operation Triangulation: The last (hardware) mystery — Securelist", url: "https://securelist.com/operation-triangulation-the-last-hardware-mystery/111669/"}
+  - {title: "Operation Triangulation 37C3 talk — Kaspersky blog", url: "https://www.kaspersky.com/blog/triangulation-37c3-talk/50166/"}
+  - {title: "iPhone Triangulation attack abused undocumented hardware feature — BleepingComputer", url: "https://www.bleepingcomputer.com/news/security/iphone-triangulation-attack-abused-undocumented-hardware-feature/"}
+status: verified

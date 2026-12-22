@@ -1,0 +1,12 @@
+title: Stack buffer overflow
+slug: stack-buffer-overflow
+category: primitive
+summary: "`stack`'te ayrılmış bir `buffer`'ın ötesine yazıp, saved register'ları ve return address'i overwrite ederek control flow'u yönlendirmek."
+prerequisites: []
+see_also: [out-of-bounds-write, return-oriented-programming, ret2libc, stack-pivot, off-by-one-error]
+sources:
+  - title: "CWE-121: Stack-based Buffer Overflow"
+    url: https://cwe.mitre.org/data/definitions/121.html
+  - title: "Aleph One — Smashing the Stack for Fun and Profit (Phrack 49:14)"
+    url: http://phrack.org/issues/49/14.html
+status: verified

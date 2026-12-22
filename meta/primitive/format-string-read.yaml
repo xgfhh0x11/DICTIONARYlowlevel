@@ -1,0 +1,12 @@
+title: Format string read
+slug: format-string-read
+category: primitive
+summary: Stack ve memory leak etmek için attacker-controlled bir format string içinde %x/%p/%s kullan.
+prerequisites: [uncontrolled-format-string]
+see_also: [format-string-write, address-leak, information-leak-memory-disclosure, arbitrary-read-primitive]
+sources:
+  - title: "ir0nstone: Format String"
+    url: https://ir0nstone.gitbook.io/notes/binexp/stack/format-string
+  - title: "OWASP: Format string attack"
+    url: https://owasp.org/www-community/attacks/Format_string_attack
+status: verified

@@ -1,0 +1,17 @@
+title: Disable SMEP via CR4 ROP
+slug: disable-smep-via-cr4-rop
+category: mitigation
+summary: Bir mov cr4, rdi gadget'ına ROP yaparak CR4.SMEP (bit 20) / SMAP (bit 21)'i temizle ve bir ret2usr payload'ını yeniden etkinleştir; CR4 pinning ile etkisizleştirilir.
+prerequisites:
+  - supervisor-mode-execution-prevention
+see_also:
+  - supervisor-mode-execution-prevention
+  - supervisor-mode-access-prevention
+  - dmesg-restrict
+  - ret2usr
+  - page-table-entry-overwrite-for-smep-nx-bypass
+  - pml4-self-reference-entry-kva-shadow-smep-bypass
+sources:
+  - title: "x86/asm: Pin sensitive CR4 bits (Kees Cook, linux-hardening patch)"
+    url: https://patchwork.kernel.org/project/linux-hardening/patch/20190618045503.39105-3-keescook@chromium.org/
+status: verified

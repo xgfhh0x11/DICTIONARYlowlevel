@@ -1,0 +1,21 @@
+title: Emulating Samsung's Baseband for Security Testing (ShannonEE)
+slug: emulating-samsung-s-baseband-for-security-testing
+category: arch
+summary: >-
+  Samsung "Shannon" baseband firmware'ini cihaz dışında boot eden bir
+  re-hosting/emulation ortamı; böylece firmware'in RTOS'u ve protocol stack'leri
+  bir telefon ya da canlı radyo olmadan fuzz'lanıp incelenebilir.
+prerequisites: []
+see_also:
+  - basesafe-baseband-sanitized-fuzzing-through-emulation
+  - firmwire-transparent-dynamic-analysis-for-cellular-baseband
+  - breaking-band-reverse-engineering-and-exploiting-the
+  - basespec-comparative-analysis-of-baseband-software-and
+sources:
+  - title: "Grant Hernandez et al. - Emulating Samsung's Baseband for Security Testing (Black Hat USA 2020)"
+    url: https://i.blackhat.com/USA-20/Wednesday/us-20-Hernandez-Emulating-Samsungs-Baseband-For-Security-Testing.pdf
+  - title: "ShannonEE project (superseded by FirmWire)"
+    url: https://github.com/grant-h/ShannonEE
+  - title: "ShannonBaseband - scripts and plugins for Samsung Shannon"
+    url: https://github.com/grant-h/ShannonBaseband
+status: verified

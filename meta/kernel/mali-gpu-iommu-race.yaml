@@ -1,0 +1,25 @@
+title: Mali GPU IOMMU race (CVE-2022-38181)
+slug: mali-gpu-iommu-race
+category: kernel
+platform: linux
+summary: Arm'ın Mali kbase driver'ında artık kalan bir JIT-eviction use-after-free, freed bir GPU region'ının backing page'lerinin GPU page-table directory'leri olarak yeniden kullanılmasına izin verir ve Pixel 6'da arbitrary physical-memory access ile kernel code execution verir.
+prerequisites:
+  - page-uaf
+  - page-level-cross-cache-attack
+see_also:
+  - mali-gpu-kernel-code-execution
+  - mali-gpu-mte-bypass-kernel-exec
+  - cve-2023-26083-arm-mali-gpu-kernel-pointer-leak
+  - cve-2023-4211-use-after-free-in-arm-mali-gpu-driver
+sources:
+  - title: "GHSL-2022-054: Use-after-free (UAF) in the Arm Mali Kernel driver - CVE-2022-38181"
+    url: https://securitylab.github.com/advisories/GHSL-2022-054_Arm_Mali/
+  - title: "Pwning the all Google phone with a non-Google bug (Man Yue Mo, GitHub Security Lab)"
+    url: https://github.blog/security/vulnerability-research/pwning-the-all-google-phone-with-a-non-google-bug/
+  - title: "github/securitylab - CVE_2022_38181 PoC"
+    url: https://github.com/github/securitylab/tree/main/SecurityExploits/Android/Mali/CVE_2022_38181
+  - title: "Pwning Pixel 6 with a leftover patch - GitHub Security Lab blog"
+    url: https://github.blog/security/vulnerability-research/pwning-pixel-6-with-a-leftover-patch/
+  - title: "Arm Vulnerability Leads to Code Execution, Root on Pixel 6 - SecurityWeek"
+    url: https://www.securityweek.com/arm-vulnerability-leads-to-code-execution-root-on-pixel-6-phones/
+status: verified

@@ -1,0 +1,12 @@
+title: FILE vtable hijack (_IO_validate_vtable bypass)
+slug: file-vtable-hijack
+category: primitive
+summary: Bir FILE'ın vtable'ını legitimate in-range bir jump table'a işaret ettir; böylece glibc'nin _IO_validate_vtable section check'ini geçer, handler'ı ise attacker-controlled ikincil bir call'a ulaşır.
+prerequisites: [file-stream-oriented-programming, arbitrary-write-primitive]
+see_also: [io-vtable-check-bypass, io-str-overflow, io-wfile-jumps, house-of-apple-2, fsop-via-io-list-all-io-flush-all-lockp, fake-vtable, house-of-orange]
+sources:
+  - title: 'FILE Structure Exploitation ("vtable" check bypass) — Dhaval Kapil'
+    url: https://dhavalkapil.com/blogs/FILE-Structure-Exploitation/
+  - title: "Use of IO_FILE under glibc 2.24 — CTF Wiki"
+    url: https://ctf-wiki.mahaloz.re/pwn/linux/io_file/exploit-in-libc2.24/
+status: verified

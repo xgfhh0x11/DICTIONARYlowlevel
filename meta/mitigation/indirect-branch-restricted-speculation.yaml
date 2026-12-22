@@ -1,21 +1,22 @@
 title: Indirect Branch Restricted Speculation
 slug: indirect-branch-restricted-speculation
 category: mitigation
-summary: IBRS is an x86 control (set `IA32_SPEC_CTRL` bit 0) that prevents indirect branches in a more-privileged
-  mode from being controlled by branch predictions trained by less-privileged software, mitigating Spectre
-  v2 (Branch Target Injection).
+summary: Daha ayrıcalıklı bir mode'daki indirect branch'lerin daha az ayrıcalıklı yazılım tarafından eğitilmiş tahminlerle kontrol edilmesini engelleyen x86 kontrolü (IA32_SPEC_CTRL bit 0); Spectre v2'yi (Branch Target Injection) mitige eder; enhanced IBRS bir kez set edilen hardware varyantıdır.
 prerequisites: []
 see_also:
-- enhanced-ibrs
-- indirect-branch-prediction-barrier
-- retpoline
-- single-thread-indirect-branch-predictors
-- retbleed-return-thunk
-- indirect-target-selection-mitigation
-- microcode-mitigations
+  - enhanced-ibrs
+  - indirect-branch-prediction-barrier
+  - retpoline
+  - single-thread-indirect-branch-predictors
+  - rsb-stuffing-rsb-filling
+  - retbleed-return-thunk
+  - indirect-target-selection-mitigation
+  - microcode-mitigations
+  - branch-history-injection
+  - spectre-v2-branch-target-injection
 sources:
-- title: Spectre Side Channels — The Linux Kernel documentation
-  url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
-- title: spectre.rst (kernel.org)
-  url: https://www.kernel.org/doc/Documentation/admin-guide/hw-vuln/spectre.rst
+  - title: "Spectre Side Channels — The Linux Kernel documentation"
+    url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
+  - title: "spectre.rst (kernel.org)"
+    url: https://www.kernel.org/doc/Documentation/admin-guide/hw-vuln/spectre.rst
 status: verified

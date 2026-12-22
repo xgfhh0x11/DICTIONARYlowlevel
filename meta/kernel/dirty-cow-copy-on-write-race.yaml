@@ -1,0 +1,14 @@
+title: Dirty COW copy-on-write race (CVE-2016-5195)
+slug: dirty-cow-copy-on-write-race
+category: kernel
+alias_of: dirty-cow-memory-management-lpe
+platform: linux
+summary: Copy-on-write fault path'indeki bir race, unprivileged bir process'in read-only bir private mapping üzerinden backing file'ın page cache'ine yazmasına izin verir.
+prerequisites: []
+see_also: [dirty-cow-memory-management-lpe]
+sources:
+  - title: "Dirty COW (CVE-2016-5195)"
+    url: https://dirtycow.ninja/
+  - title: "Dirty COW VulnerabilityDetails wiki"
+    url: https://github.com/dirtycow/dirtycow.github.io/wiki/VulnerabilityDetails
+status: verified

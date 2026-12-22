@@ -1,0 +1,12 @@
+title: RemoteFX vGPU shader guest-to-host RCE (CVE-2020-1032)
+slug: remotefx-vgpu-shader-guest-to-host-rce
+category: hypervisor
+summary: "Bir Hyper-V guest'inden RemoteFX vGPU üzerinden geçirilen hazırlanmış bir shader, host'ta yetersiz validation ile işlenir ve guest-to-host remote code execution'a izin verir — Microsoft'u feature'ı kaldırmaya götüren mimari bir kusurun parçası."
+prerequisites: [hyper-v-input-validation-guest-to-host-rce]
+see_also: [hyper-v-guest-to-host-rce, amd-atidxx64-pixel-shader-type-confusion-vmware-guest-to, vmware-svga-3d-shader-heap-buffer-overflow, vmware-shader-translator-out-of-bounds-read]
+sources:
+  - {title: "Microsoft Security Update Guide — CVE-2020-1032", url: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-1032"}
+  - {title: "Microsoft KB4570006 — Update to disable and remove the RemoteFX vGPU component in Windows", url: "https://support.microsoft.com/en-us/topic/kb4570006-update-to-disable-and-remove-the-remotefx-vgpu-component-in-windows-bbdf1531-7188-2bf4-0de6-641de79f09d2"}
+  - {title: "NVD — CVE-2020-1040 (related RemoteFX vGPU RCE)", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-1040"}
+  - {title: "Tenable — Microsoft Hyper-V RemoteFX vGPU Multiple Vulnerabilities", url: "https://www.tenable.com/plugins/nessus/162570"}
+status: verified

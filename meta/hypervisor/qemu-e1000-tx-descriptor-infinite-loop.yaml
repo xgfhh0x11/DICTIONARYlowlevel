@@ -1,0 +1,11 @@
+title: QEMU e1000 TX-descriptor infinite loop (CVE-2021-20257)
+slug: qemu-e1000-tx-descriptor-infinite-loop
+category: hypervisor
+summary: "Invalid field değerlerine sahip malformed e1000 transmit descriptor'ları, QEMU'nun process_tx_desc'inde aritmetik bir underflow tetikler, sonsuza dek döngüye girip host CPU'sunu tüketir — guest-to-host bir denial of service."
+prerequisites: []
+see_also: [qemu-e1000-large-packet-buffer-overflow, qemu-e1000-e1000-receive-iov-stack-buffer-overflow, qemu-coldfire-fec-infinite-loop, qemu-lsi53c895a-scsi-infinite-loop, qemu-nic-loopback-dma-reentrancy-infinite-loop]
+sources:
+  - {title: "NVD — CVE-2021-20257", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-20257"}
+  - {title: "Red Hat Bugzilla #1930087", url: "https://bugzilla.redhat.com/show_bug.cgi?id=1930087"}
+  - {title: "Upstream QEMU fix commit 3de46e6f", url: "https://gitlab.com/qemu-project/qemu/-/commit/3de46e6fc489c52c9431a8a832ad8170a7569bd8"}
+status: verified

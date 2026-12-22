@@ -1,0 +1,10 @@
+title: House of Corrosion
+slug: house-of-corrosion
+category: primitive
+summary: global_max_fast üzerinde bir unsorted-bin attack ile leak'siz bir write-after-free'den shell'e; fastbin free'lerini kontrollü write'lara çevirir.
+prerequisites: [unsorted-bin-attack, use-after-free]
+see_also: [house-of-orange, fastbin-dup, file-stream-oriented-programming, partial-pointer-overwrite-aslr-bypass, io-file-jumps, one-gadget, unsafe-unlink]
+sources:
+  - title: "House-of-Corrosion README — CptGibbon/House-of-Corrosion"
+    url: https://github.com/CptGibbon/House-of-Corrosion/blob/master/README.md
+status: verified

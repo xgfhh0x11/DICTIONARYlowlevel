@@ -1,0 +1,12 @@
+title: "Branch Shadowing (SGX BPU)"
+slug: branch-shadowing
+category: sidechannel
+summary: SGX, enclave exit'te branch history'yi temizlemediği için, saldırgan enclave branch'lerini aynı virtual address'lerde shadow'layabilir ve her branch'in taken/not-taken sonucunu paylaşılan branch-prediction unit'inden okuyabilir.
+prerequisites: [branch-target-buffer-poisoning, sgx-step-single-stepping]
+see_also: [bluethunder, branchscope, controlled-channel-attack, sgx-step-single-stepping]
+sources:
+  - title: "Inferring Fine-grained Control Flow Inside SGX Enclaves with Branch Shadowing (USENIX Security 2017)"
+    url: https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/lee-sangho
+  - title: "Preprint (arXiv:1611.06952)"
+    url: https://arxiv.org/abs/1611.06952
+status: verified

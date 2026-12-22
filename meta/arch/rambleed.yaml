@@ -1,0 +1,12 @@
+title: RAMBleed
+slug: rambleed
+category: arch
+summary: Rowhammer'ı bir read side channel'a çevirmek; victim'in secret bit'lerini saldırganın kendi komşu row'larındaki flip'lerin data-dependent yönünden çıkarsamak.
+prerequisites: [memory-templating, double-sided-rowhammer]
+see_also: [flip-feng-shui, mayhem, phys-feng-shui, rowhammer]
+sources:
+  - title: "RAMBleed: Reading Bits in Memory Without Accessing Them (IEEE S&P 2020)"
+    url: https://rambleed.com/docs/20190603-rambleed-web.pdf
+  - title: "RAMBleed (author PDF, Yarom)"
+    url: https://yuval.yarom.org/pdfs/KwongGGY20.pdf
+status: verified

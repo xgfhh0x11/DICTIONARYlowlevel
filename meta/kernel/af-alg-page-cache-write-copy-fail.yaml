@@ -1,0 +1,13 @@
+title: AF_ALG page-cache write Copy Fail (CVE-2026-31431)
+slug: af-alg-page-cache-write-copy-fail
+category: kernel
+platform: linux
+summary: Kernel'in authencesn AEAD path'indeki bir logic flaw, unprivileged bir kullanıcının AF_ALG + splice() üzerinden, okunabilir herhangi bir dosyanın page cache'ine deterministik 4-byte'lık bir write bırakmasına izin verir — bir setuid binary'sinin cache'lenmiş page'lerini bozarak root elde etmek için.
+prerequisites: [af-alg-crypto-socket-attack-surface]
+see_also: [dirty-pipe-page-cache-write, page-cache-write-dirty-frag]
+sources:
+  - {title: "Wiz Copy Fail (CVE-2026-31431) Linux privilege escalation", url: "https://www.wiz.io/blog/copyfail-cve-2026-31431-linux-privilege-escalation-vulnerability"}
+  - {title: "Sysdig CVE-2026-31431 Copy Fail lets local users gain root in seconds", url: "https://www.sysdig.com/blog/cve-2026-31431-copy-fail-linux-kernel-flaw-lets-local-users-gain-root-in-seconds"}
+  - {title: "Microsoft Security Blog CVE-2026-31431 Copy Fail", url: "https://www.microsoft.com/en-us/security/blog/2026/05/01/cve-2026-31431-copy-fail-vulnerability-enables-linux-root-privilege-escalation/"}
+  - {title: "CERT-EU advisory 2026-005 High Vulnerability in the Linux Kernel (Copy Fail)", url: "https://cert.europa.eu/publications/security-advisories/2026-005/"}
+status: verified

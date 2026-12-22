@@ -1,0 +1,16 @@
+title: Xen linear pagetable recursion (CVE-2017-15595)
+slug: xen-linear-pagetable-recursion
+category: hypervisor
+summary: Xen XSA-240 / CVE-2017-15595 — bir PV guest aynı seviyedeki çok sayıda linear page table'ı üst üste yığar; böylece hypervisor teardown recurse eder, Xen stack'ini overflow eder ve host'u crash eder (DoS).
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-linear-pagetable-refcount-reset-on-resume
+  - xen-pv-unbounded-pagetable-iteration-dos
+  - xen-restartable-pv-type-change-privesc
+sources:
+  - title: "Xen Security Advisory 240 — Unlimited recursion in linear pagetable de-typing"
+    url: https://xenbits.xen.org/xsa/advisory-240.html
+  - title: "NVD - CVE-2017-15595"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2017-15595
+status: verified

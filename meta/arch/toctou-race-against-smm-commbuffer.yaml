@@ -1,0 +1,12 @@
+title: TOCTOU race against SMM CommBuffer (VU#434994)
+slug: toctou-race-against-smm-commbuffer
+category: arch
+summary: Birçok SMI handler CommBuffer'ı bir kez doğrular ve ardından onu external pointer'dan yeniden okur; handler'la yarışan bir saldırgan, validation'ı yenmek için veriyi check ile use arasında değiştirebilir.
+prerequisites: [commbuffer-smm-pointer-not-in-smram]
+see_also: [commbuffer-smm-pointer-not-in-smram, toctou-smm-via-dma, smram-write-via-smm-memory-corruption, ringhopper-smm-arbitrary-code-execution, smm-callout]
+sources:
+  - title: "VU#434994 — Multiple race conditions due to TOCTOU flaws in various UEFI Implementations (CERT/CC)"
+    url: https://kb.cert.org/vuls/id/434994
+  - title: "NCC Group — A Race to Report a TOCTOU: Analysis of a Bug Collision in Intel SMM"
+    url: https://www.nccgroup.com/research-blog/a-race-to-report-a-toctou-analysis-of-a-bug-collision-in-intel-smm/
+status: verified

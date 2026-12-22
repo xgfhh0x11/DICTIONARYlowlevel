@@ -1,0 +1,17 @@
+title: CPU errata probing for VM detection
+slug: cpu-errata-probing-for-vm-detection
+category: hypervisor
+summary: CPU errata, LBR/TSC/MSR corner case'leri ve model-specific quirk'leri exercise
+  ederek virtualization'ı saptamak; hypervisor/emulator'ların kusurlu reprodüksiyonu
+  gerçek silikondan behavioral divergence açığa çıkarır.
+prerequisites: []
+see_also:
+- cpuid-hypervisor-present-bit-detection
+- rdtsc-timing-detection
+- generic-vmm-fingerprinting
+- red-pill
+- tsc-offset-tsc-scaling-emulation
+sources:
+- title: http://www.c7zero.info/stuff/source-seattle-2015-generic_vmm_fingerprinting.pdf
+  url: http://www.c7zero.info/stuff/source-seattle-2015-generic_vmm_fingerprinting.pdf
+status: verified

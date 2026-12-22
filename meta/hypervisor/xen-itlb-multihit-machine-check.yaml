@@ -1,0 +1,16 @@
+title: Xen iTLB-multihit machine check (CVE-2018-12207)
+slug: xen-itlb-multihit-machine-check
+category: hypervisor
+summary: Xen XSA-304 / CVE-2018-12207 — bir HVM/PVH guest, uncorrectable bir machine check zorlayıp host'u crash etmek için bir Intel iTLB-multihit erratum'unu (executable bir superpage'de TLB flush olmadan page-size değişimi) suistimal eder.
+prerequisites:
+  - ept-violation-handling
+see_also:
+  - xen-non-atomic-ept-pte-modification-race
+  - xen-superpage-coalesce-race-write-to-freed
+  - altp2m-views
+sources:
+  - title: "Xen Security Advisory 304 (CVE-2018-12207) — Machine check error on page size change"
+    url: https://xenbits.xen.org/xsa/advisory-304.html
+  - title: "NVD - CVE-2018-12207"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2018-12207
+status: verified

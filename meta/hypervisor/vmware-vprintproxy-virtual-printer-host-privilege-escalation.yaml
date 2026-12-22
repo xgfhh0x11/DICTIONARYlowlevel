@@ -1,0 +1,14 @@
+title: VMware vprintproxy virtual printer host privilege escalation (CVE-2015-3650)
+slug: vmware-vprintproxy-virtual-printer-host-privilege-escalation
+category: hypervisor
+summary: vmware-vmx.exe'nin virtual-printer helper'ı vprintproxy.exe'yi geçersiz (NULL) bir DACL ile spawn ettiği bir host-local privilege escalation; düşük yetkili herhangi bir host kullanıcısının bir thread inject edip başlatan kullanıcının yetkileriyle kod çalıştırmasına izin verir; Workstation 10.0.7 / 11.1.1'de düzeltildi.
+prerequisites: []
+see_also:
+  - vmware-workstation-guest-to-host-rce
+  - vmware-tools-aria-operations-local-privilege-escalation
+sources:
+  - {title: "LRQA Nettitude Labs: VMware Multiple Products Privilege Escalation (CVE-2015-3650)", url: "https://www.lrqa.com/en/cyber-labs/vmware-multiple-products-privilege-escalation/"}
+  - {title: "Tenable: CVE-2015-3650", url: "https://www.tenable.com/cve/CVE-2015-3650"}
+  - {title: "GitHub Advisory Database: GHSA-c3fp-4gq7-m24g (CVE-2015-3650)", url: "https://github.com/advisories/GHSA-c3fp-4gq7-m24g"}
+  - {title: "MITRE: CVE-2015-3650", url: "https://cve.mitre.org/cgi-bin/cvename.cgi?name=2015-3650"}
+status: verified

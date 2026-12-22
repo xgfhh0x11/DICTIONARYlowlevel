@@ -1,0 +1,17 @@
+title: IA32_LSTAR MSR write interception (syscall MSR hook)
+slug: ia32-lstar-msr-write-interception
+category: hypervisor
+summary: Guest'in IA32_LSTAR (0xC0000082) yazmalarını VMCS MSR bitmap üzerinden trap'leyerek hypervisor'ın syscall entry point'ini gözlemlemesi ve kernel base'i anchor'layabilmesi.
+prerequisites:
+  - msr-bitmap-interception
+  - vm-exit-handler-interception
+see_also:
+  - syscall-hooking-via-ept
+  - memory-introspection
+  - hypervisor-memory-introspection
+sources:
+  - title: "Hypervisor From Scratch – Part 8 (Rayanfam)"
+    url: https://rayanfam.com/topics/hypervisor-from-scratch-part-8/
+  - title: "Hypervisors for Memory Introspection and Reverse Engineering (secret club)"
+    url: https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html
+status: verified

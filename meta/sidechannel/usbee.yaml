@@ -1,0 +1,21 @@
+title: USBee
+slug: usbee
+category: sidechannel
+summary: >-
+  Değiştirilmemiş bir USB cihazını, data bus'ına özel hazırlanmış byte
+  stream'leri yazarak kısa menzilli bir RF verici'ye dönüştür — donanım
+  implant'ı olmadan air-gapped bir host'tan veri exfiltrate et.
+prerequisites: []
+see_also:
+  - airhopper
+  - gsmem
+  - magneto
+  - screaming-channels
+  - air-fi
+  - diskfiltration
+sources:
+  - title: "USBee: Air-Gap Covert-Channel via Electromagnetic Emission from USB (Guri, Monitz, Elovici — PST 2016)"
+    url: https://arxiv.org/abs/1608.08397
+  - title: "USBee — Ben-Gurion University Cyber Security Center"
+    url: https://cyber.bgu.ac.il/usbee-air-gap-covert-channel-via-electromagnetic-emission-from-usb/
+status: verified

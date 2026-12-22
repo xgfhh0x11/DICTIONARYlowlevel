@@ -1,0 +1,13 @@
+title: VirtualBox Core improper privilege management (CVE-2024-21121)
+slug: virtualbox-core-improper-privilege-management
+category: hypervisor
+summary: VirtualBox Core'da bir improper-privilege-management açığı (CWE-269), low-privileged lokal bir user'ın privilege sınırının ötesinde VirtualBox'a erişilebilir data okumasına izin verir.
+prerequisites: []
+see_also:
+  - virtualbox-core-info-disclosure
+  - virtualbox-core-takeover
+  - virtualbox-core-privilege-escalation
+sources:
+  - title: NVD — CVE-2024-21121
+    url: https://nvd.nist.gov/vuln/detail/CVE-2024-21121
+status: verified

@@ -1,0 +1,22 @@
+title: eBPF JIT spray
+slug: ebpf-jit-spray
+category: kernel
+platform: linux
+summary: >-
+  Native shellcode'u bir BPF program'ının immediate sabitlerine encode et ki JIT onları
+  executable kernel belleğine yayımlasın; constant blinding (net.core.bpf_jit_harden) ile
+  azaltılır.
+prerequisites: []
+see_also:
+  - bpf-jit-spray
+  - ebpf-verifier-abuse
+  - android-binder-ret2bpf-uaf
+  - bpf-probe-read-arbitrary-kernel-memory-read
+sources:
+  - title: "Generic constant blinding commit 4f3446bb809f"
+    url: https://github.com/torvalds/linux/commit/4f3446bb809f20ad56cadf712e6006815ae7a8f9
+  - title: "Randomization Can't Stop BPF JIT Spray (Reshetova et al., Black Hat EU 2016)"
+    url: https://www.blackhat.com/docs/eu-16/materials/eu-16-Reshetova-Randomization-Can't-Stop-BPF-JIT-Spray-wp.pdf
+  - title: "KSPP study: BPF hardening"
+    url: https://samsung.github.io/kspp-study/bpf.html
+status: verified

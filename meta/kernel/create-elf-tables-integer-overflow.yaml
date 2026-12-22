@@ -1,0 +1,13 @@
+title: create_elf_tables integer overflow (CVE-2018-14634)
+slug: create-elf-tables-integer-overflow
+category: kernel
+platform: linux
+summary: Linux kernel'inin create_elf_tables() fonksiyonundaki, exec stack-pointer matematiğini tersine çeviren ve root elde etmek için bir SUID process'in initial stack'ini corrupt eden bir integer overflow ("Mutagen Astronomy").
+prerequisites: [integer-overflow-to-buffer-overflow]
+see_also: [commit-creds, integer-overflow-wraparound, stack-clash]
+sources:
+  - title: "Mutagen Astronomy (CVE-2018-14634) — Qualys advisory"
+    url: "https://www.qualys.com/2018/09/25/cve-2018-14634/mutagen-astronomy-integer-overflow-linux-create_elf_tables-cve-2018-14634.txt"
+  - title: "Full Disclosure: Integer overflow in Linux's create_elf_tables()"
+    url: "https://seclists.org/fulldisclosure/2018/Sep/54"
+status: verified

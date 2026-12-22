@@ -1,0 +1,17 @@
+title: Linux KVM memslot deletion use-after-free (CVE-2020-36313)
+slug: linux-kvm-memslot-deletion-use-after-free
+category: hypervisor
+summary: "KVM dynamic memslot allocation'ı, memslot deletion'da bayat bir last-used (LRU) cache index'i bırakır (CVE-2020-36313) ve memslot array'i ararken bir out-of-range / use-after-free read'e neden olur."
+prerequisites:
+  - use-after-free
+see_also:
+  - buffer-over-read
+  - linux-kvm-lapic-incomplete-cleanup-on-vcpu-init
+  - linux-kvm-nested-vmx-preemption-timer-uaf
+  - linux-kvm-vm-pfnmap-ro-check-page-free
+sources:
+  - title: "NVD — CVE-2020-36313"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-36313
+  - title: "Ubuntu Security — CVE-2020-36313"
+    url: https://ubuntu.com/security/CVE-2020-36313
+status: verified

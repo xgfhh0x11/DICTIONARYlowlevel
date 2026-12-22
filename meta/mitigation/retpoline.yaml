@@ -1,16 +1,17 @@
 title: Retpoline
 slug: retpoline
 category: mitigation
-summary: 'Google''s "return trampoline": rewrite every indirect `call`/`jmp` so the CPU''s speculative
-  path is captured in a `pause`/`lfence` loop instead of following a poisoned BTB target — defeating Spectre
-  v2 branch target injection.'
-prerequisites: []
+summary: "Google'ın \"return trampoline\"i — her indirect call/jmp'i yeniden yaz ki CPU'nun spekülatif yolu, zehirlenmiş bir BTB hedefini takip etmek yerine bir pause/lfence loop'unda yakalansın; Spectre v2 branch target injection'ını yener."
+prerequisites:
+  - spectre-v2-branch-target-injection
+  - branch-target-buffer-poisoning
 see_also:
-- retbleed-return-thunk
-- enhanced-ibrs
+  - retbleed-return-thunk
+  - enhanced-ibrs
+  - rsb-stuffing-rsb-filling
 sources:
-- title: 'Retpoline: a software construct for preventing branch-target-injection (Google; arşiv kopyası)'
-  url: https://web.archive.org/web/20191220152200/https://support.google.com/faqs/answer/7625886
-- title: Spectre Side Channels — The Linux Kernel admin guide
-  url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
+  - title: "Retpoline: a software construct for preventing branch-target-injection (Google; arşiv kopyası)"
+    url: https://web.archive.org/web/20191220152200/https://support.google.com/faqs/answer/7625886
+  - title: "Spectre Side Channels — The Linux Kernel admin guide"
+    url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
 status: verified

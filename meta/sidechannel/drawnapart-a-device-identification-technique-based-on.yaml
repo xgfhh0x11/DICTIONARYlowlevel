@@ -1,0 +1,10 @@
+title: "DRAWNAPART: A Device Identification Technique based on Remote GPU Fingerprinting"
+slug: drawnapart-a-device-identification-technique-based-on
+category: sidechannel
+summary: Bir GPU'nun execution unit'leri arasındaki minik üretim hızı varyasyonları, unprivileged WebGL'den ölçülebilen, cihaz başına kararlı bir fingerprint oluşturur.
+prerequisites: []
+see_also: [website-fingerprinting, webgpu-spy, gpu-cache-side-channel-attack, hot-pixels-frequency-power-and-temperature-attacks-on-gpus]
+sources:
+  - {title: "DRAWN APART: A Device Identification Technique based on Remote GPU Fingerprinting (NDSS 2022)", url: "https://www.ndss-symposium.org/ndss-paper/drawn-apart-a-device-identification-technique-based-on-remote-gpu-fingerprinting/"}
+  - {title: "DrawnApart paper PDF (arXiv:2201.09956)", url: "https://arxiv.org/pdf/2201.09956"}
+status: verified

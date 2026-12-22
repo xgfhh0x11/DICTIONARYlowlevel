@@ -1,0 +1,16 @@
+title: UEFI firmware implant (CosmicStrand)
+slug: uefi-firmware-implant
+category: mitigation
+summary: Bir kernel payload'u inject etmek için boot-services ve Windows loader chain'ini hook'layan firmware-resident bir UEFI rootkit; OS reinstall'larını ve disk değişimini atlatır.
+prerequisites: []
+see_also:
+  - uefi-firmware-implant-in-spi-flash
+  - intel-boot-guard-bypass-key-leak
+  - secure-boot-bypass
+  - spi-flash-bios-write-protection-misconfig
+  - blacklotus-secure-boot-bypass
+  - boot-guard-toctou-vulnerability
+  - early-boot-dma-attack-on-uefi
+sources:
+  - {title: "CosmicStrand: the discovery of a sophisticated UEFI firmware rootkit — Kaspersky Securelist", url: "https://securelist.com/cosmicstrand-uefi-firmware-rootkit/106973/"}
+status: verified

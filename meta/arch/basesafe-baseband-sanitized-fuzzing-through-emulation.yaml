@@ -1,0 +1,17 @@
+title: "BaseSAFE: Baseband SAnitized Fuzzing through Emulation"
+slug: basesafe-baseband-sanitized-fuzzing-through-emulation
+category: arch
+summary: BaseSAFE, closed-source MediaTek baseband kodunu Unicorn içinde rehost eder, AFL++ ile sürer ve heap overflow'ları cihaz dışında ortaya çıkarmak için sanitizing yapan bir drop-in heap allocator ekler.
+prerequisites: []
+see_also:
+  - baseband-attacks-remote-exploitation-of-memory-corruptions
+  - basebanheimer-now-i-am-become-death-the-destroyer-of-chains
+  - firmwire-transparent-dynamic-analysis-for-cellular-baseband
+sources:
+  - title: "BaseSAFE: Baseband SAnitized Fuzzing through Emulation - WiSec '20 (PDF)"
+    url: https://wisec2020.ins.jku.at/proceedings/wisec20-134.pdf
+  - title: "arXiv:2005.07797 - BaseSAFE: Baseband SAnitized Fuzzing through Emulation"
+    url: https://arxiv.org/abs/2005.07797
+  - title: "fgsect/BaseSAFE - GitHub"
+    url: https://github.com/fgsect/BaseSAFE
+status: verified

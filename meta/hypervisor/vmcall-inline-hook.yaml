@@ -1,0 +1,18 @@
+title: VMCALL inline hook (VM-exit trigger gadget)
+slug: vmcall-inline-hook
+category: hypervisor
+summary: Hook'lanan site'a bir VMCALL yerleştiren ve yürütmenin hypervisor'a bir VM-exit'i zorlamasını sağlayan, hook'u VMX root'ta servis edip MTF single-step ile devam eden bir inline hook.
+prerequisites:
+  - vm-exit-handler-interception
+see_also:
+  - ept-based-stealth-hooking
+  - syscall-hooking-via-ept
+  - hyper-breakpoint
+  - vm-exit-latency-fingerprinting
+  - ept-switch-single-step
+  - execute-only-ept-page
+  - vmmcall-intercept
+sources:
+  - title: "HyperDbg Documentation — !vmcall (hook hypercalls)"
+    url: https://docs.hyperdbg.org/commands/extension-commands/vmcall
+status: verified

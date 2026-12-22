@@ -1,0 +1,20 @@
+title: MicroScope
+slug: microscope
+category: sidechannel
+summary: "Bir microarchitectural replay saldırısı (Skarlatos vd., ISCA 2019, UIUC): güvenilmeyen bir OS/hypervisor, page fault'ları kullanarak bir kurbanın transient instruction window'unu keyfi sayıda deterministik olarak replay eder ve aksi takdirde tek-atış ya da gürültülü bir side channel'ı neredeyse kusursuz birine dönüştürerek gürültüsünü temizler."
+prerequisites:
+  - flush-reload
+  - prime-probe
+see_also:
+  - controlled-channel-attack
+  - sgx-step-single-stepping
+  - pigeonhole-page-fault-sequence-attack
+  - spectre
+sources:
+  - title: "MicroScope: Enabling Microarchitectural Replay Attacks (Skarlatos et al., ISCA 2019)"
+    url: https://www.cs.cmu.edu/~dskarlat/publications/top_microscope.pdf
+  - title: "MicroScope kernel module (dskarlatos/MicroScope, GitHub)"
+    url: https://github.com/dskarlatos/MicroScope
+  - title: "Publication record — Illinois Experts (DOI 10.1145/3307650.3322228)"
+    url: https://experts.illinois.edu/en/publications/microscope-enabling-microarchitectural-replay-attacks/
+status: verified

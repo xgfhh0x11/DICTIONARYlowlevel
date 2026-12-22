@@ -1,0 +1,18 @@
+title: virtio-snd uncontrolled heap overflow to hypervisor escape
+slug: virtio-snd-uncontrolled-heap-overflow-to-hypervisor-escape
+category: hypervisor
+summary: Bir virtio-snd iovec underflow'unu ve bounds mismatch'ini uncontrolled bir glibc heap overflow'una zincirleyen, QEMU'da RIP kontrolüne groom edilmiş bir guest-to-host escape (CVE-2024-7730).
+prerequisites:
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+see_also:
+  - qemu-virtio-snd-heap-buffer-overflow
+  - qemu-virtio-blk-scsi-handling-heap-overflow
+  - venom
+  - heap-grooming-feng-shui
+  - tcache-poisoning
+sources:
+  - title: "osec.io — From virtio-snd 0-Day to Hypervisor Escape"
+    url: https://osec.io/blog/2026-03-17-virtio-snd-qemu-hypervisor-escape/
+  - title: "Red Hat Bugzilla — CVE-2024-7730 virtio-snd heap buffer overflow"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2024-7730
+status: verified

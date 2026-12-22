@@ -1,0 +1,13 @@
+title: nf_tables UAF and double-free leading to LPE (CVE-2024-26808/26925)
+slug: nf-tables-uaf-leads-to-lpe
+category: kernel
+platform: linux
+summary: 2024'ten iki netfilter UAF'i - bir inet/ingress basechain hook'unda eski bir net_device pointer'ı (CVE-2024-26808) ve GC sequence penceresi içinde serbest bırakılan bir commit_mutex (async-GC double free'ye neden olur, CVE-2024-26925) - ikisi de CAP_NET_ADMIN ile erişilebilir ve root'a exploit edilebilir.
+prerequisites: [page-uaf]
+see_also: [nf-tables-oob-write, core-pattern-overwrite-privesc, nft-object-cross-table-reference-uaf, netfilter-nf-tables-hardened-exploitation, netfilter-nf-tables-cve-2024-26925-abort-race]
+sources:
+  - {title: "Google kernelCTF: CVE-2024-26808 Netfilter UAF leads to LPE", url: "https://github.com/google/security-research/blob/master/pocs/linux/kernelctf/CVE-2024-26808_cos/docs/exploit.md"}
+  - {title: "oss-security: CVE-2024-26925 locking issue in nf_tables_abort()", url: "https://www.openwall.com/lists/oss-security/2024/05/07/6"}
+  - {title: "Ubuntu security: CVE-2024-26925", url: "https://ubuntu.com/security/CVE-2024-26925"}
+  - {title: "Red Hat — RHSA-2024:5257 (CVE-2024-26808)", url: "https://access.redhat.com/errata/RHSA-2024:5257"}
+status: verified

@@ -1,0 +1,14 @@
+title: ret2csu
+slug: ret2csu
+category: primitive
+summary: Sıradan pop rdi/rsi/rdx gadget'ları kıt olduğunda, compiler-emitted __libc_csu_init universal gadget'ını System V argument register'larını (rdi/rsi/rdx) yüklemek ve kontrollü bir call yapmak için reuse et.
+prerequisites: []
+see_also: [ret2libc, ret2syscall, virtualprotect-mprotect-via-rop, ret2dlresolve, ret2plt-aslr-bypass]
+sources:
+  - title: "ROP Emporium - ret2csu challenge"
+    url: https://ropemporium.com/challenge/ret2csu.html
+  - title: "ROP Emporium ret2csu writeup (meowmeowxw)"
+    url: https://meowmeowxw.gitlab.io/wargame/rop-emporium/7-ret2csu/
+  - title: "HackTricks - Ret2csu"
+    url: https://book.hacktricks.wiki/en/binary-exploitation/rop-return-oriented-programing/ret2csu.html
+status: verified

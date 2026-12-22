@@ -1,0 +1,10 @@
+title: Windows LFH FreeEntryOffset overwrite
+slug: windows-lfh-freeentryoffset-overwrite
+category: primitive
+summary: Win8 öncesi bir LFH block'unun içindeki encoded FreeEntryOffset next-free cursor'ını overwrite ederek, o bucket'tan yapılan bir sonraki allocation'ı attacker'ın seçtiği, üst üste binen bir slot'a yönlendirmek.
+prerequisites: [low-fragmentation-heap, lfh-bucket-grooming, heap-buffer-overflow]
+see_also: [windows-lfh-blockstride-firstallocationoffset-corruption, lfh-userblocks-manipulation, overlapping-chunks, segment-heap]
+sources:
+  - {title: "Low-fragmentation Heap — Microsoft Learn", url: "https://learn.microsoft.com/en-us/windows/win32/memory/low-fragmentation-heap"}
+  - {title: "Understanding the Low Fragmentation Heap — Chris Valasek (Black Hat USA 2010)", url: "https://www.illmatics.com/Understanding_the_LFH.pdf"}
+status: verified

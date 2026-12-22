@@ -1,0 +1,13 @@
+title: modprobe_path overwrite
+slug: modprobe-path-overwrite
+category: kernel
+platform: linux
+summary: Use a kernel arbitrary write to replace the writable modprobe_path global with the path to an attacker-controlled script, then trigger module auto-loading so the kernel executes that script as root.
+prerequisites: [proc-kallsyms-symbol-address-leak]
+see_also: [call-usermodehelper-privesc, core-pattern-overwrite-privesc, commit-creds, kernel-base-leak-via-ops-pointer, arbitrary-read-write-via-pipe-buffer]
+sources:
+  - title: "Linux Kernel Exploitation Technique: Overwriting modprobe_path (Midas / lkmidas)"
+    url: https://lkmidas.github.io/posts/20210223-linux-kernel-pwn-modprobe/
+  - title: "kernelpwn — technique/modprobe_path.md (smallkirby)"
+    url: https://github.com/smallkirby/kernelpwn/blob/master/technique/modprobe_path.md
+status: verified

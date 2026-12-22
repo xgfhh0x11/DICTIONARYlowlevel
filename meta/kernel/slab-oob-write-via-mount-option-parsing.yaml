@@ -1,0 +1,12 @@
+title: slab OOB write via mount option parsing (CVE-2022-0185)
+slug: slab-oob-write-via-mount-option-parsing
+category: kernel
+alias_of: legitimize-path-slab-oob-write
+platform: linux
+summary: legacy_parse_param() içindeki bir integer-underflow length check'i, fazla büyük filesystem-context mount parametrelerinin bir kmalloc page buffer'ını overflow etmesine izin verir; container escape / LPE için kullanılabilir bir slab out-of-bounds write verir.
+prerequisites: [slab-grooming, msg-msg-arbitrary-read-write-object]
+see_also: [legitimize-path-slab-oob-write]
+sources:
+  - title: "CVE-2022-0185 — Winning a $31337 Bounty after Pwning Ubuntu (Will's Root)"
+    url: https://www.willsroot.io/2022/01/cve-2022-0185.html
+status: verified

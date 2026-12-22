@@ -1,0 +1,15 @@
+title: FUSE race-window widening primitive
+slug: fuse-race-window-widening-primitive
+category: kernel
+platform: linux
+summary: Bloklayan bir FUSE read handler'ı kullanarak bir kernel thread'ini tam o copy_from_user/copy_from_sockptr instruction'ında dondur; böylece küçük bir double-fetch/TOCTOU window'unu istediğin kadar uzun bir window'a dönüştür.
+prerequisites: [fuse-based-exploitation, double-fetch-user-kernel-toctou]
+see_also: [fuse-based-exploitation, can-isotp-uaf-lpe, userfaultfd-race-window-widening]
+sources:
+  - title: "FUSE for Linux Exploitation 101 (exploiter.dev)"
+    url: https://exploiter.dev/blog/2022/FUSE-exploit.html
+  - title: "CVE-2021-32606 write-up (nrb547)"
+    url: https://github.com/nrb547/kernel-exploitation/blob/main/cve-2021-32606/cve-2021-32606.md
+  - title: "Exploiting Recursion in the Linux Kernel (Project Zero)"
+    url: https://projectzero.google/2016/06/exploiting-recursion-in-linux-kernel_20.html
+status: verified

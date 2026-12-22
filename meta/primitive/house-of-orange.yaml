@@ -1,0 +1,11 @@
+title: House of Orange
+slug: house-of-orange
+category: primitive
+summary: "sysmalloc üzerinden top chunk'ı free et, sonra _IO_list_all üzerinde bir unsorted-bin attack'i FSOP'a zincirle; glibc <= 2.23'te naive code execution, 2.24-2.25'te House of Apple vtable bypass gerekir, 2.26'da malloc_printerr artik _IO_flush_all_lockp'i cagirmadigi icin kirilir."
+prerequisites: [heap-buffer-overflow, unsorted-bin-attack, sysmalloc-int-free]
+see_also: [file-stream-oriented-programming, fake-vtable, house-of-apple, house-of-pig, fsop-via-io-list-all-io-flush-all-lockp, io-str-overflow, top-chunk-extension]
+sources:
+  - {title: "shellphish/how2heap - house_of_orange.c (glibc 2.23)", url: "https://github.com/shellphish/how2heap/blob/master/glibc_2.23/house_of_orange.c"}
+  - {title: "House of Orange - Nightmare (guyinatuxedo)", url: "https://guyinatuxedo.github.io/43-house_of_orange/house_orange_exp/"}
+  - {title: "House of Orange - HackTricks", url: "https://book.hacktricks.xyz/binary-exploitation/libc-heap/house-of-orange"}
+status: verified

@@ -1,0 +1,10 @@
+title: "Hyper-V memory-handling EoP (CVE-2020-0917)"
+slug: hyper-v-memory-handling-eop
+category: hypervisor
+summary: Host'un bir guest'e servis verirken bellekteki bir object'i yanlış ele aldığı ve authenticated bir saldırganın partition boundary boyunca privilege yükseltmesine izin veren bir Hyper-V elevation-of-privilege bug'ı (CVE-2020-0917, kardeşi CVE-2020-0918 ile).
+prerequisites: [use-after-free, hyper-v-enlightenments]
+see_also: [hyper-v-eop, hyper-v-elevation-of-privilege, hyper-v-nt-kernel-integration-vsp-use-after-free-eop, hyper-v-nt-kernel-integration-vsp-heap-overflow-eop]
+sources:
+  - {title: "NVD — CVE-2020-0917", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-0917"}
+  - {title: "Rapid7 — CVE-2020-0917 (Hyper-V Elevation of Privilege)", url: "https://www.rapid7.com/db/vulnerabilities/msft-cve-2020-0917/"}
+status: verified

@@ -1,0 +1,10 @@
+title: SpectreRewind
+slug: spectrerewind
+category: sidechannel
+summary: Transient-execution attack'leri için contention-based bir covert channel; receiver'ı transient victim kodundan mantıksal olarak önce issue ederek ve FP-division unit contention'ını geçmişten gözlemleyerek tek bir hardware thread üzerinde çalışır.
+prerequisites: [spectre]
+see_also: [execution-port-contention, smotherspectre, flush-reload, netspectre, meltdown-kernel-memory-read]
+sources:
+  - title: "SpectreRewind: Leaking Secrets to Past Instructions (Fustos, Bechtel & Yun, ASHES 2020)"
+    url: https://arxiv.org/pdf/2003.12208
+status: verified

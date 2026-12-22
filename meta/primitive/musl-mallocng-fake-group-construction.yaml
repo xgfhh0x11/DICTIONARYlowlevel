@@ -1,0 +1,12 @@
+title: musl mallocng Fake Group Construction
+slug: musl-mallocng-fake-group-construction
+category: primitive
+summary: Attacker-resolved bir base'e forge edilmiş bir struct group yerleştir, böylece get_meta() onu izleyerek controlled bir meta'ya gitsin ve bir arbitrary-malloc primitive versin.
+prerequisites: [musl-mallocng-cycling-offset, fake-object, address-leak]
+see_also: [musl-mallocng-fake-meta-construction, musl-mallocng-meta-unlink-attack, musl-mallocng-exploitation, arbitrary-write-primitive]
+sources:
+  - title: "musl mallocng source — meta.h (struct group, get_meta)"
+    url: https://git.musl-libc.org/cgit/musl/tree/src/malloc/mallocng/meta.h
+  - title: "DEF CON Quals 2021 mooosl write-up (cscosu)"
+    url: https://github.com/cscosu/ctf-writeups/tree/master/2021/def_con_quals/mooosl
+status: verified

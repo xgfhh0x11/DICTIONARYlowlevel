@@ -1,0 +1,17 @@
+title: Differential Electromagnetic Analysis
+slug: differential-electromagnetic-analysis
+category: sidechannel
+summary: "DEMA, DPA'nın EM-emanation analoğudur: cryptographic key'leri çıkarmak için birçok near-field EM trace'ini key-dependent bir intermediate ile istatistiksel olarak korele eder."
+prerequisites:
+  - differential-power-analysis
+see_also:
+  - correlation-power-analysis
+  - simple-power-analysis
+  - screaming-channels
+  - template-attack
+sources:
+  - title: "The EM Side-Channel(s) (Agrawal, Archambeault, Rao, Rohatgi)"
+    url: https://bibbase.org/network/publication/agrawal-archambeault-rao-rohatgi-theemsidechannels-2002
+  - title: "A Survey of Electromagnetic Side-Channel Attacks (arXiv:1903.07703)"
+    url: https://arxiv.org/pdf/1903.07703
+status: verified

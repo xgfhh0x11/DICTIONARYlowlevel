@@ -1,0 +1,20 @@
+title: Microarchitectural Data Sampling Uncacheable Memory
+slug: microarchitectural-data-sampling-uncacheable-memory
+category: sidechannel
+summary: "MDSUM (CVE-2019-11091): uncacheable işaretli olan ve dolayısıyla hiçbir zaman cache'lere girmeyen veriyi sızdıran MDS variant'ı; sızıntının cache hierarchy'den değil, in-flight CPU buffer'larından (fill buffer / load port'lar) geldiğini kanıtlar."
+prerequisites:
+  - flush-reload
+  - microarchitectural-data-sampling
+see_also:
+  - microarchitectural-fill-buffer-data-sampling
+  - microarchitectural-load-port-data-sampling
+  - zombieload
+  - meltdown-p
+sources:
+  - title: "RIDL and Fallout: MDS attacks (mdsattacks.com)"
+    url: https://mdsattacks.com/
+  - title: "Intel MDS advisory (INTEL-SA-00233), CVE-2019-11091"
+    url: https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00233.html
+  - title: "Linux kernel admin-guide: MDS"
+    url: https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/mds.html
+status: verified

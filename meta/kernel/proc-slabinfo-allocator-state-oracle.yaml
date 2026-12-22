@@ -1,0 +1,16 @@
+title: /proc/slabinfo allocator state oracle
+slug: proc-slabinfo-allocator-state-oracle
+category: kernel
+platform: linux
+summary: /proc/slabinfo'dan cache başına live/total object sayılarını oku ve heap grooming ile spray başarısı için bir corruption'sız oracle olarak kullan.
+prerequisites: []
+see_also:
+  - kmalloc-cache-feng-shui
+  - slab-grooming
+  - cross-cache-attack
+sources:
+  - title: "slabinfo(5) — Linux manual page (man7.org)"
+    url: https://man7.org/linux/man-pages/man5/slabinfo.5.html
+  - title: "Kernel protections (Ubuntu security documentation)"
+    url: https://documentation.ubuntu.com/security/security-features/kernel-protections/
+status: verified

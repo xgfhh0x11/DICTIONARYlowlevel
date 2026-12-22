@@ -1,0 +1,11 @@
+title: "SGX-Step: A Practical Attack Framework for Precise Enclave Execution Control"
+slug: sgx-step-a-practical-attack-framework-for-precise-enclave
+category: sidechannel
+summary: Untrusted bir host'un, APIC timer interrupt'larını ve user-space page-table kontrolünü kullanarak bir SGX enclave'i her seferinde tek instruction olacak şekilde single-step etmesini sağlayan açık kaynaklı bir Linux framework'ü.
+prerequisites: [controlled-channel-attack, prime-probe]
+see_also: [sgx-step-single-stepping, controlled-channel-attack, foreshadow-ng, load-value-injection, sgxpectre]
+sources:
+  - {title: "SGX-Step: A Practical Attack Framework for Precise Enclave Execution Control (SysTEX '17, ACM)", url: "https://dl.acm.org/doi/10.1145/3152701.3152706"}
+  - {title: "SGX-Step GitHub repository", url: "https://github.com/jovanbulck/sgx-step"}
+  - {title: "AEX-Notify: Thwarting Precise Single-Stepping Attacks (USENIX Security '23)", url: "https://www.usenix.org/system/files/usenixsecurity23-constable.pdf"}
+status: verified

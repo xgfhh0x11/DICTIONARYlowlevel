@@ -1,0 +1,11 @@
+title: Page Table Entry (PTE) overwrite for SMEP/NX bypass
+slug: page-table-entry-overwrite-for-smep-nx-bypass
+category: kernel
+platform: linux
+summary: Bir kernel read/write primitive'i kullanarak page-table entry'leri düzenlemek — U/S ve NX/XD bit'lerini flip ederek — böylece attacker-controlled page'ler kernel context'inde executable olur ve SMEP ile NX yenilir.
+prerequisites: [arbitrary-read-primitive, arbitrary-write-primitive]
+see_also: [page-protection-layer-bypass-via-debug-registers, commit-creds, eprocess-token-stealing, kernel-address-space-layout-randomization, cve-2016-7255-one-bit-pte-flip-privesc, dirty-pagetable-page-table-data-only-attack, ret2usr]
+sources:
+  - {title: "Leveraging Page Table Entries for Windows Kernel Exploitation — Connor McGarr", url: "https://connormcgarr.github.io/pte-overwrites/"}
+  - {title: "Token Stealing Payloads Revisited & Bypassing SMEP — Connor McGarr", url: "https://connormcgarr.github.io/x64-Kernel-Shellcode-Revisited-and-SMEP-Bypass/"}
+status: verified

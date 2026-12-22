@@ -1,0 +1,11 @@
+title: "VMware ESXi ACPI TOCTOU OOB read info leak (CVE-2020-3981)"
+slug: vmware-esxi-acpi-toctou-oob-read-info-leak
+category: hypervisor
+summary: VMware'in ACPI device emulation'ındaki bir time-of-check/time-of-use double-fetch, guest'in read'ler arasında bir table length'i büyütmesine izin vererek vmx-process belleğini sızdıran bir out-of-bounds read sürükler.
+prerequisites: [double-fetch-shared-memory-ring-toctou-from-guest-memory, race-condition, info-leak-pointer-leak-aslr-bypass]
+see_also: [vmware-ehci-usb-info-leak, vmware-svga-out-of-bounds-read-guest-to-host-rce, vmware-esxi-acpi-toctou-oob-write]
+sources:
+  - {title: "Zero Day Initiative: Detailing Two VMware Workstation TOCTOU Vulnerabilities", url: "https://www.thezdi.com/blog/2020/10/22/detailing-two-vmware-workstation-toctou-vulnerabilities"}
+  - {title: "Rapid7: VMSA-2020-0023 (CVE-2020-3981)", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2020-0023-cve-2020-3981/"}
+  - {title: "NVD: CVE-2020-3981", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-3981"}
+status: verified

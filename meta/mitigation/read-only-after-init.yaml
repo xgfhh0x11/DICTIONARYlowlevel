@@ -1,14 +1,13 @@
 title: Read-only after init
 slug: read-only-after-init
 category: mitigation
-summary: '`__ro_after_init`: data that must be writable during boot but never again is placed in the `.data..ro_after_init`
-  section, which `mark_rodata_ro()` flips to read-only once `__init` finishes — protecting late-set pointers
-  and ops tables from later corruption.'
+summary: __ro_after_init, veriyi .data..ro_after_init section'ına yerleştirir; boot sırasında writable'dır, sonra __init bittiğinde mark_rodata_ro() tarafından read-only'ye flip'lenir; geç-set edilen pointer'ları ve ops tablolarını sonraki corruption'dan korur.
 prerequisites: []
 see_also:
-- strict-kernel-rwx
-- randstruct-structure-layout-randomization
+  - strict-kernel-rwx
+  - kernel-function-pointer-overwrite
+  - randstruct-structure-layout-randomization
 sources:
-- title: Post-init read-only memory (LWN)
-  url: https://lwn.net/Articles/676145/
+  - title: "Post-init read-only memory (LWN)"
+    url: https://lwn.net/Articles/676145/
 status: verified

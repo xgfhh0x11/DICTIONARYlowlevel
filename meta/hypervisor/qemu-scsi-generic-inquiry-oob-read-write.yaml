@@ -1,0 +1,15 @@
+title: QEMU SCSI-generic INQUIRY OOB read/write (CVE-2019-6501)
+slug: qemu-scsi-generic-inquiry-oob-read-write
+category: hypervisor
+summary: Guest-controlled bir SCSI INQUIRY (Supported VPD Pages) reply'ı, scsi_handle_inquiry_reply()'in host QEMU process'inde response buffer'ının ötesine index'lemesine ve yazmasına izin verir.
+prerequisites: []
+see_also:
+  - out-of-bounds-write
+  - qemu-lsi53c895a-scsi-infinite-loop
+  - qemu-virtio-blk-scsi-handling-heap-overflow
+sources:
+  - title: oss-security — CVE-2019-6501
+    url: https://www.openwall.com/lists/oss-security/2019/01/24/1
+  - title: qemu-devel — scsi-generic OOB patch
+    url: https://lists.gnu.org/archive/html/qemu-devel/2019-01/msg02324.html
+status: verified

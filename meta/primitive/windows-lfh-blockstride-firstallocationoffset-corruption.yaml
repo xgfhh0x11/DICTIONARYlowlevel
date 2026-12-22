@@ -1,0 +1,11 @@
+title: Windows LFH BlockStride / FirstAllocationOffset Corruption
+slug: windows-lfh-blockstride-firstallocationoffset-corruption
+category: primitive
+summary: LFH'nin bir sonraki allocation adresini hesaplamak için kullandığı subsegment geometry alanlarını corrupt ederek, allocator'ın attacker tarafından kaydırılmış, out-of-bounds bir pointer döndürmesini sağlamak.
+prerequisites: [low-fragmentation-heap, lfh-bucket-grooming, heap-buffer-overflow]
+see_also: [lfh-userblocks-manipulation, windows-lfh-freeentryoffset-overwrite, segment-heap, arbitrary-write-primitive]
+sources:
+  - {title: "Software defense: mitigating heap corruption vulnerabilities — Microsoft MSRC (2013)", url: "https://www.microsoft.com/en-us/msrc/blog/2013/10/software-defense-mitigating-heap-corruption-vulnerabilities/"}
+  - {title: "Heap Overflow Exploitation on Windows 10 Explained — Rapid7 (2019)", url: "https://www.rapid7.com/blog/post/2019/06/12/heap-overflow-exploitation-on-windows-10-explained/"}
+  - {title: "_HEAP_SUBSEGMENT structure — Vergilius Project", url: "https://www.vergiliusproject.com/kernels/x86/windows-xp/sp3/_HEAP_SUBSEGMENT"}
+status: verified

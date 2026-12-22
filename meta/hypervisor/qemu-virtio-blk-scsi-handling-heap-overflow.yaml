@@ -1,0 +1,23 @@
+title: QEMU virtio-blk SCSI handling heap overflow
+slug: qemu-virtio-blk-scsi-handling-heap-overflow
+category: hypervisor
+summary: QEMU'nun virtio-blk SCSI passthrough request path'i, map'lenmiş input descriptor'ın
+  yeterince büyük olduğunu doğrulamadan guest'in sağladığı bir writable descriptor'a
+  fixed-size bir status field'ı yazıyor (descriptor length-check eksikliği); guest
+  descriptor'ı küçük boyutlandırdığında bu host heap'te bir out-of-bounds write üretiyor.
+  CVE-2026-48914 olarak raporlandı.
+prerequisites:
+- qemu-device-emulation-mmio-pio-callback-memory-corruption
+- paravirtualized-device-descriptor-confusion
+see_also:
+- qemu-virtio-dma-reentrancy-double-free
+- qemu-virtio-net-descriptor-use-after-free
+- qemu-virtio-gpu-integer-overflow-leak-chain
+- qemu-virtio-crypto-sym-op-helper-heap-overflow
+- qemu-virtio-snd-heap-buffer-overflow
+sources:
+- title: https://bugzilla.redhat.com/show_bug.cgi?id=2488283
+  url: https://bugzilla.redhat.com/show_bug.cgi?id=2488283
+- title: https://nvd.nist.gov/vuln/detail/CVE-2026-48914
+  url: https://nvd.nist.gov/vuln/detail/CVE-2026-48914
+status: verified

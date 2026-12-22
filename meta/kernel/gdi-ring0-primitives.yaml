@@ -1,0 +1,11 @@
+title: GDI ring0 primitives (Core Security mechanics)
+slug: gdi-ring0-primitives
+category: kernel
+platform: windows
+summary: Core Security'nin iki-bitmap'li manager/worker SURFOBJ pvScan0 patch'leme tekniği; kontrollü arbitrary kernel read/write verir.
+prerequisites: [out-of-bounds-write, pool-feng-shui]
+see_also: [gdi-bitmap-arbitrary-r-w-primitive, gdi-palette-object-arbitrary-r-w-primitive, convert-write-where-to-write-what-where-via-gdi-objects, win32k-type-isolation-mitigation, eprocess-token-stealing]
+sources:
+  - {title: "Abusing GDI Objects for ring0 Primitives Revolution (SensePost)", url: "https://sensepost.com/blog/2017/abusing-gdi-objects-for-ring0-primitives-revolution/"}
+  - {title: "Abusing GDI for ring0 exploit primitives | CoreLabs", url: "https://www.coresecurity.com/core-labs/articles/abusing-gdi-for-ring0-exploit-primitives"}
+status: verified

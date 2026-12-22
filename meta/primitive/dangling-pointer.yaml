@@ -1,0 +1,12 @@
+title: Dangling pointer
+slug: dangling-pointer
+category: primitive
+summary: Artık geçerli olmayan (free edilmiş ya da scope dışı kalmış) belleğe hâlâ referans veren bir pointer.
+prerequisites: []
+see_also: [use-after-free, double-free, wild-pointer-write, null-pointer-dereference, access-of-uninitialized-pointer, heap-grooming-feng-shui, use-after-free-heap-grooming]
+sources:
+  - title: "CWE-825: Expired Pointer Dereference"
+    url: https://cwe.mitre.org/data/definitions/825.html
+  - title: "CWE-416: Use After Free (ChildOf CWE-825)"
+    url: https://cwe.mitre.org/data/definitions/416.html
+status: verified

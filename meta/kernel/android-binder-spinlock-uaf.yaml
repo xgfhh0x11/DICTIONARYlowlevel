@@ -1,0 +1,15 @@
+title: "Android Binder spinlock UAF (CVE-2022-20421)"
+slug: android-binder-spinlock-uaf
+category: kernel
+platform: linux
+summary: Bir binder node refcount dengesizliği, embedded spinlock'u hâlâ canlı olan bir binder_proc'u free eder; böylece free edilmiş bellek üzerinde tutulan bir lock, Pixel sınıfı cihazlarda kernel R/W primitive'ine dönüşür.
+prerequisites: [refcount-imbalance-uaf, use-after-free, page-level-cross-cache-attack]
+see_also: [cross-cache-attack, pipe-buffer-hijack, commit-creds, refcount-overflow-use-after-free]
+sources:
+  - title: "Racing Against the Lock: Exploiting Spinlock UAF in the Android Kernel (0xkol)"
+    url: https://0xkol.github.io/assets/files/Racing_Against_the_Lock__Exploiting_Spinlock_UAF_in_the_Android_Kernel.pdf
+  - title: "badspin PoC README (0xkol)"
+    url: https://github.com/0xkol/badspin/blob/main/README.md
+  - title: "Android Security Bulletin — October 2022"
+    url: https://source.android.com/docs/security/bulletin/2022-10-01
+status: verified

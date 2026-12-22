@@ -1,0 +1,11 @@
+title: Win32k Window Object Type Confusion (CVE-2021-1732)
+slug: win32k-window-object-type-confusion
+category: kernel
+platform: windows
+summary: xxxCreateWindowEx sırasındaki bir user-mode callback'in, bir window'un extra-bytes storage mode'unu ve flag'ini birbiriyle uyumsuz bıraktığı bir win32kfull LPE; kernel bir offset'i pointer sanıyor ve sonuç OOB write to arbitrary R/W to SYSTEM oluyor.
+prerequisites: [eprocess-token-stealing]
+see_also: [eprocess-token-stealing, access-token-theft-via-arbitrary-kernel-r-w, convert-write-where-to-write-what-where-via-gdi-objects, tagwnd-cbwndextra-cbwndextra-arbitrary-write-primitive, win32k-consolecontrol-offset-confusion, win32k-user-mode-callback-abuse]
+sources:
+  - {title: "CVE-2021-1732 RCA (Google Project Zero, 0-days in the wild)", url: "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2021/CVE-2021-1732.html"}
+  - {title: "CVE-2021-1732: win32kfull xxxCreateWindowEx callback OOB (iamelli0t)", url: "https://iamelli0t.github.io/2021/03/25/CVE-2021-1732.html"}
+status: verified

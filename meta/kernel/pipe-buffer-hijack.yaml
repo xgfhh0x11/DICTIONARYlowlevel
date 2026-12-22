@@ -1,0 +1,22 @@
+title: pipe_buffer hijack
+slug: pipe-buffer-hijack
+category: kernel
+platform: linux
+summary: Bir struct pipe_buffer'ın page pointer'ını corrupt et ki sıradan pipe read()/write() attacker'ın seçtiği bir struct page üzerinde çalışsın; data-only full-page bir kernel read/write primitive'i.
+prerequisites:
+  - page-uaf
+  - slab-grooming
+  - cross-cache-attack
+see_also:
+  - arbitrary-read-write-via-pipe-buffer
+  - pipe-buffer-ops-overwrite-data-only-attack
+  - pipe-buf-operations-hijack
+  - dirty-pipe-page-cache-write
+  - kernel-base-leak-via-ops-pointer
+  - pagejack-page-level-uaf
+sources:
+  - title: "Some notes on the security properties of the pipe_buffer kernel object (Alexander Popov)"
+    url: https://a13xp0p0v.github.io/2026/04/20/pipe-buffer-experiments.html
+  - title: "pipe_buffer arbitrary read write (Interrupt Labs)"
+    url: https://www.interruptlabs.co.uk/articles/pipe-buffer
+status: verified

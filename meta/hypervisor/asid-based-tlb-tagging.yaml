@@ -1,0 +1,18 @@
+title: ASID-based TLB tagging (guest TLB isolation)
+slug: asid-based-tlb-tagging
+category: hypervisor
+summary: TLB entry'lerini bir AMD ASID / Intel VPID ile etiketleyip world switch'lerde
+  guest ve host translation'larını tam TLB flush olmadan ayrı tutmak; izolasyonu flush
+  disiplini korur.
+prerequisites: []
+see_also:
+- cross-domain-hypervisor-exploitation
+- vmcb-manipulation
+- vmcs-manipulation
+- nested-virtualization
+- kvm-nested-ept-npt-tlb-flush-state-confusion
+- tlb-poisoning-attacks-on-amd-sev
+sources:
+- title: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/nested-virtualization
+  url: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/nested-virtualization
+status: verified

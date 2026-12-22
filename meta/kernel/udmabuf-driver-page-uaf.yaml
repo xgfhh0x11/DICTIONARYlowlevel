@@ -1,0 +1,15 @@
+title: udmabuf driver page UAF (CVE-2023-2008)
+slug: udmabuf-driver-page-uaf
+category: kernel
+alias_of: udmabuf-driver-vulnerability
+platform: linux
+summary: udmabuf driver'ı, kullanıcının verdiği offset/size'ı kaynak memfd'nin page array'ine karşı doğrulamayı atlar; bu yüzden out-of-range bir index'i fault'lamak array'in sonunu aşan page'leri deref eder — bir use-after-free / physical-page-reuse primitive'i.
+prerequisites: []
+see_also:
+  - udmabuf-driver-vulnerability
+sources:
+  - title: "CVE-2023-2008 — Analyzing and exploiting a bug in the udmabuf driver (Blue Frost Security) [Wayback arşiv kopyası — orijinal host labs.bluefrostsecurity.de artık erisilemiyor]"
+    url: https://web.archive.org/web/20240420035433/https://labs.bluefrostsecurity.de/blog/cve-2023-2008.html
+  - title: "drivers/dma-buf/udmabuf.c (torvalds/linux)"
+    url: https://github.com/torvalds/linux/blob/master/drivers/dma-buf/udmabuf.c
+status: verified

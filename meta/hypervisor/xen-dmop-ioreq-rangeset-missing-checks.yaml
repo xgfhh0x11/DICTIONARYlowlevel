@@ -1,0 +1,13 @@
+title: Xen DMOP IOREQ rangeset missing checks (CVE-2017-15591)
+slug: xen-dmop-ioreq-rangeset-missing-checks
+category: hypervisor
+summary: DMOP IOREQ range-mapping interface'i start<=end kontrolü yapmadı ve bir device-model domain'inin rangeset state'ini bozup host'u crash etmesine olanak tanıdı.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-hypercall-create-continuation-bug-crash
+  - xen-grant-v2-to-v1-bug-host-crash
+sources:
+  - title: Xen Security Advisory XSA-238
+    url: https://xenbits.xen.org/xsa/advisory-238.html
+status: verified

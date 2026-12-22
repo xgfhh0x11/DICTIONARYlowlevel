@@ -1,0 +1,14 @@
+title: MSR bitmap interception
+slug: msr-bitmap-interception
+category: hypervisor
+summary: VMCS MSR-bitmap'ini 4 KB'lık per-MSR/per-direction bir bitmap'e işaret ettirerek guest RDMSR/WRMSR'lerini seçici trap'leme; böylece yalnızca işaretli MSR'ler VM-exit ederken geri kalanı native çalışır.
+prerequisites: []
+see_also:
+  - ia32-lstar-msr-write-interception
+  - io-bitmap-interception
+  - kvm-nested-svm-nested-svm-vmrun-host-msr-control
+  - vm-exit-latency-fingerprinting
+sources:
+  - title: "Intel 64 and IA-32 Architectures Software Developer's Manual, Vol. 3C (MSR bitmaps; RDMSR/WRMSR VM-exit conditions)"
+    url: https://cdrdv2-public.intel.com/671506/326019-sdm-vol-3c.pdf
+status: verified

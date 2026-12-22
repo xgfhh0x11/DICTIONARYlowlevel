@@ -1,0 +1,19 @@
+title: "Indirector"
+slug: indirector
+category: sidechannel
+summary: >-
+  Intel'in Indirect Branch Predictor (IBP)'ını reverse-engineer eden ve seçilen
+  hedefleri IBP/BTB entry'lerine inject etmek için bir iBranch Locator kullanan
+  yüksek hassasiyetli bir Branch Target Injection attack'i; Raptor/Alder Lake
+  üzerinde cross-process/cross-privilege control-flow hijack ve ASLR break'lerini
+  mümkün kılar.
+prerequisites: [spectre-btb, flush-reload, branch-history-injection]
+see_also: [spectre-btb-cross-address-space-in-place, retpoline, inception]
+sources:
+  - title: "Indirector project page (UC San Diego)"
+    url: https://indirector.cpusec.org/
+  - title: "Indirector: High-Precision Branch Target Injection Attacks Exploiting the Indirect Branch Predictor (USENIX Security 2024)"
+    url: https://www.usenix.org/conference/usenixsecurity24/presentation/li-luyi
+  - title: "Indirector paper PDF"
+    url: https://www.usenix.org/system/files/usenixsecurity24-li-luyi.pdf
+status: verified

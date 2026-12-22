@@ -1,0 +1,16 @@
+title: Arbitrary read/write via pipe_buffer
+slug: arbitrary-read-write-via-pipe-buffer
+category: kernel
+platform: linux
+summary: Bir struct pipe_buffer'ın page pointer'ını corrupt et ki sıradan pipe read()/write() keyfi bir kernel physical page'i üzerinde çalışsın; bu tam sayfalık, keyfi bir R/W primitive'i verir.
+prerequisites: []
+see_also:
+  - pipe-buffer-hijack
+  - pipe-buf-operations-hijack
+  - dirty-pipe-page-cache-write
+  - arbitrary-call-via-uaf
+  - pipe-buffer-grooming
+sources:
+  - title: "Notes on the security properties of the pipe_buffer kernel object (Alexander Popov)"
+    url: https://a13xp0p0v.github.io/2026/04/20/pipe-buffer-experiments.html
+status: verified

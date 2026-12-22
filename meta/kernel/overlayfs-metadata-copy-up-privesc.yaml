@@ -1,0 +1,17 @@
+title: OverlayFS metadata copy-up privesc (CVE-2023-0386)
+slug: overlayfs-metadata-copy-up-privesc
+category: kernel
+alias_of: overlayfs-copy-up-uid-race
+platform: linux
+summary: OverlayFS copy-up'taki eksik bir user-namespace ownership check'i, unprivileged bir kullanıcının root-owned bir setuid binary'yi FUSE lower layer'dan gerçek bir upper filesystem'e kaçırmasına ve sonra onu çalıştırıp root olmasına izin verir.
+prerequisites: []
+see_also:
+  - overlayfs-copy-up-uid-race
+sources:
+  - title: "The OverlayFS vulnerability CVE-2023-0386 (Datadog Security Labs)"
+    url: https://securitylabs.datadoghq.com/articles/overlayfs-cve-2023-0386/
+  - title: "DataDog/security-labs-pocs: overlayfs-cve-2023-0386"
+    url: https://github.com/DataDog/security-labs-pocs/tree/main/proof-of-concept-exploits/overlayfs-cve-2023-0386
+  - title: "CVE-2023-0386 OverlayFS privilege escalation (Armis)"
+    url: https://www.armis.com/threat-alert/linux-kernel-overlayfs-privilege-escalation-vulnerability/
+status: verified

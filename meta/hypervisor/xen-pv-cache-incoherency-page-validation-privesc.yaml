@@ -1,0 +1,19 @@
+title: Xen PV cache-incoherency page validation privesc (CVE-2022-26363)
+slug: xen-pv-cache-incoherency-page-validation-privesc
+category: hypervisor
+summary: Xen XSA-402 / CVE-2022-26363 — PCI passthrough ile cache/RAM incoherency, Xen'in PV page-type validation'ının bir page'i yanlışlıkla safe kabul etmesine neden olur; bu da bir PV guest admin'inin writeable pagetable erişimi ve tam host kontrolü elde etmesine olanak verir.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-pv-early-tlb-flush-type-ref-race-privesc
+  - xen-restartable-pv-type-change-privesc
+  - xen-shadow-mode-wrong-tlb-flush-condition
+  - xen-linear-pagetable-recursion
+  - xen-xsa-148-pv-pagetable-fast-path-validation-guest-to-host
+  - xen-xsa-182-pv-pagetable-qubes-escape
+sources:
+  - title: "Xen Security Advisory 402 — x86 pagetable cache-coherency issues"
+    url: https://xenbits.xen.org/xsa/advisory-402.html
+  - title: "NVD - CVE-2022-26363"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2022-26363
+status: verified

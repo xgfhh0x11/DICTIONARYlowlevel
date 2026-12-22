@@ -1,0 +1,10 @@
+title: 'TDXdown: Single-Stepping and Instruction Counting against Intel TDX'
+slug: tdxdown-single-stepping-and-instruction-counting-against
+category: sidechannel
+summary: TDX module'ünün time-based detection heuristic'ini kandırarak Intel TDX'in single-stepping countermeasure'ını yener ve prevention path'indeki bir cache footprint üzerinden instruction count'larını leak eder (StumbleStepping).
+prerequisites: [sgx-step-single-stepping, flush-reload]
+see_also: [nemesis, frontal-attack, controlled-channel-attack, sev-step, tdxploit-single-stepping-and-cache-attacks-on-intel-tdx]
+sources:
+  - {title: "TDXdown project page (University of Lübeck)", url: "https://uzl-its.github.io/tdxdown/"}
+  - {title: "TDXdown paper (CCS 2024)", url: "https://dl.acm.org/doi/pdf/10.1145/3658644.3690230"}
+status: verified

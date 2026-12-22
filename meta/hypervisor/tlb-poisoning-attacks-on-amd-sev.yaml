@@ -1,0 +1,16 @@
+title: "TLB Poisoning Attacks on AMD SEV (AMD-SB-1023)"
+slug: tlb-poisoning-attacks-on-amd-sev
+category: hypervisor
+summary: SEV/SEV-ES, TLB flushing'i untrusted hypervisor'a delege eder; flush'ları alıkoymak, VM integrity ve confidentiality'sini kıran stale poisoned entry'ler bırakır; SEV-SNP'nin hardware-enforced flush'larıyla düzeltildi.
+prerequisites: []
+see_also:
+  - severity-code-injection-attacks-against-encrypted-vms
+  - sevurity
+  - systematic-ciphertext-side-channels-on-sev-snp
+  - tlbleed
+sources:
+  - title: "AMD-SB-1023 — TLB Poisoning Attacks on AMD SEV"
+    url: https://www.amd.com/en/resources/product-security/bulletin/amd-sb-1023.html
+  - title: "TLB Poisoning Attacks on AMD Secure Encrypted Virtualization (ACSAC '21)"
+    url: https://yinqian.org/papers/acsac21.pdf
+status: verified

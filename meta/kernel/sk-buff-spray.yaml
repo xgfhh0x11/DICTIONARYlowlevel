@@ -1,0 +1,11 @@
+title: sk_buff spray
+slug: sk-buff-spray
+category: kernel
+platform: linux
+summary: Seçilen boyutta network paketleri göndererek eşleşen bir kmalloc cache'inde attacker-kontrollü sk_buff data buffer'ları allocate et; bir heap spray olarak ve skb_shared_info.destructor_arg aracılığıyla bir control-flow / arbitrary-write primitive olarak kullanılır.
+prerequisites: [slab-grooming]
+see_also: [setxattr-userfaultfd-universal-heap-spray, msg-msg-arbitrary-read-write-object, sendmsg-ancillary-data-spray, kernel-function-pointer-overwrite, kmalloc-cache-feng-shui, udp-ufo-out-of-bounds-lpe]
+sources:
+  - title: "Four Bytes of Power: Exploiting CVE-2021-26708 in the Linux kernel (Alexander Popov)"
+    url: https://a13xp0p0v.github.io/2021/02/09/CVE-2021-26708.html
+status: verified

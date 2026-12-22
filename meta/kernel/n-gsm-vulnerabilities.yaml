@@ -1,0 +1,15 @@
+title: n_gsm vulnerabilities (CVE-2024-36016)
+slug: n-gsm-vulnerabilities
+category: kernel
+platform: linux
+summary: n_gsm GSM 0710 mux'unu frame'in ortasında basic ve advanced option mode arasında geçirmek gsm->state/gsm->len değerlerini stale bırakır, böylece gsm0_receive() gsm->buf'ın ötesine yazar (kernel OOB write).
+prerequisites: []
+see_also: [n-gsm-tty-use-after-free, gsm-0710-multiplexing-race-uaf, tty-struct-spray, slab-grooming]
+sources:
+  - title: "CVE-2024-36016 — Ubuntu Security (tty: n_gsm gsm0_receive OOB)"
+    url: https://ubuntu.com/security/CVE-2024-36016
+  - title: "CVE-2024-36016 — Snyk (fix commit list)"
+    url: https://security.snyk.io/vuln/SNYK-ALMALINUX9-KERNELDOC-8325245
+  - title: "CVE-2024-36016 — Red Hat advisory RHSA-2024:5692"
+    url: https://access.redhat.com/errata/RHSA-2024:5692
+status: verified

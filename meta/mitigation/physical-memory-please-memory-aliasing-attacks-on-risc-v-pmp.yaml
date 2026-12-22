@@ -1,0 +1,14 @@
+title: "Physical Memory Please: Memory-Aliasing Attacks on RISC-V PMP (PMPlease)"
+slug: physical-memory-please-memory-aliasing-attacks-on-risc-v-pmp
+category: mitigation
+summary: PMPlease, BadRAM tarzı fiziksel memory-aliasing'i RISC-V'ye taşır; sahte bir DRAM/DIMM konfigürasyonunun korunan fiziksel adresleri alias'layabileceğini ve Keystone gibi TEE'lerin dayandığı PMP tabanlı isolation'ı tamamen bypass edebileceğini gösterir.
+prerequisites: []
+see_also: [dorami-privilege-separating-security-monitor-on-risc-v-tees, bypassing-isolated-execution-on-risc-v-using-side-channel, bypassing-isolated-execution-on-risc-v-with-fault-injection]
+sources:
+  - title: "Physical Memory Please: Practical Memory-Aliasing Attacks on RISC-V PMP (uASC '26)"
+    url: https://vanbulck.net/files/uasc26-pmplease.pdf
+  - title: uASC '26 proceedings entry
+    url: https://ojs.ub.rub.de/index.php/uASC/article/view/12712
+  - title: PMPlease artifact (GitHub)
+    url: https://github.com/dnet-tee/PMPlease
+status: verified

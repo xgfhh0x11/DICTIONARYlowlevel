@@ -1,0 +1,12 @@
+title: top chunk extension
+slug: top-chunk-extension
+category: primitive
+summary: top chunk (wilderness) size field'ını şişirilmiş bir değerle overwrite ederek malloc'un unbounded contiguous belleğe sahip olduğuna inanmasını sağlamak; oversized request'lerin av->top'u arbitrary bir adrese doğru yürütmesine olanak verir.
+prerequisites: [heap-buffer-overflow, address-leak]
+see_also: [house-of-force, arbitrary-write-primitive, integer-overflow-wraparound]
+sources:
+  - title: "how2heap/glibc_2.27/house_of_force.c — shellphish/how2heap"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.27/house_of_force.c
+  - title: "Last orders at the House of Force — GitHub Security Lab"
+    url: https://securitylab.github.com/resources/last-orders-at-the-house-of-force/
+status: verified

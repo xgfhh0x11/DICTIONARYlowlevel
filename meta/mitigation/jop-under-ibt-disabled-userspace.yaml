@@ -1,0 +1,25 @@
+title: JOP under IBT-disabled userspace
+slug: jop-under-ibt-disabled-userspace
+category: mitigation
+summary: >-
+  Jump-Oriented Programming, functional gadget'ları ret yerine indirect jmp/call ve
+  bir dispatcher gadget aracılığıyla chain'ler, dolayısıyla bir shadow stack'i hiç
+  tetiklemez — ve CET Indirect Branch Tracking'in (IBT) userspace'te devre dışı veya
+  yok olduğu her yerde tamamen geçerli kalır.
+prerequisites:
+  - intel-cet-indirect-branch-tracking
+  - intel-cet-shadow-stack
+see_also:
+  - fineibt
+  - clang-cfi
+  - kernel-control-flow-integrity
+  - block-oriented-programming
+  - coop-for-intel-cet-bypass
+sources:
+  - title: "Bletsch et al.: Jump-Oriented Programming: A New Class of Code-Reuse Attack (ASIACCS 2011)"
+    url: https://www.comp.nus.edu.sg/~liangzk/papers/asiaccs11.pdf
+  - title: "nsg650: Out of control (JOP under disabled userspace IBT)"
+    url: https://nsg650.github.io/blogs/22-4-2025.html
+  - title: "Wikipedia: Indirect branch tracking"
+    url: https://en.wikipedia.org/wiki/Indirect_branch_tracking
+status: verified

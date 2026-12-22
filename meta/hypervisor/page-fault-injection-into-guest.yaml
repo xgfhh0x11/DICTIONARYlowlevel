@@ -1,0 +1,16 @@
+title: Page-fault injection into guest (fetch swapped-out pages)
+slug: page-fault-injection-into-guest
+category: hypervisor
+summary: Doğru process context'inde bir #PF (vector 14, hazırlanmış CR2/error code) inject ederek bir guest OS'u non-present bir page'i swap-in etmeye zorlama; böylece dış introspection daha önce disk üzerinde olan memory'yi okuyabilir.
+prerequisites:
+  - memory-introspection
+see_also:
+  - hypervisor-memory-introspection
+  - out-of-hypervisor-nested-introspection
+  - vmi-based-evasive-monitoring
+  - ept-hook-page-table-monitoring
+  - guest-cr3-kpgd-resolution
+sources:
+  - title: "Bitdefender HVMI — Page Fault Injection in Virtual Machines: Accessing Swapped-Out Pages from HVMI"
+    url: https://bitdefender.github.io/hvmi-blog/2020/12/14/pfinjection.html
+status: verified

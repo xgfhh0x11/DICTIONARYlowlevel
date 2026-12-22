@@ -1,20 +1,22 @@
 title: Operating System Integrity / OS integrity protections
 slug: operating-system-integrity-os-integrity-protections
 category: mitigation
-summary: The layered set of boot-time and runtime defenses (most fully realized on Apple platforms) that
-  keep the OS kernel, drivers, and page tables in a known-good state — so that even an attacker with kernel-level
-  read/write cannot freely modify executable code or mappings.
+summary: >-
+  OS kernel'ini, driver'ları ve page table'ları, kernel-level read/write bir
+  saldırgana karşı bile known-good bir durumda tutan katmanlı boot-time ve runtime
+  savunmaları (KIP, SCIP, PPL/SPTM, Fast Permission Restrictions, PAC).
 prerequisites:
-- pac
-- ppl
+  - pac
+  - ppl
 see_also:
-- sptm
-- txm
-- pac
-- hypervisor-protected-code-integrity
-- ctrr
-- ktrr
+  - sptm
+  - txm
+  - pac
+  - hypervisor-protected-code-integrity
+  - checkm8-unpatchable-apple-securerom-bootrom-exploit
+  - ctrr
+  - ktrr
 sources:
-- title: Apple Platform Security — Operating System Integrity
-  url: https://support.apple.com/guide/security/operating-system-integrity-sec8b776536b/web
+  - title: "Apple Platform Security — Operating System Integrity"
+    url: https://support.apple.com/guide/security/operating-system-integrity-sec8b776536b/web
 status: verified

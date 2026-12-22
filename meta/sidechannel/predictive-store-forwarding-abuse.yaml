@@ -1,0 +1,22 @@
+title: Predictive Store Forwarding abuse
+slug: predictive-store-forwarding-abuse
+category: sidechannel
+summary: >-
+  AMD Zen 3+ bir store'un verisini bir younger load'a, adreslerin alias ettiğini
+  doğrulamadan önce speculatively forward eder; mispredict edilen bir forward
+  secret-bağımlı transient state bırakır, Spectre v4 / Speculative Store Bypass'ın
+  aynı-context bir varyantı.
+prerequisites:
+  - store-to-load-forwarding
+  - flush-reload
+see_also:
+  - memory-disambiguation-prediction-abuse
+  - speculative-store-bypass-disable
+  - bounds-check-bypass-store
+  - spectre-in-ebpf-speculative-store-bypass
+sources:
+  - title: "Security Analysis of AMD Predictive Store Forwarding (AMD white paper)"
+    url: https://www.amd.com/content/dam/amd/en/documents/processor-tech-docs/white-papers/security-analysis-of-amd-predictive-store-forwarding.pdf
+  - title: "Introduce support for PSF mitigation (LWN.net)"
+    url: https://lwn.net/Articles/851781/
+status: verified

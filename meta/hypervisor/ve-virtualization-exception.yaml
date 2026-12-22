@@ -1,0 +1,18 @@
+title: '#VE virtualization exception (in-guest EPT fault delivery)'
+slug: ve-virtualization-exception
+category: hypervisor
+summary: Seçili EPT/SLAT fault'larını VM-exit yerine guest'e bir
+prerequisites:
+- ept-violation-handling
+- altp2m-views
+see_also:
+- ept-split
+- vmfunc-eptp-switching
+- ept-remapping
+- nested-ept
+sources:
+- title: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1089.html
+  url: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1089.html
+- title: https://xenproject.org/2016/04/13/stealthy-monitoring-with-xen-altp2m
+  url: https://xenproject.org/2016/04/13/stealthy-monitoring-with-xen-altp2m
+status: verified

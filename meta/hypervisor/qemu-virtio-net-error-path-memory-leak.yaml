@@ -1,0 +1,11 @@
+title: "QEMU virtio-net error-path memory leak (CVE-2022-26353)"
+slug: qemu-virtio-net-error-path-memory-leak
+category: hypervisor
+summary: Daha önceki bir virtio-net use-after-free için yapılan fix, receive-queue element'lerini cache'ledi ama error path'inde onları detach etmeyi unuttu; host DMA mapping'lerini ve allocation'larını leak etti — guest tarafından sürülen bir host memory-exhaustion DoS'u.
+prerequisites: [qemu-virtio-net-num-buffers-use-after-free, memory-leak-oracle]
+see_also: [qemu-virtio-net-descriptor-use-after-free, qemu-virtio-dma-reentrancy-double-free, use-after-free]
+sources:
+  - {title: "NVD — CVE-2022-26353", url: "https://nvd.nist.gov/vuln/detail/CVE-2022-26353"}
+  - {title: "QEMU commit abe300d9 — virtio-net: fix map leaking on error during receive", url: "https://gitlab.com/qemu-project/qemu/-/commit/abe300d9d894f7138e1af7c8e9c88c04bfe98b37"}
+  - {title: "Red Hat Bugzilla #2063197", url: "https://bugzilla.redhat.com/show_bug.cgi?id=2063197"}
+status: verified

@@ -1,0 +1,10 @@
+title: VMware ESXi VMX privilege escalation (CVE-2020-4005)
+slug: vmware-esxi-vmx-privilege-escalation
+category: hypervisor
+summary: ESXi VMX process'inin belirli system call'ları nasıl yönettiğindeki bir kusur, VMX içindeki bir foothold'un host'ta privilege yükseltmesine izin verir.
+prerequisites: [vmware-xhci-usb-use-after-free-tianfu-cup-escape]
+see_also: [vmware-esxi-vmx-out-of-bounds-write-sandbox-escape, vmware-esxi-arbitrary-kernel-write-sandbox-escape, vmware-xhci-usb-uaf-guest-to-host-rce]
+sources:
+  - {title: "VMSA-2020-0026", url: "https://www.vmware.com/security/advisories/VMSA-2020-0026.html"}
+  - {title: "Rapid7: CVE-2020-4005", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2020-0026-cve-2020-4005/"}
+status: verified

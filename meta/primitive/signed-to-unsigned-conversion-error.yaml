@@ -1,0 +1,10 @@
+title: Signed to unsigned conversion error
+slug: signed-to-unsigned-conversion-error
+category: primitive
+summary: Bir unsigned tipe cast edilen negatif signed bir değer, devasa bir pozitif sayıya wrap olur ve size/bounds check'lerini etkisiz kılar - CWE-195.
+prerequisites: []
+see_also: [unsigned-to-signed-conversion-error, integer-coercion-error, integer-overflow-wraparound, numeric-truncation-error, integer-overflow-to-buffer-overflow]
+sources:
+  - title: "CWE-195: Signed to Unsigned Conversion Error (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/195.html
+status: verified

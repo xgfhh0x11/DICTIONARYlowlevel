@@ -1,0 +1,18 @@
+title: NPT-based hooking (AMD nested page table hook)
+slug: npt-based-hooking
+category: hypervisor
+summary: Bir AMD hypervisor'ın, bir code page'inin iyi huylu read view'ı ile hook'lanmış execute view'ını sunmak için NPT kullandığı stealth hooking; böylece okumalar orijinal byte'ları görürken execution detour'a çarpar.
+prerequisites: []
+see_also:
+  - ept-based-stealth-hooking
+  - ept-remapping
+  - npt-hook-detection-via-single-step-redirection
+  - amd-v-thin-rootkit-hypervisor
+  - guest-single-stepping
+  - slat-based-w-x-enforcement
+sources:
+  - title: "tandasat — SimpleSvmHook (NPT-based hooking research hypervisor)"
+    url: https://github.com/tandasat/SimpleSvmHook
+  - title: "secret.club — Hypervisors for Memory Introspection and Reverse Engineering"
+    url: https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html
+status: verified

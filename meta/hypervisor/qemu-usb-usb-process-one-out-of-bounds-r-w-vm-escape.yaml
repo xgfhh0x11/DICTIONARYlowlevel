@@ -1,0 +1,14 @@
+title: QEMU USB usb_process_one out-of-bounds R/W (setup_len) VM escape
+slug: qemu-usb-usb-process-one-out-of-bounds-r-w-vm-escape
+category: hypervisor
+summary: QEMU'nun USB core'u, guest-controlled bir setup_len'i validate etmeden önce atadı, böylece bozuk bir USB SETUP packet'i, do_token_in/do_token_out'u 4096-byte'lık data_buf'ın ötesine read veya write yapmaya sürükleyebilir ve host memory corruption'ı ile tam bir VM escape'i mümkün kılabilirdi (CVE-2020-14364).
+prerequisites: [qemu-device-emulation-mmio-pio-callback-memory-corruption]
+see_also: [qemu-usb-ehci-reachable-assertion-dma-map-failure-dos, qemu-usb-ehci-resource-consumption-dos, snapshot-based-greybox-hypervisor-fuzzing, qemu-ohci-usb-stack-over-read]
+sources:
+  - title: "oss-security: CVE-2020-14364 out-of-bounds r/w while processing usb packets"
+    url: https://www.openwall.com/lists/oss-security/2020/08/24/3
+  - title: openEuler analysis — CVE-2020-14364 QEMU USB array out-of-range
+    url: https://www.openeuler.org/en/blog/lijiajie128/2020-09-01-CVE-2020-14364-QEMU-USB-array-out-of-range.html
+  - title: NSFOCUS — QEMU VM escape (CVE-2020-14364) threat alert
+    url: https://nsfocusglobal.com/qemu-vm-escape-vulnerability-cve-2020-14364-threat-alert/
+status: verified

@@ -1,0 +1,12 @@
+title: ptmalloc consolidation abuse
+slug: ptmalloc-consolidation-abuse
+category: primitive
+summary: glibc'in malloc_consolidate() rutinini attacker-chosen bir anda fastbin chunk'larını unsorted bin'e veya top'a merge etmeye zorlamak; bu sayede fastbin invariant'larını kırıp double-free, overlap veya libc leak kurmak.
+prerequisites: [double-free, fastbin-dup]
+see_also: [fastbin-dup-consolidate, unsorted-bin-attack, overlapping-chunks, use-after-free, information-leak-memory-disclosure]
+sources:
+  - title: "shellphish/how2heap — glibc_2.35/fastbin_dup_consolidate.c"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.35/fastbin_dup_consolidate.c
+  - title: "ir0nstone — malloc_consolidate()"
+    url: https://ir0nstone.gitbook.io/notes/binexp/heap/malloc_consolidate
+status: verified

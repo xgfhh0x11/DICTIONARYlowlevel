@@ -1,0 +1,19 @@
+title: Secure Boot bypass via custom PE loader (CVE-2024-7344, Howyar reloader)
+slug: secure-boot-bypass-via-custom-pe-loader
+category: mitigation
+summary: Microsoft tarafından imzalı bir UEFI recovery app'i (reloader.efi), basit XOR encoding ile gizlenmiş bir cloak.dat payload'unu hiçbir Secure Boot integrity kontrolü yapmadan çalıştırmak için bir custom PE loader kullanıyor ve evrensel bir signed-app Secure Boot bypass'ı veriyor (CVE-2024-7344).
+prerequisites:
+  - secure-boot-bypass
+see_also:
+  - baton-drop-windows-boot-manager-rollback
+  - blacklotus-secure-boot-bypass
+  - secure-boot-bypass-via-misused-nvram-variable
+  - secure-boot-bypass-via-signed-uefi-app-nvram-write
+sources:
+  - title: "Under the cloak of UEFI Secure Boot: Introducing CVE-2024-7344 - ESET WeLiveSecurity"
+    url: https://www.welivesecurity.com/en/eset-research/under-cloak-uefi-secure-boot-introducing-cve-2024-7344/
+  - title: "ESET Research discovers UEFI Secure Boot bypass vulnerability - ESET Newsroom"
+    url: https://www.eset.com/us/about/newsroom/press-releases/eset-research-discovers-uefi-secure-boot-bypass-vulnerability/
+  - title: "New UEFI Secure Boot flaw exposes systems to bootkits, patch now - BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/new-uefi-secure-boot-flaw-exposes-systems-to-bootkits-patch-now/
+status: verified

@@ -1,0 +1,19 @@
+title: Fansmitter
+slug: fansmitter
+category: sidechannel
+summary: >-
+  Hoparlörsüz, air-gapped bir bilgisayardan CPU/GPU/chassis fan hızını modüle ederek
+  akustik olarak veri sızdır; fan'ın blade-pass tonu yakındaki bir mikrofon tarafından
+  yakalanır.
+prerequisites: []
+see_also:
+  - etherled
+  - diskfiltration
+  - odini
+  - usbee
+sources:
+  - title: "Fansmitter: Acoustic Data Exfiltration from (Speakerless) Air-Gapped Computers (arXiv 1606.05915)"
+    url: https://arxiv.org/pdf/1606.05915
+  - title: "Fansmitter — Computers & Security (2020), ACM Digital Library"
+    url: https://dl.acm.org/doi/abs/10.1016/j.cose.2020.101721
+status: verified

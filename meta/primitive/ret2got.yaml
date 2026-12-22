@@ -1,0 +1,22 @@
+title: ret2got
+slug: ret2got
+category: primitive
+summary: >-
+  Bir GOT girdisini overwrite et, böylece rutin bir library call (örn. printf)
+  sessizce attacker-chosen bir fonksiyona (örn. system) yönlendirilir ve bir
+  sonraki çağrı arbitrary code execution'a dönüşür.
+prerequisites:
+  - arbitrary-write-primitive
+  - got-plt-overwrite
+see_also:
+  - format-string-write
+  - function-pointer-overwrite
+  - ret2plt-aslr-bypass
+  - ret2libc
+  - got-overwrite
+sources:
+  - title: "ir0nstone — GOT/PLT and GOT overwrite"
+    url: https://ir0nstone.gitbook.io/notes/
+  - title: "pwntools docs — fmtstr_payload"
+    url: https://docs.pwntools.com/en/stable/fmtstr.html
+status: verified

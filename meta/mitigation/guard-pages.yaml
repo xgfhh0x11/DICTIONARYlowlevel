@@ -1,19 +1,23 @@
 title: Guard pages
 slug: guard-pages
 category: mitigation
-summary: Unmapped / `PROT_NONE` pages placed next to stacks and allocations so a linear overflow faults
-  instead of silently corrupting the neighboring mapping.
+summary: >-
+  Linear bir overflow'un komşu mapping'i sessizce corrupt etmek yerine fault
+  vermesi için stack'lerin ve allocation'ların yanına yerleştirilen unmapped /
+  PROT_NONE page'ler.
 prerequisites: []
 see_also:
-- init-on-alloc
-- init-on-free
-- slab-freelist-hardening
-- stackleak-stack-erase-on-syscall-return
+  - init-on-alloc
+  - init-on-free
+  - slab-freelist-hardening
+  - stack-clash
+  - stackleak-stack-erase-on-syscall-return
+  - unbounded-recursion-stack-exhaustion
 sources:
-- title: 'torvalds/linux commit 1be7107fbe18: mm: larger stack guard gap, between vmas'
-  url: https://github.com/torvalds/linux/commit/1be7107fbe18eed3e319a6c3e83c78254b693acb
-- title: 'Red Hat: Stack Guard Page Circumvention (CVE-2017-1000364 / Stack Clash)'
-  url: https://access.redhat.com/security/vulnerabilities/stackguard
-- title: 'NVD: CVE-2010-2240 (Linux kernel stack guard page)'
-  url: https://nvd.nist.gov/vuln/detail/CVE-2010-2240
+  - title: "torvalds/linux commit 1be7107fbe18: mm: larger stack guard gap, between vmas"
+    url: https://github.com/torvalds/linux/commit/1be7107fbe18eed3e319a6c3e83c78254b693acb
+  - title: "Red Hat: Stack Guard Page Circumvention (CVE-2017-1000364 / Stack Clash)"
+    url: https://access.redhat.com/security/vulnerabilities/stackguard
+  - title: "NVD: CVE-2010-2240 (Linux kernel stack guard page)"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2010-2240
 status: verified

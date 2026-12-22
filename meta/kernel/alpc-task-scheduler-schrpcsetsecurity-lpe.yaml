@@ -1,0 +1,22 @@
+title: ALPC Task Scheduler SchRpcSetSecurity LPE (CVE-2018-8440)
+slug: alpc-task-scheduler-schrpcsetsecurity-lpe
+category: kernel
+platform: windows
+summary: The Task Scheduler ALPC method SchRpcSetSecurity writes an attacker-supplied
+  DACL under C:\Windows\Tasks without impersonation or a permission check; combined
+  with a hardlink it rewrites any file's ACL and escalates to SYSTEM.
+prerequisites: []
+see_also:
+- printnightmare-rpcaddprinterdriverex-code-exec
+- double-fetch-user-kernel-toctou
+- sequoia-size-t-to-int-symlink-overflow
+sources:
+- title: CERT/CC VU#906424 — Windows Task Scheduler ALPC LPE
+  url: https://www.kb.cert.org/vuls/id/906424
+- title: Seqrite — CVE-2018-8440 Task Scheduler ALPC Zero-Day in the Wild
+  url: https://www.seqrite.com/blog/cve-2018-8440-task-scheduler-alpc-zero-day-exploit-in-the-wild/
+- title: Metasploit — CVE-2018-8440 ALPC-TaskSched-LPE source
+  url: https://github.com/rapid7/metasploit-framework/blob/master/external/source/exploits/CVE-2018-8440/dll/ALPC-TaskSched-LPE/ALPC-TaskSched-LPE.cpp
+- title: CVE Details — CVE-2018-8440
+  url: https://www.cvedetails.com/cve/CVE-2018-8440/
+status: verified

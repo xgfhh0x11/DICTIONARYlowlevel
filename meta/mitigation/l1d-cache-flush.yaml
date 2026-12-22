@@ -1,10 +1,9 @@
 title: L1D cache flush (L1TF)
 slug: l1d-cache-flush
 category: mitigation
-prerequisites: []
-summary: Evict the L1 data cache before crossing a trust boundary (chiefly on VMENTER) so a malicious
-  guest or sibling thread cannot use L1 Terminal Fault / Foreshadow to read whatever the host left in
-  L1D.
+summary: Bir trust boundary'yi geçmeden önce (başlıca VMENTER'da) L1 data cache'ini
+  evict et, böylece kötü amaçlı bir guest ya da sibling thread, L1D'de bırakılan host
+  data'sını okumak için L1 Terminal Fault / Foreshadow kullanamaz.
 see_also:
 - mds-buffer-clear
 - microcode-mitigations
@@ -16,3 +15,4 @@ sources:
 - title: 'Linux kernel docs: L1D Flushing'
   url: https://docs.kernel.org/admin-guide/hw-vuln/l1d_flush.html
 status: verified
+prerequisites: []

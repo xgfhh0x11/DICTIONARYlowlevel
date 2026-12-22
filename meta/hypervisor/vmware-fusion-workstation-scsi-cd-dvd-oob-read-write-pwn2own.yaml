@@ -1,0 +1,10 @@
+title: VMware Fusion/Workstation SCSI CD/DVD OOB read/write Pwn2Own (CVE-2023-20872)
+slug: vmware-fusion-workstation-scsi-cd-dvd-oob-read-write-pwn2own
+category: hypervisor
+summary: SCSI CD/DVD device emulation'ındaki eksik bounds validation, bir guest'in buffer dışında read/write yapmasına ve host'ta kod çalıştırmasına izin verir.
+prerequisites: [out-of-bounds-write]
+see_also: [vmware-esxi-cd-rom-heap-overflow-guest-to-host, qemu-ide-atapi-heap-overflow-on-atapi-command-processing, vmware-workstation-pvscsi-controller-heap-overflow, qemu-scsi-generic-inquiry-oob-read-write]
+sources:
+  - {title: "VMSA-2023-0008", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23670"}
+  - {title: "Tenable: CVE-2023-20872", url: "https://www.tenable.com/cve/CVE-2023-20872"}
+status: verified

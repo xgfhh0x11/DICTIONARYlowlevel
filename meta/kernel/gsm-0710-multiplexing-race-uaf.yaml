@@ -1,0 +1,15 @@
+title: GSM 0710 multiplexing race UAF (CVE-2023-6546)
+slug: gsm-0710-multiplexing-race-uaf
+category: kernel
+platform: linux
+summary: GSM 0710 tty multiplexor'ında (drivers/tty/n_gsm.c) iki thread'in mux-cleanup'ı eşzamanlı çalıştırdığı bir race; birini, free'den sonra dereference ettiği stale bir struct gsm_dlci pointer'ıyla bırakır — local privilege escalation'a götüren bir UAF.
+prerequisites: [slab-grooming, setxattr-userfaultfd-universal-heap-spray]
+see_also: [kernel-function-pointer-overwrite, fuse-based-exploitation, n-gsm-tty-use-after-free]
+sources:
+  - title: "Fixing commit 3c4f8333b582 (.patch)"
+    url: https://github.com/torvalds/linux/commit/3c4f8333b582487a2d1e02171f1465531cde53e3.patch
+  - title: "NVD — CVE-2023-6546"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2023-6546
+  - title: "ZDI-24-020 PoC"
+    url: https://github.com/zerozenxlabs/ZDI-24-020
+status: verified

@@ -1,0 +1,11 @@
+title: "SgxPectre"
+slug: sgxpectre
+category: sidechannel
+summary: Bir SGX enclave'in dışından branch predictor'ları poison'layarak enclave secret'larını — register state dahil — bir cache covert channel üzerinden sızdıran Spectre tarzı bir transient-execution saldırısı.
+prerequisites: [spectre-pht, flush-reload, prime-probe]
+see_also: [sgx-step-single-stepping, sgx-step-a-practical-attack-framework-for-precise-enclave, foreshadow-ng, load-value-injection, spectre-variant-2-on-arm, spectre-btb]
+sources:
+  - {title: "SgxPectre Attacks: Stealing Intel Secrets from SGX Enclaves via Speculative Execution (arXiv:1802.09085)", url: "https://arxiv.org/abs/1802.09085"}
+  - {title: "SgxPectre (EuroS&P 2019 paper PDF)", url: "https://yinqian.org/papers/eurosp19.pdf"}
+  - {title: "OSUSecLab/SgxPectre GitHub repository", url: "https://github.com/OSUSecLab/SgxPectre"}
+status: verified

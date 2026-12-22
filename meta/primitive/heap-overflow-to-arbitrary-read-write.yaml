@@ -1,0 +1,12 @@
+title: Heap overflow to arbitrary read/write
+slug: heap-overflow-to-arbitrary-read-write
+category: primitive
+summary: Linear bir heap overflow'u, komşu bir object'in length field'ini (OOB read) ya da pointer field'ini (write-what-where) veya komşu allocator metadata'sını bozarak kontrollü bir read/write'a yükselt.
+prerequisites: [heap-buffer-overflow, heap-grooming-feng-shui]
+see_also: [arbitrary-write-primitive, arbitrary-read-primitive, overlapping-chunks, function-pointer-overwrite, out-of-bounds-write, file-vtable-hijack, free-hook-overwrite, got-overwrite]
+sources:
+  - title: "Heap Overflow — CTF Wiki"
+    url: https://ctf-wiki.mahaloz.re/pwn/linux/glibc-heap/heapoverflow_basic/
+  - title: "Heap Overflow — HackTricks"
+    url: https://hacktricks.wiki/en/binary-exploitation/libc-heap/heap-overflow.html
+status: verified

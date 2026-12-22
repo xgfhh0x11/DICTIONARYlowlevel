@@ -1,0 +1,19 @@
+title: PAC Signing-Oracle Reuse
+slug: pac-signing-oracle-reuse
+category: mitigation
+summary: ARM Pointer Authentication'ı, uyan bir modifier altında geçerli imzalanmış pointer'ları reuse ederek veya doğru ile yanlış PAC'leri crash etmeden ayırt eden speculative bir oracle (PACMAN) kurarak bypass et — bir imzayı forge ederek değil.
+prerequisites:
+  - arm-pointer-authentication
+see_also:
+  - arm-pacbti
+  - kernel-control-flow-integrity
+  - code-pointer-integrity
+  - arm-memory-tagging-extension
+sources:
+  - title: "PAC it up: Towards Pointer Integrity using ARM Pointer Authentication (USENIX Security 2019)"
+    url: https://www.usenix.org/conference/usenixsecurity19/presentation/liljestrand
+  - title: "Protecting against run-time attacks with Pointer Authentication (Aalto SSG blog)"
+    url: http://blog.ssg.aalto.fi/2019/06/protecting-against-run-time-attacks.html
+  - title: "PACMAN: Attacking ARM Pointer Authentication with Speculative Execution (ISCA 2022)"
+    url: https://pacmanattack.com/
+status: verified

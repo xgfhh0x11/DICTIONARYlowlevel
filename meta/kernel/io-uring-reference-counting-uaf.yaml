@@ -1,0 +1,16 @@
+title: io_uring reference-counting UAF (CVE-2021-20226)
+slug: io-uring-reference-counting-uaf
+category: kernel
+alias_of: io-uring-reference-counting-bug
+platform: linux
+summary: Erken bir io_uring bug'ı, caller'ın files_struct'ını worker thread'lerle reference almadan paylaşır; böylece eşzamanlı bir close() hâlâ kullanımda olan bir struct file'ı free eder — local privilege escalation'a götüren bir use-after-free.
+prerequisites: [slab-grooming, struct-file-spray]
+see_also: [io-uring-reference-counting-bug]
+sources:
+  - title: "CVE-2021-20226: a reference counting bug which leads to LPE in io_uring (GMO Flatt Security)"
+    url: https://flatt.tech/research/posts/a-reference-counting-bug-which-leads-to-local-privilege-escalation-in-io-uring/
+  - title: "CVE-2021-20226: A Reference-Counting Bug in the Linux Kernel io_uring Subsystem (Zero Day Initiative)"
+    url: https://www.zerodayinitiative.com/blog/2021/4/22/cve-2021-20226-a-reference-counting-bug-in-the-linux-kernel-iouring-subsystem
+  - title: "oss-security — CVE-2021-20226 use-after-free in io_uring"
+    url: https://www.openwall.com/lists/oss-security/2021/02/05/7
+status: verified

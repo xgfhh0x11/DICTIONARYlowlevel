@@ -1,0 +1,10 @@
+title: House of Gods
+slug: house-of-gods
+category: primitive
+summary: glibc < 2.27 için arena-hijack; sahte bir malloc_state forge eder, bir binmap attack üzerinden onu main_arena.next'e splice eder ve thread_arena'yı onu adopt etmeye zorlar.
+prerequisites: [unsorted-bin-attack, address-leak, fake-object]
+see_also: [house-of-mind, unsorted-bin-attack, arbitrary-write-primitive, fake-object, tcache-poisoning]
+sources:
+  - {title: "Milo-D/house-of-gods", url: "https://github.com/Milo-D/house-of-gods"}
+  - {title: "shellphish/how2heap glibc_2.24/house_of_gods.c", url: "https://github.com/shellphish/how2heap/blob/master/glibc_2.24/house_of_gods.c"}
+status: verified

@@ -1,0 +1,22 @@
+title: "PML4 self-reference entry KVA Shadow / SMEP bypass"
+slug: pml4-self-reference-entry-kva-shadow-smep-bypass
+category: kernel
+platform: windows
+summary: Windows x64 maps its page tables into virtual memory via a self-referencing PML4 entry (historically index 0x1ED -> base 0xFFFFF680'00000000, randomized 0x100-0x1FF since Win10 1607). Locating that entry from a kernel R/W primitive lets an attacker edit the PTE of a user shellcode page, clearing the NX and U/S bits to defeat SMEP/NX under KVA Shadow.
+prerequisites: [arbitrary-read-primitive, arbitrary-write-primitive, kva-shadow]
+see_also:
+  - page-table-entry-overwrite-for-smep-nx-bypass
+  - page-table-manipulation
+  - kva-shadow
+  - kpti
+  - disable-smep-via-cr4-rop
+  - haldispatchtable-hijack-via-ntqueryintervalprofile
+  - memory-paging-fundamentals-for-kernel-exploitation
+  - token-stealing-shellcode-smep-bypass
+sources:
+  - {title: "Connor McGarr — Turning the Pages: Introduction to Memory Paging on Windows 10 x64", url: "https://connormcgarr.github.io/paging/"}
+  - {title: "Connor McGarr — Leveraging Page Table Entries for Windows Kernel Exploitation", url: "https://connormcgarr.github.io/pte-overwrites/"}
+  - {title: "Morten Schenk — Taking Windows 10 Kernel Exploitation To The Next Level (Black Hat USA 2017)", url: "https://blackhat.com/docs/us-17/wednesday/us-17-Schenk-Taking-Windows-10-Kernel-Exploitation-To-The-Next-Level%E2%80%93Leveraging-Write-What-Where-Vulnerabilities-In-Creators-Update.pdf"}
+  - {title: "ommadawn46 — HEVD Exploit Win10 22H2: Bypassing KVA Shadow and SMEP via PML4 Entry Manipulation", url: "https://github.com/ommadawn46/HEVD-Exploit-Win10-22H2-KVAS"}
+  - {title: "blahcat — Some toying with the Self-Reference PML4 Entry", url: "https://blahcat.github.io/2020-06-15-playing-with-self-reference-pml4-entry/"}
+status: verified

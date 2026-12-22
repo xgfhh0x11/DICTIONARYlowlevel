@@ -1,0 +1,11 @@
+title: Vector Register Sampling
+slug: vector-register-sampling
+category: sidechannel
+summary: SSE/AVX/AVX-512 vector register'larındaki stale verinin process ve SMT-sibling sınırları boyunca transient olarak çıkarsanabildiği bir Microarchitectural Data Sampling (MDS) varyantı.
+prerequisites: [microarchitectural-data-sampling, flush-reload]
+see_also: [mds-buffer-clear, microcode-mitigations]
+sources:
+  - {title: "Intel — Vector Register Sampling (CVE-2020-0548), INTEL-SA-00329", url: "https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/vector-register-sampling.html"}
+  - {title: "Red Hat Bugzilla 1788786 — CVE-2020-0548 Vector Register Data Sampling", url: "https://bugzilla.redhat.com/show_bug.cgi?id=1788786"}
+  - {title: "VMware response to Vector Register Sampling (CVE-2020-0548)", url: "https://knowledge.broadcom.com/external/article/336878/vmware-response-to-vector-register-sampl.html"}
+status: verified

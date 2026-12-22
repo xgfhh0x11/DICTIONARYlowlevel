@@ -1,0 +1,21 @@
+title: VMware Workstation VBluetooth/USB uninitialized-memory + SDP stack-overflow
+  guest-to-host escape
+slug: vmware-workstation-backdoor-rpci-uninitialized-memory-escape
+category: hypervisor
+summary: Pwn2Own 2023 VMware Workstation guest-to-host chain'i (CVE-2023-20870 uninitialized-heap
+  info leak + CVE-2023-20869 stack overflow); emüle USB/Bluetooth (VBluetooth) device
+  path'inde, backdoor/RPCI yalnızca transport bağlamı.
+prerequisites:
+- qemu-device-emulation-mmio-pio-callback-memory-corruption
+see_also:
+- vmware-workstation-guest-to-host-rce
+- vmware-workstation-pvscsi-controller-heap-overflow
+- vmware-uhci-usb-info-leak-from-vmx
+- vmware-xhci-uninitialized-memory-info-leak
+sources:
+- title: 'CVE-2023-20869/20870: Exploiting VMware Workstation at Pwn2Own Vancouver
+    (ZDI)'
+  url: https://www.thezdi.com/blog/2023/5/17/cve-2023-2086920870-exploiting-vmware-workstation-at-pwn2own-vancouver
+- title: VMSA-2023-0008 (Broadcom/VMware Security Advisory)
+  url: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23670
+status: verified

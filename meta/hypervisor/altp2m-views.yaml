@@ -1,0 +1,22 @@
+title: altp2m views (multiple EPT pointers per guest)
+slug: altp2m-views
+category: hypervisor
+summary: Bir guest için birden çok alternate p2m/EPT tablosu tutup vCPU'yu bunlar
+  arasında geçirmek; böylece tek bir guest-physical address, aktif view'a göre farklı
+  host frame'lere veya permission'lara çözümleniyor.
+prerequisites:
+- ept-violation-handling
+- vmfunc-eptp-switching
+see_also:
+- ept-split
+- ept-remapping
+- ve-virtualization-exception
+- ept-based-stealth-hooking
+- memory-introspection
+- nested-virtualization-fuzzing-via-harness-vms
+sources:
+- title: https://xenproject.org/2016/04/13/stealthy-monitoring-with-xen-altp2m
+  url: https://xenproject.org/2016/04/13/stealthy-monitoring-with-xen-altp2m
+- title: https://github.com/tklengyel/drakvuf/wiki/Xen-altp2m
+  url: https://github.com/tklengyel/drakvuf/wiki/Xen-altp2m
+status: verified

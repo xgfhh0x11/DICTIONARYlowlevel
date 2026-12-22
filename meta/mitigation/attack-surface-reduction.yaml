@@ -1,16 +1,12 @@
 title: Attack Surface Reduction (ASR)
 slug: attack-surface-reduction
 category: mitigation
-summary: A set of Microsoft Defender Antivirus rules that block common malware *behaviors* — such as Office
-  spawning child processes or LSASS credential dumping — rather than specific files.
+summary: Yaygın malware davranışlarını (Office'in child spawn etmesi, LSASS credential dumping, obfuscated script'ler) dosya signature'ı yerine GUID ile bloklayan bir Microsoft Defender Antivirus rule seti.
 prerequisites: []
-see_also:
-- app-control-for-business-wdac
-- seccomp-syscall-filtering
-- disable-win32k-system-calls
+see_also: [app-control-for-business-wdac, seccomp-syscall-filtering, win32k-type-isolation-mitigation, disable-win32k-system-calls]
 sources:
-- title: Attack surface reduction (ASR) rules overview - Microsoft Learn
-  url: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview
-- title: Configure ASR rules and exclusions - Microsoft Learn
-  url: https://learn.microsoft.com/en-us/defender-endpoint/enable-attack-surface-reduction
+  - title: "Attack surface reduction (ASR) rules overview - Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/defender-endpoint/attack-surface-reduction-rules-overview
+  - title: "Configure ASR rules and exclusions - Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/defender-endpoint/enable-attack-surface-reduction
 status: verified

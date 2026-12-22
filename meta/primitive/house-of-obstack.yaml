@@ -1,0 +1,12 @@
+title: House of Obstack
+slug: house-of-obstack
+category: primitive
+summary: Bir FILE vtable'ını whitelist'lenmiş _IO_obstack_jumps'a yönlendir ki obstack flush path CALL_CHUNKFUN'a ulaşsın ve attacker-kontrollü bir function pointer'ı çağırsın, _IO_vtable_check'i bypass ederek.
+prerequisites: [file-stream-oriented-programming, overlapping-chunks]
+see_also: [fake-vtable, house-of-apple, house-of-cat, function-pointer-overwrite]
+sources:
+  - {title: "Glibc heap house-of series summary - roderickchan", url: "https://roderickchan.github.io/zh-cn/2023-02-27-house-of-all-about-glibc-heap-exploitation/"}
+  - {title: "angry-FSROP: Bypassing the vtable Check in glibc File Structures - kylebot", url: "https://blog.kylebot.net/2022/10/22/angry-FSROP/"}
+  - {title: "reenabling_fsop_on_libc2_35 - Mymaqn", url: "https://github.com/Mymaqn/reenabling_fsop_on_libc2_35"}
+  - {title: "FSOPAgain - un1c0rn-the-pwnie", url: "https://github.com/un1c0rn-the-pwnie/FSOPAgain"}
+status: verified

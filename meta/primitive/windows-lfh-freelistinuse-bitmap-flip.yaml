@@ -1,0 +1,11 @@
+title: "Windows Heap Bitmap Desync — NT Heap FreeListInUse / LFH BusyBitmap Flip"
+slug: windows-lfh-freelistinuse-bitmap-flip
+category: primitive
+summary: Allocator'ın busy/free bitmap'ini (classic FreeListInUse summary'si ya da LFH BusyBitmap'i) desenkronize ederek defterinin yanlış olmasını sağlamak; eski bir list-head dereference'i ya da bir double-allocation/overlap üretir.
+prerequisites: [nt-heap, low-fragmentation-heap, heap-buffer-overflow]
+see_also: [windows-lfh-freeentryoffset-overwrite, lfh-bucket-grooming, overlapping-chunks, validate-heap-integrity]
+sources:
+  - {title: "Heap Overflows For Humans 103 — FuzzySecurity", url: "https://fuzzysecurity.com/tutorials/mr_me/5.html"}
+  - {title: "Windows 10 Segment Heap Internals — Mark Vincent Yason (Black Hat USA 2016, mirror)", url: "https://github.com/datntsec/WINDOWS-10-SEGMENT-HEAP-INTERNALS/blob/master/README.md"}
+  - {title: "Understanding the Low Fragmentation Heap (Black Hat USA 2010, InfoconDB)", url: "https://infocondb.org/con/black-hat/black-hat-usa-2010/understanding-the-low-fragmentation-heap-from-allocation-to-exploitation"}
+status: verified

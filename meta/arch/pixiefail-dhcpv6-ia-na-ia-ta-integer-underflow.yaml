@@ -1,0 +1,17 @@
+title: "PixieFail: DHCPv6 IA_NA/IA_TA integer underflow (CVE-2023-45229)"
+slug: pixiefail-dhcpv6-ia-na-ia-ta-integer-underflow
+category: arch
+summary: Quarkslab'ın TianoCore EDK II'nin DHCPv6 client'ındaki out-of-bounds read'i (CVE-2023-45229); optlen'i yapısal minimumun altında olan bir IA_NA/IA_TA option'ı Dhcp6SeekStsOption içindeki bir subtraction'ı underflow'a sokar; PXE boot sırasında devasa bir length ve bir out-of-bounds read üretir.
+prerequisites: []
+see_also:
+  - pixiefail-dhcpv6-dns-servers-option-buffer-overflow
+  - pixiefail-destination-options-infinite-loop
+  - early-boot-dma-attack-on-uefi
+sources:
+  - title: "PixieFail: Nine vulnerabilities in Tianocore's EDK II IPv6 network stack - Quarkslab"
+    url: https://blog.quarkslab.com/pixiefail-nine-vulnerabilities-in-tianocores-edk-ii-ipv6-network-stack.html
+  - title: "Tianocore EDK2 advisory GHSA-hc6x-cw6p-gj7h"
+    url: https://github.com/tianocore/edk2/security/advisories/GHSA-hc6x-cw6p-gj7h
+  - title: "VU#132380 - Vulnerabilities in EDK2 NetworkPkg IP stack implementation (CERT/CC)"
+    url: https://kb.cert.org/vuls/id/132380
+status: verified

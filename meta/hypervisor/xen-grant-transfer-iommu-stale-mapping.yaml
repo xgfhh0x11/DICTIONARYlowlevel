@@ -1,0 +1,15 @@
+title: Xen grant transfer IOMMU stale mapping (CVE-2019-17340)
+slug: xen-grant-transfer-iommu-stale-mapping
+category: hypervisor
+summary: Aşırı büyük page'lerin grant-transfer ile replacement'ı accounting'i yanlış set eder ve stale bir IOMMU mapping bırakır; bu da bellek sızdırır ve cross-guest DMA erişimi riski doğurur.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-grant-table-misaligned-l1-pagetable-update
+  - xen-iommu-coalesced-tlb-flush-use-after-free
+  - xen-unsafe-amd-iommu-pagetable-updates
+  - iommu-bypass-via-device-hotplug
+sources:
+  - title: Xen Security Advisory XSA-284
+    url: https://xenbits.xen.org/xsa/advisory-284.html
+status: verified

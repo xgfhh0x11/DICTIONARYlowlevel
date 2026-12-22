@@ -1,0 +1,15 @@
+title: Xen XSA-105 x86 instruction-emulation guest privilege escalation
+slug: xen-xsa-105-hypercall-guest-privilege-escalation
+category: hypervisor
+summary: Xen XSA-105 / CVE-2014-7155 — HLT/LGDT/LIDT/LMSW'nin x86 emulation'ındaki eksik supervisor-mode check'leri, unprivileged HVM guest user kodunun privileged instruction'lar çalıştırmasına olanak verir (guest user'dan guest kernel'e escalation).
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-xsa-148-pv-pagetable-fast-path-validation-guest-to-host
+  - vm-exit-handler-interception
+sources:
+  - title: "Xen Security Advisory 105 — Missing privilege level checks in x86 HLT/LGDT/LIDT/LMSW emulation"
+    url: https://xenbits.xen.org/xsa/advisory-105.html
+  - title: "NVD - CVE-2014-7155"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2014-7155
+status: verified

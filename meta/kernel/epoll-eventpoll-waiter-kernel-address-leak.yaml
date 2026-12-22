@@ -1,0 +1,22 @@
+title: EPOLL/eventpoll waiter kernel address leak
+slug: epoll-eventpoll-waiter-kernel-address-leak
+category: kernel
+platform: linux
+summary: >-
+  epoll_ctl ile register edilen bir eppoll_entry, ep_poll_callback .text pointer'ını ve heap
+  list pointer'larını tutar; onu bir infoleak ile okumak KASLR'ı kırar.
+prerequisites: []
+see_also:
+  - proc-kallsyms-symbol-address-leak
+  - dmesg-kernel-log-buffer-pointer-leak
+  - entrybleed-kpti-kaslr-bypass
+  - android-binder-uaf-in-the-wild
+  - rcu-callback-uaf-read-kaslr-defeat
+sources:
+  - title: "Linux kernel source: fs/eventpoll.c"
+    url: https://github.com/torvalds/linux/blob/master/fs/eventpoll.c
+  - title: "Android Kernel Exploitation: Root Cause Analysis"
+    url: https://cloudfuzz.github.io/android-kernel-exploitation/chapters/root-cause-analysis.html
+  - title: "Analyzing Android's CVE-2019-2215 (/dev/binder UAF) (dayzerosec)"
+    url: https://dayzerosec.com/blog/2019/11/07/analyzing-androids-cve-2019-2215-dev-binder-uaf.html
+status: verified

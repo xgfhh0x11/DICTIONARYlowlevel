@@ -1,0 +1,12 @@
+title: SmashEx (CVE-2021-0186)
+slug: smashex
+category: sidechannel
+summary: Untrusted bir OS, bir SGX enclave'i güvensiz bir anda keser ve onu exception path üzerinden yeniden girer; enclave state'ini bozarak secret'ları ifşa eder ya da control flow'u ele geçirir.
+prerequisites: [sgx-step-single-stepping]
+see_also: [sgxpectre, foreshadow-l1-terminal-fault, sgx-step-a-practical-attack-framework-for-precise-enclave, sgx-lego-controlled-channel-attack]
+sources:
+  - title: "SmashEx project page (CCS 2021, Cui et al.)"
+    url: https://jasonyu1996.github.io/SmashEx/
+  - title: "Apache Teaclave: Security Advisory of SmashEx and CVE-2021-0186"
+    url: https://teaclave.apache.org/blog/2021/11/01/security-advisory-of-smashex-and-cve-2021-0186/
+status: verified

@@ -1,0 +1,12 @@
+title: Prefetch Side Channel (kernel ASLR break)
+slug: prefetch-side-channel
+category: arch
+summary: x86 prefetch instruction'larının timing'ini suistimal ederek bir kernel address'inin map'li olup olmadığını öğrenmek ve virtual-to-physical translation'ları çözmek; böylece KASLR ve SMAP'i devre dışı bırakmak.
+prerequisites: []
+see_also: [micro-op-cache-attack, memory-disambiguation-prediction-abuse, entrybleed-kpti-kaslr-bypass, kpti, prefetch-timing-kaslr-bypass]
+sources:
+  - title: "Prefetch Side-Channel Attacks: Bypassing SMAP and Kernel ASLR (Gruss et al., CCS 2016)"
+    url: https://gruss.cc/files/prefetch.pdf
+  - title: "Prefetch Side-Channel Attacks (ACM CCS 2016)"
+    url: https://dl.acm.org/doi/10.1145/2976749.2978356
+status: verified

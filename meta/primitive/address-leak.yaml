@@ -1,0 +1,12 @@
+title: Address leak
+slug: address-leak
+category: primitive
+summary: Tek bir runtime pointer (libc, heap, stack ya da PIE base) elde et; böylece diğer tüm adresler sabit offset ile çıkar ve ASLR/PIE yenilir.
+prerequisites: []
+see_also: [information-leak-memory-disclosure, format-string-read, ret2plt-aslr-bypass, partial-pointer-overwrite-aslr-bypass, ret2libc]
+sources:
+  - title: PLT and GOT - ir0nstone Notes
+    url: https://ir0nstone.gitbook.io/notes/binexp/stack/aslr/plt_and_got
+  - title: ASLR - ir0nstone Notes
+    url: https://ir0nstone.gitbook.io/notes/binexp/stack/aslr
+status: verified

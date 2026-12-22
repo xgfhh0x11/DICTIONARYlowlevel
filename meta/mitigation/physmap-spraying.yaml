@@ -1,0 +1,22 @@
+title: physmap Spraying
+slug: physmap-spraying
+category: mitigation
+summary: Saldıran process'in address space'ini bir payload'ın birçok kopyasıyla doldur; böylece kernel'in 1:1 direct map'i (physmap), o payload'ı tahmin edilebilir bir kernel-virtual adreste tutmuş olur — ret2dir'in arkasındaki address-aliasing primitive'i, SMEP/SMAP/KERNEXEC'i atlatan.
+prerequisites:
+  - ret2dir
+  - proc-pid-pagemap-physical-address-leak
+see_also:
+  - stack-pivot-into-physmap-direct-map
+  - ret2usr
+  - exclusive-page-frame-ownership
+  - supervisor-mode-execution-prevention
+  - supervisor-mode-access-prevention
+  - pax-uderef
+sources:
+  - title: "ret2dir: Rethinking Kernel Isolation (USENIX Security 2014)"
+    url: https://www.usenix.org/system/files/conference/usenixsecurity14/sec14-paper-kemerlis.pdf
+  - title: "ret2dir: Deconstructing Kernel Isolation (Black Hat EU 2014)"
+    url: https://www.blackhat.com/docs/eu-14/materials/eu-14-Kemerlis-Ret2dir-Deconstructing-Kernel-Isolation-wp.pdf
+  - title: "Linux Kernel PWN | 05 ret2dir"
+    url: https://blog.wohin.me/posts/linux-kernel-pwn-05/
+status: verified

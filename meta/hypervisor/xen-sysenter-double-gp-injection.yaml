@@ -1,0 +1,17 @@
+title: Xen SYSENTER double #GP injection (CVE-2020-25596)
+slug: xen-sysenter-double-gp-injection
+category: hypervisor
+summary: Xen XSA-339 / CVE-2020-25596 — Xen'in SYSENTER sanitization'ı bir #GP fault'u iki kez inject eder, ikincisi kernel ayrıcalığında; bu da guest userspace'in guest kernel'ini crash etmesine olanak verir (VM DoS).
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-pv-descriptor-table-limit-emulation-privesc
+  - xen-pv-unbounded-pagetable-iteration-dos
+  - null-pointer-dereference
+  - xen-db-movss-shadow-syscall-privesc
+sources:
+  - title: "Xen Security Advisory 339 (CVE-2020-25596) — incorrect error handling for SYSENTER, double #GP"
+    url: https://xenbits.xen.org/xsa/advisory-339.html
+  - title: "NVD - CVE-2020-25596"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-25596
+status: verified

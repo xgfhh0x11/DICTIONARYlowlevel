@@ -1,0 +1,18 @@
+title: VDSO KASLR oracle
+slug: vdso-kaslr-oracle
+category: kernel
+platform: linux
+summary: >-
+  vDSO, kernel image içinde sabit bir offset'te oturur, dolayısıyla runtime address'ini
+  sızdırmak ya da onu speculative olarak yoklamak kernel base'i derandomize eder.
+prerequisites: []
+see_also:
+  - kaslr-bruteforce
+  - prefetch-timing-kaslr-bypass
+  - entrybleed-kpti-kaslr-bypass
+  - perf-performance-counter-kaslr-break
+  - kpti
+sources:
+  - title: "VDSO As A Potential KASLR Oracle (Longterm Security)"
+    url: https://www.longterm.io/vdso_sidechannel.html
+status: verified

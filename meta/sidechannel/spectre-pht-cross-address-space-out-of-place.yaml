@@ -1,0 +1,10 @@
+title: Spectre-PHT cross-address-space out-of-place
+slug: spectre-pht-cross-address-space-out-of-place
+category: sidechannel
+summary: Bir victim'in conditional branch'ini ayrı bir attacker process'ten, PHT index'inde victim'e alias'lanan congruent bir branch kullanarak mistrain et ve onu transient bir bounds-check bypass'a yönlendir.
+prerequisites: [spectre, flush-reload]
+see_also: [spectre-pht-cross-address-space-in-place, spectre-pht-same-address-space-out-of-place, pattern-history-table-collision, branchscope]
+sources:
+  - title: "A Systematic Evaluation of Transient Execution Attacks and Defenses (Canella et al., USENIX Security 2019)"
+    url: https://arxiv.org/pdf/1811.05441
+status: verified

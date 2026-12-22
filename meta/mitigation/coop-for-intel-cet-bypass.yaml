@@ -1,0 +1,17 @@
+title: COOP for Intel CET Bypass
+slug: coop-for-intel-cet-bypass
+category: mitigation
+summary: Counterfeit Object-Oriented Programming, bütün C++ virtual fonksiyonlarını bir counterfeit object array üzerinden zincirler; yalnızca legitimate call/ret çiftleri kullandığından hem CET shadow stack'i hem de IBT'yi karşılar.
+prerequisites:
+  - intel-cet-shadow-stack
+  - intel-cet-indirect-branch-tracking
+see_also:
+  - intel-cet-shadow-stack-bypass-via-counterfeit-objects
+  - fineibt
+  - intel-cet-indirect-branch-tracking
+sources:
+  - title: "Bypassing Intel CET with Counterfeit Objects — OffSec / Matteo Malvica"
+    url: https://www.offsec.com/blog/bypassing-intel-cet-with-counterfeit-objects/
+  - title: "Counterfeit Object-oriented Programming (Schuster et al., IEEE S&P 2015)"
+    url: https://www.ieee-security.org/TC/SP2015/papers-archived/6949a745.pdf
+status: verified

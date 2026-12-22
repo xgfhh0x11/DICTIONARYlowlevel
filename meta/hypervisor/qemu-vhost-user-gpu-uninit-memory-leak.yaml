@@ -1,0 +1,15 @@
+title: QEMU vhost-user-gpu uninit-memory leak (CVE-2021-3545)
+slug: qemu-vhost-user-gpu-uninit-memory-leak
+category: hypervisor
+summary: vhost-user-gpu backend'i GET_CAPSET_INFO için kısmen initialize edilmiş bir response döndürüyor ve guest'e artık host stack byte'larını sızdırıyor.
+prerequisites: []
+see_also:
+  - information-leak-memory-disclosure
+  - qemu-vhost-user-gpu-get-capset-oob-write
+  - qemu-vhost-user-gpu-memory-leaks
+sources:
+  - title: GitLab commit 121841b2 — memset capset_info response
+    url: https://gitlab.com/qemu-project/qemu/-/commit/121841b2
+  - title: Red Hat Bugzilla 1958955 — CVE-2021-3545
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1958955
+status: verified

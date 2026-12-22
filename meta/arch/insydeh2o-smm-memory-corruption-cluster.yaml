@@ -1,0 +1,19 @@
+title: "InsydeH2O SMM memory corruption cluster (CVE-2021-45969/45970/45971)"
+slug: insydeh2o-smm-memory-corruption-cluster
+category: arch
+summary: Binarly'nin 23-vulnerability'lik InsydeH2O açıklaması (VU#796611) -- CommBuffer pointer/length validation'ını atlayan bir SMM SWSMI handler cluster'ı (SdHostDriver, IdeBusDxe, AhciBusDxe); SMRAM'in içine out-of-bounds write'lar üretiyor.
+prerequisites:
+  - commbuffer-smm-pointer-not-in-smram
+  - smram-write-via-smm-memory-corruption
+see_also:
+  - insyde-int15servicesmm-smm-callout
+  - insyde-swsmi-commbuffer-pointer-not-validated
+  - smm-callout
+sources:
+  - title: "CERT/CC VU#796611: InsydeH2O UEFI software impacted by multiple vulnerabilities in SMM"
+    url: https://kb.cert.org/vuls/id/796611
+  - title: "NVD: CVE-2021-45971 (SdHostDriver)"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-45971
+  - title: "Insyde Security Advisory SA-2022021 (CVE-2021-33626)"
+    url: https://www.insyde.com/security-pledge/SA-2022021
+status: verified

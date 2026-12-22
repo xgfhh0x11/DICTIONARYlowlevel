@@ -1,0 +1,12 @@
+title: House of Lore
+slug: house-of-lore
+category: primitive
+summary: Bir smallbin chunk'ının bk pointer'ını corrupt et ki malloc doubly-linked smallbin'i attacker belleğine doğru dolaşsın ve seçilen bir address'te fake bir chunk döndürsün.
+prerequisites: [heap-buffer-overflow]
+see_also: [smallbin-corruption, unsafe-unlink, fake-object, tcache-stashing-unlink-attack, arbitrary-write-primitive]
+sources:
+  - title: how2heap — house_of_lore.c (glibc 2.23)
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.23/house_of_lore.c
+  - title: House of Lore — Nightmare (guyinatuxedo)
+    url: https://guyinatuxedo.github.io/40-house_of_lore/house_lore_exp/index.html
+status: verified

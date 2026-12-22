@@ -1,0 +1,10 @@
+title: Use-after-free
+slug: use-after-free
+category: primitive
+summary: Zaten free edilmiş belleğe bir pointer'ı dereference etmek; allocator o belleği attacker-controlled bir object için yeniden kullandığında, stale pointer attacker verisi üzerinde çalışır.
+prerequisites: [dangling-pointer]
+see_also: [use-after-free-heap-grooming, double-free, heap-grooming-feng-shui, vtable-hijacking, function-pointer-overwrite, type-confusion]
+sources:
+  - title: "CWE-416: Use After Free"
+    url: https://cwe.mitre.org/data/definitions/416.html
+status: verified

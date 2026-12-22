@@ -1,0 +1,23 @@
+title: Packet socket race-within-a-race (CVE-2025-38617)
+slug: packet-socket-race-within-a-race
+category: kernel
+platform: linux
+summary: AF_PACKET'te packet_set_ring() ile packet_notifier() arasında, po->num'ı koşullu sıfırlamaya dayanan bir race; ring buffer üzerinde bir use-after-free verir ki unprivileged bir kullanıcı bunu tam bir privilege escalation'a zincirleyebilir.
+prerequisites:
+  - packet-socket-exploitation
+see_also:
+  - packet-socket-exploitation
+  - page-spray
+  - cross-cache-attack
+  - fuse-race-window-widening-primitive
+  - userfaultfd-race-window-widening
+sources:
+  - title: "A Race Within A Race: Exploiting CVE-2025-38617 (Calif blog)"
+    url: https://blog.calif.io/p/a-race-within-a-race-exploiting-cve
+  - title: "CVE-2025-38617 (Ubuntu security tracker)"
+    url: https://ubuntu.com/security/CVE-2025-38617
+  - title: "CVE-2025-38617 (SUSE security)"
+    url: https://www.suse.com/security/cve/CVE-2025-38617.html
+  - title: "CVE-2025-38617 (NVD) — fix commit 01d3c8417b9c verified"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2025-38617
+status: verified

@@ -1,0 +1,13 @@
+title: mq_notify netlink sock double sock_put UAF (CVE-2017-11176)
+slug: mq-notify-netlink-sock-double-sock-put-uaf
+category: kernel
+platform: linux
+summary: sys_mq_notify() retry path'inde eksik bir sock = NULL, cleanup'ın zaten serbest bırakılmış bir netlink socket üzerinde sock_put()'ı iki kez çağırmasına yol açar; bu da refcount'u erkenden sıfıra düşürür ve geride reclaim edilip yeniden kullanılacak dangling bir struct sock bırakır.
+prerequisites: [refcount-imbalance-uaf]
+see_also: [mqueue-object-spray, setxattr-userfaultfd-universal-heap-spray, slab-grooming, refcount-overflow-use-after-free, commit-creds, alsa-sequencer-uaf]
+sources:
+  - title: "CVE-2017-11176: A step-by-step Linux Kernel exploitation (part 1/4) — Lexfo"
+    url: https://blog.lexfo.fr/cve-2017-11176-linux-kernel-exploitation-part1.html
+  - title: "CVE-2017-11176: A step-by-step Linux Kernel exploitation (part 2/4) — Lexfo"
+    url: https://blog.lexfo.fr/cve-2017-11176-linux-kernel-exploitation-part2.html
+status: verified

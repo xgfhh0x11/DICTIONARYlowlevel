@@ -1,0 +1,14 @@
+title: VirtualAlloc heap spraying
+slug: virtualalloc-heap-spraying
+category: primitive
+summary: Büyük, page-aligned VirtualAlloc MEM_COMMIT region'ları kullanarak attacker-controlled veriyi bilinen/tahmin edilebilir bir adrese yerleştirmek (precise-allocation spray, örneğin tarihî 0x0c0c0c0c pattern'i).
+prerequisites: [heap-spray]
+see_also: [vad-spraying, heap-spray, heap-grooming-feng-shui, pointer-spraying]
+sources:
+  - title: "Heap Spraying with VirtualAlloc: A Deep Dive into Exploitation Tactics (SecWithShobhit)"
+    url: https://medium.com/@SecWithShobhit/-3918446f8140
+  - title: "Software defense: mitigating common exploitation techniques — Microsoft MSRC"
+    url: https://www.microsoft.com/en-us/msrc/blog/2013/12/software-defense-mitigating-common-exploitation-techniques
+  - title: "Heap spraying (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Heap_spraying
+status: verified

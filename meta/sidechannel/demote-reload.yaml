@@ -1,0 +1,16 @@
+title: Demote+Reload
+slug: demote-reload
+category: sidechannel
+summary: "Eviction adımı için cldemote kullanan ve 15.48 Mbit/s ile en yüksek ölçülen channel kapasitesine ulaşan bir same-physical-core (SMT) cache side channel'ı (bir Flush+Reload analoğu); attacker ile victim aynı physical core'da SMT ile co-resident olmalıdır."
+prerequisites:
+  - flush-reload
+see_also:
+  - demote-demote
+  - demotecontention
+  - reload-refresh
+sources:
+  - title: "A Systematic Evaluation of Novel and Existing Cache Side Channels (NDSS 2025)"
+    url: https://www.ndss-symposium.org/ndss-paper/a-systematic-evaluation-of-novel-and-existing-cache-side-channels/
+  - title: "Paper PDF (Rauscher et al.)"
+    url: https://fabianrauscher.com/papers/demote.pdf
+status: verified

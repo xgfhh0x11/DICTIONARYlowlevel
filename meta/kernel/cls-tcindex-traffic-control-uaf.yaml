@@ -1,0 +1,14 @@
+title: cls_tcindex traffic-control UAF (CVE-2023-1829)
+slug: cls-tcindex-traffic-control-uaf
+category: kernel
+alias_of: net-sched-cls-tcindex-uaf
+platform: linux
+summary: tcindex packet classifier'ının perfect-hash path'i, filter'ı unlink etmeden bir filter'ın action array'ini free eder; geride reachable bir dangling pointer kalır ve teardown sırasında tekrar free edilir.
+prerequisites: [slab-grooming]
+see_also: [net-sched-cls-tcindex-uaf]
+sources:
+  - title: "Breaking the Code — Exploiting CVE-2023-1829 in cls_tcindex (STAR Labs)"
+    url: https://starlabs.sg/blog/2023/06-breaking-the-code-exploiting-and-examining-cve-2023-1829-in-cls_tcindex-classifier-vulnerability/
+  - title: "commit 8c710f75256b — net/sched: Retire tcindex classifier"
+    url: https://github.com/torvalds/linux/commit/8c710f75256bb3cf05ac7b1672c82b92c43f3d28
+status: verified

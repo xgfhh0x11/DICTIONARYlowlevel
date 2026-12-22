@@ -1,0 +1,12 @@
+title: "TPM Genie: Interposer Attacks Against the Trusted Platform Module Serial Bus"
+slug: tpm-genie-interposer-attacks-against-the-trusted-platform
+category: arch
+summary: Discrete TPM'in serial bus'ına yerleştirilen ucuz bir bus interposer, host-TPM trafiğine man-in-the-middle yapar; böylece saldırgan PCR ölçümlerini spoof'layabilir, attestation quote'larını forge edebilir ve RNG ile sealed storage'ı kurcalayabilir.
+prerequisites: []
+see_also: [extracting-bitlocker-keys-from-a-tpm, faultpm-exposing-amd-ftpms-deepest-secrets, tpm-fail-tpm-meets-timing-and-lattice-attacks]
+sources:
+  - title: "TPM Genie: Interposer Attacks Against the Trusted Platform Module Serial Bus — NCC Group"
+    url: https://www.nccgroup.com/research-blog/tpm-genie-interposer-attacks-against-the-trusted-platform-module-serial-bus/
+  - title: "nccgroup/TPMGenie — whitepaper and PoCs"
+    url: https://github.com/nccgroup/TPMGenie
+status: verified

@@ -1,20 +1,11 @@
 title: Simulate execution (SimExec)
 slug: simulate-execution
 category: mitigation
-summary: An EMET-lineage ROP mitigation that emulates a sensitive API's return to confirm it lands on
-  a legitimate caller rather than a ROP `ret` gadget.
-prerequisites:
-- emet
-see_also:
-- validate-api-invocation
-- arbitrary-code-guard
-- intel-cet-shadow-stack
-- control-flow-guard
+summary: Hassas bir API'nin return'ünü emüle ederek onun bir ROP ret gadget'ı yerine meşru bir caller'a düştüğünü teyit eden, EMET soyundan gelen bir ROP mitigation'ı.
+prerequisites: [emet, return-oriented-programming]
+see_also: [validate-api-invocation, stack-pivot, arbitrary-code-guard, intel-cet-shadow-stack, control-flow-guard]
 sources:
-- title: Exploit protection reference — Simulate execution (SimExec) — Microsoft Learn
-  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
-- title: Customize exploit protection (EnableRopSimExec) — Microsoft Learn
-  url: https://learn.microsoft.com/en-us/defender-endpoint/customize-exploit-protection
-- title: Moving Beyond EMET II – Windows Defender Exploit Guard — MSRC
-  url: https://msrc.microsoft.com/blog/2017/08/moving-beyond-emet-ii-windows-defender-exploit-guard/
+  - {title: "Exploit protection reference — Simulate execution (SimExec) — Microsoft Learn", url: "https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference"}
+  - {title: "Customize exploit protection (EnableRopSimExec) — Microsoft Learn", url: "https://learn.microsoft.com/en-us/defender-endpoint/customize-exploit-protection"}
+  - {title: "Moving Beyond EMET II – Windows Defender Exploit Guard — MSRC", url: "https://msrc.microsoft.com/blog/2017/08/moving-beyond-emet-ii-windows-defender-exploit-guard/"}
 status: verified

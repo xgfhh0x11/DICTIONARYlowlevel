@@ -1,15 +1,17 @@
 title: Hardware-assisted AddressSanitizer
 slug: hardware-assisted-addresssanitizer
 category: mitigation
-summary: HWASan (`-fsanitize=hwaddress`) stores a random tag in the unused top byte of every pointer and
-  a matching tag per memory granule, so a use-after-free or overflow is caught on access with far lower
-  memory overhead than ASan.
+summary: >-
+  HWASan (-fsanitize=hwaddress), her pointer'ın kullanılmayan top byte'ında
+  rastgele bir tag ve memory granule başına eşleşen bir tag saklar, böylece bir
+  use-after-free veya overflow, ASan'dan çok daha düşük memory overhead'iyle
+  erişimde yakalanır.
 prerequisites: []
 see_also:
-- addresssanitizer
-- arm-memory-tagging-extension
-- sparc-application-data-integrity
+  - addresssanitizer
+  - arm-memory-tagging-extension
+  - sparc-application-data-integrity
 sources:
-- title: 'Clang: Hardware-assisted AddressSanitizer Design Documentation'
-  url: https://clang.llvm.org/docs/HardwareAssistedAddressSanitizerDesign.html
+  - title: "Clang: Hardware-assisted AddressSanitizer Design Documentation"
+    url: https://clang.llvm.org/docs/HardwareAssistedAddressSanitizerDesign.html
 status: verified

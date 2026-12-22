@@ -1,0 +1,20 @@
+title: AnC (ASLR-Cache EVICT+TIME MMU attack)
+slug: anc
+category: mitigation
+summary: >-
+  MMU'nun page-table walk'unu time'layarak ASLR'ı JavaScript'ten derandomize et: PTE
+  access'lerinin dokunduğu cache set'leri, bir victim virtual address'in page-table
+  offset bit'lerini açığa çıkarır.
+prerequisites:
+  - address-space-layout-randomization
+  - cache-eviction-set-construction
+see_also:
+  - prefetch-side-channel-kaslr-break
+  - ceaser-randomized-cache
+  - info-leak-pointer-leak-aslr-bypass
+sources:
+  - title: "VUSec: AnC"
+    url: https://www.vusec.net/projects/anc/
+  - title: "ASLR on the Line: Practical Cache Attacks on the MMU (NDSS 2017)"
+    url: https://www.ndss-symposium.org/ndss2017/ndss-2017-programme/aslrcache-practical-cache-attacks-mmu/
+status: verified

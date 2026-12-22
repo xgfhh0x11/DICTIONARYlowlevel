@@ -1,0 +1,10 @@
+title: VMware UHCI USB double-fetch (CVE-2021-22041)
+slug: vmware-uhci-usb-double-fetch
+category: hypervisor
+summary: UHCI USB controller'ındaki bir double-fetch (TOCTOU), ayrıcalıklı bir guest'in shared-memory descriptor'larıyla race etmesine ve host VMX process'i olarak kod çalıştırmasına izin verir.
+prerequisites: [double-fetch-shared-memory-ring-toctou-from-guest-memory, race-condition]
+see_also: [vmware-uhci-usb-uaf-guest-to-host-rce, vmware-uhci-usb-info-leak-from-vmx, vmware-virtual-usb-uhci-toctou, vmware-xhci-usb-use-after-free]
+sources:
+  - {title: "VMSA-2022-0004", url: "https://www.vmware.com/security/advisories/VMSA-2022-0004.html"}
+  - {title: "Rapid7: CVE-2021-22041", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2022-0004-cve-2021-22041-workstation/"}
+status: verified

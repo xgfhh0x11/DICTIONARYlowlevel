@@ -1,0 +1,27 @@
+title: "BYOVD - Capcom.sys SMEP-disable code exec"
+slug: byovd-capcom-sys-smep-disable-code-exec
+category: kernel
+platform: windows
+summary: Capcom's signed anti-cheat driver exposes an IOCTL (0xAA013044) that disables SMEP and calls a user-supplied function pointer in ring 0, granting any authenticated user arbitrary kernel code execution.
+prerequisites: []
+see_also:
+  - disable-smep-via-cr4-rop
+  - token-stealing-shellcode-smep-bypass
+  - page-table-entry-overwrite-for-smep-nx-bypass
+  - eprocess-token-stealing
+  - access-token-theft-via-arbitrary-kernel-r-w
+  - byovd-dell-dbutil-2-3-sys-lpe
+  - byovd-lenovo-driver-arbitrary-r-w
+  - byovd-rtcore64-sys-arbitrary-kernel-r-w
+sources:
+  - title: "FuzzySecurity – Capcom Rootkit POC"
+    url: "https://fuzzysecurity.com/tutorials/28.html"
+  - title: "zerosum0x0 – Puppet Strings: Dirty Secret for Windows Ring 0 Code Execution"
+    url: "https://zerosum0x0.blogspot.com/2017/07/puppet-strings-dirty-secret-for-free.html"
+  - title: "LOLDrivers – capcom.sys"
+    url: "https://www.loldrivers.io/drivers/b51c441a-12c7-407d-9517-559cc0030cf6/"
+  - title: "ESET – Signed kernel drivers: Unguarded gateway to Windows core"
+    url: "https://www.welivesecurity.com/2022/01/11/signed-kernel-drivers-unguarded-gateway-windows-core/"
+  - title: "GitHub – tandasat/ExploitCapcom (public PoC)"
+    url: "https://github.com/tandasat/ExploitCapcom"
+status: verified

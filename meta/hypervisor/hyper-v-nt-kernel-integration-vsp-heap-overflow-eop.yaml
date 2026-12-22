@@ -1,0 +1,12 @@
+title: "Hyper-V NT Kernel Integration VSP heap overflow EoP, exploited (CVE-2025-21333)"
+slug: hyper-v-nt-kernel-integration-vsp-heap-overflow-eop
+category: hypervisor
+summary: Hyper-V NT Kernel Integration VSP driver'ında (vkrnlintvsp.sys) unprivileged bir local kullanıcının SYSTEM'e kadar sürebileceği bir heap-based buffer overflow; in the wild exploit edildi ve Ocak 2025'te patch'lendi.
+prerequisites: [heap-overflow-to-arbitrary-read-write, out-of-bounds-write]
+see_also: [hyper-v-nt-kernel-integration-vsp-use-after-free-eop, hyper-v-memory-handling-eop, hyper-v-eop, hyper-v-elevation-of-privilege, hyper-v-vkrnlintvsp-sys-heap-overflow-i-o-ring]
+sources:
+  - {title: "NVD — CVE-2025-21333", url: "https://nvd.nist.gov/vuln/detail/CVE-2025-21333"}
+  - {title: "pwnfuzz Labs — CVE-2025-21333 breakdown (vkrnlintvsp.sys)", url: "https://labs.pwnfuzz.com/breakdowns/cve-2025-21333/"}
+  - {title: "MrAle98 — CVE-2025-21333 PoC (WNF + I/O ring)", url: "https://github.com/MrAle98/CVE-2025-21333-POC"}
+  - {title: "The Register — Microsoft fixes exploited Hyper-V privilege escalation flaws (Jan 2025)", url: "https://www.theregister.com/2025/01/15/patch_tuesday_january_2025/"}
+status: verified

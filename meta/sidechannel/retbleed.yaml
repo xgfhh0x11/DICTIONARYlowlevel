@@ -1,0 +1,21 @@
+title: Retbleed
+slug: retbleed
+category: sidechannel
+summary: >-
+  Return instruction'larının, RSB underflow ettiğinde (Intel) ya da return'ler
+  indirect branch olarak mispredict edildiğinde (AMD) speculatively BTB-injected
+  target'ları izlediği, retpoline'ı alt edip kernel memory sızdıran bir
+  Spectre-BTI varyantı (ETH Zurich, USENIX Security 2022).
+prerequisites:
+  - spectre-btb
+  - rsb-poisoning
+  - flush-reload
+see_also:
+  - spectre
+  - spectre-btb
+  - rsb-poisoning
+  - branch-history-injection
+sources:
+  - title: "Retbleed: Arbitrary Speculative Code Execution with Return Instructions (ETH Zurich comsec)"
+    url: https://comsec.ethz.ch/research/microarch/retbleed/
+status: verified

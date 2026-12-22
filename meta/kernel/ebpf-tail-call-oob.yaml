@@ -1,0 +1,14 @@
+title: eBPF tail_call OOB (CVE-2022-2905)
+slug: ebpf-tail-call-oob
+category: kernel
+platform: linux
+summary: eBPF verifier'ının range analizi bpf_tail_call index'ini over-approximate etti, dolayısıyla bir program prog-array'in max_entries'inden büyük bir key ile bpf_tail_call çağırabildi; x86 JIT sonra bpf_array->ptr'yi out of bounds index'ledi, kernel heap'ine bir slab out-of-bounds read.
+prerequisites: [ebpf-verifier-abuse]
+see_also: [ebpf-tail-call-oob-via-incorrect-value-range, ebpf-alu32-bounds-tracking-container-escape, ebpf-verifier-abuse]
+sources:
+  - {title: "Red Hat Bugzilla CVE-2022-2905 (slab-out-of-bound read in bpf)", url: "https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2022-2905"}
+  - {title: "BRF: eBPF Runtime Fuzzer (arXiv 2305.08782)", url: "https://arxiv.org/abs/2305.08782"}
+  - {title: "NVD - CVE-2022-2905", url: "https://nvd.nist.gov/vuln/detail/CVE-2022-2905"}
+  - {title: "Fix commit a657182a5c51 (torvalds/linux mirror)", url: "https://github.com/torvalds/linux/commit/a657182a5c5150cdfacb6640aad1d2712571a409"}
+  - {title: "LWN: Linux 5.15.64 announcement", url: "https://lwn.net/Articles/906630/"}
+status: verified

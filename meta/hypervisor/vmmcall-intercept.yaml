@@ -1,0 +1,16 @@
+title: VMMCALL intercept (AMD hypercall trap)
+slug: vmmcall-intercept
+category: hypervisor
+summary: AMD-V VMCB'de INTERCEPT_VMMCALL'ı set ederek guest VMMCALL'ın hypercall ABI olarak host'a trap olmasını sağlamak (VMEXIT_VMMCALL); guest register argümanlarını doğrulaması gereken, attacker-reachable bir VMM entry point'i (intercept edilmezse #UD).
+prerequisites:
+  - vmcb-manipulation
+see_also:
+  - vmcb-manipulation
+  - vmcb-clean-bits
+  - vmcall-inline-hook
+sources:
+  - title: "AMD64 / Secure Virtual Machine Architecture Reference Manual — VMMCALL & intercepts"
+    url: https://www.0x04.net/doc/amd/33047.pdf
+  - title: "A Deep Dive in KVM Hypercall (VMMCALL/VMCALL handling)"
+    url: https://tianrenz2.github.io/KvmHypercall/
+status: verified

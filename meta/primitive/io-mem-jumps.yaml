@@ -1,0 +1,10 @@
+title: _IO_mem_jumps
+slug: io-mem-jumps
+category: primitive
+summary: Bir open_memstream FILE'ı (_IO_mem_jumps vtable) forge et; böylece kapanışta _IO_mem_finish, attacker-etkili değerleri kendi user buffer/size pointer'ları üzerinden yazar.
+prerequisites: [io-vtable-check-bypass]
+see_also: [io-str-overflow, io-file-jumps, io-vtable-check-bypass, fsop-via-io-list-all-io-flush-all-lockp, house-of-orange, house-of-apple]
+sources:
+  - title: "glibc libio/memstream.c (_IO_mem_jumps, _IO_mem_finish, _IO_mem_sync)"
+    url: https://elixir.bootlin.com/glibc/latest/source/libio/memstream.c
+status: verified

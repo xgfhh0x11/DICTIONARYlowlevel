@@ -1,0 +1,14 @@
+title: SPOILER (memory order buffer leak)
+slug: spoiler
+category: sidechannel
+summary: Intel speculative load / store-to-load-forwarding logic'indeki bir timing leak'i -- kısmi page-offset dependency resolution, bir load'un physical page'inin önceki store'larla ne zaman alias yaptığını açığa çıkarır, ~20 physical-address bit'ini leak eder ve Rowhammer ile cache attack'larını güçlendirir.
+prerequisites: [store-to-load-forwarding, memory-disambiguation-prediction-abuse, prime-probe]
+see_also: [rowhammer, double-sided-rowhammer, drama, flush-reload]
+sources:
+  - title: "Islam et al., SPOILER: Speculative Load Hazards Boost Rowhammer and Cache Attacks (USENIX Security 2019)"
+    url: https://www.usenix.org/conference/usenixsecurity19/presentation/islam
+  - title: "SPOILER preprint (arXiv:1903.00446)"
+    url: https://arxiv.org/abs/1903.00446
+  - title: "SPOILER proof-of-concept (CVE-2019-0162)"
+    url: https://github.com/saadislamm/SPOILER
+status: verified

@@ -1,0 +1,10 @@
+title: WebGPU-SPY
+slug: webgpu-spy
+category: sidechannel
+summary: Tamamen browser'dan kurulan, WebGPU compute shader'larını kullanarak bir high-resolution timer ve integrated bir GPU üzerinde bir cache saldırısı inşa eden, website fingerprinting'i mümkün kılan bir GPU cache side-channel.
+prerequisites: [gpu-cache-side-channel-attack, javascript-prime-probe]
+see_also: [website-fingerprinting, cache-occupancy-channel, gpu-cache-side-channel-attack]
+sources:
+  - {title: "WebGPU-SPY: Finding Fingerprints in the Sandbox through GPU Cache Attacks (arXiv:2401.04349)", url: "https://arxiv.org/abs/2401.04349"}
+  - {title: "WebGPU-SPY — ACM ASIA CCS 2024", url: "https://dl.acm.org/doi/10.1145/3634737.3637648"}
+status: verified

@@ -1,0 +1,11 @@
+title: RCU callback UAF read KASLR defeat
+slug: rcu-callback-uaf-read-kaslr-defeat
+category: kernel
+platform: linux
+summary: Kontrol ettiğin bir obje üzerinde call_rcu()'yu tetikle ki kernel bir .text function pointer'ını rcu_head'ine yazsın, sonra bu pointer'ı komşu bir UAF/OOB read üzerinden oku, kernel base'i leak'le ve KASLR'ı kır.
+prerequisites: [page-uaf, slab-grooming]
+see_also: [kernel-base-leak-via-ops-pointer, kptr-restrict-pk-pointer-leak-bypass, kaslr-bruteforce, prefetch-timing-kaslr-bypass]
+sources:
+  - title: "Abusing RCU callbacks with a Use-After-Free read to defeat KASLR (anatomic.rip)"
+    url: https://anatomic.rip/abusing_rcu_callbacks_to_defeat_kaslr/
+status: verified

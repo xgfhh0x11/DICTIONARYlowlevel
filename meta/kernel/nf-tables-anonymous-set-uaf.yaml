@@ -1,0 +1,15 @@
+title: nf_tables anonymous set UAF (CVE-2023-32233)
+slug: nf-tables-anonymous-set-uaf
+category: kernel
+platform: linux
+summary: Silinen bir anonymous set inactive olarak işaretlenmiyor, bu yüzden bir batch request ona hâlâ dokunabiliyor — arbitrary kernel read/write'a ve root'a dönüştürülen bir use-after-free.
+prerequisites: [slab-grooming]
+see_also: [netfilter-nf-tables-anonymous-chain-uaf, seq-operations-function-pointer-overwrite-leak, commit-creds, kernel-rop-stack-pivot, nf-tables-nft-set-uaf, puaf-primitive, setxattr-userfaultfd-universal-heap-spray]
+sources:
+  - title: "CVE-2023-32233: Privilege escalation in Linux Kernel due to a Netfilter nf_tables vulnerability (Tarlogic)"
+    url: https://www.tarlogic.com/blog/cve-2023-32233-vulnerability/
+  - title: "torvalds/linux commit c1592a8 — deactivate anonymous set from preparation phase"
+    url: https://github.com/torvalds/linux/commit/c1592a89942e9678f7d9c8030efa777c0d57edab
+  - title: "Google security-research kernelCTF exploit doc (CVE-2023-32233)"
+    url: https://github.com/google/security-research/blob/master/pocs/linux/kernelctf/CVE-2023-32233_mitigation/docs/exploit.md
+status: verified

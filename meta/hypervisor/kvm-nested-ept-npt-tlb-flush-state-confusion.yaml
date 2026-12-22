@@ -1,0 +1,19 @@
+title: KVM nested EPT/NPT TLB-flush state confusion (Hyper-V hypercall)
+slug: kvm-nested-ept-npt-tlb-flush-state-confusion
+category: hypervisor
+summary: KVM'in Hyper-V slow TLB-flush hypercall'unun nEPT/nNPT state yerine generic nested mode'u kontrol ettiği bir nested-MMU logic bug'ı (CVE-2026-46131); L2 için stale second-level guest-physical mapping'leri canlı bırakır.
+prerequisites:
+  - nested-virtualization
+  - nested-ept
+see_also:
+  - enlightened-vmcs-for-nested-hyper-v
+  - l2-to-l1-escape
+  - nested-hypercall-pairing
+sources:
+  - title: "MSRC Security Update Guide — CVE-2026-46131 (KVM: x86: check for nEPT/nNPT in slow flush hypercalls)"
+    url: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-46131
+  - title: "OffSeq Threat Radar — KVM: x86: check for nEPT/nNPT in slow flush hypercalls (CVE-2026-46131)"
+    url: https://radar.offseq.com/threat/kvm-x86-check-for-neptnnpt-in-slow-flush-hypercall-874fa9d8
+  - title: "CVE-2026-46131: Fixing Linux KVM Nested EPT/NPT Hyper-V TLB Flush State Bug (aggregator/secondary)"
+    url: https://windowsnews.ai/article/cve-2026-46131-fixing-linux-kvm-nested-eptnpt-hyper-v-tlb-flush-state-bug.420643
+status: verified

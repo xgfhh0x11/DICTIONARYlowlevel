@@ -1,0 +1,19 @@
+title: VM-exit injection fuzzing (PIO/MMIO/hypercall exits)
+slug: vm-exit-injection-fuzzing
+category: hypervisor
+summary: Input'ların host exit handler'larına ve device emülasyonuna inmesi için PIO/MMIO/hypercall/DMA VM-exit'lerini sürerek (ya da doğrudan inject ederek) hypervisor'ı fuzz'lamak; HYPER-CUBE, Nyx ve HYPERPILL'deki gibi.
+prerequisites:
+  - vm-exit-handler-interception
+see_also:
+  - hypercall-fuzzing
+  - snapshot-based-greybox-hypervisor-fuzzing
+  - nested-virtualization-fuzzing-via-harness-vms
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+sources:
+  - title: "HYPERPILL: Fuzzing for Hypervisor-bugs by Leveraging the Hardware (USENIX Security 2024)"
+    url: https://www.usenix.org/system/files/usenixsecurity24-bulekov.pdf
+  - title: "Nyx: Greybox Hypervisor Fuzzing using Fast Snapshots and Affine Types (USENIX Security 2021)"
+    url: https://www.usenix.org/system/files/sec21-schumilo.pdf
+  - title: "HYPER-CUBE: High-Dimensional Hypervisor Fuzzing (NDSS 2020)"
+    url: https://www.ndss-symposium.org/wp-content/uploads/2020/02/23096-paper.pdf
+status: verified

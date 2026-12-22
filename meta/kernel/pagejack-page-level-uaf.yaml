@@ -1,0 +1,15 @@
+title: PageJack page-level UAF
+slug: pagejack-page-level-uaf
+category: kernel
+platform: linux
+summary: Bir OOB/UAF/double-free'yi bir slab object'in struct page* field'ını corrupt etmeye pivot et, dangling bir reference tutarken o physical page'i free et, kritik object'leri üzerine yeniden spray'le ve KASLR leak'i olmadan, object-level cross-cache mitigation'larını atlatarak onları doğrudan oku/yaz.
+prerequisites: [page-uaf, page-level-heap-feng-shui, page-spray]
+see_also: [page-level-cross-cache-attack, cross-cache-attack, pipe-buffer-hijack, page-spray-exploitation, udmabuf-driver-page-uaf]
+sources:
+  - title: "PageJack: A Powerful Exploit Technique With Page-Level UAF (Black Hat USA 2024)"
+    url: https://i.blackhat.com/BH-US-24/Presentations/US24-Qian-PageJack-A-Powerful-Exploit-Technique-With-Page-Level-UAF-Thursday.pdf
+  - title: "A novel page-UAF exploit strategy (Phrack 71:13)"
+    url: https://phrack.org/issues/71/13
+  - title: "Page-UAF exploit collection (Lotuhu/Page-UAF)"
+    url: https://github.com/Lotuhu/Page-UAF
+status: verified

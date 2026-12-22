@@ -1,0 +1,16 @@
+title: KVM paravirtualized spinlocks
+slug: kvm-paravirtualized-spinlocks
+category: hypervisor
+summary: Virtualized ortamlarda lock-holder/waiter preemption'dan kaçınmak için busy-wait spinlock'ları HLT-and-kick (KVM_HC_KICK_CPU) ile değiştiren bir KVM guest/host contract'ı.
+prerequisites: []
+see_also:
+  - nested-hypercall-pairing
+  - msr-bitmap-interception
+sources:
+  - title: "Linux KVM Hypercall (KVM_HC_KICK_CPU)"
+    url: https://docs.kernel.org/virt/kvm/x86/hypercalls.html
+  - title: "LWN — kvm: Paravirt-spinlock support for KVM guests"
+    url: https://lwn.net/Articles/488286/
+  - title: "Linux kernel uapi kvm_para.h (KVM_HC_KICK_CPU == 5)"
+    url: https://github.com/torvalds/linux/blob/master/include/uapi/linux/kvm_para.h
+status: verified

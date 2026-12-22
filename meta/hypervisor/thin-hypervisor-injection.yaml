@@ -1,0 +1,16 @@
+title: Thin hypervisor injection (Blue Pill on-the-fly virtualization)
+slug: thin-hypervisor-injection
+category: hypervisor
+summary: SVM/VT-x'i enable ederek ve çalışan OS'u bir guest'e indirgeyerek reboot olmadan canlı bir OS'un altına minimal bir hypervisor sokmak; Blue Pill virtualization rootkit'inin özü.
+prerequisites:
+  - vm-exit-handler-interception
+see_also:
+  - virtualizing-an-already-running-os
+  - amd-v-thin-rootkit-hypervisor
+  - vm-exit-latency-fingerprinting
+  - red-pill
+  - cpuid-hypervisor-present-bit-detection
+sources:
+  - title: "Joanna Rutkowska — Introducing Blue Pill"
+    url: https://blog.invisiblethings.org/2006/06/22/introducing-blue-pill.html
+status: verified

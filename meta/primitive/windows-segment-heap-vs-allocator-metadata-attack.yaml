@@ -1,0 +1,11 @@
+title: Windows Segment Heap VS Allocator metadata attack
+slug: windows-segment-heap-vs-allocator-metadata-attack
+category: primitive
+summary: Bir Segment Heap Variable-Size (VS) chunk header'ının encoded size alanını corrupt ederek probabilistic field-encoding check'inin bypass edilmesini ve allocator'ın canlı komşusuyla üst üste binen bir chunk vermesini sağlamak.
+prerequisites: [segment-heap, heap-buffer-overflow, segment-heap-vs-subsegment-grooming]
+see_also: [segment-heap-exploitation, overlapping-chunks, validate-heap-integrity, windows-10-19h1-pool-overflow-exploitation]
+sources:
+  - {title: "Windows 10 Segment Heap Internals — Mark Vincent Yason (Black Hat USA 2016, mirror)", url: "https://github.com/datntsec/WINDOWS-10-SEGMENT-HEAP-INTERNALS/blob/master/README.md"}
+  - {title: "Windows Segment Heap: Attacking the VS Allocator — Blue Frost Security Labs (2022, Wayback arşiv kopyası)", url: "https://web.archive.org/web/20251022194219/https://labs.bluefrostsecurity.de/blog.html/2022/08/16/windows-segment-heap-attacking-the-vs-allocator/"}
+  - {title: "Scoop the Windows 10 pool! — Bayet & Fariello (SSTIC 2020)", url: "https://www.sstic.org/media/SSTIC2020/SSTIC-actes/pool_overflow_exploitation_since_windows_10_19h1/SSTIC2020-Article-pool_overflow_exploitation_since_windows_10_19h1-bayet_fariello.pdf"}
+status: verified

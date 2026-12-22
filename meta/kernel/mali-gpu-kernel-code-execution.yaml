@@ -1,0 +1,19 @@
+title: Mali GPU kernel pointer leak / KASLR bypass (CVE-2023-26083)
+slug: mali-gpu-kernel-code-execution
+category: kernel
+alias_of: cve-2023-26083-arm-mali-gpu-kernel-pointer-leak
+platform: linux
+summary: Mali timeline-stream facility'si unprivileged uygulamalara ham kernel pointer'larını object identifier olarak sızdıran bir CWE-200 info-leak'tir (write primitive yok); KASLR-break + groom oracle olarak gerçek bir in-the-wild Android spyware zincirine anchor sağladı — code execution ise ayrı bir ALSA UAF (CVE-2023-0266) ile chain'lemekten gelir.
+prerequisites:
+  - cve-2023-26083-arm-mali-gpu-kernel-pointer-leak
+  - kptr-restrict-pk-pointer-leak-bypass
+see_also:
+  - cve-2023-26083-arm-mali-gpu-kernel-pointer-leak
+sources:
+  - title: "Analyzing a Modern In-the-Wild Android Exploit (CVE-2023-26083) - Google Project Zero"
+    url: https://projectzero.google/2023/09/analyzing-modern-in-wild-android-exploit.html
+  - title: "NVD - CVE-2023-26083"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2023-26083
+  - title: "CVE-2023-26083: Kernel Pointer Leakage in Mali GPUs - 8kSec"
+    url: https://8ksec.io/cve-2023-26083-kernel-pointer-leakage-in-mali-gpus-timeline-stream-message-buffers/
+status: verified

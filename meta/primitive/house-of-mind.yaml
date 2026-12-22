@@ -1,0 +1,12 @@
+title: House of Mind
+slug: house-of-mind
+category: primitive
+summary: Bir chunk'ın NON_MAIN_ARENA bit'ini corrupt et ki free() heap_for_ptr() alignment matematiğiyle fake bir arena çözsün ve attacker'ın allocator write'larını seçilen belleğe yönlendirmesine izin versin.
+prerequisites: [heap-buffer-overflow, heap-grooming-feng-shui]
+see_also: [fake-object, fastbin-dup, arbitrary-write-primitive, function-pointer-overwrite, house-of-force]
+sources:
+  - title: House of Mind — Fastbin Variant Revived (Maxwell Dulin)
+    url: https://maxwelldulin.com/BlogPost/House-of-Mind-Fastbin-Variant-Revived
+  - title: Heap overflow using Malloc Maleficarum (sploitF-U-N)
+    url: https://sploitfun.wordpress.com/2015/03/04/heap-overflow-using-malloc-maleficarum/
+status: verified

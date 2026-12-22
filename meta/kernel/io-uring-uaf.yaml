@@ -1,0 +1,19 @@
+title: io_uring UAF (CVE-2021-41073)
+slug: io-uring-uaf
+category: kernel
+platform: linux
+summary: loop_rw_iter()'da eksik bir buffer-select kontrolü, bir kernel io_buffer pointer'ını sanki userspace adresiymiş gibi ilerletir; böylece io_put_kbuf() sonradan kmalloc-32'de attacker'ın seçtiği bir offset'i free eder — use-after-free LPE'ye dönüşen kontrol edilebilir bir free.
+prerequisites: [io-uring-sqpoll-technique, slab-grooming, kmalloc-cache-feng-shui]
+see_also: [io-uring-loop-rw-iter-type-confusion-incorrect-free, io-uring-reference-counting-uaf, io-uring-worker-uaf, seq-operations-function-pointer-overwrite-leak, commit-creds, kaslr-bruteforce]
+sources:
+  - title: "Put an io_uring on it - Exploiting the Linux Kernel (chompie)"
+    url: https://chomp.ie/Blog+Posts/Put+an+io_uring+on+it+-+Exploiting+the+Linux+Kernel
+  - title: "chompie1337/Linux_LPE_io_uring_CVE-2021-41073 (exploit source)"
+    url: https://github.com/chompie1337/Linux_LPE_io_uring_CVE-2021-41073
+  - title: "CVE-2021-41073 (SentinelOne vulnerability database)"
+    url: https://www.sentinelone.com/vulnerability-database/cve-2021-41073/
+  - title: "io_uring — new code, new bugs, and a new exploit technique (STAR Labs)"
+    url: https://starlabs.sg/blog/2022/06-io_uring-new-code-new-bugs-and-a-new-exploit-technique/
+  - title: "io_uring: ensure symmetry in handling iter types in loop_rw_iter() (lkml)"
+    url: https://lkml.iu.edu/hypermail/linux/kernel/2109.2/06355.html
+status: verified

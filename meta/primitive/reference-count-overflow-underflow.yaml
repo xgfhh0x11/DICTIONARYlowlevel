@@ -1,0 +1,12 @@
+title: Reference count overflow/underflow
+slug: reference-count-overflow-underflow
+category: primitive
+summary: Bir resource'un reference counter'ı yanlış güncellenir (genişliğinin ötesine over-increment edilir ya da çok erken decrement edilir), böylece object hâlâ canlı reference'lar varken free edilir - use-after-free'ye yol açar; CWE-911.
+prerequisites: []
+see_also: [use-after-free, dangling-pointer, double-free, integer-overflow-wraparound, race-condition]
+sources:
+  - title: "CWE-911: Improper Update of Reference Count (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/911.html
+  - title: "Linux Kernel 4.4.1 - REFCOUNT Overflow Use-After-Free in Keyrings (CVE-2016-0728), Exploit-DB 39277"
+    url: https://www.exploit-db.com/exploits/39277
+status: verified

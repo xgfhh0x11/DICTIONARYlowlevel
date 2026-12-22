@@ -1,0 +1,15 @@
+title: QEMU vhost-vsock virtqueue resource leak (CVE-2022-26354)
+slug: qemu-vhost-vsock-virtqueue-resource-leak
+category: hypervisor
+summary: vhost-vsock'taki bir error path, geçersiz bir virtqueue element'ini önce detach etmeden free ediyor; bu da resource leak'e ve device state'inin tutarsız kalmasına yol açıyor.
+prerequisites: []
+see_also:
+  - qemu-virtio-net-error-path-memory-leak
+  - qemu-vhost-user-gpu-memory-leaks
+  - qemu-vhost-user-gpu-uninit-memory-leak
+sources:
+  - title: NVD — CVE-2022-26354
+    url: https://nvd.nist.gov/vuln/detail/CVE-2022-26354
+  - title: GitLab commit 8d1b247f — detach element before free
+    url: https://gitlab.com/qemu-project/qemu/-/commit/8d1b247f3748ac4078524130c6d7ae42b6140aaf
+status: verified

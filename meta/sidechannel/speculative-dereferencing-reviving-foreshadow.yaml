@@ -1,0 +1,12 @@
+title: Speculative Dereferencing / Reviving Foreshadow
+slug: speculative-dereferencing-reviving-foreshadow
+category: sidechannel
+summary: prefetch address-translation oracle'ı yanlış teşhis edilmişti; kernel/hypervisor Spectre-BTB gadget'ları attacker-controlled register'ları speculative olarak dereference eder, user-inaccessible data'yı cache'e çeker ve önerilen mitigation'larla bile non-L1 data üzerinde Foreshadow'u canlandırır.
+prerequisites: [spectre, spectre-btb, flush-reload]
+see_also: [foreshadow-l1-terminal-fault, foreshadow-ng, retpoline, indirect-branch-restricted-speculation, kpti]
+sources:
+  - title: "Speculative Dereferencing of Registers: Reviving Foreshadow (Schwarzl et al., FC 2021)"
+    url: https://arxiv.org/pdf/2008.02307
+  - title: "Speculative Dereferencing of Registers: Reviving Foreshadow (CISPA publication record)"
+    url: https://publications.cispa.saarland/3358/
+status: verified

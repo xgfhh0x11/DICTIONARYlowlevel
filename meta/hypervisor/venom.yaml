@@ -1,0 +1,15 @@
+title: VENOM (QEMU Floppy Disk Controller DMA out-of-bounds write)
+slug: venom
+category: hypervisor
+summary: QEMU FDC command handler'larının FIFO position'ı reset etmediği bir guest-to-host
+  escape (CVE-2015-3456); bir guest'in 512-byte FIFO'yu host memory'sine overflow
+  etmesine izin verir.
+prerequisites:
+- qemu-device-emulation-mmio-pio-callback-memory-corruption
+see_also:
+- qemu-e1000-large-packet-buffer-overflow
+- vm-exit-injection-fuzzing
+sources:
+- title: CrowdStrike — VENOM Vulnerability Details (CVE-2015-3456)
+  url: https://www.crowdstrike.com/blog/venom-vulnerability-details/
+status: verified

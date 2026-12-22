@@ -1,0 +1,17 @@
+title: Prefetch timing KASLR bypass
+slug: prefetch-timing-kaslr-bypass
+category: kernel
+platform: linux
+summary: Unprivileged user code'dan kernel adresleri üzerinde prefetch instruction'ını zamanla; prefetch adresleri bir privilege check olmadan translate eder, dolayısıyla latency'si bir kernel adresinin map'li olup olmadığını sızdırır, KASLR offset'ini ve direct-physical map'i kurtarır.
+prerequisites: []
+see_also:
+  - prefetch-side-channel-kaslr-break
+  - entrybleed-kpti-kaslr-bypass
+  - kaslr-bruteforce
+  - prefetch-side-channel
+sources:
+  - title: "Prefetch Side-Channel Attacks: Bypassing SMAP and Kernel ASLR (Gruss et al., CCS 2016)"
+    url: https://gruss.cc/files/prefetch.pdf
+  - title: "Publication record - Graz University of Technology"
+    url: https://tugraz.elsevierpure.com/en/publications/prefetch-side-channel-attacks-bypassing-smap-and-kernel-aslr/
+status: verified

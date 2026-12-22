@@ -1,0 +1,11 @@
+title: extra_recipe (CVE-2017-2370)
+slug: extra-recipe
+category: kernel
+platform: xnu
+summary: XNU mach_voucher_extract_attr_recipe_trap'inde tam kontrollü bir kernel heap overflow'u; ipc_kmsg corruption'ı ve exception-oriented exploitation ile kararlı bir iOS kernel read/write'ına dönüştürülür.
+prerequisites: [out-of-bounds-write, ipc-kmsg-spray-ikm-size-corruption]
+see_also: [fake-mach-port-fakeport, kernel-task-port, mach-port-use-after-free]
+sources:
+  - title: "Exception-oriented exploitation on iOS (CVE-2017-2370) — Project Zero (Ian Beer)"
+    url: "https://projectzero.google/2017/04/exception-oriented-exploitation-on-ios.html"
+status: verified

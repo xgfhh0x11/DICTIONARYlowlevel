@@ -1,0 +1,16 @@
+title: Xen PoD physmap order alignment (CVE-2021-28704)
+slug: xen-pod-physmap-order-alignment
+category: hypervisor
+summary: Xen XSA-388 / CVE-2021-28704 — populate-on-demand hypercall'lar istenen page order için base-GFN alignment'ını zorlamaz; bu da bir HVM/PVH guest'in p2m state'ini bozup host'u crash etmesine olanak verir.
+prerequisites:
+  - guest-page-table-walk
+see_also:
+  - xen-superpage-coalesce-race-write-to-freed
+  - xen-non-atomic-ept-pte-modification-race
+  - xen-p2m-query-lock-leak
+sources:
+  - title: "Xen Security Advisory 388 — PoD operations on misaligned GFNs"
+    url: https://xenbits.xen.org/xsa/advisory-388.html
+  - title: "NVD - CVE-2021-28704"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-28704
+status: verified

@@ -1,16 +1,18 @@
 title: Glibc tcache double-free key
 slug: glibc-tcache-double-free-key
 category: mitigation
-summary: glibc 2.29+ adds a `key` field to each freed tcache chunk set to the per-thread tcache address,
-  so freeing the same chunk twice into the tcache is caught.
+summary: glibc 2.29+, tcache'e double free'leri tespit etmek için free edilen her chunk'taki key field'ını per-thread tcache address'ine (2.34+'te process-geneli random bir tcache_key'e) set eder.
 prerequisites: []
 see_also:
-- glibc-safe-linking
-- pointer-mangling
-- slab-freelist-hardening
+  - glibc-safe-linking
+  - pointer-mangling
+  - slab-freelist-hardening
+  - double-free
+  - tcache-dup
+  - tcache-key-bypass
 sources:
-- title: 'glibc commit bcdaad21 - malloc: tcache double free check (DJ Delorie)'
-  url: https://gitlab.com/freedesktop-sdk/mirrors/sourceware/glibc/commit/bcdaad21d4635931d1bd3b54a7894276925d081d
-- title: Tcache Keys - ir0nstone binary exploitation notes
-  url: https://ir0nstone.gitbook.io/notes/binexp/heap/tcache-keys
+  - title: "glibc commit bcdaad21 - malloc: tcache double free check (DJ Delorie)"
+    url: https://gitlab.com/freedesktop-sdk/mirrors/sourceware/glibc/commit/bcdaad21d4635931d1bd3b54a7894276925d081d
+  - title: "Tcache Keys - ir0nstone binary exploitation notes"
+    url: https://ir0nstone.gitbook.io/notes/binexp/heap/tcache-keys
 status: verified

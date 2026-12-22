@@ -1,0 +1,15 @@
+title: VMCB clean bits (state caching control)
+slug: vmcb-clean-bits
+category: hypervisor
+summary: CPU'ya hangi VMCB gruplarının değişmediğini söyleyerek cached state'in yeniden kullanılabilmesini sağlayan AMD-V VMCB clean-bits alanı (VMCB State Caching); yanlış ele alınması bir guest'i stale control state üzerinde çalışır bırakır.
+prerequisites:
+  - vmcb-manipulation
+see_also:
+  - vmcb-manipulation
+  - enlightened-vmcs-for-nested-hyper-v
+sources:
+  - title: "AMD64 / Secure Virtual Machine Architecture Reference Manual — VMCB State Caching"
+    url: https://www.0x04.net/doc/amd/33047.pdf
+  - title: "NoirVisor SVM core readme — VMCB State Caching / clean bits"
+    url: https://github.com/Zero-Tang/NoirVisor/blob/master/src/svm_core/readme.md
+status: verified

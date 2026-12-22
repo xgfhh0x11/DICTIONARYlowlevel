@@ -1,0 +1,13 @@
+title: PipeAttribute kernel address leak (FSCTL_PIPE_GET_CONNECTION_ATTRIBUTE)
+slug: pipeattribute-kernel-address-leak
+category: kernel
+platform: windows
+summary: Named-pipe connection attribute'ları non-paged pool'da saklanır ve FSCTL_PIPE_GET_CONNECTION_ATTRIBUTE üzerinden olduğu gibi geri okunur; bir "ghost chunk" örtüşmesi, freed bir pool chunk'ının Flink kernel pointer'ını user mode'a yankılar.
+prerequisites: []
+see_also: [named-pipe-non-paged-pool-grooming, named-pipe-client-pid-spoofing, pwn2own-dual-windows-kernel-exploit-chain, pool-feng-shui, kaslr-kernel-heap-aslr]
+sources:
+  - title: "Project Zero — Windows Exploitation Tricks: Spoofing Named Pipe Client PID"
+    url: https://projectzero.google/2019/09/windows-exploitation-tricks-spoofing.html
+  - title: "HITB2023HKT — Windows Kernel Security: A Deep Dive into Two Exploits Demonstrated at Pwn2Own (Thomas Imbert)"
+    url: https://conference.hitb.org/hitbsecconf2023hkt/materials/D2T1%20-%20Windows%20Kernel%20Security%20-%20A%20Deep%20Dive%20into%20Two%20Exploits%20Demonstrated%20at%20Pwn2Own%20-%20Thomas%20Imbert.pdf
+status: verified

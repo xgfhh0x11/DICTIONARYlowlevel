@@ -1,0 +1,22 @@
+title: Membuster
+slug: membuster
+category: sidechannel
+summary: >-
+  SGX enclave'inin memory-access trace'ini recover etmek için şifrelenmemiş DRAM
+  address bus'ını dinleyen fiziksel, off-chip bir saldırı; on-chip page-fault ve
+  cache mitigation'larını atlar.
+prerequisites:
+  - controlled-channel-attack
+see_also:
+  - controlled-channel-attack
+  - drama
+  - memjam
+  - memory-bus-covert-channel
+  - prime-probe
+  - sgx-step-single-stepping
+sources:
+  - title: "An Off-Chip Attack on Hardware Enclaves via the Memory Bus (USENIX Security 2020)"
+    url: https://www.usenix.org/conference/usenixsecurity20/presentation/lee-dayeol
+  - title: "MemBuster paper preprint (arXiv:1912.01701)"
+    url: https://arxiv.org/abs/1912.01701
+status: verified

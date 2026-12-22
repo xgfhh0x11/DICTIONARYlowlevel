@@ -1,0 +1,17 @@
+title: OverlayFS userns capability privesc (CVE-2021-3493)
+slug: overlayfs-userns-capability-privesc
+category: kernel
+alias_of: overlayfs-privilege-escalation
+platform: linux
+summary: Ubuntu overlayfs kusuru, unprivileged bir user namespace'in namespace dışında full file capability olarak onurlandırılan bir security.capability xattr'ı set etmesine izin verir; bu da root verir.
+prerequisites: []
+see_also:
+  - overlayfs-privilege-escalation
+sources:
+  - title: "CVE-2021-3493 Ubuntu overlayfs analysis (terenceli)"
+    url: http://terenceli.github.io/%E6%8A%80%E6%9C%AF/2022/09/12/CVE-2021-3493-ubuntu-overlayfs-escalation
+  - title: "briskets/CVE-2021-3493 PoC"
+    url: https://github.com/briskets/CVE-2021-3493
+  - title: "NVD - CVE-2021-3493"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-3493
+status: verified

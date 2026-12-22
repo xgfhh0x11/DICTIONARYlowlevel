@@ -1,0 +1,22 @@
+title: "Win32k Elevation of Privilege (CVE-2023-29336)"
+slug: win32k-elevation-of-privilege
+category: kernel
+platform: windows
+summary: xxxEnableMenuItem/xxxRedrawTitle işlemesi sırasında nested bir menu object'in tutarsız reference counting'inden kaynaklanan bir win32k privilege-escalation use-after-free'i; Avast tarafından in-the-wild exploitation sonrası keşfedildi ve Mayıs 2023'te patch'lendi.
+prerequisites:
+  - use-after-free
+  - win32k-user-mode-callback-abuse
+see_also:
+  - smash-the-ref-win32k-reference-count-bug-class
+  - eprocess-token-stealing
+  - heap-grooming-feng-shui
+  - win32k-window-object-type-confusion
+  - disable-win32k-system-calls
+sources:
+  - title: "Analysis of CVE-2023-29336 Win32k Privilege Escalation Vulnerability (with POC) — Numen Cyber Labs"
+    url: "https://www.numencyber.com/cve-2023-29336-win32k-analysis/"
+  - title: "PoC released for Windows Win32k bug exploited in attacks — BleepingComputer"
+    url: "https://www.bleepingcomputer.com/news/security/poc-released-for-windows-win32k-bug-exploited-in-attacks/"
+  - title: "Microsoft fixes two actively exploited bugs (CVE-2023-29336, CVE-2023-24932) — Help Net Security"
+    url: "https://www.helpnetsecurity.com/2023/05/09/cve-2023-29336-cve-2023-24932/"
+status: verified

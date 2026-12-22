@@ -1,0 +1,21 @@
+title: GPU Cache Side-Channel Attack (Rendered Insecure)
+slug: gpu-cache-side-channel-attack
+category: sidechannel
+summary: >-
+  Bir GPU, bir spy ile bir victim arasında fine granularity'de paylaşıldığında,
+  spy contention'ı monitor etmek ve victim'ın aktivitesini leak etmek için GPU
+  performance counter'ları / memory-resource tracking kullanır — website'ları
+  fingerprint eder, keystroke timing'i çıkarır ve crypto recover eder.
+prerequisites: []
+see_also:
+  - cache-occupancy-channel
+  - flush-reload
+  - hot-pixels-frequency-power-and-temperature-attacks-on-gpus
+  - rendered-insecure-gpu-side-channel-attacks-are-practical
+  - webgpu-spy
+sources:
+  - title: "Rendered Insecure: GPU Side Channel Attacks are Practical (CCS 2018)"
+    url: https://www.cs.ucr.edu/~nael/pubs/ccs18.pdf
+  - title: "Rendered Insecure: GPU Side Channel Attacks are Practical — ACM Digital Library"
+    url: https://dl.acm.org/doi/10.1145/3243734.3243831
+status: verified

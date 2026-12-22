@@ -1,0 +1,18 @@
+title: QEMU virtio-gpu integer overflow leak chain (virtio-gpu + VNC + SLIRP)
+slug: qemu-virtio-gpu-integer-overflow-leak-chain
+category: hypervisor
+summary: virtio-gpu'nun image-size matematiğindeki bir integer overflow, bounds check'ler
+  için orijinal devasa boyutları korurken bir host surface'i eksik allocate ediyor;
+  chain ise QEMU'nun kendi VNC server'ını bir SLIRP loopback bağlantısı üzerinden
+  (10.0.2.2:5900) sürerek host heap'ini guest'e geri okuyor.
+prerequisites:
+- qemu-device-emulation-mmio-pio-callback-memory-corruption
+- paravirtualized-device-descriptor-confusion
+see_also:
+- qemu-slirp-guest-to-host-escape-chain
+- qemu-virtio-dma-reentrancy-double-free
+- cross-domain-hypervisor-exploitation
+sources:
+- title: 'Calif.io — MAD Bugs: QEMU and UTM Escape'
+  url: https://blog.calif.io/p/mad-bugs-qemu-and-utm-escape
+status: verified

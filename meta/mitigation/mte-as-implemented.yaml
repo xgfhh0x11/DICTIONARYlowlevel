@@ -1,0 +1,24 @@
+title: MTE As Implemented (Project Zero MTE analysis)
+slug: mte-as-implemented
+category: mitigation
+summary: >-
+  Project Zero'nun MTE'yi gerçekte konuşlandırıldığı haliyle incelemesi: synchronous
+  MTE güçlü bir bariyer, ama asynchronous MTE bir soft mitigation'a iner ve known-tag
+  / unknown-tag muhakemesi artı software boşlukları exploitation window'ları bırakır.
+prerequisites:
+  - memory-tagging-extension
+  - use-after-free
+see_also:
+  - arm-memory-tagging-extension
+  - mte-tag-brute-force
+  - memory-integrity-enforcement-enhanced-mte
+  - pac
+  - tiktag
+sources:
+  - title: "Project Zero — MTE As Implemented, Part 1"
+    url: https://projectzero.google/2023/08/mte-as-implemented-part-1.html
+  - title: "Linux kernel: Memory Tagging Extension (MTE) in AArch64 Linux"
+    url: https://docs.kernel.org/arch/arm64/memory-tagging-extension.html
+  - title: "TikTag: Breaking ARM's Memory Tagging Extension with Speculative Execution (Kim et al., arXiv:2406.08719)"
+    url: https://arxiv.org/abs/2406.08719
+status: verified

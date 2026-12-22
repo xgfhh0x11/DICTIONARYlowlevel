@@ -1,0 +1,11 @@
+title: "QEMU virtio-net num_buffers use-after-free (CVE-2021-3748)"
+slug: qemu-virtio-net-num-buffers-use-after-free
+category: hypervisor
+summary: virtio-net, non-direct-access buffer'lar için num_buffers header field'ını virtqueue element'i zaten unmap edilmiş olduktan sonra yazdı ve bayat host belleğini dereference etti — bir guest-to-host use-after-free.
+prerequisites: [use-after-free]
+see_also: [qemu-virtio-net-descriptor-use-after-free]
+sources:
+  - {title: "NVD — CVE-2021-3748", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-3748"}
+  - {title: "QEMU commit abe300d9 (follow-up referencing CVE-2021-3748)", url: "https://gitlab.com/qemu-project/qemu/-/commit/abe300d9d894f7138e1af7c8e9c88c04bfe98b37"}
+status: verified
+alias_of: qemu-virtio-net-descriptor-use-after-free

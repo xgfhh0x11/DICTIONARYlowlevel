@@ -1,0 +1,17 @@
+title: Hertzbleed
+slug: hertzbleed
+category: sidechannel
+summary: >-
+  Data-dependent CPU power consumption'unu dynamic frequency scaling üzerinden
+  remote bir timing leak'ine çevir (power -> frequency -> time); böylece
+  "constant-time" koddan bile tam key extraction mümkün olur.
+prerequisites: []
+see_also: [collide-power, hot-pixels-frequency-power-and-temperature-attacks-on-gpus, platypus, simple-power-analysis]
+sources:
+  - title: "Hertzbleed Attack — official site"
+    url: https://www.hertzbleed.com/
+  - title: "Hertzbleed — Wikipedia"
+    url: https://en.wikipedia.org/wiki/Hertzbleed
+  - title: "AMD security bulletin AMD-SB-1038"
+    url: https://www.amd.com/en/resources/product-security/bulletin/amd-sb-1038.html
+status: verified

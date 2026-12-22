@@ -1,0 +1,14 @@
+title: smallbin corruption
+slug: smallbin-corruption
+category: primitive
+summary: Bir small bin'in doubly-linked list'inin fd/bk pointer'larını corrupt ederek glibc'nin unlink-on-allocation'ının attacker'ın seçtiği bir değeri yazmasını sağlamak.
+prerequisites: [heap-buffer-overflow, off-by-one-error]
+see_also: [unsafe-unlink, large-bin-attack, unsorted-bin-attack, tcache-stashing-unlink-attack, arbitrary-write-primitive]
+sources:
+  - title: "CTF Wiki — unlink (ptmalloc2)"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/heap/ptmalloc2/unlink/
+  - title: "HackTricks — Unlink Attack"
+    url: https://hacktricks.wiki/en/binary-exploitation/libc-heap/unlink-attack.html
+  - title: "shellphish/how2heap"
+    url: https://github.com/shellphish/how2heap
+status: verified

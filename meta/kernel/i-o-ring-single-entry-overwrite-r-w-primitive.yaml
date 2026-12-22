@@ -1,0 +1,13 @@
+title: I/O Ring single-entry overwrite R/W primitive (Win11 22H2)
+slug: i-o-ring-single-entry-overwrite-r-w-primitive
+category: kernel
+platform: windows
+summary: Tüm RegBuffers array'ini swap etmek yerine, içindeki tek bir pointer'ı overwrite et ki I/O ring'in bir slot'u usermode'da attacker kontrollü bir IOP_MC_BUFFER_ENTRY'ye işaret etsin; bu, dar bir arbitrary-write'ı (veya increment'i) tam kernel read/write'a yükseltir.
+prerequisites: []
+see_also: [i-o-ring-regbuffers-arbitrary-r-w-primitive, hyper-v-vkrnlintvsp-sys-heap-overflow-i-o-ring]
+sources:
+  - title: "One I/O Ring to Rule Them All — Yarden Shafir (Windows Internals)"
+    url: https://windows-internals.com/one-i-o-ring-to-rule-them-all-a-full-read-write-exploit-primitive-on-windows-11/
+  - title: "CVE-2025-21333 PoC — WNF + I/O ring IOP_MC_BUFFER_ENTRY (MrAle98)"
+    url: https://github.com/MrAle98/CVE-2025-21333-POC
+status: verified

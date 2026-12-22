@@ -1,0 +1,10 @@
+title: "VMware ESXi ACPI TOCTOU OOB write (CVE-2020-3982)"
+slug: vmware-esxi-acpi-toctou-oob-write
+category: hypervisor
+summary: VMware'in emule edilmiş ACPI device'ındaki bir time-of-check/time-of-use race, ayrıcalıklı bir guest'in bir out-of-bounds write yoluyla VMX heap'ini corrupt etmesine izin verir.
+prerequisites: [race-condition, out-of-bounds-write]
+see_also: [double-fetch-shared-memory-ring-toctou-from-guest-memory, vmware-esxi-vmx-privilege-escalation, heap-grooming-feng-shui, vmware-esxi-acpi-toctou-oob-read-info-leak]
+sources:
+  - {title: "NVD: CVE-2020-3982", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-3982"}
+  - {title: "VMSA-2020-0023", url: "https://www.vmware.com/security/advisories/VMSA-2020-0023.html"}
+status: verified

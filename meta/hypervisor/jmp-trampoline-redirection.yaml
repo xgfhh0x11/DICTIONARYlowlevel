@@ -1,0 +1,18 @@
+title: JMP trampoline redirection (shadow-page detour)
+slug: jmp-trampoline-redirection
+category: hypervisor
+summary: Split bir EPT page'in yalnızca execute (shadow) kopyasına kurulan, bir hypervisor handler'a saptıran ve geri trampoline yapan bir inline JMP detour; steady state'te exit-free ve guest read'lerine görünmez.
+prerequisites:
+  - ept-split
+  - shadow-page-mapping
+see_also:
+  - ept-based-stealth-hooking
+  - hypervisor-assisted-hook-detection
+  - vmcall-inline-hook
+  - hyper-breakpoint
+sources:
+  - title: "Hypervisors for Memory Introspection and Reverse Engineering (secret club)"
+    url: https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html
+  - title: "Detecting Hypervisor-assisted Hooking (momo5502)"
+    url: https://momo5502.com/posts/2022-05-02-detecting-hypervisor-assisted-hooking/
+status: verified

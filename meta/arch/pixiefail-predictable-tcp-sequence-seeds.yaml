@@ -1,0 +1,12 @@
+title: 'PixieFail: predictable TCP sequence seeds (CVE-2023-45236)'
+slug: pixiefail-predictable-tcp-sequence-seeds
+category: arch
+summary: EDK II'nin TCP stack'i Initial Sequence Number'ları sabit bir base artı sabit increment'lerden türetiyor; dolayısıyla off-path bir attacker ISN'leri tahmin edip boot TCP bağlantılarını hijack veya spoof edebilir.
+prerequisites: []
+see_also: [pixiefail-weak-prng]
+sources:
+  - title: "PixieFail: Nine vulnerabilities in Tianocore's EDK II IPv6 network stack — Quarkslab"
+    url: https://blog.quarkslab.com/pixiefail-nine-vulnerabilities-in-tianocores-edk-ii-ipv6-network-stack.html
+  - title: "quarkslab/pixiefail PoC repository"
+    url: https://github.com/quarkslab/pixiefail
+status: verified

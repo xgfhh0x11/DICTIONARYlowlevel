@@ -1,26 +1,12 @@
-title: KPP (Kernel Patch Protection / WatchTower)
+title: "KPP (Kernel Patch Protection / WatchTower)"
 slug: kpp
 category: mitigation
-summary: 'Apple''s first-generation kernel integrity monitor (A7–A9): a privileged TrustZone/EL3 watcher
-  that periodically hashes kernel text and read-only data to detect — but not prevent — runtime patching.'
-prerequisites:
-- strict-kernel-rwx
-- read-only-after-init
-see_also:
-- ktrr
-- ctrr
-- credential-guard
-- amcc-rorgn
-- aprr
-- hyperguard
+summary: Apple'ın birinci nesil kernel integrity monitor'ü (A7–A9) — kernel text'ini ve read-only data'sını periyodik olarak hash'leyerek runtime patching'i tespit eden, ama engellemeyen, privileged bir TrustZone/EL3 gözcüsü.
+prerequisites: [strict-kernel-rwx, read-only-after-init]
+see_also: [ktrr, ctrr, credential-guard, amcc-rorgn, aprr, hyperguard]
 sources:
-- title: KTRR — Siguza's Blog
-  url: https://blog.siguza.net/KTRR/
-- title: Tick (FPU) Tock (IRQ) — xerub (KPP bypass)
-  url: https://xerub.github.io/ios/kpp/2017/04/13/tick-tock.html
-- title: The ARMs race for kernel protection — Jonathan Levin, CodeBlue 2016 (KPP/WatchTower internals,
-    blake2)
-  url: https://www.slideshare.net/codeblue_jp/cb16-levin-en
-- title: Kernel Patch Protection — Wikipedia
-  url: https://en.wikipedia.org/wiki/Kernel_Patch_Protection
+  - {title: "KTRR — Siguza's Blog", url: "https://blog.siguza.net/KTRR/"}
+  - {title: "Tick (FPU) Tock (IRQ) — xerub (KPP bypass)", url: "https://xerub.github.io/ios/kpp/2017/04/13/tick-tock.html"}
+  - {title: "The ARMs race for kernel protection — Jonathan Levin, CodeBlue 2016 (KPP/WatchTower internals, blake2)", url: "https://www.slideshare.net/codeblue_jp/cb16-levin-en"}
+  - {title: "Kernel Patch Protection — Wikipedia", url: "https://en.wikipedia.org/wiki/Kernel_Patch_Protection"}
 status: verified

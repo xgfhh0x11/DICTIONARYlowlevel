@@ -1,0 +1,17 @@
+title: QEMU SLIRP ip_reass heap overflow (CVE-2019-14378)
+slug: qemu-slirp-ip-reass-heap-overflow
+category: hypervisor
+summary: SLIRP ("user") networking üzerinden gönderilen özenle hazırlanmış, büyük, fragmente bir IPv4 paketi, ilk fragment'in boyutu yanlış işlendiği için libslirp'in IP reassembly'sinde bir heap overflow'a yol açar.
+prerequisites: []
+see_also:
+  - heap-buffer-overflow
+  - out-of-bounds-write
+  - qemu-slirp-ip-reass-use-after-free
+  - qemu-slirp-tcp-emu-heap-buffer-overflow
+  - qemu-slirp-guest-to-host-escape-chain
+sources:
+  - title: NVD — CVE-2019-14378
+    url: https://nvd.nist.gov/vuln/detail/CVE-2019-14378
+  - title: Red Hat Bugzilla 1734745 — CVE-2019-14378
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1734745
+status: verified

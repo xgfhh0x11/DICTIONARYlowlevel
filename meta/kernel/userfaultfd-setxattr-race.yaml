@@ -1,0 +1,15 @@
+title: userfaultfd + setxattr race
+slug: userfaultfd-setxattr-race
+category: kernel
+platform: linux
+summary: Bir setxattr() buffer'ını userfaultfd ile desteklenen bir page sınırı boyunca yay; böylece kernel attacker-controlled bir object allocate eder, sonra copy_from_user içinde sonsuza dek bloke olur — object'i, exploit'in ihtiyacı olduğu sürece slab'da canlı tutar.
+prerequisites: [userfaultfd-exploitation, setxattr-spray]
+see_also: [setxattr-userfaultfd-universal-heap-spray, universal-heap-spray, fuse-based-exploitation, userfaultfd-race-window-widening, use-after-free]
+sources:
+  - title: "Linux Kernel universal heap spray — Vitaly Nikolenko (Duasynt)"
+    url: https://duasynt.com/blog/linux-kernel-heap-spray
+  - title: "Universal heap spraying strategy — userfaultfd + setxattr (ETenal)"
+    url: https://etenal.me/archives/1336
+  - title: "Control over userfaultfd kernel-fault handling — LWN.net"
+    url: https://lwn.net/Articles/835373/
+status: verified

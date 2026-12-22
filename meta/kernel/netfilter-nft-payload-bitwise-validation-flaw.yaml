@@ -1,0 +1,14 @@
+title: netfilter nft_payload bitwise validation flaw (CVE-2022-1015)
+slug: netfilter-nft-payload-bitwise-validation-flaw
+category: kernel
+alias_of: nf-tables-register-validation-flaws
+platform: linux
+summary: nf_tables register-index validation'ında bir integer overflow, out-of-range register'ları kabul eder ve kernel stack register file'ında OOB read/write verir.
+prerequisites: []
+see_also: [nf-tables-register-validation-flaws]
+sources:
+  - title: "CVE-2022-1015: A validation flaw in Netfilter leading to LPE"
+    url: https://anatomic.rip/cve-2022-1015/
+  - title: "oss-security — CVE-2022-1015, CVE-2022-1016 in nf_tables"
+    url: https://www.openwall.com/lists/oss-security/2022/03/28/5
+status: verified

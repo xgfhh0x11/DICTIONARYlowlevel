@@ -1,0 +1,11 @@
+title: "GhostRace (CVE-2024-2193)"
+slug: ghostrace
+category: sidechannel
+summary: Conditional branch'ler üzerine kurulu synchronization primitive'leri speculatively bypass edilebilir, bu da architecturally race-free critical section'ları, Speculative Concurrent Use-After-Free (SCUAF) leak'leri sağlayan Speculative Race Condition'lara dönüştürür.
+prerequisites: [spectre, spectre-pht, flush-reload]
+see_also: [ghostrace-speculative-race-condition, spectre, indirect-branch-restricted-speculation, speculative-store-bypass-disable]
+sources:
+  - {title: "GhostRace project page (VUSec)", url: "https://www.vusec.net/projects/ghostrace/"}
+  - {title: "GhostRace (IBM System Security Research)", url: "https://ibm.github.io/system-security-research-updates/2024/03/12/ghostrace"}
+  - {title: "AMD Security Bulletin AMD-SB-7016", url: "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-7016.html"}
+status: verified

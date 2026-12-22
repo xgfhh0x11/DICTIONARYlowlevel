@@ -1,0 +1,13 @@
+title: House of Banana
+slug: house-of-banana
+category: primitive
+summary: Dynamic linker'ın link_map chain'ini bozarak _dl_fini'nin bir attacker pointer'ını çağırmasını sağlamak ve böylece process exit'inde control flow'u hijack etmek.
+prerequisites: [large-bin-attack, address-leak]
+see_also: [link-map-dl-fini-corruption, run-exit-handlers-abuse, dtors-fini-array-overwrite, house-of-apple, large-bin-attack]
+sources:
+  - title: "House of Banana — Axura"
+    url: https://4xura.com/pwn/pwn-heap-exploitation-house-of-banana/
+  - title: "关于 house of banana 的学习总结 — ZIKH26's Blog"
+    url: https://zikh26.github.io/posts/efb4678.html
+status: verified
+alias_of: link-map-dl-fini-corruption

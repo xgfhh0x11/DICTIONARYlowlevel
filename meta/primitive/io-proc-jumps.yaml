@@ -1,0 +1,10 @@
+title: _IO_proc_jumps
+slug: io-proc-jumps
+category: primitive
+summary: Bir popen stream'i (_IO_proc_jumps vtable) forge et; böylece close path'i (_IO_new_proc_close) attacker-kontrollü bir _IO_proc_file ve onun sakladığı pid üzerinde işler.
+prerequisites: [io-vtable-check-bypass]
+see_also: [io-file-jumps, io-vtable-check-bypass, fsop-via-io-list-all-io-flush-all-lockp]
+sources:
+  - title: "glibc libio/iopopen.c (_IO_proc_jumps, _IO_proc_file, _IO_new_proc_close)"
+    url: https://elixir.bootlin.com/glibc/latest/source/libio/iopopen.c
+status: verified

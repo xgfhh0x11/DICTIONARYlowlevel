@@ -1,0 +1,12 @@
+title: Meltdown-US (CVE-2017-5754)
+slug: meltdown-us
+category: sidechannel
+summary: Orijinal Meltdown ("Rogue Data Cache Load", Variant 3) - transient out-of-order execution, ertelenmiş User/Supervisor permission check'lerini suistimal ederek userspace'ten kernel bellegini okur ve sızıntıyı bir cache covert channel üzerinden taşır.
+prerequisites: [flush-reload]
+see_also: [meltdown-kernel-memory-read, foreshadow-l1-terminal-fault, spectre]
+sources:
+  - title: Meltdown and Spectre official site (meltdownattack.com)
+    url: https://meltdownattack.com/
+  - title: Intel - Rogue Data Cache Load / CVE-2017-5754 / INTEL-SA-00088
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/rogue-data-cache-load.html
+status: verified

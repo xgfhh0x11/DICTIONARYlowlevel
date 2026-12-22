@@ -1,0 +1,14 @@
+title: MAGNETO
+slug: magneto
+category: sidechannel
+summary: MAGNETO, malware'in kontrollü magnetic field'ler yaymak için CPU workload'larını modüle ettiği bir air-gap covert channel'ıdır; bu field'ler yakındaki bir akıllı telefon magnetometer'ı tarafından alınır ve secret'lar fiziksel network izolasyonu boyunca exfiltrate edilir.
+prerequisites: []
+see_also: [airhopper, gsmem, fansmitter, bitwhisper, diskfiltration, air-fi]
+sources:
+  - title: "MAGNETO: Covert Channel between Air-Gapped Systems and Nearby Smartphones via CPU-Generated Magnetic Fields (arXiv:1802.02317)"
+    url: https://arxiv.org/abs/1802.02317
+  - title: "Published version: Future Generation Computer Systems 2021 (ScienceDirect)"
+    url: https://www.sciencedirect.com/science/article/abs/pii/S0167739X2030916X
+  - title: "Guri's air-gap research index (covertchannels.com)"
+    url: https://www.covertchannels.com/
+status: verified

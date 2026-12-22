@@ -1,23 +1,11 @@
 title: HyperGuard (Secure Kernel Patch Guard)
 slug: hyperguard
 category: mitigation
-summary: HyperGuard / SKPG enforces NT kernel and Secure Kernel integrity from VTL1, where attacker-controlled
-  VTL0 kernel code cannot reach or disable it.
-prerequisites:
-- hypervisor-protected-code-integrity
-- kpp
-see_also:
-- hypervisor-protected-code-integrity
-- kpp
-- credential-guard
-- kernel-data-protection
-- windows-kernel-cfg
-- virtualization-based-security
+summary: HyperGuard / SKPG, NT kernel ve Secure Kernel integrity'sini VTL1'den uygular; burada attacker-controlled VTL0 kernel kodu ona ulaşamaz veya onu devre dışı bırakamaz.
+prerequisites: [hypervisor-protected-code-integrity, kpp]
+see_also: [hypervisor-protected-code-integrity, kpp, credential-guard, kernel-data-protection, windows-kernel-cfg, virtualization-based-security]
 sources:
-- title: 'HyperGuard – Secure Kernel Patch Guard: Part 1 – SKPG Initialization (windows-internals.com)'
-  url: https://windows-internals.com/hyperguard-secure-kernel-patch-guard-part-1-skpg-initialization/
-- title: 'HyperGuard – Secure Kernel Patch Guard: Part 2 – SKPG Extents (windows-internals.com)'
-  url: https://windows-internals.com/hyperguard-secure-kernel-patch-guard-part-2-skpg-extents/
-- title: Analysis of Windows Secure Kernel security bugs (Radboud University MSc thesis, 2025)
-  url: https://www.cs.ru.nl/masters-theses/2025/J_Jagt___Analysis_of_Windows_Secure_Kernel_security_bugs.pdf
+  - {title: "HyperGuard – Secure Kernel Patch Guard: Part 1 – SKPG Initialization (windows-internals.com)", url: "https://windows-internals.com/hyperguard-secure-kernel-patch-guard-part-1-skpg-initialization/"}
+  - {title: "HyperGuard – Secure Kernel Patch Guard: Part 2 – SKPG Extents (windows-internals.com)", url: "https://windows-internals.com/hyperguard-secure-kernel-patch-guard-part-2-skpg-extents/"}
+  - {title: "Analysis of Windows Secure Kernel security bugs (Radboud University MSc thesis, 2025)", url: "https://www.cs.ru.nl/masters-theses/2025/J_Jagt___Analysis_of_Windows_Secure_Kernel_security_bugs.pdf"}
 status: verified

@@ -1,0 +1,20 @@
+title: FLARE-targeted KASLR breaks
+slug: flare-targeted-kaslr-breaks
+category: sidechannel
+summary: >-
+  Timing yoluyla mapped/kullanılan kernel page'leri unmapped/kullanılmayanlardan
+  ayırt eden microarchitectural KASLR break sınıfı — FLARE'in silmek için tasarlandığı
+  özelliğin ta kendisi.
+prerequisites: []
+see_also:
+  - echoload
+  - drk
+  - prefetch-side-channel-attack
+  - tagbleed-tagged-tlb-kaslr-break
+  - entrybleed
+sources:
+  - title: "KASLR: Break It, Fix It, Repeat (ASIA CCS 2020)"
+    url: https://www.cc0x1f.net/publications/kaslr.pdf
+  - title: "KASLR: Break It, Fix It, Repeat — ACM Digital Library"
+    url: https://dl.acm.org/doi/abs/10.1145/3320269.3384747
+status: verified

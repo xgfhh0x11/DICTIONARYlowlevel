@@ -1,0 +1,10 @@
+title: unsorted bin attack
+slug: unsorted-bin-attack
+category: primitive
+summary: Freed bir unsorted-bin chunk'ının bk'sini overwrite et, böylece glibc'nin _int_malloc'u unsorted-bin list head'ini (bir main_arena adresi) attacker'ın seçtiği bir konuma yazar.
+prerequisites: [dangling-pointer]
+see_also: [unsorted-bin-into-stack, large-bin-attack, house-of-storm, arbitrary-write-primitive]
+sources:
+  - title: "shellphish/how2heap — unsorted_bin_attack.c"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.27/unsorted_bin_attack.c
+status: verified

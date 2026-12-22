@@ -1,0 +1,17 @@
+title: Cache Eviction Set Construction
+slug: cache-eviction-set-construction
+category: arch
+summary: >-
+  Hepsi tek bir cache set'ine map'lenen minimal bir congruent adres grubu kur ki bir
+  target line'ı clflush olmadan evict edebilesin — Prime+Probe'un imkân sağlayıcısı.
+prerequisites: []
+see_also:
+  - flush-reload
+  - set-associative-cache-eviction
+  - ctpp-eviction-set-search
+  - inclusive-llc-cross-core-eviction
+  - prime-probe
+sources:
+  - title: "Theory and Practice of Finding Eviction Sets (IEEE S&P 2019)"
+    url: https://arxiv.org/abs/1810.01497
+status: verified

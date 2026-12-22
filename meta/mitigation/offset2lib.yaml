@@ -1,0 +1,19 @@
+title: offset2lib
+slug: offset2lib
+category: mitigation
+summary: PIE executable'ın aynı mmap region'ında libc'ye bitişik map olduğu ASLR zayıflığı, böylece tek bir leak edilmiş executable adresi libc'yi sabit bir offset2lib üzerinden açığa çıkarır.
+prerequisites:
+  - address-space-layout-randomization
+  - position-independent-executable
+see_also:
+  - aslr-brute-force
+  - no-execute-data-execution-prevention
+  - stack-canaries-stack-protector
+sources:
+  - title: "offset2lib: bypassing full ASLR on 64bit Linux"
+    url: https://hmarco.org/cyber-security/attacks/bypass64bitsASLRLinux/offset2lib-attack.html
+  - title: "Offset2lib — exploit-db 35472"
+    url: https://www.exploit-db.com/exploits/35472
+  - title: "Address Space Layout Randomization Next Generation (Marco-Gisbert & Ripoll, 2019)"
+    url: https://www.mdpi.com/2076-3417/9/14/2928
+status: verified

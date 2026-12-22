@@ -1,0 +1,11 @@
+title: TLS context UAF (CVE-2023-0461)
+slug: tls-context-uaf
+category: kernel
+platform: linux
+summary: Listener olarak yeniden kullanılan bir socket üzerinde kalan bir kTLS ULP context'i, accept edilen child'lar tarafından dangling bir icsk_ulp_data pointer'ı olarak inherit edilir; Linux'ta unprivileged bir yerel use-after-free.
+prerequisites: [use-after-free]
+see_also: [tls-subsystem-vulnerability, esp6-esp-transformation-module-exploit, slab-freelist-randomization]
+sources:
+  - {title: "Red Hat Bugzilla 2176192 (CVE-2023-0461)", url: "https://bugzilla.redhat.com/show_bug.cgi?id=2176192"}
+  - {title: "Ubuntu CVE-2023-0461", url: "https://ubuntu.com/security/CVE-2023-0461"}
+status: verified

@@ -1,22 +1,11 @@
 title: KASLR / Kernel Heap ASLR
 slug: kaslr-kernel-heap-aslr
 category: mitigation
-summary: Randomizing the kernel image base (the "kernel slide") and kernel heap layout so that an attacker
-  cannot predict the absolute addresses needed to redirect kernel control flow or corrupt kernel data.
-prerequisites:
-- address-space-layout-randomization
-- kernel-address-space-layout-randomization
-see_also:
-- slab-freelist-randomization
-- function-granular-kaslr
-- high-entropy-aslr
-- kalloc-type
-- kernel-control-flow-integrity
+summary: Kernel image base'ini (kernel slide'ı) ve kernel heap layout'unu randomize ederek saldırganların kernel control flow'unu hijack etmek ya da kernel data'sını corrupt etmek için ihtiyaç duyduğu mutlak adresleri tahmin edememesini sağlar.
+prerequisites: [address-space-layout-randomization, kernel-address-space-layout-randomization]
+see_also: [info-leak-pointer-leak-aslr-bypass, aslr-brute-force, slab-freelist-randomization, function-granular-kaslr, high-entropy-aslr, kalloc-type, kernel-control-flow-integrity]
 sources:
-- title: 'Prefetch Side-Channel Attacks: Bypassing SMAP and Kernel ASLR (Gruss et al.)'
-  url: https://gruss.cc/files/prefetch.pdf
-- title: Breaking Kernel Address Space Layout Randomization with Intel TSX (DrK)
-  url: https://taesoo.kim/pubs/2016/jang:drk-ccs.pdf
-- title: ASLR & the iOS Kernel — Billy Ellis
-  url: https://bellis1000.medium.com/aslr-the-ios-kernel-how-virtual-address-spaces-are-randomised-d76d14dc7ebb
+  - {title: "Prefetch Side-Channel Attacks: Bypassing SMAP and Kernel ASLR (Gruss et al.)", url: "https://gruss.cc/files/prefetch.pdf"}
+  - {title: "Breaking Kernel Address Space Layout Randomization with Intel TSX (DrK)", url: "https://taesoo.kim/pubs/2016/jang:drk-ccs.pdf"}
+  - {title: "ASLR & the iOS Kernel — Billy Ellis", url: "https://bellis1000.medium.com/aslr-the-ios-kernel-how-virtual-address-spaces-are-randomised-d76d14dc7ebb"}
 status: verified

@@ -1,0 +1,16 @@
+title: Stack Canary Leak
+slug: stack-canary-leak
+category: mitigation
+summary: Per-thread stack canary'yi bir info-leak primitive'i üzerinden disclose etmek, sonra onu bir overflow'da replay etmek; böylece __stack_chk_fail asla ateşlenmez.
+prerequisites: [stack-canaries-stack-protector]
+see_also: [format-string-canary-leak, byte-by-byte-canary-brute-force, master-tls-canary-overwrite, stack-reading]
+sources:
+  - title: "Canary — CTF Wiki"
+    url: https://ctf-wiki.mahaloz.re/pwn/linux/mitigation/canary/
+  - title: "ASIS'17 marymorton — Nightmare (guyinatuxedo)"
+    url: https://guyinatuxedo.github.io/14-ret_2_system/asis17_marymorton/index.html
+  - title: "Stack Canaries — HackTricks"
+    url: https://github.com/HackTricks-wiki/hacktricks/blob/master/src/binary-exploitation/common-binary-protections-and-bypasses/stack-canaries/README.md
+  - title: "Stack Canaries – Gingerly Sidestepping the Cage (SANS Institute)"
+    url: https://www.sans.org/blog/stack-canaries-gingerly-sidestepping-the-cage
+status: verified

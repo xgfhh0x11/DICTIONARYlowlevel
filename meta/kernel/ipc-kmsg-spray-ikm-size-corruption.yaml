@@ -1,0 +1,15 @@
+title: ipc_kmsg spray / ikm_size corruption
+slug: ipc-kmsg-spray-ikm-size-corruption
+category: kernel
+platform: xnu
+summary: Mach message body'leri, kapasitesi ikm_size'da kaydedilen kernel ipc_kmsg allocation'larında buffer'lanır; message'ları spray'lemek kalloc'u deterministik olarak groom eder ve bir victim ikm_size'ı şişiren bir heap overflow, kernel'ın sonraki message'ları gerçek buffer'ın ötesine yazmasını sağlar — klasik bir iOS OOB-write primitive'i (extra_recipe / mach_portal soyu).
+prerequisites: [kalloc-zone-grooming, iosurface-property-spray]
+see_also: [extra-recipe, mach-portal, ool-ports-array-spray, iokit-driver-userclient-exploitation, kernel-task-port, async-wake, voucher-swap]
+sources:
+  - title: "Exception-oriented exploitation on iOS — extra_recipe (Ian Beer, Project Zero)"
+    url: https://projectzero.google/2017/04/exception-oriented-exploitation-on-ios.html
+  - title: "A survey of recent iOS kernel exploits (Project Zero)"
+    url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+  - title: "Grooming the iOS Kernel Heap (Azeria Labs)"
+    url: https://azeria-labs.com/grooming-the-ios-kernel-heap/
+status: verified

@@ -1,0 +1,12 @@
+title: AEPIC Leak
+slug: aepic-leak
+category: sidechannel
+summary: Sunny-Cove Intel CPU'larda undefined local-APIC MMIO offset'leri üzerinden bayat superqueue verisini (SGX enclave secret'ları dahil) architectural olarak oku.
+prerequisites: []
+see_also: [microarchitectural-data-sampling, foreshadow-ng, sgx-step-single-stepping, downfall]
+sources:
+  - title: "ÆPIC Leak: Architecturally Leaking Uninitialized Data from the Microarchitecture (USENIX Security 2022)"
+    url: https://www.usenix.org/conference/usenixsecurity22/presentation/borrello
+  - title: "ÆPIC Leak project page"
+    url: https://aepicleak.com/
+status: verified

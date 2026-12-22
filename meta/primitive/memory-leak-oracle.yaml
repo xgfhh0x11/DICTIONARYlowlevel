@@ -1,0 +1,20 @@
+title: Memory leak oracle
+slug: memory-leak-oracle
+category: primitive
+summary: >-
+  İkili, gözlemlenebilir bir program davranışını (crash mı survive mı, askıda mı
+  kalıyor yanıt mı veriyor, hızlı mı yavaş mı) byte-başına bir teste dönüştür;
+  böylece herhangi bir doğrudan read primitive olmadan gizli belleği —
+  canary'ler, pointer'lar, kod — yeniden inşa et.
+prerequisites: []
+see_also:
+  - information-leak-memory-disclosure
+  - address-leak
+  - blind-return-oriented-programming
+  - crash-resistant-oriented-programming
+sources:
+  - title: Andrea Bittau et al., "Hacking Blind" (BROP), IEEE S&P 2014
+    url: https://www.scs.stanford.edu/brop/bittau-brop.pdf
+  - title: BROP project page — Blind Return Oriented Programming (Stanford SCS)
+    url: https://www.scs.stanford.edu/brop/
+status: verified

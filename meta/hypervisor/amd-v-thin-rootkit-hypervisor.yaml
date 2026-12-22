@@ -1,0 +1,20 @@
+title: AMD-V (SVM/Pacifica) thin rootkit hypervisor
+slug: amd-v-thin-rootkit-hypervisor
+category: hypervisor
+summary: AMD-V/SVM kullanarak çalışan bir OS'u anında bir guest'e indirgeyen, rootkit'i
+  habersiz bir OS'un altında ring -1'de çalıştıran Blue Pill sınıfı thin hypervisor
+  rootkit.
+prerequisites:
+- vmcb-manipulation
+see_also:
+- thin-hypervisor-injection
+- virtualizing-an-already-running-os
+- vmmcall-intercept
+- stealth-vt-x-hypervisor-anti-detection
+- vm-exit-latency-fingerprinting
+sources:
+- title: http://theinvisiblethings.blogspot.com/2006/06/introducing-blue-pill.html
+  url: http://theinvisiblethings.blogspot.com/2006/06/introducing-blue-pill.html
+- title: https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2008/08/20084218/BH-US-06-Rutkowska.pdf
+  url: https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2008/08/20084218/BH-US-06-Rutkowska.pdf
+status: verified

@@ -1,0 +1,15 @@
+title: bhyve VirtIO device models uninitialized iovec memory corruption (CVE-2021-29631)
+slug: bhyve-virtio-device-models-uninitialized-iovec-memory
+category: hypervisor
+summary: Birkaç bhyve VirtIO device model'i, I/O descriptor'larını fetch ederken oluşan bir hatayı görmezden geliyor ve sonrasında uninitialized I/O vector'lar üzerinde çalışıyor — host bhyve process'inde guest tarafından tetiklenebilen bir memory-corruption yolu.
+prerequisites: []
+see_also:
+  - bhyve-e1000-checksum-offset-out-of-bounds-write
+  - bhyve-virtio-scsi-ctl-use-after-free-host-code-execution
+  - qemu-virtio-dma-reentrancy-double-free
+sources:
+  - title: FreeBSD-SA-21:13.bhyve
+    url: https://www.freebsd.org/security/advisories/FreeBSD-SA-21:13.bhyve.asc
+  - title: NVD — CVE-2021-29631
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-29631
+status: verified

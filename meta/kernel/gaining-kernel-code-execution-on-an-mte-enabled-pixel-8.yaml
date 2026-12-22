@@ -1,0 +1,14 @@
+title: Gaining kernel code execution on an MTE-enabled Pixel 8 (GPU MTE bypass)
+slug: gaining-kernel-code-execution-on-an-mte-enabled-pixel-8
+category: kernel
+platform: linux
+summary: Arm Mali GPU driver'ının JIT memory management'ındaki bir logic/race bug'ı (CVE-2023-6241), GPU'dan erişilebilen free edilmiş bir page üretir ve corruption tagged bir CPU pointer üzerinden değil GPU üzerinden olduğu için MTE'yi bypass eder.
+prerequisites: [use-after-free, mte-as-implemented]
+see_also: [mali-gpu-mte-bypass-kernel-exec]
+sources:
+  - title: "Gaining kernel code execution on an MTE-enabled Pixel 8 — GitHub Security Lab"
+    url: "https://github.blog/security/vulnerability-research/gaining-kernel-code-execution-on-an-mte-enabled-pixel-8/"
+  - title: "GHSL-2023-224: Freed GPU memory access in Arm Mali GPU driver (CVE-2023-6241)"
+    url: "https://securitylab.github.com/advisories/GHSL-2023-224_Arm_Mali/"
+status: verified
+alias_of: mali-gpu-mte-bypass-kernel-exec

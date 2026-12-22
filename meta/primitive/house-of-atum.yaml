@@ -1,0 +1,12 @@
+title: House of Atum
+slug: house-of-atum
+category: primitive
+summary: Bir chunk'ı hem tcache hem fastbin'e free et ve forward pointer'ları arasındaki offset uyumsuzluğunu (tcache next +0x10'da, fastbin fd +0x0'da) sömürerek çok az allocation'dan overlapping chunk'lar elde et.
+prerequisites: [double-free, tcache-poisoning]
+see_also: [fastbin-dup, tcache-dup, overlapping-chunks, safe-linking-bypass, free-hook-overwrite]
+sources:
+  - title: "BCTF 2018 three & House of Atum — Yongheng Chen (Ne0)"
+    url: https://changochen.github.io/2018-11-26-bctf-2018.html
+  - title: "BCTF2018: house_of_atum — n132"
+    url: https://n132.github.io/2018/12/09/BCTF-house-of-atum.html
+status: verified

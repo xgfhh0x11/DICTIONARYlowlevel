@@ -1,0 +1,10 @@
+title: Time-of-check time-of-use (TOCTOU)
+slug: time-of-check-time-of-use
+category: primitive
+summary: Bir kaynağın doğrulanıp (check) sonra kullanıldığı (use) bir race; ama attacker aradaki pencerede kaynağı takas eder (örn. bir symlink ile), böylece privileged işlem amaçlanmayan bir hedefe çarpar.
+prerequisites: [race-condition]
+see_also: [race-condition, signal-handler-race-condition, atomicity-violation, double-fetch-shared-memory-ring-toctou-from-guest-memory]
+sources:
+  - title: "CWE-367: Time-of-check Time-of-use (TOCTOU) Race Condition — MITRE"
+    url: https://cwe.mitre.org/data/definitions/367.html
+status: verified

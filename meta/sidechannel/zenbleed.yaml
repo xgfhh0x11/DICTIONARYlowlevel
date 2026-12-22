@@ -1,0 +1,16 @@
+title: Zenbleed
+slug: zenbleed
+category: sidechannel
+summary: >-
+  AMD Zen 2'de vector register file'ının speculative use-after-free'i;
+  mispredict edilmiş bir vzeroupper üzerinden cross-context veri sızdırır
+  (CVE-2023-20593).
+prerequisites: []
+see_also:
+  - flush-reload
+  - register-file-data-sampling-rfds
+  - vector-register-sampling
+sources:
+  - title: "Zenbleed (CVE-2023-20593) — Tavis Ormandy / Google"
+    url: https://lock.cmpxchg8b.com/zenbleed.html
+status: verified

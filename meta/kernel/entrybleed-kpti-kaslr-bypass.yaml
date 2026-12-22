@@ -1,0 +1,22 @@
+title: EntryBleed KPTI KASLR bypass (CVE-2022-4543)
+slug: entrybleed-kpti-kaslr-bypass
+category: kernel
+platform: linux
+summary: >-
+  Bir prefetch TLB-timing side channel'ı, user page table'da map'li kalmak zorunda olan KPTI
+  entry trampoline'ini bulur ve Intel'de KASLR kernel base'ini sızdırır.
+prerequisites: []
+see_also:
+  - proc-kallsyms-symbol-address-leak
+  - dmesg-kernel-log-buffer-pointer-leak
+  - epoll-eventpoll-waiter-kernel-address-leak
+  - entrybleed
+  - prefetch-timing-kaslr-bypass
+sources:
+  - title: "EntryBleed: Breaking KASLR under KPTI with Prefetch (willsroot.io)"
+    url: https://www.willsroot.io/2022/12/entrybleed.html
+  - title: "Red Hat Bugzilla - CVE-2022-4543"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2022-4543
+  - title: "EntryBleed: A Universal KASLR Bypass against KPTI on Linux (HASP 2023)"
+    url: https://dl.acm.org/doi/10.1145/3623652.3623669
+status: verified

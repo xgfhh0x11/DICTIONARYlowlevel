@@ -1,0 +1,17 @@
+title: 'Heckler: Breaking Confidential VMs with Malicious Interrupts (CVE-2024-25744)'
+slug: heckler-breaking-confidential-vms-with-malicious-interrupts
+category: hypervisor
+summary: Untrusted hypervisor, bir confidential VM'e controlled non-timer interrupt'lar (özellikle int 0x80) inject eder ve onu, register state'ini bozan ve authentication'ı bypass eden global etkili handler'ları çalıştırmaya zorlar.
+prerequisites: []
+see_also:
+  - wesee-malicious-vc-interrupts-break-sev-snp
+  - breakfast-confused-deputy-on-infinity-fabric-to-break-sev
+  - fabricked-misconfiguring-infinity-fabric-to-break-sev-snp
+  - severity-code-injection-attacks-against-encrypted-vms
+  - tlb-poisoning-attacks-on-amd-sev
+sources:
+  - title: Heckler abstract (arXiv 2404.03387)
+    url: https://arxiv.org/abs/2404.03387
+  - title: Heckler project page (Ahoi attacks)
+    url: https://ahoi-attacks.github.io/heckler/
+status: verified

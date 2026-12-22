@@ -1,0 +1,12 @@
+title: Rowhammer
+slug: rowhammer
+category: arch
+summary: Bir DRAM row'unu tekrar tekrar activate etmek, fiziksel olarak adjacent row'lara charge sızdırır; attacker'ın hiç access etmediği bit'leri flip'ler ve memory isolation'ı kırar.
+prerequisites: [dram-bank-row-addressing-reverse-engineering]
+see_also: [double-sided-rowhammer, single-sided-rowhammer, many-sided-rowhammer, memory-templating, rowpress, rowhammer-js, fp-rowhammer, blacksmith, eccploit, trrespass]
+sources:
+  - title: "Flipping Bits in Memory Without Accessing Them: An Experimental Study of DRAM Disturbance Errors (Kim et al., ISCA 2014)"
+    url: https://dl.acm.org/doi/10.1145/2678373.2665726
+  - title: "Exploiting the DRAM rowhammer bug to gain kernel privileges (Google Project Zero)"
+    url: https://projectzero.google/2015/03/exploiting-dram-rowhammer-bug-to-gain.html
+status: verified

@@ -1,0 +1,18 @@
+title: atyfb_ioctl padding-byte stack infoleak
+slug: atyfb-ioctl-padding-byte-stack-infoleak
+category: kernel
+platform: linux
+summary: atyfb framebuffer ioctl'i, bir stack struct atyclk'ı compiler'ın eklediği padding'i sıfırlamadan userspace'e kopyalar ve uninitialized kernel stack byte'larını leak eder.
+prerequisites: []
+see_also:
+  - cciss-ioctl32-passthru-stack-infoleak
+  - stack-infoleak-to-kernel-pointer-leak
+  - structleak-structure-auto-init
+  - uninitialized-stack-variable-infoleak
+sources:
+  - title: "atyfb_ioctl() stack infoleak patch (LKML)"
+    url: https://lkml.rescloud.iu.edu/1708.0/02664.html
+  - title: "Padding the struct: how a compiler optimization can disclose stack memory (NCC Group)"
+    url: https://www.nccgroup.com/us/research-blog/padding-the-struct-how-a-compiler-optimization-can-disclose-stack-memory/
+status: unverified
+note: "Technique LKML patch + NCC Group ile backed; ancak bu atyfb infoleak'i için public bir CVE doğrulanamadı (önceki CVE-2010-3881 atfı yanlıştı, KVM /dev/kvm infoleak'ine aitti, kaldırıldı)."

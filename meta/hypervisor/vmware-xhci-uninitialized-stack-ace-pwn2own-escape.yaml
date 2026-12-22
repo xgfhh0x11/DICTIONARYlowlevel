@@ -1,0 +1,24 @@
+title: VMware XHCI uninitialized stack ACE Pwn2Own escape (CVE-2017-4904)
+slug: vmware-xhci-uninitialized-stack-ace-pwn2own-escape
+category: hypervisor
+summary: VMware'in emüle ettiği XHCI controller'daki bir uninitialized stack variable, host vmware-vmx process'inde bir write-what-where primitive'ine dönüşür ve guest-to-host arbitrary code execution sağlar (Pwn2Own 2017 VMware escape'inin RCE yarısı).
+prerequisites:
+  - uninitialized-stack-variable-infoleak
+  - vmware-xhci-uninitialized-memory-info-leak
+see_also:
+  - vmware-workstation-guest-to-host-rce
+  - out-of-bounds-write
+  - vmware-uhci-usb-controller-bug
+  - usb-descriptor-parsing-bug-class
+  - access-of-uninitialized-pointer
+  - arbitrary-write-primitive
+sources:
+  - title: VMSA-2017-0006 (VMware/Broadcom advisory)
+    url: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23517
+  - title: ZDI-17-239
+    url: https://www.zerodayinitiative.com/advisories/ZDI-17-239/
+  - title: "Keen Security Lab — A bunch of Red Pills: VMware Escapes"
+    url: https://keenlab.tencent.com/en/2018/04/23/A-bunch-of-Red-Pills-VMware-Escapes/
+  - title: NVD — CVE-2017-4904
+    url: https://nvd.nist.gov/vuln/detail/CVE-2017-4904
+status: verified

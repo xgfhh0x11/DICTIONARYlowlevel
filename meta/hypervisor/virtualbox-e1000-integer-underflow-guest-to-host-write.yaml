@@ -1,0 +1,17 @@
+title: VirtualBox E1000 integer underflow guest-to-host write (CVE-2019-2722)
+slug: virtualbox-e1000-integer-underflow-guest-to-host-write
+category: hypervisor
+summary: VirtualBox'ın E1000 fallback TX yolundaki bir integer underflow, devasa bir copy length üretir ve host VMM'de bir out-of-bounds heap write'a yol açar — bir guest-to-host escape.
+prerequisites: []
+see_also:
+  - integer-underflow
+  - out-of-bounds-write
+  - virtualbox-e1000-e1kcsum16-out-of-bounds-read
+  - virtualbox-e1000-integer-underflow-heap-overflow
+  - virtualbox-e1000-out-of-bounds-read-info-disclosure
+sources:
+  - title: NVD — CVE-2019-2722
+    url: https://nvd.nist.gov/vuln/detail/CVE-2019-2722
+  - title: STAR Labs — Oracle VirtualBox e1000 Integer Underflow (CVE-2019-2722)
+    url: https://starlabs.sg/advisories/19/19-2722/
+status: verified

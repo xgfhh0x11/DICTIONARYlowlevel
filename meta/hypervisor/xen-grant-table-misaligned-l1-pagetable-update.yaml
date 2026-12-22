@@ -1,0 +1,16 @@
+title: Xen grant table misaligned L1 pagetable update (CVE-2017-12137)
+slug: xen-grant-table-misaligned-l1-pagetable-update
+category: hypervisor
+summary: Unaligned bir grant-map L1 PTE update'i hedef ve komşu pagetable entry'lerini guest-controlled değerlerle bozar ve bir PV guest'i host'a yükseltir.
+prerequisites:
+  - xen-pv-hypercalls
+  - page-table-manipulation
+see_also:
+  - xen-grant-transfer-iommu-stale-mapping
+  - xen-grant-v2-to-v1-bug-host-crash
+  - xen-pv-cache-incoherency-page-validation-privesc
+  - out-of-bounds-write
+sources:
+  - title: Xen Security Advisory XSA-227
+    url: https://xenbits.xen.org/xsa/advisory-227.html
+status: verified

@@ -1,0 +1,24 @@
+title: userfaultfd race-window widening
+slug: userfaultfd-race-window-widening
+category: kernel
+platform: linux
+summary: >-
+  userfaultfd ile kernel execution'ı copy_from_user/copy_to_user ortasında askıya al;
+  mikroskobik bir race window'u deterministik kazanılacak kadar geniş bir pencereye çevir.
+prerequisites:
+  - userfaultfd-exploitation
+see_also:
+  - userfaultfd-setxattr-race
+  - fuse-race-window-widening-primitive
+  - double-fetch-user-kernel-toctou
+  - setxattr-spray
+  - page-uaf
+  - fuse-based-exploitation
+sources:
+  - title: "Control over userfaultfd kernel-fault handling (LWN.net)"
+    url: https://lwn.net/Articles/835373/
+  - title: "Blocking userfaultfd() kernel-fault handling (LWN.net)"
+    url: https://lwn.net/Articles/819834/
+  - title: "Userfaultfd (Linux kernel documentation)"
+    url: https://docs.kernel.org/admin-guide/mm/userfaultfd.html
+status: verified

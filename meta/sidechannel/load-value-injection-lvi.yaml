@@ -1,0 +1,14 @@
+title: Load Value Injection / LVI (CVE-2020-0551)
+slug: load-value-injection-lvi
+category: sidechannel
+summary: "\"Reverse Meltdown\" — faulting/assisting bir victim load, bir microarchitectural buffer'dan attacker'ın enjekte ettiği data'yı transient olarak tüketir ve victim'in transient execution'ını hijack eder; birincil hedef Intel SGX (INTEL-SA-00334)."
+prerequisites: [foreshadow-l1-terminal-fault, microarchitectural-data-sampling, flush-reload]
+see_also: [load-value-injection, foreshadow-l1-terminal-fault, microarchitectural-data-sampling, flush-reload, meltdown-kernel-memory-read, cache-speculation-side-channels, spectre-pht]
+sources:
+  - title: "Load Value Injection — Intel advisory guidance (CVE-2020-0551 / INTEL-SA-00334)"
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/load-value-injection.html
+  - title: "INTEL-SA-00334 (Intel Security Center)"
+    url: https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00334.html
+  - title: "Load Value Injection (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Load_value_injection
+status: verified

@@ -1,0 +1,15 @@
+title: VMware UHCI USB controller bug (Universal Host Control Interface)
+slug: vmware-uhci-usb-controller-bug
+category: hypervisor
+summary: VMware'in emüle ettiği UHCI USB controller'ında bir Transfer Descriptor'ın oversized MaxLen'inin uhci_parse_td_list() içinde bir host URB heap buffer'ını overflow ettiği bir guest-to-host OOB write (ZDI-19-421).
+prerequisites:
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+see_also:
+  - vmware-svga-ii-3d-modern-shader-exploitation
+  - vmware-workstation-guest-to-host-rce
+sources:
+  - title: "nafod: Pwning VMware, Part 2 — ZDI-19-421, a UHCI bug"
+    url: https://nafod.net/blog/2020/02/29/zdi-19-421-uhci.html
+  - title: "Zero Day Initiative: Taking Control of VMware Through the UHCI (Part 2)"
+    url: https://www.thezdi.com/blog/2019/8/15/taking-control-of-vmware-through-the-universal-host-control-interface-part-2
+status: verified

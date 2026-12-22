@@ -1,0 +1,12 @@
+title: SoftTRR (software-only Target Row Refresh)
+slug: softtrr
+category: arch
+summary: Page table'lara komşu row'lara yapılan erişimleri takip eden ve bir bit'i flip'lemeye yetecek kadar activation birikmeden önce page-table row'unu refresh eden software-only bir Target Row Refresh savunması.
+prerequisites: [rowhammer, page-table-spraying-for-rowhammer]
+see_also: [pthammer, cattmew, many-sided-rowhammer, trrespass, zebram]
+sources:
+  - title: "SoftTRR: Protect Page Tables Against RowHammer Attacks using Software-only Target Row Refresh (USENIX ATC 2022, arXiv:2102.10269)"
+    url: https://arxiv.org/pdf/2102.10269
+  - title: "SoftTRR (USENIX ATC 2022 presentation page)"
+    url: https://www.usenix.org/conference/atc22/presentation/zhang-zhi
+status: verified

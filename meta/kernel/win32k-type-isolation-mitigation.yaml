@@ -1,0 +1,11 @@
+title: Win32k Type Isolation mitigation
+slug: win32k-type-isolation-mitigation
+category: kernel
+platform: windows
+summary: Windows 10 1709 ile gelen, GDI SURFACE/Bitmap allocation'larını ayıran bir mitigation; böylece bozulmuş (corrupted) bitmap'ler artık komşu, attacker tarafından okunabilir header'lara groom edilemiyor.
+prerequisites: [gdi-bitmap-arbitrary-r-w-primitive]
+see_also: [gdi-palette-object-arbitrary-r-w-primitive, gdi-ring0-primitives, gdi-bitmap-arbitrary-r-w-primitive, write-what-where-via-type-isolation-bypass]
+sources:
+  - {title: "Reverse Engineering the Win32k Type Isolation Mitigation (Quarkslab)", url: "https://blog.quarkslab.com/reverse-engineering-the-win32k-type-isolation-mitigation.html"}
+  - {title: "Inside Win32k Exploitation Part 1 (Unit 42)", url: "https://unit42.paloaltonetworks.com/win32k-analysis-part-1/"}
+status: verified

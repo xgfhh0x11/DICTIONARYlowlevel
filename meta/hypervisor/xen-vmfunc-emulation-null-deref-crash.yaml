@@ -1,0 +1,15 @@
+title: Xen VMFUNC emulation NULL deref crash (CVE-2016-10025)
+slug: xen-vmfunc-emulation-null-deref-crash
+category: hypervisor
+summary: "XSA-203: HVM emulator'ı opsiyonel bir vmfunc handler hook'unu NULL check olmadan çağırır, dolayısıyla AMD SVM host'larında VMFUNC emulate etmek NULL dereference yapar ve Xen'i crash eder (host DoS)."
+prerequisites: []
+see_also:
+  - xen-cmpxchg8b-operand-size-emulator-infoleak
+  - xen-pv-descriptor-table-limit-emulation-privesc
+  - xen-vlapic-error-recursive-lock-deadlock
+  - vmfunc-eptp-switching
+  - xen-xsa-359-fifo-event-channel-reordered-read-null-deref
+sources:
+  - title: Xen Security Advisory XSA-203 (CVE-2016-10025)
+    url: https://xenbits.xen.org/xsa/advisory-203.html
+status: verified

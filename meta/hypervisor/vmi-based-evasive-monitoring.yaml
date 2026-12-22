@@ -1,0 +1,19 @@
+title: VMI-based evasive monitoring (out-of-guest cheating/analysis)
+slug: vmi-based-evasive-monitoring
+category: hypervisor
+summary: Guest memory'sini ve state'i tamamen out-of-guest okumak/değiştirmek için hypervisor-level VMI kullanmak ki in-guest anti-cheat/anti-analysis onu göremesin (örn. VIC evasive oyun-hilesi çalışması); guest memory encryption ile körleştirilen bir trust-model gap'i.
+prerequisites:
+  - memory-introspection
+  - guest-state-reconstruction
+see_also:
+  - vmi-breakpoint-injection
+  - memory-introspection
+  - guest-state-reconstruction
+  - cpuid-hypervisor-present-bit-detection
+  - out-of-hypervisor-nested-introspection
+sources:
+  - title: "VIC: Evasive Video Game Cheating via Virtual Machine Introspection (arXiv 2502.12322)"
+    url: https://arxiv.org/abs/2502.12322
+  - title: "VIC paper HTML (LibVMI/KVM introspection, anti-cheat evasion)"
+    url: https://arxiv.org/html/2502.12322v1
+status: verified

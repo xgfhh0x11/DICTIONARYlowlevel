@@ -1,0 +1,11 @@
+title: Linux KVM SEV-ES VMGEXIT string-IO OOB (CVE-2021-4093)
+slug: linux-kvm-sev-es-vmgexit-string-io-oob
+category: hypervisor
+summary: "CVE-2021-4093: bir SEV-ES guest, count/size'ı tek sayfalık pio_data buffer'ını aşan bir string I/O instruction'ı (ins/outs, exit reason SVM_EXIT_IOIO) için bir VMGEXIT oluşturabilir ve L0 host kernel'inde bir out-of-bounds read/write sürebilir."
+prerequisites: [out-of-bounds-write, severity-code-injection-attacks-against-encrypted-vms]
+see_also: [sevurity, kvm-amd-svm-lbr-save-restore-info-leak, kvm-amd-nested-virtualization-dos]
+sources:
+  - {title: "NVD: CVE-2021-4093", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-4093"}
+  - {title: "Red Hat Bugzilla 2028584 (CVE-2021-4093)", url: "https://bugzilla.redhat.com/show_bug.cgi?id=2028584"}
+  - {title: "LKML: KVM: SEV-ES: fixes for string I/O emulation", url: "https://lkml.iu.edu/2110.1/06032.html"}
+status: verified

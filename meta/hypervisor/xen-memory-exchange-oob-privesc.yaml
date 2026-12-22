@@ -1,0 +1,16 @@
+﻿title: Xen memory_exchange OOB / privesc (CVE-2017-7228)
+slug: xen-memory-exchange-oob-privesc
+category: hypervisor
+summary: Xen XSA-212 / CVE-2017-7228 — XENMEM_exchange içindeki yetersiz bir bounds check, 64-bit bir PV guest'in array'inin dışındaki hypervisor belleğine erişmesine olanak tanır ve privilege escalation, host crash ya da info leak'e yol açar.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - out-of-bounds-write
+  - xen-pv-descriptor-table-limit-emulation-privesc
+  - integer-overflow-wraparound
+sources:
+  - title: "Xen Security Advisory 212 â€” broken check in memory_exchange() permits PV guest breakout"
+    url: https://xenbits.xen.org/xsa/advisory-212.html
+  - title: "NVD - CVE-2017-7228"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2017-7228
+status: verified

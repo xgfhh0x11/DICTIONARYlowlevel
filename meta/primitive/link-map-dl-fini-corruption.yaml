@@ -1,0 +1,16 @@
+title: link_map / _dl_fini corruption
+slug: link-map-dl-fini-corruption
+category: primitive
+summary: Bir link_map node'unu forge ya da corrupt et ki dynamic linker'ın exit-time finalizer walk'u attacker-controlled bir pointer'ı çağırsın.
+prerequisites: [arbitrary-write-primitive, fake-object]
+see_also: [house-of-banana, dtors-fini-array-overwrite, fini-array-overwrite, function-pointer-overwrite, large-bin-attack, tls-dtor-list-hijack]
+sources:
+  - title: "House of Banana — Heap Exploitation (Axura)"
+    url: https://4xura.com/pwn/pwn-heap-exploitation-house-of-banana/
+  - title: "glibc source — elf/dl-fini.c"
+    url: https://elixir.bootlin.com/glibc/latest/source/elf/dl-fini.c
+  - title: "glibc source — elf/dl-call_fini.c"
+    url: https://elixir.bootlin.com/glibc/latest/source/elf/dl-call_fini.c
+  - title: "关于 house of banana 的学习总结 — ZIKH26's Blog"
+    url: https://zikh26.github.io/posts/efb4678.html
+status: verified

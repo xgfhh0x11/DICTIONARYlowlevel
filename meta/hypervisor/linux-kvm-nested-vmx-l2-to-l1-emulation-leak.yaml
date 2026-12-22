@@ -1,0 +1,17 @@
+title: Linux KVM nested VMX L2-to-L1 emulation leak (CVE-2020-2732)
+slug: linux-kvm-nested-vmx-l2-to-l1-emulation-leak
+category: hypervisor
+summary: "KVM nested-VMX instruction emulation'ı (vmx_check_intercept), L1'in I/O / MSR interception bitmap'lerini atlar (CVE-2020-2732) ve bir L2 guest'in L0'ı kısıtlanmış L1 kaynaklarına erişmesi için kandırmasına izin verir."
+prerequisites:
+  - nested-virtualization
+  - l2-to-l1-escape
+see_also:
+  - msr-bitmap-interception
+  - io-bitmap-interception
+  - linux-kvm-nested-svm-int-ctl-avic-bypass
+sources:
+  - title: "oss-security — CVE-2020-2732: Nested VMX vulnerability"
+    url: https://www.openwall.com/lists/oss-security/2020/02/25/3
+  - title: "Phoronix — Intel KVM CVE-2020-2732"
+    url: https://www.phoronix.com/news/Intel-KVM-CVE-2020-2732
+status: verified

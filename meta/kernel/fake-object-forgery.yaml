@@ -1,0 +1,15 @@
+title: Fake object forgery
+slug: fake-object-forgery
+category: kernel
+platform: linux
+summary: Free edilmiş bir object'in gömülü SLUB freelist next-pointer'ını overwrite et, böylece sonraki allocation, fake bir kernel object'inin forge edildiği attacker-seçimli bir adreste dağıtılsın.
+prerequisites: [slab-grooming, freelist-poisoning]
+see_also: [freelist-corruption, freelist-poisoning, cross-cache-attack, setxattr-userfaultfd-universal-heap-spray]
+sources:
+  - title: "SLUB Allocator Internals"
+    url: https://kernel-internals.org/mm/slab-internals/
+  - title: "mm: Add SLUB free list pointer obfuscation"
+    url: https://www.openwall.com/lists/kernel-hardening/2017/07/06/1
+  - title: "Reviving Exploits Against Cred Structs — Six Byte Cross Cache Overflow (Will's Root)"
+    url: https://www.willsroot.io/2022/08/reviving-exploits-against-cred-struct.html
+status: verified

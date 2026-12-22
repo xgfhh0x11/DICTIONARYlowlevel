@@ -1,0 +1,19 @@
+title: Snapshot-based greybox hypervisor fuzzing
+slug: snapshot-based-greybox-hypervisor-fuzzing
+category: hypervisor
+summary: Hızlı VM-snapshot restore artı Intel-PT hardware coverage ile guest-to-hypervisor
+  input surface'ini fuzz'layıp hypervisor ve virtual-device bug'larını bulan coverage-guided
+  bir yöntem (kAFL/Nyx).
+prerequisites: []
+see_also:
+- hypercall-fuzzing
+- vm-exit-injection-fuzzing
+- nested-virtualization-fuzzing-via-harness-vms
+- qemu-device-emulation-mmio-pio-callback-memory-corruption
+- qemu-virtio-dma-reentrancy-double-free
+sources:
+- title: https://github.com/RUB-SysSec/Nyx
+  url: https://github.com/RUB-SysSec/Nyx
+- title: https://intellabs.github.io/kAFL/
+  url: https://intellabs.github.io/kAFL/
+status: verified

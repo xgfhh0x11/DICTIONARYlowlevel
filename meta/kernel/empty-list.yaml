@@ -1,0 +1,27 @@
+title: empty_list (CVE-2018-4243)
+slug: empty-list
+category: kernel
+platform: xnu
+summary: >-
+  XNU getvolattrlist()'te kısmen kontrollü 8-byte'lık bir heap OOB sıfır write'ı, bir
+  ipc_port refcount/type'ını sıfırlamak için ipc.ports zone'una groom edilir; dangling bir
+  Mach port üretir ve arbitrary kernel R/W için fake bir kernel task port'a yansıtılır.
+prerequisites:
+  - page-spray
+see_also:
+  - refcount-overflow-use-after-free
+  - refcount-imbalance-uaf
+  - universal-heap-spray
+  - kalloc-zone-grooming
+  - kernel-task-port
+  - mach-port-use-after-free
+sources:
+  - title: "NVD - CVE-2018-4243"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2018-4243
+  - title: "Project Zero: A survey of recent iOS kernel exploits"
+    url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+  - title: "Ian Beer announcement of empty_list PoC (Project Zero issue 1564)"
+    url: https://x.com/i41nbeer/status/1006922816552361984
+  - title: "MustachiOS: Covering Ian Beer's getvolattrlist exploit techniques"
+    url: http://4ldebaran.blogspot.com/2018/07/covering-ian-beers-exploit-techniques.html
+status: verified

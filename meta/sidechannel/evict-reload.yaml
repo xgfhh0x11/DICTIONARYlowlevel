@@ -1,0 +1,21 @@
+title: Evict+Reload
+slug: evict-reload
+category: sidechannel
+summary: >-
+  Shared-line state'ini sıfırlamak için clflush yerine cache eviction kullanan bir
+  Flush+Reload varyantı — flush instruction'ının mevcut olmadığı veya kısıtlandığı
+  yerlerde (örn. ARM, JavaScript) saldırıya imkân verir.
+prerequisites:
+  - cache-eviction-set-construction
+  - flush-reload
+see_also:
+  - evict-time
+  - cache-template-attack
+  - flush-flush
+  - prime-probe
+sources:
+  - title: "ARMageddon: Cache Attacks on Mobile Devices (USENIX Security 2016)"
+    url: https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/lipp
+  - title: "ARMageddon paper PDF (arXiv 1511.04897)"
+    url: https://arxiv.org/pdf/1511.04897
+status: verified

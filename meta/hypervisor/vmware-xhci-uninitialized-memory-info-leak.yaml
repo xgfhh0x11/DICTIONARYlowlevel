@@ -1,0 +1,20 @@
+title: VMware XHCI uninitialized memory info leak (CVE-2017-4905)
+slug: vmware-xhci-uninitialized-memory-info-leak
+category: hypervisor
+summary: VMware'in ESXi/Workstation/Fusion XHCI ile ilgili host kodundaki uninitialized memory, stale host stack içeriğini guest'e geri sızdırır ve privileged vmware-vmx memory'sini açığa çıkarır (ASLR'yi yenen bir infoleak).
+prerequisites:
+  - uninitialized-stack-variable-infoleak
+see_also:
+  - information-leak-memory-disclosure
+  - vmware-workstation-guest-to-host-rce
+  - vmware-uhci-usb-controller-bug
+  - usb-descriptor-parsing-bug-class
+  - vmware-xhci-uninitialized-stack-ace-pwn2own-escape
+sources:
+  - title: VMSA-2017-0006 (VMware/Broadcom advisory)
+    url: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23517
+  - title: "Keen Security Lab — A bunch of Red Pills: VMware Escapes"
+    url: https://keenlab.tencent.com/en/2018/04/23/A-bunch-of-Red-Pills-VMware-Escapes/
+  - title: NVD — CVE-2017-4905
+    url: https://nvd.nist.gov/vuln/detail/CVE-2017-4905
+status: verified

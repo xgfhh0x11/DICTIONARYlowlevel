@@ -1,0 +1,21 @@
+title: Jump-Oriented Programming (JOP)
+slug: jump-oriented-programming
+category: primitive
+summary: >-
+  ret yerine indirect jump'larla biten gadget'ları zincirleyen, execution'ı sürmek
+  için bir dispatcher gadget ve bir dispatch table kullanan - stack'e ve return
+  address'e tüm bağımlılığı ortadan kaldıran bir code-reuse technique'i.
+prerequisites: []
+see_also:
+  - return-oriented-programming
+  - call-oriented-programming
+  - stack-pivot
+  - ret2csu
+  - function-oriented-programming
+  - loop-oriented-programming
+sources:
+  - title: "Jump-Oriented Programming: A New Class of Code-Reuse Attack (Bletsch, Jiang, Freeh, Liang, ASIACCS 2011)"
+    url: https://doi.org/10.1145/1966913.1966919
+  - title: "Scholars@Duke: Jump-oriented programming (abstract)"
+    url: https://scholars.duke.edu/individual/pub1101774
+status: verified

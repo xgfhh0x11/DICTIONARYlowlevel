@@ -1,0 +1,10 @@
+title: unsorted bin into stack
+slug: unsorted-bin-into-stack
+category: primitive
+summary: Freed bir unsorted-bin chunk'ının bk'sini stack'teki sahte bir chunk'a yönelt, böylece sonraki malloc near-arbitrary (stack) bir pointer döndürür.
+prerequisites: [dangling-pointer]
+see_also: [unsorted-bin-attack, fake-object, stack-buffer-overflow, fastbin-dup-into-stack, house-of-lore]
+sources:
+  - title: "shellphish/how2heap — unsorted_bin_into_stack.c"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.27/unsorted_bin_into_stack.c
+status: verified

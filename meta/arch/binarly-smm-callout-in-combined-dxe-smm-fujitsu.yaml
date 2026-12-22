@@ -1,0 +1,18 @@
+title: "Binarly SMM callout in combined DXE/SMM, Fujitsu (BRLY-2021-019)"
+slug: binarly-smm-callout-in-combined-dxe-smm-fujitsu
+category: arch
+summary: Fujitsu SdHostDriver SMI handler'ı, first-SMI init sırasında SMRAM dışında gBS->LocateProtocol/FreePool çağırıyor; Boot Services pointer'ını overwrite etmek ring -2 code execution veriyor.
+prerequisites:
+  - smm-callout
+  - commbuffer-smm-pointer-not-in-smram
+see_also:
+  - binarly-smm-callout-class
+  - binarly-smm-callout-in-hp-firmware
+sources:
+  - title: "[BRLY-2021-019] SMM callout vulnerability in combined DXE/SMM on Fujitsu device"
+    url: https://www.binarly.io/advisories/brly-2021-019
+  - title: "NVD: CVE-2021-41840"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-41840
+  - title: "CERT/CC VU#796611"
+    url: https://www.kb.cert.org/vuls/id/796611
+status: verified

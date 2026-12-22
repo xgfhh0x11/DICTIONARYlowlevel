@@ -1,0 +1,16 @@
+title: VirtualBox E1000 out-of-bounds read info disclosure (CVE-2021-2321)
+slug: virtualbox-e1000-out-of-bounds-read-info-disclosure
+category: hypervisor
+summary: VirtualBox'ın E1000 TX yolundaki bir integer underflow, bir out-of-bounds (BSS) read verir ve host hypervisor belleğini guest'e sızdırır.
+prerequisites: []
+see_also:
+  - information-leak-memory-disclosure
+  - integer-underflow
+  - virtualbox-e1000-integer-underflow-guest-to-host-write
+  - virtualbox-e1000-e1kcsum16-out-of-bounds-read
+sources:
+  - title: NVD — CVE-2021-2321
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-2321
+  - title: STAR Labs — Oracle VirtualBox E1000 BSS Out-Of-Bounds Read (CVE-2021-2321)
+    url: https://starlabs.sg/advisories/21/21-2321/
+status: verified

@@ -1,0 +1,19 @@
+title: EPT-switch single-step (swap to original view, step, swap back)
+slug: ept-switch-single-step
+category: hypervisor
+summary: "Hook'lanmış bir page'in read'ini servis etmek: faulting vCPU'yu orijinal hook'lanmamış SLAT view'ına geçir, erişim temiz byte'ları görsün diye bir instruction single-step et, sonra hooked view'a geri geç — kanonik hyper-breakpoint restore döngüsü."
+prerequisites:
+  - ept-violation-handling
+  - altp2m-views
+  - ept-based-stealth-hooking
+see_also:
+  - ept-split
+  - guest-single-stepping
+  - hyper-breakpoint
+  - vmfunc-eptp-switching
+sources:
+  - title: "EPT Switching vs. Instruction Repair vs. Instruction Emulation: A Performance Comparison of Hyper-Breakpoint Variants (Engineering, MDPI 2025)"
+    url: https://www.mdpi.com/2673-4117/6/10/278
+  - title: "Design of !epthook — HyperDbg Documentation"
+    url: https://docs.hyperdbg.org/design/features/vmm-module/design-of-epthook
+status: verified

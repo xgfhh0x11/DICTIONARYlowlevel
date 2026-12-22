@@ -1,0 +1,14 @@
+title: wide vtable bypass (_IO_wfile_jumps)
+slug: wide-vtable-bypass
+category: primitive
+summary: glibc birincil FILE vtable'ını doğruladıktan sonra, attacker'lar _IO_wfile_jumps ve iç içe geçmiş _wide_data->_wide_vtable pointer'ı üzerinden pivot eder; bunu _IO_vtable_check doğrulamaz ve _IO_wdoallocbuf/_IO_WDOALLOCATE aracılığıyla attacker'ın seçtiği bir call'a ulaşılır — House of Apple 2'nin temeli.
+prerequisites: [file-vtable-hijack, arbitrary-write-primitive, io-vtable-check-bypass]
+see_also: [house-of-apple-2, io-file-jumps, file-stream-oriented-programming, setcontext-magic-gadget-pivot, vtable-hijacking, io-wfile-jumps]
+sources:
+  - title: "关于 House of Apple 的学习总结 — ZIKH26"
+    url: https://zikh26.github.io/posts/19609dd.html
+  - title: "glibc libio wfileops.c (_IO_wfile_jumps / _IO_WDOALLOCATE)"
+    url: https://github.com/bminor/glibc/blob/glibc-2.35/libio/wfileops.c
+  - title: "CTF-Wiki — IO FILE exploitation"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/io-file/introduction/
+status: verified

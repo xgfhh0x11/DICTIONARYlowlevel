@@ -1,0 +1,12 @@
+title: Use-after-return
+slug: use-after-return
+category: primitive
+summary: Bir local variable'a ait pointer'ı, fonksiyonu return ettikten sonra dereference etmek; stack frame gitmiştir ve slot daha sonraki call'lar tarafından yeniden kullanılır.
+prerequisites: [dangling-pointer]
+see_also: [use-after-free, use-after-scope, stack-buffer-overflow]
+sources:
+  - title: "AddressSanitizer (Clang documentation)"
+    url: https://clang.llvm.org/docs/AddressSanitizer.html
+  - title: "CWE-562: Return of Stack Variable Address"
+    url: https://cwe.mitre.org/data/definitions/562.html
+status: verified

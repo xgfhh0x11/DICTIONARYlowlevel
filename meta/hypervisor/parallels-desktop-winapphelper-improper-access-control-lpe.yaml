@@ -1,0 +1,10 @@
+title: Parallels Desktop WinAppHelper improper access control LPE (CVE-2021-34864)
+slug: parallels-desktop-winapphelper-improper-access-control-lpe
+category: hypervisor
+summary: "Low-privileged bir guest process, düzgün access control'den yoksun olan WinAppHelper bileşenine ulaşıp hypervisor'ın context'ine privilege escalation yapabiliyordu."
+prerequisites: []
+see_also: [time-of-check-time-of-use, race-condition, named-pipe-client-pid-spoofing, vmware-tools-aria-operations-local-privilege-escalation, vmware-vprintproxy-virtual-printer-host-privilege-escalation]
+sources:
+  - {title: "ZDI-21-1000 — (Pwn2Own) Parallels Desktop WinAppHelper Improper Access Control Privilege Escalation Vulnerability", url: "https://www.zerodayinitiative.com/advisories/ZDI-21-1000/"}
+  - {title: "NVD — CVE-2021-34864", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-34864"}
+status: verified

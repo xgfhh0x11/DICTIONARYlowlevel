@@ -1,0 +1,14 @@
+title: "overlayfs privilege escalation (CVE-2021-3493)"
+slug: overlayfs-privilege-escalation
+category: kernel
+platform: linux
+summary: Orijinal Ubuntu OverlayFS LPE'si; burada unprivileged user-namespace overlay mount'ları, bir security.capability xattr'ının namespace s_user_ns'ine karşı check'i geçmesine ve underlying file'a validate edilmeden yazılmasına izin vererek init-namespace file capability'leri bahşeder.
+prerequisites: []
+see_also: [overlayfs-gameover-lpe, overlayfs-gameover-ubuntu-lpe, overlayfs-copy-up-uid-race, overlayfs-userns-capability-privesc, overlayfs-gameoverlay-privesc]
+sources:
+  - {title: "CVE-2021-3493 Ubuntu overlayfs privilege escalation vulnerability analysis — terenceli", url: "http://terenceli.github.io/%E6%8A%80%E6%9C%AF/2022/09/12/CVE-2021-3493-ubuntu-overlayfs-escalation"}
+  - {title: "Ubuntu OverlayFS Local Privesc Vulnerability — Safe Security", url: "https://safe.security/resources/reports-research/ubuntu-overlayfs-vulnerability/"}
+  - {title: "inspiringz/CVE-2021-3493 PoC", url: "https://github.com/inspiringz/CVE-2021-3493"}
+  - {title: "briskets/CVE-2021-3493 PoC", url: "https://github.com/briskets/CVE-2021-3493"}
+  - {title: "NVD - CVE-2021-3493", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-3493"}
+status: verified

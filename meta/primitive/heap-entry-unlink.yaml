@@ -1,0 +1,11 @@
+title: _HEAP_ENTRY unlink
+slug: heap-entry-unlink
+category: primitive
+summary: Windows NT backend heap'inde free bir _HEAP_ENTRY'nin Flink/Blink'ini corrupt et ki allocation/coalescing sırasındaki doubly-linked-list splice'ı bir arbitrary write gerçekleştirsin.
+prerequisites: []
+see_also: [nt-heap-unlink]
+sources:
+  - title: "Practical Windows XP/2003 Heap Exploitation — McDonald & Valasek, Black Hat USA 2009"
+    url: https://blackhat.com/presentations/bh-usa-09/MCDONALD/BHUSA09-McDonald-WindowsHeap-PAPER.pdf
+status: verified
+alias_of: nt-heap-unlink

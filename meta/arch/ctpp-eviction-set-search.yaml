@@ -1,0 +1,22 @@
+title: CTPP eviction set search
+slug: ctpp-eviction-set-search
+category: arch
+summary: >-
+  CTPP ("Conflict Testing with Probe+Prune"), Intel LLC'leri için hem accurate hem
+  de detector-evading olacak şekilde Conflict Testing'i Prime+Prune+Probe ile
+  melezleyen hızlı ve stealth bir eviction-set arama algoritmasıdır.
+prerequisites:
+  - cache-eviction-set-construction
+  - set-associative-cache-eviction
+  - prime-probe
+see_also:
+  - inclusive-llc-cross-core-eviction
+  - cache-slice-selection-reverse-engineering
+  - cache-coloring
+  - prime-prune-probe
+sources:
+  - title: "CTPP: A Fast and Stealth Algorithm for Searching Eviction Sets on Intel Processors (RAID 2023)"
+    url: https://wsong83.github.io/publication/comparch/raid2023.pdf
+  - title: "CTPP source code (GitHub)"
+    url: https://github.com/comparch-security/ctpp
+status: verified

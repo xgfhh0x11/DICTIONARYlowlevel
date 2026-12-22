@@ -1,15 +1,10 @@
 title: ShadowCallStack
 slug: shadowcallstack
 category: mitigation
-summary: A compiler-instrumented, separately-allocated stack that stores only return addresses, defeating
-  return-address overwrites from buffer overflows.
+summary: Yalnızca return address'leri saklayan, compiler tarafından enstrümante edilmiş, ayrı allocate edilen bir stack; buffer overflow'lardan gelen return-address overwrite'larını yener.
 prerequisites: []
-see_also:
-- intel-cet-shadow-stack
-- arm-pacbti
-- clang-cfi
-- safestack
+see_also: [shadow-stack-aware-rop, intel-cet-shadow-stack, arm-pacbti, clang-cfi, safestack]
 sources:
-- title: ShadowCallStack — Clang documentation
-  url: https://clang.llvm.org/docs/ShadowCallStack.html
+  - title: "ShadowCallStack — Clang documentation"
+    url: https://clang.llvm.org/docs/ShadowCallStack.html
 status: verified

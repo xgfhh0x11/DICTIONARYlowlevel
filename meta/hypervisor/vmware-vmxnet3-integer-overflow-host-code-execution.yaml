@@ -1,0 +1,16 @@
+title: VMware vmxnet3 integer overflow host code execution
+slug: vmware-vmxnet3-integer-overflow-host-code-execution
+category: hypervisor
+summary: VMware'in emüle ettiği vmxnet3 NIC'inde guest tarafından tetiklenebilir bir integer overflow (CVE-2025-41236); bir size hesaplamasını host VMX process'inde bir out-of-bounds write'a wrap ederek host code execution sağlar; Pwn2Own Berlin 2025'te raporlandı.
+prerequisites: []
+see_also:
+  - vmware-vmci-integer-underflow-out-of-bounds-write
+  - vmware-esxi-openslp-heap-overflow-remote-rce
+  - vmware-e1000-e1000e-out-of-bounds-write
+  - vmware-vmxnet3-heap-overflow
+sources:
+  - title: "Rapid7: VMSA-2025-0013 / CVE-2025-41236 (vmxnet3 integer-overflow)"
+    url: https://www.rapid7.com/db/vulnerabilities/vmsa-2025-0013-cve-2025-41236-workstation/
+  - title: "Broadcom VMSA-2025-0013 advisory"
+    url: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/35877
+status: verified

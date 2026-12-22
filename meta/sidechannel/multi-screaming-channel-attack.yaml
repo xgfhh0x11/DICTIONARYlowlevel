@@ -1,0 +1,21 @@
+title: Multi-Screaming-Channel Attack
+slug: multi-screaming-channel-attack
+category: sidechannel
+summary: >-
+  Screaming Channels'ın bir uzantısı: birden çok frekansta (non-harmonic olanlar
+  dahil) taşınan sızıntıyı birleştirerek — frequency diversity — gereken trace
+  sayısını azaltır ve mixed-signal RF side-channel saldırılarını daha uzun menzile
+  genişletir.
+prerequisites:
+  - screaming-channels
+  - correlation-power-analysis
+see_also:
+  - screaming-channels
+  - correlation-power-analysis
+  - differential-electromagnetic-analysis
+sources:
+  - title: "Multi-Screaming-Channel Attacks: Frequency Diversity for Enhanced Attacks (arXiv:2504.02979)"
+    url: https://arxiv.org/abs/2504.02979
+  - title: "Multi-Screaming-Channel Attacks (IACR ePrint 2025/617)"
+    url: https://eprint.iacr.org/2025/617
+status: verified

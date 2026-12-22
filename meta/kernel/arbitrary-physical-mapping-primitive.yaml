@@ -1,0 +1,23 @@
+title: "Arbitrary physical mapping primitive (One Byte / dart)"
+slug: arbitrary-physical-mapping-primitive
+category: kernel
+platform: xnu
+summary: Bir vm_map_copy type discriminator'ının one-byte heap corruption'ı, XNU'nun attacker'ın kontrol ettiği inline data'yı sahte vm_map_entry objeleri olarak yorumlamasına yol açar; nihayetinde attacker'ın verdiği bir physical page number ile pmap_enter_options() çağrılarak keyfi bir physical-to-virtual mapping üretilir.
+prerequisites:
+  - use-after-free-heap-grooming
+  - heap-grooming-feng-shui
+see_also:
+  - puaf-primitive
+  - page-uaf
+  - iosurface-property-spray
+  - mach-port-use-after-free
+  - kalloc-zone-grooming
+  - oob-timestamp
+sources:
+  - title: "Brandon Azad / Project Zero — One Byte to rule them all (July 2020)"
+    url: "https://projectzero.google/2020/07/one-byte-to-rule-them-all.html"
+  - title: "A survey of recent iOS kernel exploits — Project Zero (June 2020)"
+    url: "https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html"
+  - title: "Trigon: developing a deterministic kernel exploit for iOS — Alfie CG (2025)"
+    url: "https://alfiecg.uk/2025/03/01/Trigon.html"
+status: verified

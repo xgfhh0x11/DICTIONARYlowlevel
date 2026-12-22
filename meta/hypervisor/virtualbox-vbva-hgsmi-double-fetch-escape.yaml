@@ -1,0 +1,18 @@
+title: VirtualBox VBVA/HGSMI double-fetch escape
+slug: virtualbox-vbva-hgsmi-double-fetch-escape
+category: hypervisor
+summary: Shared VRAM'deki bir VBVA command type'ının non-volatile double-fetch'inin
+  bir bounds check'i jump-table dispatch'inden desync ettiği bir VirtualBox guest-to-host
+  escape (CVE-2018-2844/2698).
+prerequisites:
+- qemu-device-emulation-mmio-pio-callback-memory-corruption
+see_also:
+- virtualbox-e1000-integer-underflow-heap-overflow
+- virtualbox-3d-acceleration-opengl-guest-to-host-escape
+- double-fetch-shared-memory-ring-toctou-from-guest-memory
+sources:
+- title: voidsecurity — From Compiler Optimization to Code Execution (CVE-2018-2844)
+  url: https://www.voidsecurity.in/2018/08/from-compiler-optimization-to-code.html
+- title: Exploit-DB 45372 — VirtualBox 5.2.6 VM Escape
+  url: https://www.exploit-db.com/exploits/45372
+status: verified

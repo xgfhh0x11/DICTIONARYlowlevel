@@ -1,0 +1,10 @@
+title: "Rendered Insecure: GPU Side Channel Attacks are Practical"
+slug: rendered-insecure-gpu-side-channel-attacks-are-practical
+category: sidechannel
+summary: Nvidia GPU paylaşan bir spy'ın GPU contention, performance counter'lar ve allocation API'leri üzerinden web sitelerini fingerprint'lediği, keystroke timing geri çıkardığı ve neural-network yapısını yeniden kurduğu CCS 2018 çalışması.
+prerequisites: []
+see_also: [constructing-and-characterizing-covert-channels-on-gpgpus, leaky-dnn-stealing-deep-learning-model-secret-with-gpu, generic-and-automated-drive-by-gpu-cache-attacks-from-the, gpu-cache-side-channel-attack, webgpu-spy, gpu-zip-on-the-side-channel-implications-of-hardware-based]
+sources:
+  - {title: "Rendered Insecure: GPU Side Channel Attacks are Practical (CCS 2018 PDF)", url: "https://www.cs.ucr.edu/~nael/pubs/ccs18.pdf"}
+  - {title: "ACM Digital Library — Rendered Insecure (CCS '18)", url: "https://dl.acm.org/doi/10.1145/3243734.3243831"}
+status: verified

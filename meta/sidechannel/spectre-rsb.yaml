@@ -1,0 +1,14 @@
+title: Spectre-RSB
+slug: spectre-rsb
+category: sidechannel
+summary: Return Stack Buffer'ı manipüle ederek speculative return prediction'ını ele geçir, böylece bir ret gerçek caller'ı yerine transient olarak attacker'ın seçtiği bir gadget'a jump eder.
+prerequisites: [spectre, flush-reload]
+see_also: [rsb-poisoning, retbleed, inception, spectre-btb, prime-probe, spectre-rsb-underflow-rsb-stuffing-bypass]
+sources:
+  - title: "Spectre Returns! Speculation Attacks using the Return Stack Buffer (Koruyeh et al., WOOT 2018)"
+    url: https://www.cs.ucr.edu/~nael/pubs/woot18.pdf
+  - title: "ret2spec: Speculative Execution Using Return Stack Buffers (Maisuradze & Rossow, CCS 2018)"
+    url: https://arxiv.org/pdf/1807.10364
+  - title: "A Systematic Evaluation of Transient Execution Attacks and Defenses (Canella et al., USENIX Security 2019)"
+    url: https://arxiv.org/pdf/1811.05441
+status: verified

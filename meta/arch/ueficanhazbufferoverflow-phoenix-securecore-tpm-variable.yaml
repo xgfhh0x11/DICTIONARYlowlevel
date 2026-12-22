@@ -1,0 +1,12 @@
+title: "UEFIcanhazbufferoverflow: Phoenix SecureCore TPM variable overflow (CVE-2024-0762)"
+slug: ueficanhazbufferoverflow-phoenix-securecore-tpm-variable
+category: arch
+summary: Phoenix SecureCore, TCG2_CONFIGURATION UEFI variable'ını yeniden valide edilmeyen bir GetVariable boyutu kullanarak fixed-size bir stack buffer'a okur; bu buffer'ı overflow eder ve firmware-level code execution'ı mümkün kılar.
+prerequisites: []
+see_also: [secure-boot-bypass-via-misused-nvram-variable, uefi-firmware-implant, logofail-uefi-image-parser-bugs, smram-write-via-smm-memory-corruption, lenovo-consumer-uefi-driver-flaws]
+sources:
+  - title: "Eclypsium — UEFIcanhazbufferoverflow: Widespread Impact from Vulnerability in Popular PC and Server Firmware (CVE-2024-0762)"
+    url: https://eclypsium.com/blog/ueficanhazbufferoverflow-widespread-impact-from-vulnerability-in-popular-pc-and-server-firmware/
+  - title: "BleepingComputer — Phoenix UEFI vulnerability impacts hundreds of Intel PC models"
+    url: https://www.bleepingcomputer.com/news/security/phoenix-uefi-vulnerability-impacts-hundreds-of-intel-pc-models/
+status: verified

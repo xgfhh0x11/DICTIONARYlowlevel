@@ -1,0 +1,17 @@
+title: "Baton Drop: Windows boot manager rollback (CVE-2022-21894)"
+slug: baton-drop-windows-boot-manager-rollback
+category: mitigation
+summary: Eski ama hâlâ trusted bir Windows boot manager'a rollback yapan ve serialized Secure Boot policy'sini enforce edilmeden önce BCD memory-truncation seçenekleriyle memory'den kaldıran bir Secure Boot bypass'ı.
+prerequisites:
+  - secure-boot-bypass
+see_also:
+  - blacklotus-secure-boot-bypass
+  - secure-boot-bypass-via-custom-pe-loader
+sources:
+  - title: "baton drop (CVE-2022-21894) - Wack0 PoC and analysis (GitHub)"
+    url: https://github.com/Wack0/CVE-2022-21894
+  - title: "Guidance for investigating attacks using CVE-2022-21894: The BlackLotus campaign - Microsoft Security Blog"
+    url: https://www.microsoft.com/en-us/security/blog/2023/04/11/guidance-for-investigating-attacks-using-cve-2022-21894-the-blacklotus-campaign/
+  - title: "BlackLotus UEFI bootkit: Myth confirmed - ESET WeLiveSecurity"
+    url: https://www.welivesecurity.com/2023/03/01/blacklotus-uefi-bootkit-myth-confirmed/
+status: verified

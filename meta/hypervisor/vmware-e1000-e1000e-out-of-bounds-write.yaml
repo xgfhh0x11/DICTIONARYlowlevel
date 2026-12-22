@@ -1,0 +1,11 @@
+title: "VMware e1000/e1000e out-of-bounds write (CVE-2019-5524)"
+slug: vmware-e1000-e1000e-out-of-bounds-write
+category: hypervisor
+summary: VMware'in emüle edilmiş e1000/e1000e network adapter'ındaki bir out-of-bounds write, bir guest'in host memory'sini bozmasına izin verir (potansiyel host code execution, daha sık guest DoS).
+prerequisites: [out-of-bounds-write, heap-buffer-overflow]
+see_also: [bhyve-e1000-checksum-offset-out-of-bounds-write, vmware-vmci-integer-underflow-out-of-bounds-write, integer-overflow-to-buffer-overflow, vmware-ehci-usb-heap-oob-write-geekpwn-escape, qemu-e1000-large-packet-buffer-overflow, virtualbox-e1000-integer-underflow-heap-overflow]
+sources:
+  - {title: "VMSA-2019-0005 (Broadcom/VMware advisory)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23550"}
+  - {title: "Tenable Nessus plugin 123516 (VMSA-2019-0005)", url: "https://www.tenable.com/plugins/nessus/123516"}
+  - {title: "Allele Security: ASA-2019-00165", url: "https://allelesecurity.com/asa-2019-00165/"}
+status: verified

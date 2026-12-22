@@ -1,0 +1,14 @@
+title: Cachegrab (TrustZone cache attack tool)
+slug: cachegrab
+category: sidechannel
+summary: NCC Group'un açık kaynaklı aracı; TrustZone'lu ARMv8 (AArch64) core'larında secure-world yazılımına karşı trace-driven Prime+Probe cache attack'ları gerçekleştirir ve görselleştirir.
+prerequisites: [prime-probe]
+see_also: [cachezoom, truspy-cache-side-channel-leakage-from-the-secure-world-on, trust-issues-exploiting-trustzone-tees, prime-count-novel-cross-world-covert-channels-on-arm]
+sources:
+  - title: "nccgroup/cachegrab (GitHub)"
+    url: https://github.com/nccgroup/cachegrab
+  - title: "NCC Group: Hardware-Backed Heist — Extracting ECDSA Keys from Qualcomm's TrustZone (PDF)"
+    url: https://www.nccgroup.com/media/xw4fmndo/_hardwarebackedheist.pdf
+  - title: "34C3: Microarchitectural Attacks on Trusted Execution Environments"
+    url: https://media.ccc.de/v/34c3-8950-microarchitectural_attacks_on_trusted_execution_environments
+status: verified

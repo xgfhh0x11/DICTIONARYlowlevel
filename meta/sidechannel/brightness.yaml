@@ -1,0 +1,10 @@
+title: BRIGHTNESS
+slug: brightness
+category: sidechannel
+summary: Air-gapped bir workstation'dan, bir kameranın kaydedip decode ettiği, insan gözünün fark edemeyeceği LCD parlaklık değişimleri üzerinden veri exfiltrate et.
+prerequisites: []
+see_also: [air-jumper, airhopper, bitwhisper, air-fi, air-viber, ctrl-alt-led]
+sources:
+  - title: "BRIGHTNESS: Leaking Sensitive Data from Air-Gapped Workstations via Screen Brightness (arXiv:2002.01078)"
+    url: https://arxiv.org/abs/2002.01078
+status: verified

@@ -1,0 +1,15 @@
+title: USB descriptor parsing bug class (syzbot USB)
+slug: usb-descriptor-parsing-bug-class
+category: kernel
+platform: linux
+summary: Linux USB driver'ları, enumeration sırasında saldırganın verdiği descriptor'ları parse eder ve çoğu zaman gömülü length/index alanlarına güvenir; bozuk descriptor'lar slab-out-of-bounds ve UAF bug'ları verir — syzbot tarafından Raw Gadget + Dummy HCD aracılığıyla sürekli kazılan bir sınıf.
+prerequisites: []
+see_also: [use-after-free, slab-grooming, double-fetch-user-kernel-toctou]
+sources:
+  - title: "External USB fuzzing for Linux kernel (google/syzkaller docs)"
+    url: https://github.com/google/syzkaller/blob/master/docs/linux/external_fuzzing_usb.md
+  - title: "USB bugs found by syzbot (google/syzkaller found_bugs_usb.md)"
+    url: https://github.com/google/syzkaller/blob/master/docs/linux/found_bugs_usb.md
+  - title: "USB Raw Gadget — Linux Kernel documentation"
+    url: https://docs.kernel.org/usb/raw-gadget.html
+status: verified

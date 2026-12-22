@@ -1,0 +1,11 @@
+title: "FLOP: Breaking the Apple M3 CPU via False Load Output Predictions"
+slug: flop-breaking-the-apple-m3-cpu-via-false-load-output
+category: sidechannel
+summary: Core'un attacker'ın oluşturduğu yanlış load değerleri üzerinde hesap yapmasını sağlamak için Apple M3/A17 Load Value Predictor'ı suistimal eden bir speculative-execution saldırısı; Safari ve Chrome'da speculative type confusion ve arbitrary memory read verir.
+prerequisites: [flush-reload, spectre]
+see_also: [slap-data-speculation-attacks-via-load-address-prediction, ileakage-timerless-speculative-execution-attacks-on-apple, augury-using-data-memory-dependent-prefetchers-to-leak-data, website-fingerprinting, speculative-type-confusion]
+sources:
+  - {title: "predictors.fail (FLOP / SLAP)", url: "https://predictors.fail/"}
+  - {title: "FLOP — USENIX Security 2025 presentation", url: "https://www.usenix.org/conference/usenixsecurity25/presentation/kim-jason"}
+  - {title: "FLOP paper (PDF)", url: "https://www.usenix.org/system/files/usenixsecurity25-kim-jason.pdf"}
+status: verified

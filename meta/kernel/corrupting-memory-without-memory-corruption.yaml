@@ -1,0 +1,13 @@
+title: Corrupting memory without memory corruption (CVE-2022-20186)
+slug: corrupting-memory-without-memory-corruption
+category: kernel
+platform: linux
+summary: Arm Mali GPU driver'ının alias-memory handling'inde, GPU MMU üzerinden ulaşılabilen doubly-mapped bir physical page üreten bir integer-overflow logic bug'ı — klasik CPU-tarafı memory corruption olmadan bir page use-after-free.
+prerequisites: [use-after-free, integer-overflow-to-buffer-overflow]
+see_also: [arbitrary-physical-mapping-primitive, gaining-kernel-code-execution-on-an-mte-enabled-pixel-8, pwning-the-all-google-phone-with-a-non-google-bug]
+sources:
+  - title: "Corrupting memory without memory corruption — GitHub Security Lab"
+    url: "https://github.blog/security/vulnerability-research/corrupting-memory-without-memory-corruption/"
+  - title: "GHSL-2022-053: Use-after-free in alias memory of the Arm Mali GPU kernel driver (CVE-2022-20186)"
+    url: "https://securitylab.github.com/advisories/GHSL-2022-053_Arm_Mali/"
+status: verified

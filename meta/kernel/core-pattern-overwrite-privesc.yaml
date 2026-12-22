@@ -1,0 +1,13 @@
+title: core_pattern overwrite privesc
+slug: core-pattern-overwrite-privesc
+category: kernel
+platform: linux
+summary: Kernel'in core-dump handler string'ini bir pipe komutuyla overwrite et; böylece herhangi bir process crash'i bir attacker programını root olarak çalıştırır.
+prerequisites: [kernel-function-pointer-overwrite]
+see_also: [call-usermodehelper-privesc, modprobe-path-overwrite, commit-creds]
+sources:
+  - title: "Linux Kernel PWN | 01 From Zero to One (Fernweh)"
+    url: https://blog.wohin.me/posts/linux-kernel-pwn-01/
+  - title: "Documentation for /proc/sys/kernel/ (kernel.org)"
+    url: https://docs.kernel.org/admin-guide/sysctl/kernel.html
+status: verified

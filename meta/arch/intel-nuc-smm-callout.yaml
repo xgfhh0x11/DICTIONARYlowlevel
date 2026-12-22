@@ -1,0 +1,16 @@
+title: "Intel NUC SMM callout (CVE-2016-8103)"
+slug: intel-nuc-smm-callout
+category: arch
+summary: Tüm Intel-branded NUC kit'lerinin BIOS'undaki bir SMM call-out, local privileged ring-0 bir kullanıcının SMM'e ulaşıp tam kontrolü ele geçirmesine ve SMM-based SPI flash write protection'ı yenmesine imkân veriyor.
+prerequisites:
+  - smm-callout
+see_also:
+  - insyde-int15servicesmm-smm-callout
+  - spi-flash-bios-write-protection-misconfig
+  - binarly-smm-callout-class
+  - ringhopper-smm-arbitrary-code-execution
+  - thinkpwn-smm-privilege-escalation
+sources:
+  - title: "NVD: CVE-2016-8103"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2016-8103
+status: verified

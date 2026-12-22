@@ -1,0 +1,10 @@
+title: _IO_cookie_jumps abuse
+slug: io-cookie-jumps-abuse
+category: primitive
+summary: Bir _IO_cookie_file (fopencookie stream tipi) forge et; böylece bir stream operasyonu, ilk argümanı olarak attacker-kontrollü bir cookie ile attacker-kontrollü bir callback çağırır.
+prerequisites: [io-vtable-check-bypass]
+see_also: [io-file-jumps, io-vtable-check-bypass, ptr-mangle-pointer-guard-bypass, file-vtable-hijack, house-of-apple-3, house-of-emma]
+sources:
+  - title: "glibc libio/iofopncook.c (_IO_cookie_jumps, _IO_cookie_file)"
+    url: https://elixir.bootlin.com/glibc/latest/source/libio/iofopncook.c
+status: verified

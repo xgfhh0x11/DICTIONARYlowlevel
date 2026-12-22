@@ -1,0 +1,23 @@
+title: eBPF verifier register-limit tracking bug (CVE-2023-2163)
+slug: ebpf-verifier-register-limit-tracking-bug
+category: kernel
+platform: linux
+summary: >-
+  backtrack_insn() reg-vs-reg conditional'larda source register'ları precise işaretlemedi;
+  verifier güvensiz bir path'i prune etti ve OOB map access'e -> arbitrary kernel R/W izin verdi.
+prerequisites:
+  - ebpf-verifier-abuse
+see_also:
+  - ebpf-improper-program-verification-oob
+  - ebpf-verifier-alu32-bounds-tracking-bypass
+  - ebpf-verifier-register-limit-vulnerability
+  - commit-creds
+  - ebpf-alu32-bounds-tracking-container-escape
+sources:
+  - title: "NVD - CVE-2023-2163"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2023-2163
+  - title: "Google Security Research: CVE-2023-2163 PoC and analysis"
+    url: https://google.github.io/security-research/pocs/linux/cve-2023-2163/
+  - title: "Fix commit 71b547f56124"
+    url: https://github.com/torvalds/linux/commit/71b547f561247897a0a14f3082730156c0533fed
+status: verified

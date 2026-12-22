@@ -1,0 +1,12 @@
+title: KVM AMD nested virtualization DoS
+slug: kvm-amd-nested-virtualization-dos
+category: hypervisor
+summary: "CVE-2022-3344: kötü niyetli bir L1 hypervisor bir L2 shutdown/triple-fault'unu intercept etmeyi reddeder; bu da KVM'nin vCPU'yu hâlâ nested mode'dayken reset etmesine ve L0 host'un çökmesine yol açar."
+prerequisites: [nested-virtualization, l2-to-l1-escape]
+see_also: [kvm-nested-svm-nested-svm-vmrun-host-msr-control, kvm-amd-nested-interrupt-shadow-int-ctl-desync, vmcb-manipulation]
+sources:
+  - {title: "NVD: CVE-2022-3344", url: "https://nvd.nist.gov/vuln/detail/CVE-2022-3344"}
+  - {title: "Red Hat Bugzilla 2130278 (CVE-2022-3344)", url: "https://bugzilla.redhat.com/show_bug.cgi?id=2130278"}
+  - {title: "Ubuntu USN-5950-1", url: "https://ubuntu.com/security/notices/USN-5950-1"}
+  - {title: "torvalds/linux commit ed129ec9057f", url: "https://github.com/torvalds/linux/commit/ed129ec9057f89d615ba0c81a4984a90345a1684.patch"}
+status: verified

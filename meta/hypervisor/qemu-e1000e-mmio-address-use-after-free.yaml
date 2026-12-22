@@ -1,0 +1,19 @@
+title: QEMU e1000e MMIO-address use-after-free (CVE-2020-15859)
+slug: qemu-e1000e-mmio-address-use-after-free
+category: hypervisor
+summary: QEMU'nun emüle Intel 82574 (e1000e) NIC'inde guest-to-host bir use-after-free; burada bir guest, bir transmit paketinin data address'ini e1000e'nin kendi MMIO BAR'ına işaret ettirir ve send path'inin operasyon ortasında emulator state'ini free edip yeniden kullanmasına neden olur.
+prerequisites:
+  - use-after-free
+see_also:
+  - qemu-e1000e-dma-reentrancy-use-after-free
+  - qemu-address-space-map-dma-reentrancy-reentry-into-device
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+  - qemu-eepro100-dma-reentry-stack-overflow
+sources:
+  - title: "oss-security — CVE-2020-15859 (e1000e use-after-free while sending packets)"
+    url: https://www.openwall.com/lists/oss-security/2020/07/21/3
+  - title: "Red Hat Bugzilla 1859168 — CVE-2020-15859"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1859168
+  - title: "NVD — CVE-2020-15859"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-15859
+status: verified

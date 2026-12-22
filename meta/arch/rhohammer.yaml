@@ -1,0 +1,10 @@
+title: rhoHammer (prefetching-based Rowhammer)
+slug: rhohammer
+category: arch
+summary: Modern Intel parça'larında Rowhammer'ı, DRAM row activation'larını sürmek için load'lar yerine non-blocking software prefetch instruction'ları kullanarak yeniden canlandırmak.
+prerequisites: [rowhammer, dram-bank-row-addressing-reverse-engineering]
+see_also: [double-sided-rowhammer, many-sided-rowhammer, blacksmith]
+sources:
+  - title: "ρHammer: Reviving RowHammer Attacks on New Architectures via Prefetching (arXiv:2510.16544)"
+    url: https://arxiv.org/abs/2510.16544
+status: verified

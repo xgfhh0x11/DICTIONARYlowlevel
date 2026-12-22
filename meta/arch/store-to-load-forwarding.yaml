@@ -1,0 +1,12 @@
+title: Store-to-Load Forwarding (STLF)
+slug: store-to-load-forwarding
+category: arch
+summary: Out-of-order core, bekleyen bir store'un değerini store retire olmadan önce store buffer'dan doğrudan daha genç bir load'a forward eder; yanlış tahmin edilen forwarding ya da onun bypass'ı Spectre v4'ün temelidir.
+prerequisites: []
+see_also: [memory-disambiguation-prediction-abuse, branch-target-buffer-poisoning, cache-eviction-set-construction]
+sources:
+  - title: "Spectre V4: Store-Load Vulnerability (Cyberus Technology)"
+    url: https://cyberus-technology.de/en/articles/intel-store-load-spectre-vulnerability/
+  - title: "Speculative Store Bypass (CVE-2018-3639), Wikipedia"
+    url: https://en.wikipedia.org/wiki/Speculative_Store_Bypass
+status: verified

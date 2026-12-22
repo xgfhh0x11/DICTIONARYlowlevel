@@ -1,0 +1,17 @@
+title: Universal heap spray
+slug: universal-heap-spray
+category: kernel
+platform: linux
+summary: userfaultfd + setxattr (ya da msg_msg), bir saldırganın herhangi bir kmalloc boyutunda tamamen içeriği kontrol edilen bir nesne allocate etmesine ve onu copy_from_user ortasında süresiz dondurmasına izin verir — free edilmiş slot'ları ve elastic object'leri doldurmak için universal bir primitive.
+prerequisites: [heap-spray, use-after-free]
+see_also: [setxattr-userfaultfd-universal-heap-spray, setxattr-spray, msg-msgseg-spray, arbitrary-read-via-msg-msg, elastic-objects, userfaultfd-exploitation]
+sources:
+  - title: "Linux kernel universal heap spray (Vitaly Nikolenko, duasynt)"
+    url: https://duasynt.com/blog/linux-kernel-heap-spray
+  - title: "Linux Kernel universal heap spray (cpeg)"
+    url: https://cpeggg.github.io/2019/05/08/LinuxKernelHeapSpray.html
+  - title: "corCTF 2021 Fire of Salvation: msg_msg arbitrary read/write (Will's Root)"
+    url: https://www.willsroot.io/2021/08/corctf-2021-fire-of-salvation-writeup.html
+  - title: "Four Bytes of Power: Exploiting CVE-2021-26708 (Alexander Popov)"
+    url: https://a13xp0p0v.github.io/2021/02/09/CVE-2021-26708.html
+status: verified

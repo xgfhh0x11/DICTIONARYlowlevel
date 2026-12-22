@@ -1,0 +1,16 @@
+title: CopyCat
+slug: copycat
+category: sidechannel
+summary: "Her SGX enclave code page'inde çalıştırılan instruction sayısını tam olarak sayarak control flow'u instruction granularity'sinde yeniden kuran, deterministik single-stepping tabanlı bir controlled-channel attack."
+prerequisites:
+  - controlled-channel-attack
+see_also:
+  - sgx-step-single-stepping
+  - cachezoom
+  - nemesis
+sources:
+  - title: "CopyCat: Controlled Instruction-Level Attacks on Enclaves (USENIX Security 2020)"
+    url: https://www.usenix.org/conference/usenixsecurity20/presentation/moghimi-copycat
+  - title: "CopyCat (arXiv:2002.08437)"
+    url: https://arxiv.org/abs/2002.08437
+status: verified

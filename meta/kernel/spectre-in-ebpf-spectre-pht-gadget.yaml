@@ -1,0 +1,18 @@
+title: Spectre-in-eBPF Spectre-PHT (v1) gadget
+slug: spectre-in-ebpf-spectre-pht-gadget
+category: kernel
+platform: linux
+summary: Verifier'ın onayladığı bir bounds check'in ardından speculatively bir out-of-bounds load yapan ve secret'ı cache'e encode eden ikinci bir load üzerinden sızdıran, unprivileged bir eBPF programı yükle — kernel içinde bir Spectre v1 (bounds-check-bypass) gadget'ı.
+prerequisites:
+  - spectre-v1-bounds-check-bypass-kernel-gadget
+see_also:
+  - spectre-in-ebpf-speculative-store-bypass
+  - ebpf-verifier-abuse
+  - spectre-v2-branch-target-injection
+  - spectre-pht
+sources:
+  - title: "bpf: Mitigate Spectre v1 using barriers (LWN)"
+    url: https://lwn.net/Articles/1018306/
+  - title: "Spectre Side Channels — The Linux Kernel documentation"
+    url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
+status: verified

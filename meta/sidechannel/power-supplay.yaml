@@ -1,0 +1,16 @@
+title: POWER-SUPPLaY
+slug: power-supplay
+category: sidechannel
+summary: >-
+  Bir bilgisayarın switching power supply'ını switching frequency'sini modüle
+  ederek kaba bir hoparlöre çevir, audio hardware ve özel ayrıcalık olmadan
+  air-gapped makinelerden veriyi akustik olarak sızdır.
+prerequisites: []
+see_also:
+  - acoustic-cryptanalysis
+  - air-fi
+  - odini
+sources:
+  - title: "POWER-SUPPLaY: Leaking Data from Air-Gapped Systems by Turning the Power-Supplies Into Speakers (arXiv:2005.00395)"
+    url: https://arxiv.org/abs/2005.00395
+status: verified

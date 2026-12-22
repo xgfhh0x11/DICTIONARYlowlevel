@@ -1,0 +1,11 @@
+title: ziVA (iOS 10.3.1, AppleAVE)
+slug: ziva
+category: kernel
+platform: xnu
+summary: Adam Donenfeld'in iOS <=10.3.1 için tam zincirli kernel exploit'i; AppleAVE driver'ındaki memory-corruption bug'larını ve bir IOSurface race condition'ını kötüye kullanarak arbitrary kernel read/write ve root'a ulaşıyor.
+prerequisites: []
+see_also: [yalu102, appleave2driver-exploit, iosurface-property-spray, kernel-task-port]
+sources:
+  - {title: "Zimperium — ziVA: iOS Video Audio Kernel Exploit", url: "https://zimperium.com/blog/ziva-video-audio-ios-kernel-exploit"}
+  - {title: "GitHub — doadam/ziVA", url: "https://github.com/doadam/ziVA"}
+status: verified

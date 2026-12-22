@@ -1,0 +1,12 @@
+title: Spectre-PHT same-address-space out-of-place
+slug: spectre-pht-same-address-space-out-of-place
+category: sidechannel
+summary: Victim conditional'ını execute etmeden eğen same-process Spectre-PHT mistraining'i -- attacker, virtual address'i PHT index'inde victim branch'e alias'lanan farklı bir congruent branch çalıştırır.
+prerequisites: [spectre, pattern-history-table-collision, flush-reload]
+see_also: [spectre-pht-same-address-space-in-place, spectre-pht-cross-address-space-out-of-place, branchscope, retpoline]
+sources:
+  - title: "Canella et al., A Systematic Evaluation of Transient Execution Attacks and Defenses (USENIX Security 2019)"
+    url: https://arxiv.org/abs/1811.05441
+  - title: "Kocher et al., Spectre Attacks: Exploiting Speculative Execution (IEEE S&P 2019)"
+    url: https://spectreattack.com/spectre.pdf
+status: verified

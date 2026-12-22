@@ -1,0 +1,12 @@
+title: EUCLEAK Side-Channel Attack on the YubiKey 5 Series (CVE-2024-45678)
+slug: eucleak-side-channel-attack-on-the-yubikey-5-series
+category: sidechannel
+summary: Infineon cryptographic library'deki non-constant-time bir Extended Euclidean modular inversion'a karşı bir electromagnetic side channel; fiziksel erişim verildiğinde ECDSA private-key çıkarımına ve FIDO cihaz cloning'ine imkân verir.
+prerequisites: [differential-electromagnetic-analysis, simple-power-analysis]
+see_also: [a-side-journey-to-titan-cloning-google-titan-security-keys, correlation-power-analysis, differential-power-analysis, differential-electromagnetic-analysis]
+sources:
+  - {title: "NinjaLab — EUCLEAK", url: "https://ninjalab.io/eucleak/"}
+  - {title: "EUCLEAK whitepaper (PDF)", url: "https://ninjalab.io/wp-content/uploads/2024/09/20240903_eucleak.pdf"}
+  - {title: "Yubico Security Advisory YSA-2024-03", url: "https://www.yubico.com/support/security-advisories/ysa-2024-03/"}
+  - {title: "CVE-2024-45678 (GitHub Advisory)", url: "https://github.com/advisories/GHSA-cf4q-v7mm-g53q"}
+status: verified

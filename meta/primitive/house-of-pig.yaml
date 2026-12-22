@@ -1,0 +1,10 @@
+title: House of Pig
+slug: house-of-pig
+category: primitive
+summary: glibc 2.31+'ta __free_hook / code execution'a ulaşmak için large-bin attack, tcache-stashing-unlink ve _IO_str FSOP'u birleştiren bir calloc-only chain.
+prerequisites: [large-bin-attack, tcache-stashing-unlink-attack, file-stream-oriented-programming]
+see_also: [free-hook-overwrite, house-of-orange, house-of-apple, io-2-1-stdout-leak]
+sources:
+  - {title: "House of Pig - CTF Wiki", url: "https://ctf-wiki.org/pwn/linux/user-mode/heap/ptmalloc2/house-of-pig/"}
+  - {title: "Linux Advanced Heap Exploitation - House of Pig (full PoC) - ContentSombre", url: "https://medium.com/@ContentSombre/linux-advanced-heap-exploitation-house-of-pig-full-poc-500a40763f63"}
+status: verified

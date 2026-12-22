@@ -1,0 +1,21 @@
+title: Prefetch Side-Channel Attack
+slug: prefetch-side-channel-attack
+category: sidechannel
+summary: >-
+  x86 software-prefetch instruction'ları erişilemeyen kernel adresleri üzerinde
+  fault vermeden işler ve timing'leri bir adresin map'li olup olmadığını ve hangi
+  page-table seviyesinde olduğunu sızdırır — Kernel ASLR'yi etkisiz kılar ve SMAP
+  altında bile direct-physical map'i konumlandırır.
+prerequisites:
+  - flush-reload
+see_also:
+  - prefetch-side-channel
+  - prefetch-timing-kaslr-bypass
+  - prefetch-side-channel-kaslr-break
+  - tlb-cache-kaslr-timing-oracle
+  - kpti
+  - ret2dir
+sources:
+  - title: "Prefetch Side-Channel Attacks: Bypassing SMAP and Kernel ASLR (ACM CCS 2016)"
+    url: https://gruss.cc/files/prefetch.pdf
+status: verified

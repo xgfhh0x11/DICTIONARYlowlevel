@@ -1,0 +1,12 @@
+title: Allocation primitive shaping
+slug: allocation-primitive-shaping
+category: primitive
+summary: Kontrollü allocation ve free'leri (size, count, order, timing) tetikleyerek heap'i takip eden bir corruption için deterministik biçimde diz.
+prerequisites: []
+see_also: [heap-grooming-feng-shui, heap-spray, controlled-size-allocation, overlapping-chunks, use-after-free]
+sources:
+  - title: Heap grooming - Introduction to the Dark Arts (one2bla.me)
+    url: https://one2bla.me/the-dark-arts/common-vulnerabilities/heap-grooming.html
+  - title: Heap - ir0nstone Notes
+    url: https://ir0nstone.gitbook.io/notes/binexp/heap
+status: verified

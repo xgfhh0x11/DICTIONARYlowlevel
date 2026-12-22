@@ -1,17 +1,18 @@
 title: Clang CFI (forward-edge, LTO)
 slug: clang-cfi
 category: mitigation
-summary: 'LLVM''s `-fsanitize=cfi`: a compile-time forward-edge CFI that validates indirect calls and
-  C++ casts against their expected static type using LTO bit-set / jump-table checks.'
+summary: LLVM'nin -fsanitize=cfi'si; indirect call'ları ve C++ cast'lerini LTO bit-set/jump-table check'leriyle beklenen static type'a karşı doğrulayan compile-time forward-edge CFI.
 prerequisites: []
 see_also:
-- fineibt
-- kernel-control-flow-integrity
+  - control-jujutsu
+  - control-flow-bending
+  - fineibt
+  - kernel-control-flow-integrity
 sources:
-- title: Control Flow Integrity — Clang documentation
-  url: https://clang.llvm.org/docs/ControlFlowIntegrity.html
-- title: Control Flow Integrity Design — Clang documentation
-  url: https://clang.llvm.org/docs/ControlFlowIntegrityDesign.html
-- title: Control-Flow Bending (Carlini et al., USENIX Security 2015)
-  url: https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/carlini
+  - title: "Control Flow Integrity — Clang documentation"
+    url: https://clang.llvm.org/docs/ControlFlowIntegrity.html
+  - title: "Control Flow Integrity Design — Clang documentation"
+    url: https://clang.llvm.org/docs/ControlFlowIntegrityDesign.html
+  - title: "Control-Flow Bending (Carlini et al., USENIX Security 2015)"
+    url: https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/carlini
 status: verified

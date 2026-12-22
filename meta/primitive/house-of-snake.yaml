@@ -1,0 +1,11 @@
+title: House of Snake
+slug: house-of-snake
+category: primitive
+summary: IO dispatch'ine _IO_wfile_seekoff'ta giren, _IO_switch_to_wget_mode -> _IO_WOVERFLOW'u süren bir wide-data FSOP technique'i; böylece attacker-kontrollü _wide_vtable çağrılır (House of Apple 2 ile aynı wide-data primitive'i, seekoff path'i üzerinden).
+prerequisites: [file-stream-oriented-programming, arbitrary-write-primitive]
+see_also: [house-of-cat, house-of-apple-2, io-wfile-jumps, io-vtable-check-bypass, fsop-via-io-list-all-io-flush-all-lockp, house-of-apple-3]
+sources:
+  - title: "House Of Cat — 原理 (_IO_wfile_seekoff path) — ywhkkx"
+    url: https://ywhkkx.github.io/2022/08/08/House%20Of%20Cat-%E5%8E%9F%E7%90%86/
+status: unverified
+# unverified: tek destekleyici kaynak House of Cat write-up'ı; House of Snake için bağımsız primary source bulunamadı, sadece altta yatan _IO_wfile_seekoff mekanizması documented.

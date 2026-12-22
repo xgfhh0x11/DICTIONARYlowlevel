@@ -1,0 +1,17 @@
+title: Breaking Samsung's ARM TrustZone (Kinibi monitor-mode code execution)
+slug: breaking-samsung-s-arm-trustzone
+category: hypervisor
+summary: Compromise edilmiş bir trustlet'ten başlayıp Kinibi secure OS üzerinden Samsung cihazlarda EL3/monitor-mode code execution'a kadar uzanan zincirleme bir privilege escalation; yetersiz validate edilen trustlet command handler'ları suistimal ediliyor.
+prerequisites: []
+see_also:
+  - trustzone-kernel-privilege-escalation
+  - trust-issues-exploiting-trustzone-tees
+  - boomerang-exploiting-the-semantic-gap-in-trusted-execution
+  - rezone-disarming-trustzone-with-tee-privilege-reduction
+  - the-road-to-qualcomm-trustzone-apps-fuzzing
+sources:
+  - title: Breaking Samsung's ARM TrustZone — Black Hat USA 2019 slides
+    url: https://i.blackhat.com/USA-19/Thursday/us-19-Peterlin-Breaking-Samsungs-ARM-TrustZone.pdf
+  - title: A Deep Dive Into Samsung's TrustZone (Part 1) — Quarkslab
+    url: https://blog.quarkslab.com/a-deep-dive-into-samsungs-trustzone-part-1.html
+status: verified

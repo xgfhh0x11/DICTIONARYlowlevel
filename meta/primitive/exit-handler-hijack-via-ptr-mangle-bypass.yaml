@@ -1,0 +1,12 @@
+title: exit handler hijack via PTR_MANGLE bypass
+slug: exit-handler-hijack-via-ptr-mangle-bypass
+category: primitive
+summary: glibc'nin __exit_funcs listesinde encrypted bir entry forge ederek __run_exit_handlers'ın attacker kodunu çağırmasını sağla; PTR_MANGLE guard'ını bir leak ya da sıfır/bilinen bir guard ile yen.
+prerequisites: [arbitrary-write-primitive, address-leak]
+see_also: [run-exit-handlers-abuse, run-exit-handlers-corruption, house-of-banana, tls-dtor-list-hijack, fsop-via-io-list-all-io-flush-all-lockp, ptr-mangle-pointer-guard-bypass]
+sources:
+  - title: "Notes on abusing exit handlers, bypassing pointer mangling and glibc ptmalloc hooks — binholic"
+    url: https://m101.github.io/binholic/2017/05/20/notes-on-abusing-exit-handlers.html
+  - title: "CVE-2013-4788 — eglibc PTR_MANGLE zero-guard"
+    url: https://hmarco.org/bugs/CVE-2013-4788.html
+status: verified

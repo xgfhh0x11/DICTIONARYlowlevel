@@ -1,0 +1,12 @@
+title: Spectre-STL (Variant 4, CVE-2018-3639)
+slug: spectre-stl
+category: sidechannel
+summary: Speculative Store Bypass — memory-disambiguation predictor, bir load'un daha eski, address'i resolve edilmemiş bir store'u speculative olarak atlamasına ve stale bir değer forward etmesine izin verir; store'un üzerine yazmak üzere olduğu data'nın transient bir read'ini açar.
+prerequisites: [spectre, flush-reload]
+see_also: [speculative-store-bypass-disable, spectre-variant-4-on-arm, prime-probe, spectre, memory-disambiguation-prediction-abuse]
+sources:
+  - title: "Speculative Store Bypass — Wikipedia"
+    url: https://en.wikipedia.org/wiki/Speculative_Store_Bypass
+  - title: "Kernel Side-Channel Attack using Speculative Store Bypass — CVE-2018-3639 (Red Hat)"
+    url: https://access.redhat.com/security/vulnerabilities/ssbd
+status: verified

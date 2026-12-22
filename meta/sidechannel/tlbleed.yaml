@@ -1,0 +1,21 @@
+title: TLBleed
+slug: tlbleed
+category: sidechannel
+summary: >-
+  Bir SMT sibling üzerindeki shared TLB set residency'si üzerinden bir victim'in
+  memory access'lerini gözetle — data cache CAT/TSX ile tamamen isolate edilmiş
+  olsa bile secret'ları leak eder.
+prerequisites:
+  - prime-probe
+see_also:
+  - flush-reload
+  - drama
+  - portsmash
+  - prefetch-side-channel
+  - tlb-contention-channel
+sources:
+  - title: "Translation Leak-aside Buffer: Defeating Cache Side-channel Protections with TLB Attacks (USENIX Security 2018)"
+    url: https://www.usenix.org/conference/usenixsecurity18/presentation/gras
+  - title: "TLBleed — VU Amsterdam research record"
+    url: https://research.vu.nl/en/publications/translation-leak-aside-buffer-defeating-cache-side-channel-protec/
+status: verified

@@ -1,0 +1,20 @@
+title: PACMAN (speculative PAC oracle)
+slug: pacman
+category: sidechannel
+summary: >-
+  ARM Pointer Authentication'ı brute-force edilebilir bir oracle'a çevir; tahmin
+  edilen PAC değerlerini speculatively doğrula ki yanlış tahminler crash etmesin,
+  sonucu Apple M1'de bir TLB Prime+Probe side channel ile oku.
+prerequisites:
+  - prime-probe
+  - arm-pointer-authentication
+see_also:
+  - pac-signing-oracle-reuse
+  - arm-pacbti
+  - spectre
+sources:
+  - title: "PACMAN: Attacking ARM Pointer Authentication with Speculative Execution — official site"
+    url: https://pacmanattack.com/
+  - title: "PACMAN paper PDF (MIT CSAIL)"
+    url: https://cap.csail.mit.edu/sites/default/files/research-pdfs/PACMAN-%20Attacking%20ARM%20Pointer%20Authentication%20with%20Speculative%20Execution.pdf
+status: verified

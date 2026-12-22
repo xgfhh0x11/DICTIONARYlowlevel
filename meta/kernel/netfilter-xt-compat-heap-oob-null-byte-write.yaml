@@ -1,0 +1,13 @@
+title: netfilter xt_compat heap OOB null-byte write (CVE-2021-22555)
+slug: netfilter-xt-compat-heap-oob-null-byte-write
+category: kernel
+platform: linux
+summary: x_tables compat path'indeki bir padding zero-fill allocation'ın ötesine yazar, komşu bir msg_msg'i corrupt ederek bir UAF'e ve tam kernel code execution'a dönüştürür.
+prerequisites: [slab-grooming]
+see_also: [msg-msg-arbitrary-read-write-object, pipe-buffer-hijack, cross-cache-attack, pipe-buf-operations-hijack, unaligned-msg-msg-technique]
+sources:
+  - title: "CVE-2021-22555: Turning \\x00\\x00 into $10000 (Andy Nguyen, Google security-research)"
+    url: https://google.github.io/security-research/pocs/linux/cve-2021-22555/writeup.html
+  - title: "Kernel fix commit b29c457a6511 (x_tables.c)"
+    url: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/net/netfilter/x_tables.c?id=b29c457a6511435960115c0f548c4360d5f4801d
+status: verified

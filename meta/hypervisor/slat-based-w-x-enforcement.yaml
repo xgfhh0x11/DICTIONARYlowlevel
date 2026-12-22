@@ -1,0 +1,19 @@
+title: SLAT-based W^X enforcement
+slug: slat-based-w-x-enforcement
+category: hypervisor
+summary: EPT/NPT second-level address translation ile guest-physical page'lerde Write-XOR-Execute'u
+  guest dışından zorlamak; tam guest-kernel compromise'ından sağ çıkar (HVCI temeli).
+prerequisites:
+- ept-violation-handling
+see_also:
+- execute-only-ept-page
+- ept-based-stealth-hooking
+- shadow-page-mapping
+- npt-based-hooking
+- nested-ept
+sources:
+- title: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1089.html
+  url: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1089.html
+- title: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/nested-virtualization
+  url: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/nested-virtualization
+status: verified

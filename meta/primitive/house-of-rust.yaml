@@ -1,0 +1,10 @@
+title: House of Rust
+slug: house-of-rust
+category: primitive
+summary: glibc 2.32 Safe-Linking'e karşı leakless full-PIE attack; tcache-stashing-unlink ve largebin attack'leriyle tcache_perthread_struct'ı overlap et, _IO_2_1_stdout_ üzerinden libc'yi FSOP-leak et, sonra shell.
+prerequisites: [tcache-stashing-unlink-attack, large-bin-attack, safe-linking-bypass, heap-grooming-feng-shui]
+see_also: [io-2-1-stdout-leak, file-stream-oriented-programming, free-hook-overwrite, house-of-water]
+sources:
+  - {title: "The House of Rust — c4ebt writeup (arsivlenmis kopya; orijinal blog artik erisilemiyor)", url: "https://web.archive.org/web/20250630074315/https://c4ebt.github.io/2021/01/22/House-of-Rust.html"}
+  - {title: "House-of-Rust — c4ebt PoC repository", url: "https://github.com/c4ebt/House-of-Rust"}
+status: verified

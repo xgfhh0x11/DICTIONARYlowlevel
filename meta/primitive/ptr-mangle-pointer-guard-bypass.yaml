@@ -1,0 +1,16 @@
+title: PTR_MANGLE / pointer guard bypass
+slug: ptr-mangle-pointer-guard-bypass
+category: primitive
+summary: "glibc'in pointer_guard'ını (fs:0x30'da) geri kazanmak; böylece PTR_MANGLE korumasına rağmen mangled function pointer'lar (exit handler'lar, TLS destructor'lar, _IO_cookie callback'leri) forge edilebilir."
+prerequisites: [address-leak, arbitrary-write-primitive]
+see_also: [exit-handler-hijack-via-ptr-mangle-bypass, pointer-mangling, pointer-guard-ptr-mangle-bypass, run-exit-handlers-abuse, tls-dtor-list-hijack]
+sources:
+  - title: "InfoSect - Bypassing Pointer Guard in Linux's glibc (Wayback archived copy)"
+    url: https://web.archive.org/web/20250312203137/https://blog.infosectcbr.com.au/2020/04/bypassing-pointer-guard-in-linuxs-glibc.html
+  - title: "binholic - Notes on abusing exit handlers, bypassing pointer mangling and glibc ptmalloc hooks"
+    url: https://m101.github.io/binholic/2017/05/20/notes-on-abusing-exit-handlers.html
+  - title: "CVE-2013-4788 - eglibc PTR_MANGLE weakness"
+    url: https://hmarco.org/bugs/CVE-2013-4788.html
+  - title: "HackTricks - Libc Protections"
+    url: https://book.hacktricks.wiki/en/binary-exploitation/common-binary-protections-and-bypasses/libc-protections.html
+status: verified

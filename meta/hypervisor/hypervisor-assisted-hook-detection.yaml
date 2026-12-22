@@ -1,0 +1,19 @@
+title: Hypervisor-assisted hook detection (split-view inconsistency)
+slug: hypervisor-assisted-hook-detection
+category: hypervisor
+summary: EPT/altp2m stealth hook'larını guest içinden read/execute divergence'ı üzerinden ya da bir split view'ın yol açtığı VM-exit'leri timing'leyerek tespit etmek.
+prerequisites:
+  - ept-split
+  - ept-based-stealth-hooking
+see_also:
+  - ept-violation-handling
+  - altp2m-views
+  - npt-hook-detection-via-single-step-redirection
+  - execute-only-ept-page
+  - memory-introspection
+sources:
+  - title: "Detecting Hypervisor-assisted Hooking (momo5502)"
+    url: https://momo5502.com/posts/2022-05-02-detecting-hypervisor-assisted-hooking/
+  - title: "Hypervisors for Memory Introspection and Reverse Engineering (secret club)"
+    url: https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html
+status: verified

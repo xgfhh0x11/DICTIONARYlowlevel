@@ -1,0 +1,11 @@
+title: Hypercall fuzzing (vmcall handler fuzzing)
+slug: hypercall-fuzzing
+category: hypervisor
+summary: Bir hypervisor'ın hypercall / VMCALL(Intel) / VMMCALL(AMD) handler interface'inin coverage-guided fuzzing'i ile privileged call surface'inde guest-to-host memory-safety bug'larını bulma.
+prerequisites: [hyper-v-enlightenments, vmcall-inline-hook]
+see_also: [snapshot-based-greybox-hypervisor-fuzzing, vm-exit-injection-fuzzing, nested-virtualization-fuzzing-via-harness-vms, hyper-v-vmswitch-rndis-oid-arbitrary-host-read, vmmcall-intercept]
+sources:
+  - {title: "Hypercall Interface — Microsoft TLFS", url: "https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/hypercall-interface"}
+  - {title: "SB-GC-Labs/hAFL1 (GitHub)", url: "https://github.com/SB-GC-Labs/hAFL1"}
+  - {title: "hAFL1 — Fuzzing Hyper-V and discovering a 0-day (Akamai/Guardicore)", url: "https://www.akamai.com/blog/security/discovering-a-critical-0-day"}
+status: verified

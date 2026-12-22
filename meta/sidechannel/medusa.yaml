@@ -1,0 +1,20 @@
+title: Medusa
+slug: medusa
+category: sidechannel
+summary: "Transynther fuzzer tarafından sentezlenen bir MDS/ZombieLoad alt-varyantı; implicit write-combining (WC) memory operasyonlarından (rep mov, rep stos, AVX2) Intel line-fill buffer'dan geçerken data sızdırır."
+prerequisites:
+  - flush-reload
+  - microarchitectural-fill-buffer-data-sampling
+see_also:
+  - zombieload
+  - microarchitectural-data-sampling
+  - cacheout
+  - microarchitectural-load-port-data-sampling
+sources:
+  - title: "Medusa: Microarchitectural Data Leakage via Automated Attack Synthesis (USENIX Security 2020)"
+    url: https://www.usenix.org/system/files/sec20-moghimi-medusa.pdf
+  - title: "Medusa — USENIX presentation page"
+    url: https://www.usenix.org/conference/usenixsecurity20/presentation/moghimi-medusa
+  - title: "Transynther tool and Medusa attack code"
+    url: https://github.com/vernamlab/Medusa
+status: verified

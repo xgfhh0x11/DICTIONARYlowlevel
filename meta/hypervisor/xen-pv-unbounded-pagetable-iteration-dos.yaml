@@ -1,0 +1,18 @@
+title: Xen PV unbounded pagetable iteration DoS (CVE-2018-12891)
+slug: xen-pv-unbounded-pagetable-iteration-dos
+category: hypervisor
+summary: Xen XSA-264 / CVE-2018-12891 — nadiren çalıştırılan x86 PV MMU path'leri preemption check'lerini atlar; bu da multi-vCPU bir PV guest'in sınırsız uzun süren pagetable işini zorlamasına ve bir physical CPU'yu işgal etmesine olanak verir (DoS).
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-linear-pagetable-recursion
+  - xen-p2m-query-lock-leak
+  - xen-restartable-pv-type-change-privesc
+  - xen-evtchn-reset-fifo-unbounded-preemption
+  - xen-grant-table-excessive-iteration-dos
+sources:
+  - title: "Xen Security Advisory 264 — preemption checks bypassed in x86 PV MM handling"
+    url: https://xenbits.xen.org/xsa/advisory-264.html
+  - title: "NVD - CVE-2018-12891"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2018-12891
+status: verified

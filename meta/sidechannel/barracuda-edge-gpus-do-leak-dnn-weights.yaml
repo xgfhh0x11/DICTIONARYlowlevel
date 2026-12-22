@@ -1,0 +1,12 @@
+title: "BarraCUDA: Edge GPUs do Leak DNN Weights"
+slug: barracuda-edge-gpus-do-leak-dnn-weights
+category: sidechannel
+summary: Correlation electromagnetic analysis, NVIDIA Jetson edge GPU'larında çalışan gerçek convolutional neural network'lerin floating-point weight'lerini ve bias'larını kurtarır.
+prerequisites: []
+see_also: [leaky-dnn-stealing-deep-learning-model-secret-with-gpu, hot-pixels-frequency-power-and-temperature-attacks-on-gpus, gpu-cache-side-channel-attack, correlation-power-analysis, differential-electromagnetic-analysis]
+sources:
+  - title: "BarraCUDA: Edge GPUs do Leak DNN Weights (USENIX Security 2025)"
+    url: https://www.usenix.org/conference/usenixsecurity25/presentation/horvath
+  - title: "BarraCUDA preprint (arXiv:2312.07783)"
+    url: https://arxiv.org/html/2312.07783v1
+status: verified

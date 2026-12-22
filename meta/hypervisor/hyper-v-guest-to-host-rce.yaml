@@ -1,0 +1,23 @@
+title: Hyper-V guest-to-host RCE (CVE-2020-16891)
+slug: hyper-v-guest-to-host-rce
+category: hypervisor
+summary: Host tarafındaki bir Hyper-V bileşenine crafted input besleyen bir guest, host'ta code execution'a ulaşır — CVSS Scope:Changed ile bir guest-to-host RCE, Hyper-V escape'in en ciddi sınıfı.
+prerequisites: []
+see_also:
+  - hyper-v-input-validation-guest-to-host-rce
+  - hyper-v-status-code-handling-guest-to-host-rce
+  - hyper-v-use-after-free-guest-to-host-rce
+  - hyper-v-vmswitch-rndis-over-vmbus-guest-to-host-rce
+  - hyper-v-guest-to-host-dos
+  - hyper-v-vsmb-guest-to-host-rce
+  - remotefx-vgpu-shader-guest-to-host-rce
+sources:
+  - title: NVD — CVE-2020-16891
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-16891
+  - title: Rapid7 — CVE-2020-16891
+    url: https://www.rapid7.com/db/vulnerabilities/msft-cve-2020-16891/
+  - title: NVD — CVE-2024-30017
+    url: https://nvd.nist.gov/vuln/detail/CVE-2024-30017
+  - title: NVD — CVE-2024-30010
+    url: https://nvd.nist.gov/vuln/detail/CVE-2024-30010
+status: verified

@@ -1,0 +1,12 @@
+title: SPI controller not locked (chipsec common.spi_lock)
+slug: spi-controller-not-locked
+category: arch
+summary: HSFS.FLOCKDN set edilmediğinde, SPI flash controller yapılandırması — Protected Range register'ları dahil — runtime'da yeniden programlanabilir, BIOS write protection'ı yener.
+prerequisites: []
+see_also: [spi-flash-bios-write-protection-misconfig, spi-flash-descriptor-not-protected, spi-controller-security-override-fdopss, speed-racer-intel-flash-protection-race-condition]
+sources:
+  - title: "chipsec.modules.common.spi_lock module — CHIPSEC documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.spi_lock.html
+  - title: "Firmware Security Realizations Part 3 — SPI Write Protections (Eclypsium)"
+    url: https://eclypsium.com/blog/firmware-security-realizations-part-3-spi-write-protections/
+status: verified

@@ -1,0 +1,27 @@
+title: "async_wake (CVE-2017-13861)"
+slug: async-wake
+category: kernel
+platform: xnu
+summary: Ian Beer'in async_wake exploit'i, bir async callback Mach port'unu double-release etmek için IOSurfaceRootUserClient external method 17'deki bir MIG ownership-rule ihlalini kötüye kullanır; bu, tüm 64-bit iOS 11 cihazlarında tfp0'a dönüştürülen bir use-after-free yaratır.
+prerequisites:
+  - iokit-driver-userclient-exploitation
+  - mach-port-use-after-free
+see_also:
+  - fake-mach-port-fakeport
+  - kernel-task-port
+  - ipc-kmsg-spray-ikm-size-corruption
+  - kalloc-zone-grooming
+  - heap-grooming-feng-shui
+  - iosurface-property-spray
+  - v0rtex
+  - voucher-swap
+sources:
+  - title: "Exploit-DB 43320 — Apple macOS/iOS: Kernel Double Free due to IOSurfaceRootUserClient not Respecting MIG Ownership Rules"
+    url: "https://www.exploit-db.com/exploits/43320"
+  - title: "GitHub benjibobs/async_wake — iOS 11.1.2 kernel exploit PoC by @i41nbeer"
+    url: "https://github.com/benjibobs/async_wake"
+  - title: "A survey of recent iOS kernel exploits — Project Zero (2020)"
+    url: "https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html"
+  - title: "newosxbook.com QiLin PDF — async_wake / v0rtex analysis"
+    url: "https://newosxbook.com/QiLin/qilin.pdf"
+status: verified

@@ -1,0 +1,12 @@
+title: QEMU NVMe out-of-bounds arbitrary memory read (unvalidated guest offset)
+slug: qemu-nvme-out-of-bounds-arbitrary-memory-read
+category: hypervisor
+summary: "QEMU'nun NVMe nvme_changed_nslist() Get-Log-Page handler'ında bir out-of-bounds read (CVE-2021-3947): guest-controlled bir log-page offset'i buffer'a karşı validate edilmiyor ve komşu host memory'sini guest'e sızdırıyor."
+prerequisites: []
+see_also: [qemu-nvme-dma-reentrancy-use-after-free, qemu-ide-atapi-cmd-reply-end-out-of-bounds-read, qemu-device-emulation-mmio-pio-callback-memory-corruption]
+sources:
+  - title: "Red Hat Bugzilla 2021869 (CVE-2021-3947, QEMU NVMe OOB memory read)"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=2021869
+  - title: "QiuhaoLi: Recursive MMIO VM Escape PoC (CVE-2021-3929/3947)"
+    url: https://github.com/QiuhaoLi/CVE-2021-3929-3947
+status: verified

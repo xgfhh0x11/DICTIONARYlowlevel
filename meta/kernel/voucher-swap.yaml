@@ -1,0 +1,13 @@
+title: voucher_swap (CVE-2019-6225)
+slug: voucher-swap
+category: kernel
+platform: xnu
+summary: Brandon Azad'ın, XNU'nun task_swap_mach_voucher()'ındaki bir MIG reference-counting kusurunu istismarı; bir ipc_voucher'ı over-release eder ve iOS 12'de (PAC'li A12 dahil) fake bir kernel task port'a reclaim edilen bir dangling pointer verir.
+prerequisites: [mach-port-use-after-free, ool-ports-array-spray]
+see_also: [fake-mach-port-fakeport, kernel-task-port, pac-signing-gadget-bypass, heap-grooming-feng-shui, use-after-free, chaos]
+sources:
+  - {title: "Project Zero — voucher_swap: Exploiting MIG reference counting in iOS 12", url: "https://projectzero.google/2019/01/voucherswap-exploiting-mig-reference.html"}
+  - {title: "Project Zero — A survey of recent iOS kernel exploits", url: "https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html"}
+  - {title: "NVD — CVE-2019-6225", url: "https://nvd.nist.gov/vuln/detail/CVE-2019-6225"}
+  - {title: "S0rryMyBad/poc.voucherSwap — task_swap_mach_voucher() does not respect MIG semantics leading to UAF", url: "https://github.com/S0rryMyBad/poc.voucherSwap"}
+status: verified

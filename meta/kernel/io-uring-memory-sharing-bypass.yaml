@@ -1,0 +1,15 @@
+title: io_uring memory-sharing bypass (CVE-2025-21836)
+slug: io-uring-memory-sharing-bypass
+category: kernel
+platform: linux
+summary: IORING_REGISTER_PBUF_RING, legacy provided buffer'lar için oluşturulup sonradan boşaltılmış mevcut bir io_buffer_list'i yeniden kullanır; bu da alanlarının yayınlandıktan sonra stabil kaldığı varsayımını ihlal eder — paylaşılan buffer-list yapısı üzerinde bir type confusion / UAF.
+prerequisites: [io-uring-provided-buffer-spray, slab-grooming]
+see_also: [io-uring-provided-buffer-ring-uaf, refcount-imbalance-uaf, page-spray]
+sources:
+  - title: "Déjà Vu in Linux io_uring (slides, u1f383 / Hexacon 2025)"
+    url: https://u1f383.github.io/slides/talks/2025_Hexacon-Deja_Vu_in_Linux_io_uring_Breaking_Memory_Sharing_Again_After_Generations_of_Fixes.pdf
+  - title: "A Series of io_uring pbuf Vulnerabilities (u1f383)"
+    url: https://u1f383.github.io/linux/2025/03/02/a-series-of-io_uring-pbuf-vulnerabilities.html
+  - title: "Use After Free in io_uring — CVE-2025-21836 (Snyk)"
+    url: https://security.snyk.io/vuln/SNYK-CENTOS9-KERNELRTDEBUGKVM-9373550
+status: verified

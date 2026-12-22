@@ -1,0 +1,14 @@
+title: QEMU virtio-fs device-file host priv-esc (CVE-2020-35517)
+slug: qemu-virtio-fs-device-file-host-priv-esc
+category: hypervisor
+summary: virtiofsd, shared directory'deki special file'ların açılmasını engellemeyi başaramadı; bu da privileged bir guest'in bir host device node'unu açıp altta yatan host device'a read/write erişimi kazanmasına izin verdi.
+prerequisites: []
+see_also:
+  - qemu-virtiofsd-sgid-file-ownership-flaw
+  - qemu-virtiofsd-xattrmap-capability-leak
+sources:
+  - title: oss-security — CVE-2020-35517
+    url: https://www.openwall.com/lists/oss-security/2021/01/22/1
+  - title: qemu-devel v3 patch (Patchwork)
+    url: https://patchwork.kernel.org/project/qemu-devel/patch/20210127112131.308451-1-stefanha@redhat.com/
+status: verified

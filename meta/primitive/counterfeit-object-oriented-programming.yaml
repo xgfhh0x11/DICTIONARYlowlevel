@@ -1,0 +1,12 @@
+title: Counterfeit Object-Oriented Programming (COOP)
+slug: counterfeit-object-oriented-programming
+category: primitive
+summary: Forged object'ler üzerinden bütün C++ virtual fonksiyonlarını çağırarak Turing-complete code reuse.
+prerequisites: [fake-vtable, vtable-hijacking]
+see_also: [data-oriented-programming, jump-oriented-programming, fake-object, call-oriented-programming, loop-oriented-programming, return-oriented-programming]
+sources:
+  - title: "Schuster et al., Counterfeit Object-oriented Programming, IEEE S&P 2015"
+    url: https://www.ieee-security.org/TC/SP2015/papers-archived/6949a745.pdf
+  - title: "IEEE Xplore record"
+    url: https://ieeexplore.ieee.org/abstract/document/7163058/
+status: verified

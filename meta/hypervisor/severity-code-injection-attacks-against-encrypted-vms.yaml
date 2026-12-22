@@ -1,0 +1,19 @@
+title: "SEVerity: Code Injection Attacks against Encrypted VMs (CVE-2020-12967)"
+slug: severity-code-injection-attacks-against-encrypted-vms
+category: hypervisor
+summary: Kötü niyetli bir hypervisor, attacker kodunu guest I/O üzerinden SEV/SEV-ES VM'lere enjekte eder ve korumasız nested page table'ları kullanarak execution'ı yönlendirir — gadget yok, CPU-version bağımlılığı yok (CVE-2020-12967).
+prerequisites: []
+see_also:
+  - sevurity
+  - tlb-poisoning-attacks-on-amd-sev
+  - systematic-ciphertext-side-channels-on-sev-snp
+  - heracles-chosen-plaintext-attack-on-amd-sev-snp
+  - fabricked-misconfiguring-infinity-fabric-to-break-sev-snp
+  - linux-kvm-sev-es-vmgexit-string-io-oob
+  - wesee-malicious-vc-interrupts-break-sev-snp
+sources:
+  - title: "arXiv:2105.13824 — SEVerity: Code Injection Attacks against Encrypted Virtual Machines"
+    url: https://arxiv.org/abs/2105.13824
+  - title: "IEEE Xplore — SEVerity (SPW/WOOT 2021)"
+    url: https://ieeexplore.ieee.org/document/9474318
+status: verified

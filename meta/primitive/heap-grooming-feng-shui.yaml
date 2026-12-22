@@ -1,0 +1,12 @@
+title: Heap grooming / feng shui
+slug: heap-grooming-feng-shui
+category: primitive
+summary: Heap allocation'larını öyle düzenle ki attacker-controlled bir chunk bir victim object'in bitişiğine (ya da onunla overlap edecek şekilde) düşsün.
+prerequisites: [controlled-size-allocation]
+see_also: [heap-spray, heap-buffer-overflow, overlapping-chunks, use-after-free, allocation-primitive-shaping, tcache-poisoning]
+sources:
+  - title: "Heap feng shui (Wikipedia)"
+    url: https://en.wikipedia.org/wiki/Heap_feng_shui
+  - title: "Heap Overflow — ir0nstone Binary Exploitation notes"
+    url: https://ir0nstone.gitbook.io/notes/binexp/heap/heap-overflow
+status: verified

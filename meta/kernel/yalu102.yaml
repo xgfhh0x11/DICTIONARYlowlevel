@@ -1,0 +1,11 @@
+title: Yalu102 (CVE-2017-2370)
+slug: yalu102
+category: kernel
+platform: xnu
+summary: iOS 10.x jailbreak'i, XNU'daki mach_voucher_extract_attr_recipe_trap içinde bir copyin length-confusion heap overflow üzerine kuruluydu; Google Project Zero tarafından kamuya açık biçimde analiz edildi.
+prerequisites: []
+see_also: [extra-recipe, voucher-swap, async-wake, checkm8-unpatchable-apple-securerom-bootrom-exploit]
+sources:
+  - {title: "Project Zero — Exception-oriented exploitation on iOS (CVE-2017-2370)", url: "https://projectzero.google/2017/04/exception-oriented-exploitation-on-ios.html"}
+  - {title: "Project Zero — A survey of recent iOS kernel exploits", url: "https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html"}
+status: verified

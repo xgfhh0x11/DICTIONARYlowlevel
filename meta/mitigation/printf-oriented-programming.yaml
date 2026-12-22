@@ -1,0 +1,20 @@
+title: printf-Oriented Programming
+slug: printf-oriented-programming
+category: mitigation
+summary: Tek bir format-string-kontrollü printf çağrısı Turing-complete'tir; %n write'ları, positional (%N$) argümanlar ve width specifier'ları, tek bir bug'dan keyfi hesaplama ve bellek write'ları yapan bir weird machine oluşturur, bir shadow stack altında bile.
+prerequisites:
+  - format-string-write
+  - format-string-read
+see_also:
+  - ret2dlresolve
+  - intel-cet-shadow-stack
+  - clang-cfi
+  - stack-canaries-stack-protector
+  - call-oriented-programming
+  - control-flow-bending
+sources:
+  - title: "Control-Flow Bending: On the Effectiveness of Control-Flow Integrity (Carlini, Barresi, Payer, Wagner, Gross; USENIX Security 2015)"
+    url: https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/carlini
+  - title: "printf-tac-toe README: printf Turing-completeness writeup (Nicholas Carlini)"
+    url: https://github.com/carlini/printf-tac-toe/blob/master/README.md
+status: verified

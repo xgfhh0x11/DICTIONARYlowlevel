@@ -1,0 +1,18 @@
+title: "BaseSpec: Comparative Analysis of Baseband Software and Cellular Specifications for L3 Protocols"
+slug: basespec-comparative-analysis-of-baseband-software-and
+category: arch
+summary: Baseband firmware'inden çıkarılan L3 message structure'larının 3GPP specification'a karşı statik diff'i; mismatch'leri, iki over-the-air RCE 0-day dahil parsing bug'larını işaret eder.
+prerequisites: []
+see_also:
+  - basesafe-baseband-sanitized-fuzzing-through-emulation
+  - firmwire-transparent-dynamic-analysis-for-cellular-baseband
+  - baseband-attacks-remote-exploitation-of-memory-corruptions
+  - emulating-samsung-s-baseband-for-security-testing
+sources:
+  - title: "BaseSpec: Comparative Analysis of Baseband Software and Cellular Specifications for L3 Protocols (NDSS 2021)"
+    url: https://www.ndss-symposium.org/ndss-paper/basespec-comparative-analysis-of-baseband-software-and-cellular-specifications-for-l3-protocols/
+  - title: "BaseSpec paper PDF (KAIST)"
+    url: https://syssec.kaist.ac.kr/pub/2021/kim-ndss2021.pdf
+  - title: "SysSec-KAIST/BaseSpec (GitHub)"
+    url: https://github.com/SysSec-KAIST/BaseSpec
+status: verified

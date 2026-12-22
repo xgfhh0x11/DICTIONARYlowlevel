@@ -1,0 +1,11 @@
+title: QEMU ARM GIC OOB heap access (CVE-2021-20221)
+slug: qemu-arm-gic-oob-heap-access
+category: hypervisor
+summary: "QEMU'nun emulate edilmiş ARM Generic Interrupt Controller'ındaki maskelenmemiş bir SGI interrupt ID'si, privileged bir guest'in sabit boyutlu bir host array'ini out of bounds index'lemesine ve QEMU process'ini crash etmesine izin verir."
+prerequisites: [out-of-bounds-write]
+see_also: [qemu-device-emulation-mmio-pio-callback-memory-corruption, null-pointer-dereference]
+sources:
+  - {title: "NVD — CVE-2021-20221", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-20221"}
+  - {title: "Red Hat Bugzilla #1924601", url: "https://bugzilla.redhat.com/show_bug.cgi?id=1924601"}
+  - {title: "Upstream QEMU fix commit edfe2eb4", url: "https://gitlab.com/qemu-project/qemu/-/commit/edfe2eb4360cde4ed5d95bda7777edcb3510f76a"}
+status: verified

@@ -1,0 +1,21 @@
+title: eBPF verifier ALU sign-extension bounds bypass (CVE-2017-16995)
+slug: ebpf-verifier-alu-sign-extension-bounds-bypass
+category: kernel
+alias_of: ebpf-verifier-alu-sign-extension-bypass
+platform: linux
+summary: >-
+  check_alu_op() bir 32-bit MOV immediate'ini 64-bit olarak sign-extend etti; takip edilen
+  register değerini runtime'dan saptırdı ve OOB kernel R/W için bounds kontrollerini bypass
+  etti.
+prerequisites:
+  - ebpf-verifier-abuse
+see_also:
+  - ebpf-verifier-alu-sign-extension-bypass
+sources:
+  - title: "NVD - CVE-2017-16995"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2017-16995
+  - title: "oss-security: Linux >=4.9 eBPF memory corruption bugs (Jann Horn)"
+    url: https://www.openwall.com/lists/oss-security/2017/12/21/2
+  - title: "Fix commit 95a762e2c8c9"
+    url: https://github.com/torvalds/linux/commit/95a762e2c8c942780948091f8f2a4f32fce1ac6f
+status: verified

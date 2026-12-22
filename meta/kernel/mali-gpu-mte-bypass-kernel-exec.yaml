@@ -1,0 +1,20 @@
+title: Mali GPU MTE bypass kernel exec (CVE-2023-6241)
+slug: mali-gpu-mte-bypass-kernel-exec
+category: kernel
+platform: linux
+summary: Arm'ın Mali CSF driver'ındaki bir JIT-grow race condition'ı, freed GPU backing page'lerini hâlâ map'li bırakır; GPU fiziksel belleğe IOMMU üzerinden eriştiği için page UAF, MTE'yi tamamen bypass eder ve MTE-enabled bir Pixel 8 üzerinde kernel code execution'a ulaşır.
+prerequisites:
+  - mali-gpu-iommu-race
+  - page-uaf
+see_also:
+  - mali-gpu-kernel-code-execution
+  - bypassing-mte-with-cve-2025-0072
+  - cve-2023-4211-use-after-free-in-arm-mali-gpu-driver
+  - mte-as-implemented
+  - arbitrary-physical-mapping-primitive
+sources:
+  - title: "GHSL-2023-224: Freed GPU memory access in Arm Mali GPU driver - CVE-2023-6241"
+    url: https://securitylab.github.com/advisories/GHSL-2023-224_Arm_Mali/
+  - title: "Gaining kernel code execution on an MTE-enabled Pixel 8 (Man Yue Mo, GitHub Security Lab)"
+    url: https://github.blog/security/vulnerability-research/gaining-kernel-code-execution-on-an-mte-enabled-pixel-8/
+status: verified

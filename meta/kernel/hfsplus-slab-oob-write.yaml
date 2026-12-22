@@ -1,0 +1,15 @@
+title: hfsplus slab OOB write (CVE-2025-0927)
+slug: hfsplus-slab-oob-write
+category: kernel
+platform: linux
+summary: HFS+ B-tree key okuma path'indeki eksik bir bounds check, crafted ve mount edilmiş bir HFS+ image'in attacker kontrollü bir key'i kmalloc-1k slab buffer'ının ötesine yazmasına izin verir — desktop automount üzerinden erişilebilen bir slab out-of-bounds write.
+prerequisites: [slab-grooming, cross-cache-attack]
+see_also: [slab-oob-write-via-mount-option-parsing, freelist-poisoning]
+sources:
+  - title: "SSD Advisory — Linux Kernel hfsplus Slab Out-of-Bounds Write"
+    url: https://ssd-disclosure.com/ssd-advisory-linux-kernel-hfsplus-slab-out-of-bounds-write/
+  - title: "Ubuntu Security — CVE-2025-0927"
+    url: https://ubuntu.com/security/CVE-2025-0927
+  - title: "oss-security thread (seclists)"
+    url: https://seclists.org/oss-sec/2025/q2/197
+status: verified

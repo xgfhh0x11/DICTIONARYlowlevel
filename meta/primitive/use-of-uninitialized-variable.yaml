@@ -1,0 +1,10 @@
+title: Use of uninitialized variable
+slug: use-of-uninitialized-variable
+category: primitive
+summary: Bir stack veya heap variable'ını atanmadan önce okumak; böylece değeri o belleği işgal eden eski byte'lar ne ise odur — bir info leak ya da bir control-flow tehlikesi.
+prerequisites: []
+see_also: [access-of-uninitialized-pointer, information-leak-memory-disclosure, address-leak, buffer-over-read, uninitialized-stack-variable-infoleak]
+sources:
+  - title: "CWE-457: Use of Uninitialized Variable"
+    url: https://cwe.mitre.org/data/definitions/457.html
+status: verified

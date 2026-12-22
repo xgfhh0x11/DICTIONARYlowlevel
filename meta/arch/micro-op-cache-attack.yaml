@@ -1,0 +1,12 @@
+title: Micro-op Cache Attack (I See Dead uops)
+slug: micro-op-cache-attack
+category: arch
+summary: x86 micro-op (decode edilmiş-instruction) cache'i üzerinden secret'ları sızdırma; L1i'den önce danışılan, LFENCE tabanlı Spectre fence'lerinden sağ çıkan bir front-end yapısı.
+prerequisites: [cache-eviction-set-construction]
+see_also: [memory-disambiguation-prediction-abuse, branch-target-buffer-poisoning, prefetch-side-channel, post-barrier-spectre]
+sources:
+  - title: "I See Dead µOps: Leaking Secrets via Intel/AMD Micro-Op Caches (ISCA 2021)"
+    url: https://dl.acm.org/doi/10.1109/ISCA52012.2021.00036
+  - title: "Red Hat: Micro-operation (uop) cache attacks"
+    url: https://access.redhat.com/articles/6041781
+status: verified

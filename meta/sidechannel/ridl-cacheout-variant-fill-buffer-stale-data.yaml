@@ -1,0 +1,11 @@
+title: "RIDL/CacheOut Variant - Fill Buffer Stale Data"
+slug: ridl-cacheout-variant-fill-buffer-stale-data
+category: sidechannel
+summary: "Stale verinin — Vector Register Sampling (VRS, CVE-2020-0548) byte'ları dahil — orijinal MDS buffer-clearing mitigation'larından sonra bile fill buffer'larda hayatta kaldığı bir artık (residual) MDS leak'i (INTEL-SA-00329). Not: VRS (CVE-2020-0548) ve L1D Eviction Sampling (L1DES, CVE-2020-0549) tek bir advisory altında gruplanmış ayrı CVE'lerdir — birbirinin variant'ı değil; yalnızca L1DES CacheOut'un teknik temelidir."
+prerequisites: [flush-reload, ridl, microarchitectural-fill-buffer-data-sampling]
+see_also: [ridl, cacheout, microarchitectural-data-sampling, microarchitectural-fill-buffer-data-sampling, vector-register-sampling]
+sources:
+  - {title: "Intel: Vector Register Sampling / CVE-2020-0548 (INTEL-SA-00329)", url: "https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/vector-register-sampling.html"}
+  - {title: "Intel: L1D Eviction Sampling / CVE-2020-0549 (INTEL-SA-00329)", url: "https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/l1d-eviction-sampling.html"}
+  - {title: "Intel Security Advisory INTEL-SA-00329", url: "https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00329.html"}
+status: verified

@@ -1,0 +1,16 @@
+title: ret2reg
+slug: ret2reg
+category: primitive
+summary: ret anında bir register (genelde rax) attacker'ın buffer'ına işaret ettiğinde, bir jmp reg / call reg gadget'ı ile execution'ı oraya yönlendir; sabit bir shellcode adresi gerekmez.
+prerequisites: [return-oriented-programming]
+see_also: [return-oriented-programming, ret2mprotect, stack-pivot, virtualprotect-mprotect-via-rop, w-x-kernel-dep]
+sources:
+  - title: "HackTricks - Ret2esp / Ret2reg"
+    url: https://book.hacktricks.wiki/en/binary-exploitation/rop-return-oriented-programing/ret2esp-ret2reg.html
+  - title: "The CTF Recipes - ret2reg"
+    url: https://www.ctfrecipes.com/pwn/stack-exploitation/arbitrary-code-execution/ret2reg
+  - title: "ir0nstone - Using ret2reg"
+    url: https://ir0nstone.gitbook.io/notes/binexp/stack/reliable-shellcode/ret2reg/using-ret2reg
+  - title: "Wikipedia - Register spring"
+    url: https://en.wikipedia.org/wiki/Register_spring
+status: verified

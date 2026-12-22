@@ -1,0 +1,12 @@
+title: Fallout (store-buffer MDS)
+slug: fallout
+category: sidechannel
+summary: Faulting veya assisting load'lar sırasında CPU store buffer'ını sample'layarak yakın zamanda yazılan veriyi sızdıran bir Microarchitectural Data Sampling saldırısı (Intel MSBDS, CVE-2018-12126).
+prerequisites: [flush-reload, microarchitectural-data-sampling]
+see_also: [microarchitectural-store-buffer-data-sampling]
+sources:
+  - {title: "MDS Attacks (mdsattacks.com)", url: "https://mdsattacks.com/"}
+  - {title: "Intel — Microarchitectural Data Sampling (INTEL-SA-00233)", url: "https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/microarchitectural-data-sampling.html"}
+  - {title: "CVE-2018-12126 (Tenable)", url: "https://www.tenable.com/cve/CVE-2018-12126"}
+status: verified
+alias_of: microarchitectural-store-buffer-data-sampling

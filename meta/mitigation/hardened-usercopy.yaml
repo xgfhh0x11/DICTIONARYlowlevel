@@ -1,17 +1,19 @@
 title: Hardened usercopy
 slug: hardened-usercopy
 category: mitigation
-summary: Linux `CONFIG_HARDENED_USERCOPY` bounds-checks every `copy_to_user` / `copy_from_user` against
-  the slab object's whitelisted region, stack frame, and kernel text/rodata, so a buggy copy cannot over-read
-  or over-write into adjacent memory.
+summary: >-
+  Linux CONFIG_HARDENED_USERCOPY, her copy_to_user/copy_from_user'ı slab
+  object'inin whitelist'lenmiş region'ına, stack frame'ine ve kernel
+  text/rodata'sına karşı bounds-check eder, böylece buggy bir copy komşu belleğe
+  over-read veya over-write yapamaz.
 prerequisites: []
 see_also:
-- supervisor-mode-access-prevention
-- slab-freelist-hardening
-- init-on-alloc
+  - supervisor-mode-access-prevention
+  - slab-freelist-hardening
+  - init-on-alloc
 sources:
-- title: 'LWN.net: Hardened usercopy whitelisting'
-  url: https://lwn.net/Articles/727322/
-- title: 'kernel-hardening: [PATCH 00/23] Hardened usercopy whitelisting (Kees Cook)'
-  url: https://www.openwall.com/lists/kernel-hardening/2017/06/19/17
+  - title: "LWN.net: Hardened usercopy whitelisting"
+    url: https://lwn.net/Articles/727322/
+  - title: "kernel-hardening: [PATCH 00/23] Hardened usercopy whitelisting (Kees Cook)"
+    url: https://www.openwall.com/lists/kernel-hardening/2017/06/19/17
 status: verified

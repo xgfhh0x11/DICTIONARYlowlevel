@@ -1,0 +1,22 @@
+title: ret2dlresolve
+slug: ret2dlresolve
+category: primitive
+summary: >-
+  _dl_runtime_resolve tarafından tüketilen relocation, symbol ve string
+  yapılarını forge et, böylece dynamic linker'ın kendisi arbitrary bir
+  symbol'ü (örn. system) resolve edip çağırsın — libc leak gerekmez.
+prerequisites:
+  - stack-buffer-overflow
+  - return-oriented-programming
+see_also:
+  - ret2libc
+  - ret2plt-aslr-bypass
+  - got-plt-overwrite
+  - ret2csu
+  - ret2got
+sources:
+  - title: "pwntools docs — Ret2dlresolvePayload"
+    url: https://docs.pwntools.com/en/stable/rop/ret2dlresolve.html
+  - title: "System Failure — ret2dl_resolve internals"
+    url: https://syst3mfailure.io/ret2dl_resolve/
+status: verified

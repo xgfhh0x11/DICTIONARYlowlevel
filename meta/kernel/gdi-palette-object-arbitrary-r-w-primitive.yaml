@@ -1,0 +1,11 @@
+title: GDI Palette object arbitrary R/W primitive (pFirstColor/cEntries)
+slug: gdi-palette-object-arbitrary-r-w-primitive
+category: kernel
+platform: windows
+summary: Bozuk bir GDI PALETTE objesi, dokümante edilmiş Get/SetPaletteEntries API'leri aracılığıyla bir write-where bug'ını kararlı bir arbitrary kernel R/W'ye dönüştürür.
+prerequisites: [out-of-bounds-write, pool-feng-shui]
+see_also: [gdi-bitmap-arbitrary-r-w-primitive, gdi-ring0-primitives, convert-write-where-to-write-what-where-via-gdi-objects, win32k-type-isolation-mitigation, eprocess-token-stealing]
+sources:
+  - {title: "Abusing GDI Objects for ring0 Primitives Revolution (SensePost)", url: "https://sensepost.com/blog/2017/abusing-gdi-objects-for-ring0-primitives-revolution/"}
+  - {title: "The Life & Death of Kernel Object Abuse — HITBSecConf 2018 (PDF)", url: "https://conference.hitb.org/hitbsecconf2018ams/materials/D1%20COMMSEC%20-%20Saif%20Elsherei%20and%20Ian%20Kronquist%20-%20The%20Life%20&%20Death%20of%20Kernel%20Object%20Abuse.pdf"}
+status: verified

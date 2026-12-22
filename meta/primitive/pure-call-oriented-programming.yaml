@@ -1,0 +1,12 @@
+title: Pure-Call Oriented Programming
+slug: pure-call-oriented-programming
+category: primitive
+summary: Control flow'u sürmek için bir dispatcher kullanarak call ile biten (ret ya da jmp yerine) gadget'ları zincirleyen bir code-reuse modeli; GNU libc gadget'larıyla Turing-complete olduğu gösterilmiştir (glibc proof-of-concept olarak kullanıldı, model glibc'ye özgü değildir).
+prerequisites: [call-oriented-programming]
+see_also: [call-oriented-programming, blind-return-oriented-programming, jump-oriented-programming, return-oriented-programming]
+sources:
+  - title: "Pure-Call Oriented Programming (PCOP): chaining the gadgets using call instructions - Springer, Journal of Computer Virology and Hacking Techniques (2017)"
+    url: https://link.springer.com/article/10.1007/s11416-017-0299-1
+  - title: "PCOP - Semantic Scholar"
+    url: https://www.semanticscholar.org/paper/Pure-Call-Oriented-Programming-(PCOP):-chaining-the-Sadeghi-Niksefat/95ab7478d6b97a3d26e594cb553c8609b8e5d6be
+status: verified

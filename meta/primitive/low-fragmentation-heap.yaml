@@ -1,0 +1,12 @@
+title: Low Fragmentation Heap (LFH)
+slug: low-fragmentation-heap
+category: primitive
+summary: Aynı boyuttaki allocation'ları hız ve düşük fragmentation için bucket başına UserBlocks içine paketleyen Windows user-mode front-end allocator'ı.
+prerequisites: []
+see_also: [lfh-grooming, lfh-bucket-grooming, lfh-userblocks-manipulation, nt-heap, low-fragmentation-heap-grooming, segment-heap]
+sources:
+  - title: "Chris Valasek — Understanding the Low Fragmentation Heap (Black Hat USA 2010)"
+    url: https://www.illmatics.com/Understanding_the_LFH.pdf
+  - title: "Mark Vincent Yason — Windows 10 Segment Heap Internals (Black Hat USA 2016)"
+    url: https://blackhat.com/docs/us-16/materials/us-16-Yason-Windows-10-Segment-Heap-Internals-wp.pdf
+status: verified

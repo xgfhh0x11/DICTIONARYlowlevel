@@ -1,0 +1,16 @@
+title: addr_limit overwrite (set_fs KERNEL_DS) arbitrary R/W
+slug: addr-limit-overwrite-arbitrary-r-w
+category: kernel
+platform: linux
+summary: Per-thread addr_limit'i KERNEL_DS'e overwrite et; böylece copy_to/from_user kernel adreslerini kabul eder ve sıradan read()/write() çağrıları arbitrary kernel R/W'ye dönüşür.
+prerequisites: []
+see_also:
+  - commit-creds
+  - cred-struct-overwrite
+  - unbalanced-set-fs-oops-addr-limit-leak
+sources:
+  - title: "A farewell to set_fs()? (LWN.net)"
+    url: https://lwn.net/Articles/722267/
+  - title: "Exploitation — Android Kernel Exploitation"
+    url: https://cloudfuzz.github.io/android-kernel-exploitation/chapters/exploitation.html
+status: verified

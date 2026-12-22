@@ -1,0 +1,10 @@
+title: JavaScript Prime+Probe
+slug: javascript-prime-probe
+category: sidechannel
+summary: Bir last-level-cache Prime+Probe side channel'ını, native kod olmadan ve physical adresleri bilmeden, tamamen bir web browser'daki sandbox'lı JavaScript'ten çalıştırmak.
+prerequisites: [prime-probe, cache-eviction-set-construction]
+see_also: [spectre, cache-occupancy-channel, set-associative-cache-eviction, website-fingerprinting]
+sources:
+  - {title: "The Spy in the Sandbox: Practical Cache Attacks in JavaScript and their Implications (Oren et al., CCS 2015)", url: "https://arxiv.org/abs/1502.07373"}
+  - {title: "Google leaky.page Spectre PoC", url: "https://leaky.page/"}
+status: verified

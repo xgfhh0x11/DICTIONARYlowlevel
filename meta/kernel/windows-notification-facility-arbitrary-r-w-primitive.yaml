@@ -1,0 +1,12 @@
+title: Windows Notification Facility (WNF) arbitrary R/W primitive
+slug: windows-notification-facility-arbitrary-r-w-primitive
+category: kernel
+platform: windows
+summary: Abusing WNF state objects (_WNF_NAME_INSTANCE / _WNF_STATE_DATA) as a controllable, sprayable kernel-pool building block that converts a pool corruption into a relative-then-arbitrary read/write and an _EPROCESS leak.
+prerequisites: [non-paged-pool-overflow-exploitation]
+see_also: [windows-10-19h1-pool-overflow-exploitation, access-token-theft-via-arbitrary-kernel-r-w, eprocess-token-stealing]
+sources:
+  - {title: "CVE-2021-31956 Exploiting the Windows Kernel (NTFS with WNF) Part 1 - NCC Group", url: "https://www.nccgroup.com/research/cve-2021-31956-exploiting-the-windows-kernel-ntfs-with-wnf-part-1/"}
+  - {title: "CVE-2021-31956 Exploiting the Windows Kernel (NTFS with WNF) Part 2 - NCC Group", url: "https://www.nccgroup.com/research-blog/cve-2021-31956-exploiting-the-windows-kernel-ntfs-with-wnf-part-2/"}
+  - {title: "Exploitation of a kernel pool overflow from a restrictive chunk size (CVE-2021-31969) - STAR Labs", url: "https://starlabs.sg/blog/2023/11-exploitation-of-a-kernel-pool-overflow-from-a-restrictive-chunk-size-cve-2021-31969/"}
+status: verified

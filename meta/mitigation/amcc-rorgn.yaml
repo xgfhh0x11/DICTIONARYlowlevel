@@ -1,19 +1,18 @@
 title: AMCC (Apple Memory Cache Controller) RoRgn
 slug: amcc-rorgn
 category: mitigation
-summary: 'The hardware read-only region enforced by Apple''s memory controller (AMCC): a DRAM page range
-  that the controller silently drops all writes to, giving KTRR a second, MMU-independent guarantee that
-  kernel code and read-only data can never be modified.'
+summary: KTRR için Apple'ın memory controller'ı (AMCC) tarafından zorlanan hardware read-only region — write'ları sessizce düşürülen bir DRAM page range; kernel text'in değiştirilemeyeceğine dair MMU-independent bir garanti verir.
 prerequisites: []
 see_also:
-- aprr
-- pac
-- w-x-kernel-dep
-- ctrr
-- ktrr
+  - aprr
+  - pac
+  - secure-boot-bypass
+  - w-x-kernel-dep
+  - ctrr
+  - ktrr
 sources:
-- title: KTRR — Siguza's Blog
-  url: https://blog.siguza.net/KTRR/
-- title: 'KTRW: The journey to build a debuggable iPhone — Project Zero'
-  url: https://googleprojectzero.blogspot.com/2019/10/ktrw-journey-to-build-debuggable-iphone.html
+  - title: "KTRR — Siguza's Blog"
+    url: https://blog.siguza.net/KTRR/
+  - title: "KTRW: The journey to build a debuggable iPhone — Project Zero"
+    url: https://googleprojectzero.blogspot.com/2019/10/ktrw-journey-to-build-debuggable-iphone.html
 status: verified

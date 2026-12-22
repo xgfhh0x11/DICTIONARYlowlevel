@@ -1,0 +1,17 @@
+title: tty_struct spray
+slug: tty-struct-spray
+category: kernel
+platform: linux
+summary: /dev/ptmx'i defalarca açarak kmalloc-1024'ü struct tty_struct nesneleriyle doldur ve free edilmiş bir 1024-cache slot'unu reclaim et — 0x5401 magic'i ve ops pointer'ı onu bir leak ve corruption hedefi yapan güvenilir bir spray primitive'i.
+prerequisites: []
+see_also:
+  - tty-operations-hijack
+  - tty-struct-ops-overwrite-rip-control
+  - slab-grooming
+  - kmalloc-cache-feng-shui
+sources:
+  - title: "kernelpwn/technique/tty_struct.md (smallkirby)"
+    url: https://github.com/smallkirby/kernelpwn/blob/master/technique/tty_struct.md
+  - title: "Kernel Exploitation Pitfalls #1: tty_struct & msg_msg (Utkar5hM)"
+    url: https://utkar5hm.github.io/posts/kernel-exploitation-pitfalls-1/
+status: verified

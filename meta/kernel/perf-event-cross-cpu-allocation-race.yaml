@@ -1,0 +1,13 @@
+title: nf_tables nft_chain_lookup_byid cross-CPU reclaim UAF (CVE-2023-31248)
+slug: perf-event-cross-cpu-allocation-race
+category: kernel
+platform: linux
+summary: nft_chain_lookup_byid() döndürdüğü chain'in hâlâ active olup olmadığını asla kontrol etmez, dolayısıyla bir rule freed bir nft_chain'e reference tutabilir — bir cross-CPU allocation race ile güvenilir biçimde reclaim edilen bir UAF.
+prerequisites: []
+see_also: [nf-tables-nft-chain-nft-object-uaf, nf-tables-nft-object-uaf, use-after-free-heap-grooming, kmalloc-cache-feng-shui, cross-cache-attack, cross-cpu-allocation-to-exploit-preempt-disabled-paths, slab-grooming, universal-heap-spray]
+sources:
+  - title: "StarLabs — nftables Adventures: bug hunting and n-day exploitation (CVE-2023-31248)"
+    url: https://starlabs.sg/blog/2023/09-nftables-adventures-bug-hunting-and-n-day-exploitation-cve-2023-31248/
+  - title: "Red Hat Bugzilla — CVE-2023-31248 (nft_chain_lookup_byid UAF)"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=2220893
+status: verified

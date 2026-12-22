@@ -1,0 +1,12 @@
+title: jemalloc Run header corruption
+slug: jemalloc-run-header-corruption
+category: primitive
+summary: Bir run'ın region bitmap'ini (regs_mask/regs_minelm) corrupt et ki allocator canlı bir slot'u "force-use" etsin; bu da overlapping allocation'lar verir.
+prerequisites: [heap-buffer-overflow, heap-grooming-feng-shui]
+see_also: [jemalloc-chunk-metadata-corruption, jemalloc-thread-cache-corruption, jemalloc-exploitation, pseudomonarchia-jemallocum, double-free, overlapping-chunks]
+sources:
+  - title: "Phrack #68:0x0a — Pseudomonarchia jemallocum"
+    url: https://phrack.org/issues/68/10
+  - title: "Exploiting the jemalloc Memory Allocator: Owning Firefox's Heap (Black Hat USA 2012)"
+    url: https://media.blackhat.com/bh-us-12/Briefings/Argyoudis/BH_US_12_Argyroudis_Exploiting_the_%20jemalloc_Memory_%20Allocator_WP.pdf
+status: verified

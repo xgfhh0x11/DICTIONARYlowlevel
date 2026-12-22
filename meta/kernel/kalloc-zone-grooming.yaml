@@ -1,0 +1,11 @@
+title: kalloc zone grooming
+slug: kalloc-zone-grooming
+category: kernel
+platform: xnu
+summary: XNU kernel heap grooming — bir memory-safety bug'ının deterministik hale gelmesi için kalloc/zalloc zone'larını şekillendirme (ve zone GC'yi zorlama).
+prerequisites: [heap-spray]
+see_also: [kernel-task-port, mach-port-use-after-free, page-spray, cross-cache-attack, iosurface-property-spray, ool-ports-array-spray]
+sources:
+  - {title: "A survey of recent iOS kernel exploits (Brandon Azad, Project Zero)", url: "https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html"}
+  - {title: "Grooming the iOS Kernel Heap (Azeria Labs)", url: "https://azeria-labs.com/grooming-the-ios-kernel-heap/"}
+status: verified

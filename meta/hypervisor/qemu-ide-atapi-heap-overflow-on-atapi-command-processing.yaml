@@ -1,0 +1,15 @@
+title: QEMU IDE/ATAPI heap overflow on ATAPI command processing
+slug: qemu-ide-atapi-heap-overflow-on-atapi-command-processing
+category: hypervisor
+summary: QEMU IDE/ATAPI emülasyonunda guest-to-host bir heap buffer overflow (CVE-2015-5154, XSA-138); burada bir komutun end_transfer_func'u tamamlanmaz, DRQ'yu set bırakır, böylece guest s->data_end'in ötesini okur ve s->io_buffer'ı overflow eder.
+prerequisites: []
+see_also:
+  - qemu-ide-atapi-cmd-reply-end-out-of-bounds-read
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+  - venom
+sources:
+  - title: "Xen Security Advisory 138 (CVE-2015-5154) — oss-sec"
+    url: https://seclists.org/oss-sec/2015/q3/212
+  - title: "NVD — CVE-2015-5154"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2015-5154
+status: verified

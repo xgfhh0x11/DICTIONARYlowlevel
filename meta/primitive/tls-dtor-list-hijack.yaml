@@ -1,0 +1,14 @@
+title: tls_dtor_list hijack
+slug: tls-dtor-list-hijack
+category: primitive
+summary: glibc'nin thread-local tls_dtor_list'ini overwrite ederek thread/process exit'inde __call_tls_dtors'un attacker-controlled bir function pointer'ı demangle edip attacker-controlled bir argument ile çağırmasını sağlamak.
+prerequisites: [arbitrary-write-primitive, address-leak]
+see_also: [run-exit-handlers-abuse, function-pointer-overwrite, dtors-fini-array-overwrite, exit-handler-hijack-via-ptr-mangle-bypass, ptr-mangle-pointer-guard-bypass]
+sources:
+  - title: "Notes on abusing exit handlers, bypassing pointer mangling and glibc ptmalloc hooks — m101 / binholic"
+    url: https://m101.github.io/binholic/2017/05/20/notes-on-abusing-exit-handlers.html
+  - title: "Bypassing Pointer Guard in Linux's glibc — InfoSect"
+    url: https://blog.infosectcbr.com.au/2020/04/12/bypassing-pointer-guard-in-linuxs-glibc/
+  - title: "CVE-2013-4788 — Eglibc PTR_MANGLE weakness"
+    url: https://hmarco.org/bugs/CVE-2013-4788.html
+status: verified

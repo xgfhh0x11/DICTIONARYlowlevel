@@ -1,0 +1,17 @@
+title: ETHERLED
+slug: etherled
+category: sidechannel
+summary: >-
+  Network kartının status LED'lerini Morse/binary olarak yanıp söndürüp uzaktan bir
+  kamerayla kaydederek air-gapped bir makineden veri sızdır.
+prerequisites: []
+see_also:
+  - fansmitter
+  - ctrl-alt-led
+  - air-jumper
+  - brightness
+  - led-it-go-optical-led-exfiltration
+sources:
+  - title: "ETHERLED: Sending Covert Morse Signals from Air-Gapped Devices via Network Card (NIC) LEDs (arXiv 2208.09975)"
+    url: https://arxiv.org/abs/2208.09975
+status: verified

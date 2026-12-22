@@ -1,0 +1,13 @@
+title: MSSKSRV.sys streaming service LPE (CVE-2023-36802)
+slug: mssksrv-sys-streaming-service-lpe
+category: kernel
+platform: windows
+summary: mskssrv.sys içindeki object type confusion, küçük bir FsContextReg'in daha büyük bir FsStreamReg gibi işlenmesine yol açıyor; sonuç olarak kernel OOB R/W ve in-the-wild SYSTEM escalation.
+prerequisites: [type-confusion]
+see_also: [previousmode-overwrite-primitive, eprocess-token-stealing, hevd-type-confusion-scenario, non-paged-pool-overflow-exploitation, pool-feng-shui]
+sources:
+  - title: "CVE-2023-36802: Microsoft Streaming Service Proxy EoP — Project Zero 0-days In-the-Wild RCA"
+    url: https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2023/CVE-2023-36802.html
+  - title: "CVE-2023-36802 — Wiz Vulnerability Database"
+    url: https://www.wiz.io/vulnerability-database/cve/cve-2023-36802
+status: verified

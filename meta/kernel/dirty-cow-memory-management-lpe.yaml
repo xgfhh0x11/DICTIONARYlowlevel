@@ -1,0 +1,15 @@
+title: Dirty COW memory management LPE (CVE-2016-5195)
+slug: dirty-cow-memory-management-lpe
+category: kernel
+platform: linux
+summary: Kernel memory subsystem'inin private read-only mapping'lerin copy-on-write break'indeki bir race, unprivileged bir kullanıcının read-only dosyalara yazmasına ve root'a escalate etmesine izin verir.
+prerequisites: []
+see_also: [dirty-cow-copy-on-write-race, dirty-pipe-pipe-page-cache-write, double-fetch-user-kernel-toctou]
+sources:
+  - title: "Dirty COW (CVE-2016-5195) - official site"
+    url: https://dirtycow.ninja/
+  - title: "Dirty COW VulnerabilityDetails wiki"
+    url: https://github.com/dirtycow/dirtycow.github.io/wiki/VulnerabilityDetails
+  - title: "Fix commit: remove gup_flags FOLL_WRITE games (FOLL_COW)"
+    url: https://github.com/torvalds/linux/commit/19be0eaffa3ac7d8eb6784ad9bdbc7d67ed8e619
+status: verified

@@ -1,0 +1,10 @@
+title: uRL / microRL discovered transient gadgets
+slug: url-microrl-discovered-transient-gadgets
+category: sidechannel
+summary: Modern Intel core'larda yeni transient-execution leak sequence'leri otomatik olarak keşfeden bir reinforcement-learning fuzzer'ı (uRL); fault, assist ya da interrupt olmadan byte sızdıran instruction kombinasyonlarını bulur.
+prerequisites: [meltdown-us]
+see_also: [microarchitectural-data-sampling, spectre-pht, register-file-data-sampling-rfds, inspectre-gadget-native-bhi]
+sources:
+  - {title: "uRL: Discovering Transient Execution Vulnerabilities Using Reinforcement Learning (arXiv 2502.14307)", url: "https://arxiv.org/abs/2502.14307"}
+  - {title: "uRL paper PDF", url: "https://arxiv.org/pdf/2502.14307"}
+status: verified

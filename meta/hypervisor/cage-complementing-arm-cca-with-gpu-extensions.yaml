@@ -1,0 +1,15 @@
+title: 'CAGE: Complementing Arm CCA with GPU Extensions'
+slug: cage-complementing-arm-cca-with-gpu-extensions
+category: hypervisor
+summary: Arm CCA'nın Realm confidentiality/integrity garantisini, mevcut Granule Protection Checks ve bir shadow-task mekanizması kullanarak CPU'dan unified-memory GPU'lara taşıyan, hiçbir hardware değişikliği gerektirmeyen defensive bir tasarım.
+prerequisites: []
+see_also:
+  - virtcca-virtualized-arm-confidential-compute-architecture
+  - dorami-privilege-separating-security-monitor-on-risc-v-tees
+  - heckler-breaking-confidential-vms-with-malicious-interrupts
+sources:
+  - title: 'CAGE: Complementing Arm CCA with GPU Extensions — NDSS Symposium'
+    url: https://www.ndss-symposium.org/ndss-paper/cage-complementing-arm-cca-with-gpu-extensions/
+  - title: CAGE paper PDF (NDSS 2024)
+    url: https://www.ndss-symposium.org/wp-content/uploads/2024-763-paper.pdf
+status: verified

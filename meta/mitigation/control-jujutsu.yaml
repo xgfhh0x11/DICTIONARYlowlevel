@@ -1,0 +1,16 @@
+title: Control Jujutsu
+slug: control-jujutsu
+category: mitigation
+summary: Scalable pointer analysis'in imprecision'ını suistimal eden, bir Argument Corruptible Indirect Call Site (ACICS)'i RCE için tehlikeli-ama-CFG-valid bir hedefe yönlendiren fine-grained CFI bypass'ı.
+prerequisites:
+  - clang-cfi
+see_also:
+  - control-flow-bending
+  - clang-cfi
+  - coop-for-intel-cet-bypass
+sources:
+  - title: "Control Jujutsu: On the Weaknesses of Fine-Grained Control Flow Integrity (Evans et al., CCS 2015)"
+    url: https://people.csail.mit.edu/stelios/papers/jujutsu_ccs15.pdf
+  - title: "ACM DL record"
+    url: https://dl.acm.org/doi/10.1145/2810103.2813671
+status: verified

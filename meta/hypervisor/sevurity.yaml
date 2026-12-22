@@ -1,0 +1,19 @@
+title: "SEVurity"
+slug: sevurity
+category: hypervisor
+summary: AMD SEV'in integrity-free, position-dependent XEX tweak'ini reverse-engineer etmek, saptanabilir I/O manipülasyonu olmadan SEV/SEV-ES VM'lere kod enjekte eden hızlı bir ciphertext-reuse encryption oracle'ını mümkün kılar.
+prerequisites: []
+see_also:
+  - severity-code-injection-attacks-against-encrypted-vms
+  - tlb-poisoning-attacks-on-amd-sev
+  - systematic-ciphertext-side-channels-on-sev-snp
+  - heracles-chosen-plaintext-attack-on-amd-sev-snp
+  - breakfast-confused-deputy-on-infinity-fabric-to-break-sev
+  - fabricked-misconfiguring-infinity-fabric-to-break-sev-snp
+  - wesee-malicious-vc-interrupts-break-sev-snp
+sources:
+  - title: "SEVurity: No Security Without Integrity (arXiv:2004.11071)"
+    url: https://arxiv.org/pdf/2004.11071
+  - title: "IEEE Xplore — SEVurity (IEEE S&P 2020)"
+    url: https://ieeexplore.ieee.org/document/9152717/
+status: verified

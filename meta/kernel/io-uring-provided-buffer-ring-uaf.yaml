@@ -1,0 +1,15 @@
+title: io_uring provided-buffer ring UAF (CVE-2024-0582)
+slug: io-uring-provided-buffer-ring-uaf
+category: kernel
+platform: linux
+summary: IOU_PBUF_RING_MMAP ile bir provided buffer ring register edip onu map'ledikten sonra unregister etmek, userspace mapping geçerli kalırken ring'in page'lerini free eder — bir freed-page read/write primitive.
+prerequisites: [page-spray, slab-grooming]
+see_also: [io-uring-provided-buffer-spray, io-uring-memory-sharing-bypass, struct-file-spray, filesystem-object-data-only-attack, io-uring-uaf, io-uring-fixed-buffer-oob-physical-memory-access, io-uring-dirtycred-file-exploitation]
+sources:
+  - title: "Mind the Patch Gap: Exploiting an io_uring Vulnerability in Ubuntu (Exodus Intelligence)"
+    url: https://blog.exodusintel.com/2024/03/27/mind-the-patch-gap-exploiting-an-io_uring-vulnerability-in-ubuntu/
+  - title: "CVE-2024-0582 — writeup and exploit strategy (oss-security)"
+    url: https://www.openwall.com/lists/oss-security/2024/04/24/3
+  - title: "Red Hat Bugzilla 2254050 (CVE-2024-0582)"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=2254050
+status: verified

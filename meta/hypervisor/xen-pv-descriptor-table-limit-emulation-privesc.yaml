@@ -1,0 +1,16 @@
+title: Xen PV descriptor-table limit emulation privesc (CVE-2019-18425)
+slug: xen-pv-descriptor-table-limit-emulation-privesc
+category: hypervisor
+summary: Xen XSA-298 / CVE-2019-18425 — Xen'in 32-bit PV call-gate geçişlerine ait emulation'ı descriptor-table limit kontrollerini atlar; bu da guest user mode'un keyfi descriptor'lar yüklemesine ve guest-kernel ayrıcalığına yükselmesine olanak verir.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-memory-exchange-oob-privesc
+  - xen-restartable-pv-type-change-privesc
+  - xen-sysenter-double-gp-injection
+sources:
+  - title: "Xen Security Advisory 298 — missing descriptor table limit checking in x86 PV emulation"
+    url: https://xenbits.xen.org/xsa/advisory-298.html
+  - title: "NVD - CVE-2019-18425"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2019-18425
+status: verified

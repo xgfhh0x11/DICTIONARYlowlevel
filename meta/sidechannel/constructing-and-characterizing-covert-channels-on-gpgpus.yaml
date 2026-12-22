@@ -1,0 +1,16 @@
+title: "Constructing and Characterizing Covert Channels on GPGPUs"
+slug: constructing-and-characterizing-covert-channels-on-gpgpus
+category: sidechannel
+summary: "Co-resident GPU kernel'leri paylaşılan GPU kaynakları (cache'ler, functional unit'ler, memory) üzerindeki contention'ı modüle ederek covert haberleşir; high-bandwidth channel'lar verir."
+prerequisites:
+  - prime-probe
+see_also:
+  - cuda-leaks-information-leakage-in-gpu-architectures
+  - gpu-cache-side-channel-attack
+  - spy-in-the-gpu-box-covert-and-side-channel-attacks-on-multi
+sources:
+  - title: "Constructing and Characterizing Covert Channels on GPGPUs — MICRO-50, 2017"
+    url: https://www.cs.ucr.edu/~kkhas001/pubs/micro17-gpu.pdf
+  - title: "Covert Channels on GPGPUs — IEEE CAL companion"
+    url: http://www.cs.ucr.edu/~nael/pubs/cal17.pdf
+status: verified

@@ -1,0 +1,10 @@
+title: Buffer under-read
+slug: buffer-under-read
+category: primitive
+summary: Bir buffer'ın başının öncesindeki memory'den oku; negatif bir index ya da underflow olmuş bir pointer üzerinden (CWE-127).
+prerequisites: []
+see_also: [buffer-over-read, buffer-underwrite, signed-to-unsigned-conversion-error, information-leak-memory-disclosure, improper-validation-of-array-index]
+sources:
+  - title: "CWE-127: Buffer Under-read (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/127.html
+status: verified

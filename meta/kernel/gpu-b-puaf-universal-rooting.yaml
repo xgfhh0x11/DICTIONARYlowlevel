@@ -1,0 +1,11 @@
+title: "B-PUAF universal rooting (CVE-2024-46740)"
+slug: gpu-b-puaf-universal-rooting
+category: kernel
+platform: linux
+summary: CVE-2024-46740, bir use-after-free'ye çöken ve public B-PUAF universal-root chain'lerinde kullanılan bir Android binder OOB write.
+prerequisites: [use-after-free, out-of-bounds-write]
+see_also: [dirtycred-credential-swap, cross-cache-attack, commit-creds, android-binder-use-after-free-lpe, slab-grooming, type-confusion]
+sources:
+  - {title: "NVD — CVE-2024-46740", url: "https://nvd.nist.gov/vuln/detail/CVE-2024-46740"}
+  - {title: "CVE-2024-46740: Android Linux Kernel Binder OOB Write (Vulert)", url: "https://vulert.com/vuln-db/CVE-2024-46740"}
+status: verified

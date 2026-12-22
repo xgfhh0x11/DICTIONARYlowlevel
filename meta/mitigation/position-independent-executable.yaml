@@ -1,15 +1,17 @@
 title: Position Independent Executable
 slug: position-independent-executable
 category: mitigation
-summary: Building the main program as an `ET_DYN` object (`-fPIE -pie`) lets the loader place its text/data
-  at a randomized base, extending ASLR to the executable itself instead of leaving the binary at a fixed
-  address.
+summary: Ana programı bir ET_DYN object'i (-fPIE -pie) olarak derlemek, loader'ın onun text/data'sını randomize edilmiş bir base'e yerleştirmesini sağlar; binary'yi sabit bir adreste bırakmak yerine ASLR'yi executable'ın kendisine genişletir.
 prerequisites:
-- address-space-layout-randomization
-see_also: []
+  - address-space-layout-randomization
+see_also:
+  - aslr-brute-force
+  - info-leak-pointer-leak-aslr-bypass
+  - offset2lib
+  - partial-pointer-overwrite-aslr-bypass
 sources:
-- title: Position-Independent Executables (Oracle Linux Security Guide)
-  url: https://docs.oracle.com/en/operating-systems/oracle-linux/6/security/ol_pie_sec.html
-- title: Checking Whether a Linux Executable Is Position-Independent (Baeldung)
-  url: https://www.baeldung.com/linux/check-position-independent-executable
+  - title: "Position-Independent Executables (Oracle Linux Security Guide)"
+    url: https://docs.oracle.com/en/operating-systems/oracle-linux/6/security/ol_pie_sec.html
+  - title: "Checking Whether a Linux Executable Is Position-Independent (Baeldung)"
+    url: https://www.baeldung.com/linux/check-position-independent-executable
 status: verified

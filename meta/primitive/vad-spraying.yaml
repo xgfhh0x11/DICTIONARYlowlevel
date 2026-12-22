@@ -1,0 +1,14 @@
+title: VAD spraying
+slug: vad-spraying
+category: primitive
+summary: Çok sayıda VirtualAlloc reservation'ı yaparak, ortaya çıkan Virtual Address Descriptor node'larının process address-space layout'unu tahmin edilebilir kılması; böylece attacker verisi, bir kernel/driver bug'ının dereference edeceği tahmin edilebilir adreslere yerleştirilir.
+prerequisites: []
+see_also: [virtualalloc-heap-spraying, heap-spray, heap-grooming-feng-shui, null-page-mapping]
+sources:
+  - title: "The Windows Concept Journey — VAD Tree (Virtual Address Descriptor Tree), Shlomi Boutnaru"
+    url: https://medium.com/@boutnaru/the-windows-concept-journey-vad-tree-virtual-address-descriptor-tree-5cd9a1cc3f53
+  - title: "Windows Address Translation Deep Dive, Part 3 (bsodtutorials)"
+    url: https://bsodtutorials.wordpress.com/2024/05/14/windows-address-translation-deep-dive-part-3/
+  - title: "Software defense: mitigating common exploitation techniques — Microsoft MSRC"
+    url: https://www.microsoft.com/en-us/msrc/blog/2013/12/software-defense-mitigating-common-exploitation-techniques
+status: verified

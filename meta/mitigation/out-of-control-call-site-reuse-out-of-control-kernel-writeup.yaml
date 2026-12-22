@@ -1,0 +1,22 @@
+title: Out of Control (CET) call-site reuse "Out of Control" kernel writeup
+slug: out-of-control-call-site-reuse-out-of-control-kernel-writeup
+category: mitigation
+summary: Out-of-Control call-site/entry-point gadget reuse'unu, coarse IBT'si (herhangi bir ENDBR target'ı) shadow stack'e rağmen residual bir forward-edge yüzeyi bırakan Intel CET'e karşı uygulamak.
+prerequisites:
+  - out-of-control
+  - intel-cet-shadow-stack
+  - intel-cet-indirect-branch-tracking
+see_also:
+  - out-of-control
+  - fineibt
+  - coop-for-intel-cet-bypass
+  - shadow-stack-aware-rop
+  - pax-grsecurity-rap
+sources:
+  - title: "On the Effectiveness of Intel's CET Against Code Reuse Attacks (grsecurity)"
+    url: https://grsecurity.net/effectiveness_of_intel_cet_against_code_reuse_attacks
+  - title: "CET Shadow Stack — The Linux Kernel documentation"
+    url: https://docs.kernel.org/arch/x86/shstk.html
+  - title: "Out Of Control: Overcoming Control-Flow Integrity (Goktas et al., IEEE S&P 2014)"
+    url: https://www.ieee-security.org/TC/SP2014/papers/OutOfControl_c_OvercomingControl-FlowIntegrity.pdf
+status: unverified

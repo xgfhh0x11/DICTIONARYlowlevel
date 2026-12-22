@@ -1,0 +1,17 @@
+title: IOSurface property spray
+slug: iosurface-property-spray
+category: kernel
+platform: xnu
+summary: Bir IOSurface'e s_set_value external method'u üzerinden keyfi-uzunlukta OSData değerleri eklemek, attacker-kontrollü, geri-okunabilir içerikle seçilmiş boyutta kernel kalloc.x allocation'ları spawn eder — iOS/macOS'ta hassas, non-destructive bir heap-grooming ve infoleak primitive.
+prerequisites: [iokit-driver-userclient-exploitation, kalloc-zone-grooming]
+see_also: [ipc-kmsg-spray-ikm-size-corruption, kalloc-type, universal-heap-spray, extra-recipe]
+sources:
+  - title: "Writing an iOS Kernel Exploit from Scratch — chain 3 (Secfault Security)"
+    url: https://secfault-security.com/blog/chain3.html
+  - title: "A survey of recent iOS kernel exploits (Project Zero)"
+    url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+  - title: "Grooming the iOS Kernel Heap (Azeria Labs)"
+    url: https://azeria-labs.com/grooming-the-ios-kernel-heap/
+  - title: "Exception-oriented exploitation on iOS — extra_recipe (Ian Beer, Project Zero)"
+    url: https://projectzero.google/2017/04/exception-oriented-exploitation-on-ios.html
+status: verified

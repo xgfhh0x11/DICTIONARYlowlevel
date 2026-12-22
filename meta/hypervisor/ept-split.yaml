@@ -1,0 +1,22 @@
+title: EPT split (exec view vs read/write view)
+slug: ept-split
+category: hypervisor
+summary: Bir guest page'in execute permission'ını read/write permission'ından ayırıp
+  aynı GPA'nın instruction fetch'i ile data read'ini farklı host frame'lere çözümlemek;
+  stealth hook'ların temeli.
+prerequisites:
+- altp2m-views
+- ept-violation-handling
+see_also:
+- shadow-page-mapping
+- ept-based-stealth-hooking
+- execute-only-ept-page
+- ve-virtualization-exception
+sources:
+- title: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1089.html
+  url: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1089.html
+- title: https://github.com/tklengyel/drakvuf/wiki/Xen-altp2m
+  url: https://github.com/tklengyel/drakvuf/wiki/Xen-altp2m
+- title: https://xenproject.org/2016/04/13/stealthy-monitoring-with-xen-altp2m
+  url: https://xenproject.org/2016/04/13/stealthy-monitoring-with-xen-altp2m
+status: verified

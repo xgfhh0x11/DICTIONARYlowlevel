@@ -1,0 +1,12 @@
+title: "QEMU load_device_tree() heap overflow (deprecated load_image, signed-int path)"
+slug: qemu-load-device-tree-signed-int-heap-overflow
+category: hypervisor
+summary: "QEMU'nun load_device_tree()'sinde bir heap buffer overflow (CVE-2018-20815); primary root cause, host buffer'a okuyan rutinin size almayan deprecated load_image()'ı kullanmasıdır, bu yüzden okuma allocation'a karşı bound'lanmaz; signed-int size hesabı ikincil/katkıda bulunan bir faktördür."
+prerequisites: []
+see_also: [qemu-device-emulation-mmio-pio-callback-memory-corruption, venom]
+sources:
+  - title: "openwall oss-security: CVE-2018-20815 QEMU device_tree heap buffer overflow"
+    url: https://www.openwall.com/lists/oss-security/2019/03/27/1
+  - title: "Red Hat Bugzilla 1693101 (CVE-2018-20815)"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1693101
+status: verified

@@ -1,0 +1,17 @@
+title: nf_tables Flipping Pages double-free (CVE-2024-1086)
+slug: nf-tables-flipping-pages-double-free
+category: kernel
+platform: linux
+summary: nft_verdict_init() pozitif bir drop error kabul ediyor, bu yüzden bir rule'un verdict'i NF_DROP (skb'yi free eder) olarak maskelenip NF_ACCEPT (free edilen skb'yi işlemeye devam eder) olarak geri okunabiliyor — page-level bir cross-cache attack ile root'a yükseltilen bir double-free.
+prerequisites: [page-level-cross-cache-attack, slab-grooming]
+see_also: [nf-tables-double-free-lpe, dirty-pagetable-page-table-data-only-attack, page-uaf, modprobe-path-overwrite, netfilter-nf-tables-hardened-exploitation]
+sources:
+  - title: "Flipping Pages: nf_tables analysis and hardened exploitation (Notselwyn / pwning.tech)"
+    url: https://pwning.tech/nftables/
+  - title: "oss-security — CVE-2024-1086: use-after-free in nft_verdict_init()"
+    url: https://www.openwall.com/lists/oss-security/2024/04/10/22
+  - title: "Notselwyn/CVE-2024-1086 PoC"
+    url: https://github.com/Notselwyn/CVE-2024-1086
+  - title: "Wiz vulnerability database — CVE-2024-1086"
+    url: https://www.wiz.io/vulnerability-database/cve/cve-2024-1086
+status: verified

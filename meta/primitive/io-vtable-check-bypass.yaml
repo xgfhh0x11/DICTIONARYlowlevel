@@ -1,0 +1,16 @@
+title: _IO_vtable_check bypass
+slug: io-vtable-check-bypass
+category: primitive
+summary: Forge edilmiş bir FILE'ın vtable'ını legitimate in-range bir glibc vtable'ına (ya da read-only vtable array'i içindeki misaligned bir slot'a) yönelt — veya range check'in hiç dokunmadığı ikincil bir vtable'ı (_wide_data->_wide_vtable, House of Apple 2) zincirle — ki glibc 2.24+ vtable range check'i geçsin ama bir virtual call yine de yönlendirilsin.
+prerequisites: []
+see_also: [io-str-overflow, io-wfile-jumps, io-file-jumps, fsop-via-io-list-all-io-flush-all-lockp, file-vtable-hijack, house-of-apple-2, house-of-apple-3, house-of-obstack]
+sources:
+  - title: "glibc libio/libioP.h (IO_validate_vtable)"
+    url: https://raw.githubusercontent.com/bminor/glibc/master/libio/libioP.h
+  - title: "Use of IO_FILE Under Glibc 2.24 — CTF Wiki"
+    url: https://ctf-wiki.mahaloz.re/pwn/linux/io_file/exploit-in-libc2.24/
+  - title: "angry-FSROP: Bypassing vtable Check in glibc — kylebot"
+    url: https://blog.kylebot.net/2022/10/22/angry-FSROP/
+  - title: "glibc: Implement libio vtable verification — RH Bugzilla 1372306"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1372306
+status: verified

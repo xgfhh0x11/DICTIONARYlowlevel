@@ -1,0 +1,16 @@
+title: ret2mprotect
+slug: ret2mprotect
+category: primitive
+summary: Attacker-controlled bir bölgeyi readable-writable-executable (RWX) yapmak için mprotect çağıran, sonra oraya yerleştirilen shellcode'a atlayan bir ROP chain; baştan executable bir mapping olmadan NX/DEP'i atlatır.
+prerequisites: [return-oriented-programming, address-leak]
+see_also: [ret2syscall, virtualprotect-mprotect-via-rop, ret2csu, srop-mprotect, w-x-kernel-dep]
+sources:
+  - title: "HackTricks - No-exec / NX"
+    url: https://book.hacktricks.wiki/en/binary-exploitation/common-binary-protections-and-bypasses/no-exec-nx.html
+  - title: "Failing Silently - ROP Exploit: mprotect() and Shellcode"
+    url: https://failingsilently.wordpress.com/2017/12/17/rop-exploit-mprotect-and-shellcode/
+  - title: "Rahul Mishra - Return to mprotect (defeating NX)"
+    url: https://rivian96.github.io/blogs/return-to-mprotect/
+  - title: "B1rby/Pwn-Journey - ret2mprotect"
+    url: https://github.com/B1rby/Pwn-Journey/blob/main/rop/ret2mprotect/ret2mprotect.md
+status: verified

@@ -1,0 +1,11 @@
+title: OOL ports array spray
+slug: ool-ports-array-spray
+category: kernel
+platform: xnu
+summary: Bir out-of-line ports descriptor taşıyan Mach message'lar göndermek, kernel'i ipc_port pointer'lardan oluşan controllable bir array'i kalloc etmeye zorlar; bu, kalloc zone'ları groom etmek, free edilmiş objeleri reallocate etmek ve kernel pointer'larını leak/control etmek için kullanılır.
+prerequisites: [kalloc-zone-grooming, mach-port-use-after-free]
+see_also: [ipc-kmsg-spray-ikm-size-corruption, mach-portal, kernel-task-port, heap-grooming-feng-shui]
+sources:
+  - title: "A survey of recent iOS kernel exploits — Project Zero"
+    url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+status: verified

@@ -1,0 +1,17 @@
+title: "CLKSCREW: Exposing the Perils of Security-Oblivious Energy Management"
+slug: clkscrew-exposing-the-perils-of-security-oblivious-energy
+category: sidechannel
+summary: "Software ile kontrol edilen DVFS, TrustZone hesaplamalarını fault'lamak için güvenli sınırların ötesine itilir; fiziksel erişim olmadan bir AES key çıkarır ve self-signed bir app yükler."
+prerequisites:
+  - fault-probe
+see_also:
+  - voltjockey-breaching-trustzone-by-software-controlled
+  - breaking-samsung-s-arm-trustzone
+  - trust-issues-exploiting-trustzone-tees
+  - plundervolt
+sources:
+  - title: "CLKSCREW: Exposing the Perils of Security-Oblivious Energy Management — USENIX Security 2017"
+    url: https://www.usenix.org/system/files/conference/usenixsecurity17/sec17-tang.pdf
+  - title: "The Morning Paper — CLKSCREW summary"
+    url: https://blog.acolyer.org/2017/09/21/clkscrew-exposing-the-perils-of-security-oblivious-energy-management/
+status: verified

@@ -1,0 +1,12 @@
+title: Ring Interconnect Contention (Lord of the Ring(s))
+slug: ring-interconnect-contention
+category: arch
+summary: CPU'nun on-die ring interconnect'indeki gecikmeleri ölçerek başka bir core'un memory aktivitesini sızdırmak, çünkü ring in-flight trafiği yeni inject edilen trafiğe göre önceliklendirir.
+prerequisites: [set-associative-cache-eviction, cache-eviction-set-construction]
+see_also: [lord-of-the-ring, inclusive-llc-cross-core-eviction, cache-slice-selection-reverse-engineering, tlb-contention-channel, cross-core-prefetcher-channel, memory-bus-contention-covert-channel]
+sources:
+  - title: "Lord of the Ring(s): Side Channel Attacks on the CPU On-Chip Ring Interconnect Are Practical (USENIX Security 2021, arXiv:2103.03443)"
+    url: https://arxiv.org/abs/2103.03443
+  - title: "Lord of the Ring(s) (USENIX presentation page)"
+    url: https://www.usenix.org/conference/usenixsecurity21/presentation/paccagnella
+status: verified

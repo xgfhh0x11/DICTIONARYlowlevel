@@ -1,0 +1,10 @@
+title: One-location hammering
+slug: one-location-hammering
+category: arch
+summary: Tek bir address'e tekrar tekrar erişerek Rowhammer bit flip'leri tetikleme; ikinci bir aggressor yerine memory controller'ın istekli row-close policy'sine dayanır.
+prerequisites: [double-sided-rowhammer]
+see_also: [many-sided-rowhammer, memory-templating, nethammer, rowhammer, single-sided-rowhammer]
+sources:
+  - title: "Another Flip in the Wall of Rowhammer Defenses (Gruss et al., IEEE S&P 2018, arXiv:1710.00551)"
+    url: https://arxiv.org/abs/1710.00551
+status: verified

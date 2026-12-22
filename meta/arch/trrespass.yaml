@@ -1,0 +1,20 @@
+title: TRRespass
+slug: trrespass
+category: arch
+summary: Aynı anda birçok aggressor row'u hammer'layarak in-DRAM Target Row Refresh'i boğ; böylece track edilmeyen aggressor'lar "Rowhammer-proof" DDR4 üzerinde hâlâ bit flip'ler.
+prerequisites:
+  - rowhammer
+  - many-sided-rowhammer
+  - dram-bank-row-addressing-reverse-engineering
+see_also:
+  - blacksmith
+  - zenhammer
+  - eccploit
+sources:
+  - title: "TRRespass: Exploiting the Many Sides of Target Row Refresh (IEEE S&P 2020)"
+    url: https://download.vusec.net/papers/trrespass_sp20.pdf
+  - title: "TRRespass project page (VUSec)"
+    url: https://www.vusec.net/projects/trrespass/
+  - title: "TRRespass repository (GitHub)"
+    url: https://github.com/vusec/trrespass
+status: verified

@@ -1,15 +1,19 @@
 title: KPTI (Kernel Page-Table Isolation)
 slug: kpti
 category: mitigation
-summary: Give userspace a separate, nearly-kernel-free page table so the kernel's memory isn't mapped
-  while running in user mode — the production mitigation for Meltdown.
-prerequisites: []
+summary: >-
+  Userspace'e ayrı, neredeyse kernel'siz bir page table ver, böylece user mode'dayken
+  kernel'in belleği map'lenmez — Meltdown için production mitigation'ı.
+prerequisites:
+  - flush-reload
 see_also:
-- kva-shadow
-- l1d-cache-flush
+  - ret2dir
+  - kva-shadow
+  - l1d-cache-flush
+  - meltdown-us
 sources:
-- title: 'Linux kernel docs: Page Table Isolation (PTI)'
-  url: https://docs.kernel.org/arch/x86/pti.html
-- title: 'LWN: The current state of kernel page-table isolation'
-  url: https://lwn.net/Articles/741878/
+  - title: "Linux kernel docs: Page Table Isolation (PTI)"
+    url: https://docs.kernel.org/arch/x86/pti.html
+  - title: "LWN: The current state of kernel page-table isolation"
+    url: https://lwn.net/Articles/741878/
 status: verified

@@ -1,0 +1,12 @@
+title: "Hyper-V NT Kernel Integration VSP use-after-free EoP, exploited (CVE-2025-21334 / CVE-2025-21335)"
+slug: hyper-v-nt-kernel-integration-vsp-use-after-free-eop
+category: hypervisor
+summary: "Local low-privileged bir process, SYSTEM privilege'leriyle kod çalıştırmak için Hyper-V NT Kernel Integration VSP'deki (vkrnlintvsp.sys) bir use-after-free'i suistimal eder; in the wild exploit edildi ve CISA KEV'de. Bu not ikiz UAF'ler CVE-2025-21334 ve CVE-2025-21335'i birlikte ele alır; CVE-2025-21333 overflow kardeşi (ayrı not)."
+prerequisites: [use-after-free]
+see_also: [hyper-v-eop, hyper-v-elevation-of-privilege, hyper-v-memory-handling-eop, use-after-free, hyper-v-nt-kernel-integration-vsp-heap-overflow-eop]
+sources:
+  - {title: "MSRC — CVE-2025-21334 Windows Hyper-V NT Kernel Integration VSP Elevation of Privilege Vulnerability", url: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21334"}
+  - {title: "MSRC — CVE-2025-21335 Windows Hyper-V NT Kernel Integration VSP Elevation of Privilege Vulnerability", url: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21335"}
+  - {title: "Help Net Security — Microsoft fixes actively exploited Windows Hyper-V zero-day flaws", url: "https://www.helpnetsecurity.com/2025/01/14/january-2025-patch-tuesday-microsoft-hyper-v-zero-day-cve-2025-21333-cve-2025-21334-cve-2025-21335/"}
+  - {title: "SentinelOne — CVE-2025-21334", url: "https://www.sentinelone.com/vulnerability-database/cve-2025-21334/"}
+status: verified

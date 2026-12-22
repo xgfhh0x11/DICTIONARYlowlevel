@@ -1,0 +1,12 @@
+title: Global/BSS buffer overflow
+slug: global-bss-buffer-overflow
+category: primitive
+summary: .data/.bss içindeki bir global ya da static buffer'ın ötesine out-of-bounds write yaparak komşu global state'i corrupt etme.
+prerequisites: []
+see_also: [out-of-bounds-write, heap-buffer-overflow, stack-buffer-overflow, off-by-one-error]
+sources:
+  - title: "Error: global-buffer-overflow (Microsoft Learn)"
+    url: https://learn.microsoft.com/en-us/cpp/sanitizers/error-global-buffer-overflow?view=msvc-170
+  - title: "CWE-787: Out-of-bounds Write"
+    url: https://cwe.mitre.org/data/definitions/787.html
+status: verified

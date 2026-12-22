@@ -1,0 +1,12 @@
+title: House of Botcake
+slug: house-of-botcake
+category: primitive
+summary: Bir chunk'ı unsorted bin üzerinden yönlendirerek tcache'in double-free guard'ını bypass etmek ve overlapping chunk'lar üretmek.
+prerequisites: [double-free, tcache-key-bypass]
+see_also: [tcache-dup, tcache-poisoning, overlapping-chunks, safe-linking-bypass, ptmalloc-consolidation-abuse]
+sources:
+  - title: "how2heap/glibc_2.35/house_of_botcake.c — shellphish/how2heap"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.35/house_of_botcake.c
+  - title: "shellphish/how2heap (README technique list)"
+    url: https://github.com/shellphish/how2heap
+status: verified

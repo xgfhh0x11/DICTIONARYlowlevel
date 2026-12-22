@@ -1,0 +1,17 @@
+title: Linux KVM nested SVM virt_ext intercept bypass (CVE-2021-3656)
+slug: linux-kvm-nested-svm-virt-ext-intercept-bypass
+category: hypervisor
+summary: "KVM nested-SVM, L1-supplied virt_ext VMCB field'ını filtrelenmemiş inherit eder (CVE-2021-3656) ve malicious bir L1'in L2 için VMLOAD/VMSAVE intercept'lerini ve VLS'i disable etmesine ve host-physical memory'ye ulaşmasına izin verir."
+prerequisites:
+  - nested-virtualization
+  - l2-to-l1-escape
+see_also:
+  - linux-kvm-nested-svm-int-ctl-avic-bypass
+  - kvm-nested-svm-nested-svm-vmrun-host-msr-control
+  - msr-bitmap-interception
+sources:
+  - title: "oss-security — [CVE-2021-3653, CVE-2021-3656] SVM nested virtualization issues in KVM"
+    url: https://www.openwall.com/lists/oss-security/2021/08/16/1
+  - title: "Red Hat Bugzilla 1983988 — CVE-2021-3656 (VMLOAD/VMSAVE)"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1983988
+status: verified

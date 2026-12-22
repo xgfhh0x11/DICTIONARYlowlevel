@@ -1,0 +1,11 @@
+title: Hyper-V race-condition DoS (CVE-2022-22713)
+slug: hyper-v-race-condition-dos
+category: hypervisor
+summary: Local authenticated bir kullanıcı, Windows Hyper-V hypervisor'ının bir shared resource handling'ine karşı bir timing race kazanır, virtualization stack'i istikrarsızlaştırır ve virtual machine'lerine hizmeti reddeder (CVE-2022-22713).
+prerequisites: [race-condition]
+see_also: [hyper-v-guest-to-host-dos, hyper-v-vmbus-ring-buffer-persistent-dos, race-condition]
+sources:
+  - {title: "MSRC — CVE-2022-22713 Windows Hyper-V Denial of Service Vulnerability", url: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-22713"}
+  - {title: "Rapid7 — CVE-2022-22713", url: "https://www.rapid7.com/db/vulnerabilities/msft-cve-2022-22713/"}
+  - {title: "cybersecurity-help.cz — SB2022051040 (CVE-2022-22713)", url: "https://www.cybersecurity-help.cz/vdb/SB2022051040"}
+status: verified

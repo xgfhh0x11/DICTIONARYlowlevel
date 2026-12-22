@@ -1,0 +1,10 @@
+title: House of Husk
+slug: house-of-husk
+category: primitive
+summary: glibc printf'in __printf_function_table / __printf_arginfo_table dispatch'ini hijack et ki seçilen bir format specifier bir attacker function pointer'ı çağırsın.
+prerequisites: [large-bin-attack, unsorted-bin-attack, address-leak]
+see_also: [house-of-fun, large-bin-attack, function-pointer-overwrite, file-stream-oriented-programming, arbitrary-write-primitive, unsorted-bin-attack]
+sources:
+  - {title: "House of Husk — In Depth Explanation (Maxwell Dulin)", url: "https://maxwelldulin.com/BlogPost?post=3107454976"}
+  - {title: "House of Husk — Axura", url: "https://4xura.com/binex/house-of-husk/"}
+status: verified

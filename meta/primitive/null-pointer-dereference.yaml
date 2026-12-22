@@ -1,0 +1,12 @@
+title: NULL pointer dereference
+slug: null-pointer-dereference
+category: primitive
+summary: Geçerli olması beklenen ama NULL'a eşit bir pointer'ı dereference etmek, normalde process'i crash eder — ve adres 0 map'lenebilir olduğunda code execution'a escalate olur.
+prerequisites: []
+see_also: [null-page-mapping, dangling-pointer, use-after-free]
+sources:
+  - title: "CWE-476: NULL Pointer Dereference (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/476.html
+  - title: "OWASP — Null Dereference"
+    url: https://owasp.org/www-community/vulnerabilities/Null_Dereference
+status: verified

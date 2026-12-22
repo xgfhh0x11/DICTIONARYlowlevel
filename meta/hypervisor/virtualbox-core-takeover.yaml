@@ -1,0 +1,13 @@
+title: VirtualBox Core takeover (CVE-2023-22099)
+slug: virtualbox-core-takeover
+category: hypervisor
+summary: Lokal, yüksek ayrıcalıklı bir guest, bir VirtualBox Core açığını exploit ederek VirtualBox'ı ele geçirebilir (host tarafında compromise), ayrıca DoS ve yetkisiz veri okuma/değiştirme yapabilir.
+prerequisites: []
+see_also:
+  - virtualbox-core-escape
+  - virtualbox-core-privilege-escalation
+  - virtualbox-core-rdp-guest-to-host-escape
+sources:
+  - title: NVD — CVE-2023-22099
+    url: https://nvd.nist.gov/vuln/detail/CVE-2023-22099
+status: verified

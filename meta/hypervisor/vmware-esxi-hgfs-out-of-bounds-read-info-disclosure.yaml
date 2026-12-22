@@ -1,0 +1,10 @@
+title: "VMware ESXi HGFS out-of-bounds read info disclosure (CVE-2025-22226)"
+slug: vmware-esxi-hgfs-out-of-bounds-read-info-disclosure
+category: hypervisor
+summary: Host-Guest File System (HGFS)'teki bir out-of-bounds read, VM admin ayrıcalıklı bir guest'in host vmx process belleğini sızdırmasına izin verir — vahşi doğadaki ESXicape zincirinin info-disclosure aşaması (VMSA-2025-0004).
+prerequisites: [info-leak-pointer-leak-aslr-bypass]
+see_also: [vmware-esxi-vmci-heap-overflow-toctou-escape, vmware-esxi-arbitrary-kernel-write-sandbox-escape, double-fetch-shared-memory-ring-toctou-from-guest-memory]
+sources:
+  - {title: "VMSA-2025-0004 (Broadcom support portal)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/25390"}
+  - {title: "Tenable: CVE-2025-22224/22225/22226 zero-days in VMware ESXi, Workstation and Fusion", url: "https://www.tenable.com/blog/cve-2025-22224-cve-2025-22225-cve-2025-22226-zero-day-vulnerabilities-in-vmware-esxi"}
+status: verified

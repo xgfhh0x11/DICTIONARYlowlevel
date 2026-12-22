@@ -1,0 +1,22 @@
+title: QEMU USB EHCI MMIO-overlap UAF (CVE-2021-3750)
+slug: qemu-usb-ehci-mmio-overlap-uaf
+category: hypervisor
+summary: Emüle EHCI USB controller, bir transfer buffer'ının kendi MMIO register region'ıyla örtüşüp örtüşmediğini doğrulamaz ve host process'inde bir DMA-reentrancy use-after-free'ye izin verir.
+prerequisites: []
+see_also:
+  - use-after-free
+  - qemu-usb-uas-stream-number-oob-write
+  - qemu-usb-ehci-reachable-assertion-dma-map-failure-dos
+  - qemu-e1000e-dma-reentrancy-use-after-free
+  - qemu-address-space-map-dma-reentrancy-reentry-into-device
+  - qemu-virtio-dma-reentrancy-double-free
+sources:
+  - title: Red Hat Bugzilla 1999073 — CVE-2021-3750
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1999073
+  - title: GitHub Advisory GHSA-2v3x-7c37-r5r2 — CVE-2021-3750 (fixed in QEMU 7.0.0)
+    url: https://github.com/advisories/GHSA-2v3x-7c37-r5r2
+  - title: Oracle Linux — CVE-2021-3750
+    url: https://linux.oracle.com/cve/CVE-2021-3750.html
+  - title: Red Hat Bugzilla 2203387 — CVE-2023-2680 (incomplete fix for CVE-2021-3750)
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=2203387
+status: verified

@@ -1,15 +1,13 @@
 title: Code Integrity Guard / signed-only DLL loading
 slug: code-integrity-guard-signed-only-dll-loading
 category: mitigation
-summary: 'The signature-policy facet of CIG: a process can require Microsoft-signed-only (optionally Store-signed)
-  DLLs, blocking unsigned module loads.'
+summary: CIG'in signature-policy yönü; bir process yalnızca Microsoft-signed (isteğe bağlı Store-signed) DLL'ler isteyebilir ve unsigned module load'larını block eder.
 prerequisites: []
-see_also:
-- windows-code-integrity-guard
+see_also: [windows-code-integrity-guard]
 sources:
-- title: Exploit protection reference (Microsoft Learn)
-  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
-- title: Mitigating arbitrary native code execution in Microsoft Edge
-  url: https://blogs.windows.com/msedgedev/2017/02/23/mitigating-arbitrary-native-code-execution/
+  - title: Exploit protection reference (Microsoft Learn)
+    url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+  - title: Mitigating arbitrary native code execution in Microsoft Edge
+    url: https://blogs.windows.com/msedgedev/2017/02/23/mitigating-arbitrary-native-code-execution/
 status: verified
 alias_of: windows-code-integrity-guard

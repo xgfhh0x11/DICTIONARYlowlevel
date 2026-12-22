@@ -1,0 +1,12 @@
+title: one_gadget
+slug: one-gadget
+category: primitive
+summary: Doğru register/memory constraint'leri zaten sağlanmış halde ulaşıldığında execve("/bin/sh", NULL, NULL) doğuran tek bir libc adresi — david942j'nin one_gadget aracı tarafından otomatik bulunur.
+prerequisites: [function-pointer-overwrite, got-overwrite]
+see_also: [ret2libc, setcontext-magic-gadget-pivot, address-leak, function-pointer-overwrite]
+sources:
+  - title: "david942j/one_gadget — GitHub"
+    url: https://github.com/david942j/one_gadget
+  - title: "The one-gadget in glibc — david942j's blog"
+    url: https://david942j.blogspot.com/2017/02/project-one-gadget-in-glibc.html
+status: verified

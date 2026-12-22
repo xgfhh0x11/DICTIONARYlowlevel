@@ -1,0 +1,18 @@
+title: "Inception / SRSO (CVE-2023-20569)"
+slug: inception-srso
+category: sidechannel
+summary: >-
+  Speculative Return Stack Overflow: phantom speculation'ı Training in Transient
+  Execution ile birleştirerek AMD Zen'in return predictor'ını overflow et ve bir
+  victim ret'in speculative hedefini ele geçir; tüm önceki Spectre-v2
+  savunmalarına rağmen keyfi kernel memory'yi sızdır.
+prerequisites: [flush-reload, rsb-poisoning, spectre-rsb]
+see_also: [inception, retbleed, branch-history-injection, phantom-speculation, srso-mitigation]
+sources:
+  - title: "Inception: how a simple XOR can cause a Microarchitectural Stack Overflow (ETH Zurich COMSEC)"
+    url: https://comsec.ethz.ch/research/microarch/inception/
+  - title: "Speculative Return Stack Overflow (SRSO) — The Linux Kernel documentation"
+    url: https://docs.kernel.org/admin-guide/hw-vuln/srso.html
+  - title: "Return Address Security Bulletin (AMD-SB-7005)"
+    url: https://www.amd.com/en/resources/product-security/bulletin/amd-sb-7005.html
+status: verified

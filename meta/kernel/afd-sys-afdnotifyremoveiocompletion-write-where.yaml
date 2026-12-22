@@ -1,0 +1,12 @@
+title: "AFD.sys AfdNotifyRemoveIoCompletion write-where (CVE-2023-21768)"
+slug: afd-sys-afdnotifyremoveiocompletion-write-where
+category: kernel
+platform: windows
+summary: afd!AfdNotifyRemoveIoCompletion'da eksik bir ProbeForWrite, user-mode bir caller'ın driver'ın yazacağı bir kernel pointer'ı geçmesine izin verir; bu da I/O Ring primitive'i üzerinden tam read/write'a yükseltilen constrained bir arbitrary write verir.
+prerequisites: []
+see_also: [commit-creds, afd-sys-arbitrary-pointer-deref-r-w, i-o-ring-regbuffers-arbitrary-r-w-primitive]
+sources:
+  - {title: "NVD: CVE-2023-21768", url: "https://nvd.nist.gov/vuln/detail/CVE-2023-21768"}
+  - {title: "Gabriel Landau — Pwning afd.sys (CVE-2023-21768)", url: "https://cra.sh/public_html/strlcpy3/cve-2023-21768-pwning-windows-ancillary-function-driver-for-winsock-afdsys"}
+  - {title: "ghidriff — Diffing afd.sys / CVE-2023-21768", url: "https://clearbluejar.github.io/ghidriff/docs/guides/Diffing%20afd.sys%20-%20CVE-2023-21768/"}
+status: verified

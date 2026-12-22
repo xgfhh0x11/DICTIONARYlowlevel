@@ -1,0 +1,12 @@
+title: Segment Heap
+slug: segment-heap
+category: primitive
+summary: Modern Windows 10+ native heap'i (birçok system/Store/Edge process'i için default, win32 app'leri için opt-in); bir page-range tree üzerine LFH, Variable Size ve backend allocator'larından inşa edilmiştir.
+prerequisites: [nt-heap]
+see_also: [segment-heap-exploitation, segment-heap-vs-subsegment-grooming, low-fragmentation-heap, heap-grooming-feng-shui]
+sources:
+  - title: "Windows 10 Segment Heap Internals (white paper, PDF) — Mark Vincent Yason, Black Hat USA 2016"
+    url: https://blackhat.com/docs/us-16/materials/us-16-Yason-Windows-10-Segment-Heap-Internals-wp.pdf
+  - title: "Windows 10 Segment Heap Internals — Black Hat USA 2016 (session listing)"
+    url: https://infocondb.org/con/black-hat/black-hat-usa-2016/windows-10-segment-heap-internals
+status: verified

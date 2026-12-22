@@ -1,0 +1,14 @@
+title: FSOP via _IO_list_all / _IO_flush_all_lockp
+slug: fsop-via-io-list-all-io-flush-all-lockp
+category: primitive
+summary: "exit/abort sırasında glibc, _IO_flush_all_lockp içinde _IO_list_all stream chain'ini dolaşır ve her FILE'ın vtable'ı üzerinden _IO_OVERFLOW çağırır; _IO_list_all'ı sahte bir FILE'a overwrite etmek kontrollü bir vtable call sürer."
+prerequisites: [file-stream-oriented-programming, arbitrary-write-primitive]
+see_also: [file-vtable-hijack, io-vtable-check-bypass, house-of-orange, house-of-apple, unsorted-bin-attack]
+sources:
+  - title: "FSOP — CTF Wiki"
+    url: https://ctf-wiki.mahaloz.re/pwn/linux/io_file/fsop/
+  - title: "glibc genops.c (_IO_flush_all_lockp) — Bootlin"
+    url: https://elixir.bootlin.com/glibc/glibc-2.35/source/libio/genops.c
+  - title: "how2heap — house_of_orange.c"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.23/house_of_orange.c
+status: verified

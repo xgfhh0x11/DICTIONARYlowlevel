@@ -1,0 +1,17 @@
+title: Intra-mode Branch Target Injection
+slug: intra-mode-branch-target-injection
+category: sidechannel
+summary: >-
+  Spectre-v2'nin same-mode (örn. user->user veya kernel->kernel) varyantı: bir
+  indirect branch, aynı privilege domain'indeki başka bir indirect branch
+  tarafından eğitilmiş alias'lanan bir predictor entry'sine mispredict eder.
+prerequisites: [flush-reload]
+see_also: [branch-history-injection, spectre-btb, branch-target-buffer-poisoning, indirect-branch-predictor-barrier-bypass, retbleed]
+sources:
+  - title: "Branch History Injection and Intra-mode Branch Target Injection (Intel software security guidance)"
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/branch-history-injection.html
+  - title: "Branch History Injection (BHI / Spectre-BHB) — VUSec"
+    url: https://www.vusec.net/projects/bhi-spectre-bhb/
+  - title: "Branch History Injection paper (USENIX Security 2022, Barberis et al.)"
+    url: https://www.usenix.org/conference/usenixsecurity22/presentation/barberis
+status: verified

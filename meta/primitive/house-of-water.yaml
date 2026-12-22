@@ -1,0 +1,12 @@
+title: House of Water
+slug: house-of-water
+category: primitive
+summary: Heap üzerindeki tcache_perthread_struct'ın üstünde sahte bir chunk forge edip onu geri alarak tüm tcache count'ları/entry'leri (safe-linking ile korunmayan) kontrol et ve leakless bir arbitrary-allocation yolu aç.
+prerequisites: [tcache-poisoning, safe-linking-bypass]
+see_also: [tcache-metadata-poisoning, tcache-poisoning, house-of-apple, io-2-1-stdout-leak, file-stream-oriented-programming]
+sources:
+  - title: "corgi.rip — Leakless Heap Exploitation: The House of Water"
+    url: https://corgi.rip/posts/leakless_heap_1/
+  - title: "Axura — House of Water"
+    url: https://4xura.com/pwn/house-of-water/
+status: verified

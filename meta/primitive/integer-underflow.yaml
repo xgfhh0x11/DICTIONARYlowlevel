@@ -1,0 +1,18 @@
+title: Integer underflow
+slug: integer-underflow
+category: primitive
+summary: >-
+  Bir tipin minimum temsil edilebilir değerinin altına çıkacak şekilde çıkarma
+  yapmak, sonucu negatife gitmek yerine büyük bir pozitif (ya da başka türlü
+  yanlış) değere wrap eder.
+prerequisites: []
+see_also:
+  - integer-overflow-wraparound
+  - integer-overflow-to-buffer-overflow
+  - out-of-bounds-write
+sources:
+  - title: "CWE-191: Integer Underflow (Wrap or Wraparound)"
+    url: https://cwe.mitre.org/data/definitions/191.html
+  - title: "CERT C INT30-C: Ensure that unsigned integer operations do not wrap"
+    url: https://cmu-sei.github.io/secure-coding-standards/sei-cert-c-coding-standard/rules/integers-int/int30-c
+status: verified

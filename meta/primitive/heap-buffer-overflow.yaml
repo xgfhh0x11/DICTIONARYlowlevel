@@ -1,0 +1,10 @@
+title: Heap buffer overflow
+slug: heap-buffer-overflow
+category: primitive
+summary: Heap'te allocate edilmiş bir buffer'ın ötesine yazarak komşu heap data'sını, allocator metadata'sını veya komşu object'leri corrupt etme.
+prerequisites: []
+see_also: [out-of-bounds-write, heap-grooming-feng-shui, overlapping-chunks, house-of-force, function-pointer-overwrite, unsafe-unlink]
+sources:
+  - title: "CWE-122: Heap-based Buffer Overflow"
+    url: https://cwe.mitre.org/data/definitions/122.html
+status: verified

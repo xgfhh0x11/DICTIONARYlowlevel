@@ -1,0 +1,25 @@
+title: FAULT+PROBE
+slug: fault-probe
+category: arch
+summary: >-
+  Yön kontrollü bit flip'leri kurbanın secret'ına bir probe olarak kullanan,
+  integrity'yi bozmak yerine bit değerlerini davranışsal yan etkilerden okuyan,
+  Rowhammer tabanlı genel amaçlı bir bit-recovery saldırısı.
+prerequisites:
+  - rowhammer
+  - memory-templating
+  - double-sided-rowhammer
+see_also:
+  - leapfrog
+  - rambleed
+  - eccploit
+  - hammerscope
+  - spyhammer
+sources:
+  - title: "FAULT+PROBE: A Generic Rowhammer-based Bit Recovery Attack (arXiv 2406.06943)"
+    url: "https://arxiv.org/abs/2406.06943"
+  - title: "FAULT+PROBE (ACM AsiaCCS 2025)"
+    url: "https://dl.acm.org/doi/10.1145/3708821.3733868"
+  - title: "NVD — CVE-2024-5288 (wolfSSL ECDSA key disclosure via FAULT+PROBE, fixed in 5.7.2)"
+    url: "https://nvd.nist.gov/vuln/detail/CVE-2024-5288"
+status: verified

@@ -1,0 +1,12 @@
+title: /proc/pid/syscall info disclosure (CVE-2020-28588)
+slug: proc-pid-syscall-info-disclosure
+category: kernel
+platform: linux
+summary: proc_pid_syscall() içindeki 32-bit bir type-conversion bug'ı, /proc/<pid>/syscall üzerinden ~24 byte initialize edilmemiş kernel stack sızdırır; bir KASLR bypass için kullanılabilir.
+prerequisites: []
+see_also: [information-leak-memory-disclosure, stack-infoleak-to-kernel-pointer-leak, proc-kallsyms-symbol-address-leak]
+sources:
+  - {title: "TALOS-2020-1211 Linux Kernel /proc/pid/syscall information disclosure", url: "https://talosintelligence.com/vulnerability_reports/TALOS-2020-1211"}
+  - {title: "CVE-2020-28588 (cvedetails)", url: "https://www.cvedetails.com/cve/CVE-2020-28588/"}
+  - {title: "Ubuntu security tracker CVE-2020-28588", url: "https://ubuntu.com/security/CVE-2020-28588"}
+status: verified

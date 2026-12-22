@@ -1,0 +1,12 @@
+title: Straight-Line Speculation (SLS)
+slug: straight-line-speculation
+category: sidechannel
+summary: Bir Arm core, unconditional bir control-flow değişikliğinin (RET/BR/BLR/ERET) linear olarak ardından gelen instruction'ları speculative olarak çalıştırabilir; orada bir Spectre revelation gadget'ı bulunursa secret'lar cache timing üzerinden leak eder. Arm CVE-2020-13844 atadı.
+prerequisites: [spectre]
+see_also: [spectre, spectre-variant-1-on-arm, spectre-variant-2-on-arm, retpoline, flush-reload]
+sources:
+  - title: "Arm Whitepaper: Straight-line Speculation, v1.0 (June 2020)"
+    url: https://developer.arm.com/-/media/Arm%20Developer%20Community/PDF/Security%20Update%2008%20June%202020/Straight-line_Speculation-v1.0.pdf
+  - title: "CVE-2020-13844 (Ubuntu Security tracker)"
+    url: https://people.canonical.com/~ubuntu-security/cve/CVE-2020-13844
+status: verified

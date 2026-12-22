@@ -1,0 +1,14 @@
+title: Chaos (CVE-2019-6225)
+slug: chaos
+category: kernel
+platform: xnu
+summary: XNU task_swap_mach_voucher()'in MIG reference-counting ihlalini kötüye kullanarak canlı bir ipc_voucher'ı free eden ve tfp0 inşa eden iOS 12 exploit'i.
+prerequisites: []
+see_also: [voucher-swap]
+sources:
+  - title: "voucher_swap: Exploiting MIG reference counting in iOS 12 — Project Zero (Brandon Azad)"
+    url: https://projectzero.google/2019/01/voucherswap-exploiting-mig-reference.html
+  - title: "S0rryMyBad/poc.voucherSwap — task_swap_mach_voucher() does not respect MIG semantics leading to UAF"
+    url: https://github.com/S0rryMyBad/poc.voucherSwap
+status: verified
+alias_of: voucher-swap

@@ -1,0 +1,11 @@
+title: PhysPuppet (CVE-2023-23536)
+slug: physpuppet
+category: kernel
+platform: xnu
+summary: mach_memory_object_memory_entry_64()'teki page-aligned olmayan bir named-entry size'ı, VM map'i page table'larla desenkronize eder ve freed physical page'lerde dangling R/W PTE'ler bırakır — Apple platformlarında bir physical use-after-free (PUAF).
+prerequisites: [puaf-primitive]
+see_also: [puaf-primitive, landa, kernel-task-port, mach-port-use-after-free, iosurface-property-spray]
+sources:
+  - title: "felix-pb, kfd: PhysPuppet writeup"
+    url: https://github.com/felix-pb/kfd/blob/main/writeups/physpuppet.md
+status: verified

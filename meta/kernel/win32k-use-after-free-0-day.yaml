@@ -1,0 +1,11 @@
+title: Win32k use-after-free 0-day (CVE-2025-24983)
+slug: win32k-use-after-free-0-day
+category: kernel
+platform: windows
+summary: win32k içinde bir W32PROCESS yapısının gerektiğinden bir kez fazla dereference edildiği, race condition'a bağlı bir use-after-free; 2023'ten beri PipeMagic backdoor'u üzerinden in-the-wild exploit edildi ve Mart 2025'te patch'lendi.
+prerequisites: [eprocess-token-stealing]
+see_also: [access-token-theft-via-arbitrary-kernel-r-w, eprocess-token-stealing, smash-the-ref-win32k-reference-count-bug-class, win32k-race-condition-exploitation]
+sources:
+  - {title: "2-year-old Windows kernel 0-day exploited in the wild (Cyber Security News)", url: "https://cybersecuritynews.com/microsoft-2-year-old-windows-kernel-0-day/"}
+  - {title: "ESET Research disclosure thread", url: "https://infosec.exchange/@ESETresearch/114148213672762050"}
+status: verified

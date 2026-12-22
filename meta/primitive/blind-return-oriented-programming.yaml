@@ -1,0 +1,14 @@
+title: Blind Return-Oriented Programming (BROP)
+slug: blind-return-oriented-programming
+category: primitive
+summary: Crash sonrası yeniden başlayan bir servisteki stack overflow'u uzaktan exploit et; crash-vs-hang'i bir oracle olarak kullanarak secret'ları leak'le ve binary olmadan ROP gadget'larını bul.
+prerequisites: [stack-buffer-overflow, return-oriented-programming]
+see_also: [ret2csu, address-leak, ret2libc, stack-buffer-overflow, memory-leak-oracle, stack-reading, byte-by-byte-canary-brute-force]
+sources:
+  - title: Hacking Blind (Bittau et al., IEEE S&P 2014) - PDF
+    url: https://www.scs.stanford.edu/brop/bittau-brop.pdf
+  - title: Blind Return Oriented Programming (BROP) - Stanford SCS
+    url: https://www.scs.stanford.edu/brop/
+  - title: Blind Return Oriented Programming - NCC Group
+    url: https://www.nccgroup.com/us/research-blog/blind-return-oriented-programming/
+status: verified

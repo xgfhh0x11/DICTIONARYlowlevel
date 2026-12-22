@@ -1,0 +1,20 @@
+title: Template Attack
+slug: template-attack
+category: sidechannel
+summary: >-
+  Per-hypothesis multivariate-Gaussian noise model'leri kurmak için tamamen
+  kontrol edilen bir clone device'ı profile et, sonra tek bir victim trace'ini
+  maximum likelihood ile sınıflandır — Gaussian noise model'i altında Bayes-optimal bir
+  classifier (DPA/CPA'nın gerektirdiği çok sayıda trace yerine bir tane bile yeterli olabilir).
+prerequisites: []
+see_also:
+  - differential-power-analysis
+  - correlation-power-analysis
+  - simple-power-analysis
+  - cache-template-attack
+sources:
+  - title: "Template Attacks (Chari, Rao, Rohatgi — CHES 2002, LNCS 2535)"
+    url: https://link.springer.com/chapter/10.1007/3-540-36400-5_3
+  - title: "Template Attacks — author PDF (CHES 2002)"
+    url: "https://secalgo.telecom-paristech.fr/Biblio%20-%20Mod%C3%A9lisation%20de%20la%20fuite%20physique?action=AttachFile&do=get&target=%5BCRR02%5D+2002+-+CHES+-+Template+Attacks.pdf"
+status: verified

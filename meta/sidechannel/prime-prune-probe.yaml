@@ -1,0 +1,16 @@
+title: Prime+Prune+Probe
+slug: prime-prune-probe
+category: sidechannel
+summary: >-
+  Randomized cache'ler için üç fazlı bir Prime+Probe varyantı: priming'den sonra
+  bir prune fazı attacker'ın self-eviction'larını ayıklar, böylece hayatta kalan
+  line'lar stabil, contention'a hazır bir set oluşturur — ScatterCache/CEASER-S
+  savunmalarını alt eder.
+prerequisites: [prime-probe, cache-eviction-set-construction, set-associative-cache-eviction]
+see_also: [scattercache, ceaser-randomized-cache, ceaser-s-skewed-randomized-cache, ctpp-eviction-set-search, prime-scope, prime-abort]
+sources:
+  - title: "Systematic Analysis of Randomization-based Protected Cache Architectures (Purnal, Giner, Gruss, Verbauwhede — IEEE S&P 2021)"
+    url: https://antoonpurnal.github.io/files/pdf/SystematicAnalysis.pdf
+  - title: "Advanced profiling for probabilistic Prime+Probe attacks and covert channels in ScatterCache (Purnal, Verbauwhede, 2019)"
+    url: https://arxiv.org/abs/1908.03383
+status: verified

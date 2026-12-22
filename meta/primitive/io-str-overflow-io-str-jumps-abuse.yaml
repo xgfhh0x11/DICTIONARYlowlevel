@@ -1,0 +1,12 @@
+title: _IO_str_overflow / _IO_str_jumps abuse
+slug: io-str-overflow-io-str-jumps-abuse
+category: primitive
+summary: Forge edilmiş bir FILE'ın vtable'ını legitimate in-range _IO_str_jumps'a çevir ki bir flush'ın ulaştığı slot attacker-controlled bir call gerçekleştirsin.
+prerequisites: [io-vtable-check-bypass, io-str-overflow]
+see_also: [io-str-overflow, io-wfile-jumps, io-vtable-check-bypass, fsop-via-io-list-all-io-flush-all-lockp]
+sources:
+  - title: "glibc libio/strops.c (_IO_str_jumps, _IO_str_overflow, _IO_str_finish)"
+    url: https://elixir.bootlin.com/glibc/latest/source/libio/strops.c
+  - title: "angry-FSROP: Bypassing vtable Check in glibc — kylebot"
+    url: https://blog.kylebot.net/2022/10/22/angry-FSROP/
+status: verified

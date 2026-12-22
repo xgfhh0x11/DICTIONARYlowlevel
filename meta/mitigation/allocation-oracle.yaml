@@ -1,0 +1,18 @@
+title: "Allocation Oracle (Information Hiding Entropy Reduction)"
+slug: allocation-oracle
+category: mitigation
+summary: >-
+  Memory okumadan information-hiding/ASLR'ı yen: address space'i allocation
+  request'leriyle probe et ve gizli region'ın nerede olduğuna dair bir oracle olarak
+  success/failure'ı kullan.
+prerequisites:
+  - address-space-layout-randomization
+see_also:
+  - info-leak-pointer-leak-aslr-bypass
+  - code-pointer-integrity
+  - anc
+  - safestack
+sources:
+  - title: "Poking Holes in Information Hiding (USENIX Security 2016)"
+    url: https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_oikonomopoulos.pdf
+status: verified

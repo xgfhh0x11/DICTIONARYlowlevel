@@ -1,0 +1,15 @@
+title: Refcount overflow use-after-free
+slug: refcount-overflow-use-after-free
+category: kernel
+platform: linux
+summary: 32-bit'lik bir reference counter'ı 2^32'yi aşıp sıfıra doğru wrap edene kadar tekrar tekrar increment et, böylece daha sonraki meşru bir put, canlı reference'lar dururken objeyi free eder ve bir use-after-free verir (CVE-2016-0728).
+prerequisites: [page-uaf, slab-grooming]
+see_also: [refcount-imbalance-uaf, cross-cache-attack, arbitrary-call-via-uaf, kernel-function-pointer-overwrite, commit-creds, reference-count-overflow-underflow]
+sources:
+  - title: "Two approaches to reference count hardening (LWN)"
+    url: https://lwn.net/Articles/693038/
+  - title: "CVE-2016-0728 (CVE Details)"
+    url: https://www.cvedetails.com/cve/CVE-2016-0728/
+  - title: "Linux Kernel 4.4.1 - REFCOUNT Overflow Use-After-Free in Keyrings LPE (Exploit-DB 39277)"
+    url: https://www.exploit-db.com/exploits/39277
+status: verified

@@ -1,0 +1,23 @@
+title: LeapFrog
+slug: leapfrog
+category: arch
+summary: >-
+  Stack üzerindeki bir saved return address'teki bit'leri flip'lemek için
+  Rowhammer kullanarak, bir fonksiyonun nereye return ettiğini yeniden
+  konumlandır ve böylece execution'ın authentication check, encryption round ya
+  da padding gibi güvenlik açısından kritik bir kod bölgesini atlamasını sağla.
+prerequisites:
+  - rowhammer
+  - memory-templating
+  - double-sided-rowhammer
+see_also:
+  - fault-probe
+  - many-sided-rowhammer
+  - rambleed
+  - mayhem
+sources:
+  - title: "LeapFrog: The Rowhammer Instruction Skip Attack (arXiv 2404.07878, IEEE EuroS&P 2025)"
+    url: "https://arxiv.org/abs/2404.07878"
+  - title: "LeapFrog: The Rowhammer Instruction Skip Attack (IEEE Xplore)"
+    url: "https://ieeexplore.ieee.org/document/11129305/"
+status: verified

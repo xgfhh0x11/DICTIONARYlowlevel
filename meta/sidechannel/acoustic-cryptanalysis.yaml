@@ -1,0 +1,10 @@
+title: Acoustic Cryptanalysis
+slug: acoustic-cryptanalysis
+category: sidechannel
+summary: Bir laptop'un voltage-regulation devresinin, seçilmiş ciphertext'leri decrypt ederken çıkardığı sesi kaydederek RSA secret key'lerini çıkar.
+prerequisites: []
+see_also: [simple-power-analysis, differential-power-analysis, screaming-channels]
+sources:
+  - title: "RSA Key Extraction via Low-Bandwidth Acoustic Cryptanalysis (CRYPTO 2014, IACR ePrint 2013/857)"
+    url: https://eprint.iacr.org/2013/857
+status: verified

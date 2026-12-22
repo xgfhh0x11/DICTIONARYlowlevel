@@ -1,0 +1,10 @@
+title: Access of uninitialized pointer
+slug: access-of-uninitialized-pointer
+category: primitive
+summary: Bir pointer'ı geçerli bir değer atanmadan önce dereference et; böylece slot'undaki bayat stack/heap içeriği target adres haline gelir (CWE-824).
+prerequisites: []
+see_also: [use-of-uninitialized-variable, wild-pointer-write, dangling-pointer, use-after-free, arbitrary-write-primitive, use-after-scope]
+sources:
+  - title: "CWE-824: Access of Uninitialized Pointer (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/824.html
+status: verified

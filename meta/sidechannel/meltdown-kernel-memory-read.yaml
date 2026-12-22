@@ -1,0 +1,21 @@
+title: Meltdown kernel memory read (Variant 3)
+slug: meltdown-kernel-memory-read
+category: sidechannel
+summary: "Meltdown / Rogue Data Cache Load (RDCL), CVE-2017-5754: out-of-order pipeline'ı supervisor-bit permission check'ine karşı yarıştırarak unprivileged bir user process'ten keyfi kernel (ve physical) memory'yi transient olarak okur."
+prerequisites:
+  - flush-reload
+see_also:
+  - meltdown-rw
+  - meltdown-gp
+  - meltdown-p
+  - foreshadow-ng
+  - spectre
+  - meltdown-us
+sources:
+  - title: "Meltdown: Reading Kernel Memory from User Space (Lipp et al.)"
+    url: https://meltdownattack.com/meltdown.pdf
+  - title: "Meltdown and Spectre — official site"
+    url: https://meltdownattack.com/
+  - title: "Intel: Rogue Data Cache Load / CVE-2017-5754"
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/rogue-data-cache-load.html
+status: verified

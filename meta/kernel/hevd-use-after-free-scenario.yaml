@@ -1,0 +1,15 @@
+title: HEVD Use-After-Free scenario
+slug: hevd-use-after-free-scenario
+category: kernel
+platform: windows
+summary: HackSys Extreme Vulnerable Driver UAF object'ini free eder ama global pointer'ı asla null'lamaz, dolayısıyla freed NonPagedPool chunk'ını aynı boyutta sahte bir object ile reclaim etmek driver'ın kontrollü bir function pointer'ı çağırmasına izin verir.
+prerequisites: []
+see_also: [pool-feng-shui, named-pipe-non-paged-pool-grooming, kernel-low-fragmentation-heap-exploitation]
+sources:
+  - title: "HackSys Extreme Vulnerable Driver (GitHub)"
+    url: https://github.com/hacksysteam/HackSysExtremeVulnerableDriver
+  - title: "HEVD Exploits — Windows Use-After-Free (h0mbre)"
+    url: https://h0mbre.github.io/HEVD_Use_After_Free_32bit/
+  - title: "Windows Kernel Exploitation — HEVD x64 Use-After-Free (vuln.dev / xct)"
+    url: https://vuln.dev/windows-kernel-exploitation-hevd-x64-use-after-free/
+status: verified

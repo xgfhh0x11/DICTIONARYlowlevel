@@ -1,0 +1,17 @@
+title: "ReZone: Disarming TrustZone with TEE Privilege Reduction"
+slug: rezone-disarming-trustzone-with-tee-privilege-reduction
+category: hypervisor
+summary: "Aşırı privilege'li bir TrustZone trusted OS'unu sandbox'lanmış \"zone\"lara hapseden defensive bir mimari; böylece hijack edilmiş bir secure world tam sistem compromise'ına pivot edemez."
+prerequisites: []
+see_also:
+  - breaking-samsung-s-arm-trustzone
+  - trustzone-kernel-privilege-escalation
+  - sanctum-minimal-hardware-extensions-for-strong-software
+  - dorami-privilege-separating-security-monitor-on-risc-v-tees
+  - trust-issues-exploiting-trustzone-tees
+sources:
+  - title: "ReZone: Disarming TrustZone with TEE Privilege Reduction (USENIX Security '22)"
+    url: https://www.usenix.org/conference/usenixsecurity22/presentation/cerdeira
+  - title: "arXiv:2203.01025 — ReZone"
+    url: https://arxiv.org/abs/2203.01025
+status: verified

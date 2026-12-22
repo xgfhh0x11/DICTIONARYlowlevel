@@ -1,0 +1,23 @@
+title: Hyper-V elevation of privilege (in-the-wild exploited)
+slug: hyper-v-elevation-of-privilege
+category: hypervisor
+summary: "CVE-2024-38080: Hyper-V Vid.sys Exo-broker IOCTL path'inde, local bir kullanıcının SYSTEM'e yükselmesine izin veren bir integer overflow; Temmuz 2024'te patch'lendi ve Microsoft tarafından exploited-in-the-wild olarak işaretlenip CISA KEV'de listelendi (public analiz patch sonrası 1-day olarak yayımlandı)."
+prerequisites: [hyper-v-enlightenments]
+see_also:
+  - hyper-v-guest-to-host-with-poc
+  - hyper-v-ide-emulator-guest-to-host-escape
+  - hyper-v-nested-virtualization-stack-overflow-dos
+  - hyper-v-nt-kernel-integration-vsp-heap-overflow-eop
+  - hyper-v-nt-kernel-integration-vsp-use-after-free-eop
+sources:
+  - title: "MSRC — CVE-2024-38080 (Windows Hyper-V Elevation of Privilege)"
+    url: "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2024-38080"
+  - title: "ZDI — The July 2024 Security Update Review"
+    url: "https://www.thezdi.com/blog/2024/7/9/the-july-2024-security-update-review"
+  - title: "hackyboiz / pwndorei — Hyper-V 1-day Class: CVE-2024-38080"
+    url: "https://hackyboiz.github.io/2024/09/01/pwndorei/hyperv-1dayclass_CVE-2024-38080/"
+  - title: "Wiz vulnerability database — CVE-2024-38080"
+    url: "https://www.wiz.io/vulnerability-database/cve/cve-2024-38080"
+  - title: "Rapid7 — CVE-2024-38080"
+    url: "https://www.rapid7.com/db/vulnerabilities/msft-cve-2024-38080/"
+status: verified

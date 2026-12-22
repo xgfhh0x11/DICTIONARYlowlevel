@@ -1,0 +1,17 @@
+title: "TIPC MSG_CRYPTO heap overflow (CVE-2021-43267)"
+slug: tipc-msg-crypto-heap-overflow
+category: kernel
+platform: linux
+summary: Linux TIPC MSG_CRYPTO path'inde güvenilen bir keylen field'ı, tipc_crypto_key_rcv()'nin attacker'ın kontrol ettiği key byte'larını çok küçük bir kernel heap allocation'ının ötesine memcpy etmesine izin verir — yerel veya uzaktan (CVSS 9.8).
+prerequisites: [heap-buffer-overflow]
+see_also:
+  - tipc-heap-overflow
+sources:
+  - title: "SentinelOne Labs — CVE-2021-43267: TIPC Remote Linux Kernel Heap Overflow"
+    url: https://www.sentinelone.com/labs/tipc-remote-linux-kernel-heap-overflow-allows-arbitrary-code-execution/
+  - title: "The Hacker News — Critical RCE Vulnerability Reported in Linux Kernel's TIPC Module"
+    url: https://thehackernews.com/2021/11/critical-rce-vulnerability-reported-in.html
+  - title: "Threatpost — Critical Linux Kernel Bug Allows Remote Takeover"
+    url: https://threatpost.com/critical-linux-kernel-bug/176000/
+status: verified
+alias_of: tipc-heap-overflow

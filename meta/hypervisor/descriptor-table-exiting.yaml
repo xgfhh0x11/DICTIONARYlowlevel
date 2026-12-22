@@ -1,0 +1,17 @@
+title: Descriptor-table exiting (GDTR/IDTR/LDTR/TR access exit)
+slug: descriptor-table-exiting
+category: hypervisor
+summary: VT-x descriptor-table exiting'i etkinleştirip guest LGDT/SGDT/LIDT/SIDT/LLDT/SLDT/LTR/STR'nin
+  VM-exit doğurmasını sağlamak; hypervisor'ın guest descriptor table'larını izlemesi
+  ya da koruması.
+prerequisites:
+- vm-exit-handler-interception
+see_also:
+- red-pill
+- stealth-vt-x-hypervisor-anti-detection
+- ept-hook-page-table-monitoring
+- cr-access-vm-exit
+sources:
+- title: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1077.html
+  url: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1077.html
+status: verified

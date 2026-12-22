@@ -1,0 +1,13 @@
+title: OSSerializer::serialize() gadget (fake object call)
+slug: osserializer-serialize-gadget
+category: kernel
+platform: xnu
+summary: Virtual serialize()'i çağrılan sahte bir OSSerializer object'i, tek bir kontrollü C++ virtual call'u kontrollü argümanlarla keyfi bir function call'a çevirir; çünkü serialize() (*callback)(target, ref, s) yapar.
+prerequisites: [iokit-driver-userclient-exploitation]
+see_also: [iosurface-property-spray, mach-port-use-after-free, kalloc-zone-grooming, pac-signing-gadget-bypass, extra-recipe, fake-object-forgery]
+sources:
+  - title: "Exception-oriented exploitation on iOS — Project Zero"
+    url: https://projectzero.google/2017/04/exception-oriented-exploitation-on-ios.html
+  - title: "Exploiting Intel Graphics Kernel Extensions on macOS — RET2 Systems"
+    url: https://blog.ret2.io/2022/06/29/pwn2own-2021-safari-sandbox-intel-graphics-exploit/
+status: verified

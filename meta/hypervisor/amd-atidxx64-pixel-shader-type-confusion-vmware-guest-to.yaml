@@ -1,0 +1,20 @@
+title: AMD ATIDXX64 pixel shader type confusion VMware guest-to-host (CVE-2019-5183)
+slug: amd-atidxx64-pixel-shader-type-confusion-vmware-guest-to
+category: hypervisor
+summary: Özel hazırlanmış bir pixel shader, AMD Radeon DirectX 11 user-mode driver'ında (atidxx64.dll) bir type confusion tetikler; VMware guest'in 3D çağrılarını host'taki vmware-vmx.exe içinde bu driver'a forward ettiği için, bu bir guest-to-host code-execution primitive'ine dönüşür.
+prerequisites: []
+see_also:
+  - vmware-svga-3d-shader-heap-buffer-overflow
+  - vmware-shader-translator-multiple-oob-reads
+  - vmware-svga-3d-guest-to-host
+  - remotefx-vgpu-shader-guest-to-host-rce
+  - virtualbox-3d-acceleration-opengl-guest-to-host-escape
+  - vmware-svga-ii-3d-modern-shader-exploitation
+sources:
+  - title: Cisco Talos — TALOS-2019-0964
+    url: https://talosintelligence.com/vulnerability_reports/TALOS-2019-0964
+  - title: Cisco Talos blog — vuln spotlight (AMD/VMware, Jan 2020)
+    url: https://blog.talosintelligence.com/vuln-spotlight-amd-vm-jan-2020/
+  - title: NVD — CVE-2019-5183
+    url: https://nvd.nist.gov/vuln/detail/CVE-2019-5183
+status: verified

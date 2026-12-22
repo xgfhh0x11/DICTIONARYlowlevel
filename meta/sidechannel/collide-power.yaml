@@ -1,0 +1,17 @@
+title: Collide+Power
+slug: collide-power
+category: sidechannel
+summary: "Attacker ve victim değerlerini paylaşılan bir CPU buffer'ında collide ederek ve ortaya çıkan power'ı ölçerek erişilemez data'yı sızdıran, generic, software tabanlı bir power side channel'ı."
+prerequisites: []
+see_also:
+  - platypus
+  - hertzbleed
+  - differential-power-analysis
+  - correlation-power-analysis
+  - simple-power-analysis
+sources:
+  - title: "Collide+Power (CISPA project page)"
+    url: https://cispa.de/en/collideandpower
+  - title: "Collide+Power: Leaking Inaccessible Data with Software-based Power Side Channels"
+    url: https://martinschwarzl.at/publications/kogler-2023-collide/
+status: verified

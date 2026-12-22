@@ -1,0 +1,24 @@
+title: QEMU virtio DMA reentrancy double-free (mem_reentrancy_guard bypass)
+slug: qemu-virtio-dma-reentrancy-double-free
+category: hypervisor
+summary: >-
+  CVE-2024-3446: virtio-gpu, virtio-serial-bus ve virtio-crypto, kendi bottom-half
+  işlemeleri sırasında guest tarafından programlanmış bir DMA write üzerinden
+  yeniden girilebiliyordu; mem_reentrancy_guard bottom-half path'ini kapsamadığı
+  için host nesnelerini iki kez free ediyordu.
+prerequisites:
+  - qemu-address-space-map-dma-reentrancy-reentry-into-device
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+see_also:
+  - qemu-e1000e-dma-reentrancy-use-after-free
+  - qemu-nvme-dma-reentrancy-use-after-free
+  - qemu-virtio-gpu-integer-overflow-leak-chain
+  - qemu-virtio-crypto-sym-op-helper-heap-overflow
+sources:
+  - title: Red Hat Bugzilla 2274211 — CVE-2024-3446 QEMU virtio DMA reentrancy double free
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=2274211
+  - title: 'Upstream patch series: hw/virtio: Protect from more DMA re-entrancy bugs'
+    url: https://patchew.org/QEMU/20240409105537.18308-1-philmd@linaro.org/
+  - title: NVD — CVE-2024-3446
+    url: https://nvd.nist.gov/vuln/detail/cve-2024-3446
+status: verified

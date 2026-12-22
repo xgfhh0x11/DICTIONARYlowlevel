@@ -1,0 +1,12 @@
+title: VMware XHCI USB use-after-free (CVE-2021-22040)
+slug: vmware-xhci-usb-use-after-free
+category: hypervisor
+summary: VMware'in emüle edilen XHCI (USB 3.x) controller'ında bir use-after-free; local admin'e sahip bir guest bunu host vmware-vmx process'i olarak code execute etmeye yönlendirebilir (VMSA-2022-0004, Tianfu Cup 2021).
+prerequisites: [use-after-free, usb-descriptor-parsing-bug-class]
+see_also: [vmware-xhci-usb-uaf-guest-to-host-rce, vmware-xhci-usb-use-after-free-tianfu-cup-escape, vmware-uhci-usb-controller-bug, use-after-free-heap-grooming]
+sources:
+  - {title: "VMSA-2022-0004 (Broadcom advisory)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23619"}
+  - {title: "Rapid7: VMSA-2022-0004 / CVE-2021-22040 (Workstation)", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2022-0004-cve-2021-22040-workstation/"}
+  - {title: "GitHub Advisory GHSA-4pf4-vf9p-vxx6 (CVE-2021-22040)", url: "https://github.com/advisories/GHSA-4pf4-vf9p-vxx6"}
+  - {title: "Tenable plugin 158494: VMSA-2022-0004", url: "https://www.tenable.com/plugins/nessus/158494"}
+status: verified

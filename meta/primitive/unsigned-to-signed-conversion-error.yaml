@@ -1,0 +1,10 @@
+title: Unsigned to signed conversion error
+slug: unsigned-to-signed-conversion-error
+category: primitive
+summary: Büyük bir unsigned değeri signed bir tipe cast etmek negatif bir sayı üretir; downstream kod bunu küçük/in-bounds bir değer veya geriye doğru bir index olarak ele alır.
+prerequisites: []
+see_also: [signed-to-unsigned-conversion-error, integer-coercion-error, numeric-truncation-error, buffer-underwrite, improper-validation-of-array-index]
+sources:
+  - title: "CWE-196: Unsigned to Signed Conversion Error"
+    url: https://cwe.mitre.org/data/definitions/196.html
+status: verified

@@ -1,0 +1,14 @@
+title: tcache poisoning
+slug: tcache-poisoning
+category: primitive
+summary: Free edilmiş bir chunk'ın next (fd) pointer'ını overwrite ederek, o size'ın sonraki malloc'unun attacker'ın seçtiği bir adresi döndürmesini sağlamak.
+prerequisites: [use-after-free, heap-buffer-overflow]
+see_also: [tcache-dup, tcache-relative-write, safe-linking-bypass, fastbin-dup, tcache-metadata-poisoning]
+sources:
+  - title: "how2heap — tcache_poisoning.c (glibc 2.35)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.35/tcache_poisoning.c
+  - title: "glibc 2.35 malloc.c (tcache_get / tcache_entry)"
+    url: https://github.com/bminor/glibc/blob/glibc-2.35/malloc/malloc.c
+  - title: "CTF-Wiki — tcache attack"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/heap/ptmalloc2/tcache-attack/
+status: verified

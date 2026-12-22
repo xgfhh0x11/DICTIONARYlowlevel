@@ -1,0 +1,13 @@
+title: nf_tables OOB write (CVE-2022-34918)
+slug: nf-tables-oob-write
+category: kernel
+platform: linux
+summary: nft_set_elem_init() içinde NFT_DATA_VALUE ve NFT_DATA_VERDICT arasındaki bir type confusion, bir CAP_NET_ADMIN kullanıcısının attacker kontrollü veriyi fazla küçük bir slab allocation'ının ötesine yazmasına olanak verir.
+prerequisites: [elastic-objects]
+see_also: [netfilter-nft-set-elem-init-oob-write, nf-tables-register-validation-flaws, netfilter-nf-tables-hardened-exploitation]
+sources:
+  - {title: "oss-security: Netfilter heap buffer overflow in nft_set_elem_init", url: "https://www.openwall.com/lists/oss-security/2022/07/05/1"}
+  - {title: "CVE-2022-34918: A crack in the Linux firewall (RandoriSec)", url: "https://blog.randorisec.fr/fr/crack-linux-firewall/"}
+  - {title: "Red Hat Bugzilla 2104423 (CVE-2022-34918)", url: "https://bugzilla.redhat.com/show_bug.cgi?id=2104423"}
+  - {title: "GitHub Advisory GHSA-9v26-h3ph-p8v7 (CVE-2022-34918)", url: "https://github.com/advisories/GHSA-9v26-h3ph-p8v7"}
+status: verified

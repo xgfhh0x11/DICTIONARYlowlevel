@@ -1,0 +1,18 @@
+title: ZebRAM
+slug: zebram
+category: arch
+summary: Her data row'u kullanılmayan bir guard row ile interleave eden software-only bir Rowhammer savunması; böylece hammer kaynaklı flip'ler yalnızca sistemin güvenmediği memory'ye düşebilir.
+prerequisites:
+  - rowhammer
+see_also:
+  - double-sided-rowhammer
+  - trrespass
+  - eccploit
+  - telehammer
+  - softtrr
+sources:
+  - title: "ZebRAM: Comprehensive and Compatible Software Protection Against Rowhammer Attacks (USENIX OSDI 2018)"
+    url: https://www.usenix.org/conference/osdi18/presentation/konoth
+  - title: "ZebRAM (VU research record)"
+    url: https://research.vu.nl/en/publications/zebram-comprehensive-and-compatible-software-protection-against-r
+status: verified

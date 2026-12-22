@@ -1,0 +1,10 @@
+title: Volcano (mesh interconnect attack)
+slug: volcano
+category: sidechannel
+summary: CPU mesh interconnect üzerindeki trafik contention'ını ölçerek bir victim'in memory-access pattern'ini sızdıran, victim'de herhangi bir stateful microarchitectural değişikliğe dayanmayan stateless bir cache side-channel.
+prerequisites: [prime-probe, flush-reload]
+see_also: [lord-of-the-ring, crosstalk]
+sources:
+  - {title: "Volcano: Stateless Cache Side-channel Attack by Exploiting Mesh Interconnect (arXiv:2103.04533)", url: "https://arxiv.org/abs/2103.04533"}
+  - {title: "Volcano — full paper PDF (arXiv)", url: "https://arxiv.org/pdf/2103.04533"}
+status: verified

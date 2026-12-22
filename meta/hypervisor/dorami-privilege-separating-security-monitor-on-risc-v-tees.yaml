@@ -1,0 +1,17 @@
+title: 'DORAMI: Privilege Separating Security Monitor on RISC-V TEEs'
+slug: dorami-privilege-separating-security-monitor-on-risc-v-tees
+category: hypervisor
+summary: RISC-V security monitor'ını M-mode firmware'in geri kalanından enhanced PMP (ePMP) kullanarak izole eden defensive bir tasarım; böylece büyük vendor-supplied firmware'deki bir bug, monitor'ı ve tüm enclave'leri compromise edemez.
+prerequisites: []
+see_also:
+  - keystone-an-open-framework-for-architecting-tees
+  - sanctum-minimal-hardware-extensions-for-strong-software
+  - cage-complementing-arm-cca-with-gpu-extensions
+  - bypassing-isolated-execution-on-risc-v-using-side-channel
+  - physical-memory-please-memory-aliasing-attacks-on-risc-v-pmp
+sources:
+  - title: Dorami project page
+    url: https://dorami-riscv.github.io/
+  - title: Dorami paper (arXiv 2410.03653)
+    url: https://arxiv.org/pdf/2410.03653
+status: verified

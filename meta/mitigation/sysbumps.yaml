@@ -1,0 +1,20 @@
+title: SysBumps (speculative syscall KASLR break, Apple Silicon)
+slug: sysbumps
+category: mitigation
+summary: Apple Silicon'da ilk macOS KASLR break (CCS 2024) - speculative syscall Spectre gadget'ı seçilmiş bir kernel adresini translate eder, ardından bir TLB Prime+Probe oracle'ı mapped'i unmapped'ten ayırır.
+prerequisites:
+  - kernel-address-space-layout-randomization
+see_also:
+  - kernel-address-space-layout-randomization
+  - tlb-cache-kaslr-timing-oracle
+  - prefetch-side-channel-kaslr-break
+  - entrybleed-kpti-kaslr-bypass
+  - kpti
+sources:
+  - title: "SysBumps: Exploiting Speculative Execution in System Calls for Breaking KASLR in macOS for Apple Silicon (ACM CCS 2024)"
+    url: https://dl.acm.org/doi/10.1145/3658644.3690189
+  - title: "SysBumps artifact / source (koreacsl/SysBumps)"
+    url: https://github.com/koreacsl/SysBumps
+  - title: "Korea University CSSL publications"
+    url: https://css.korea.ac.kr/publications
+status: verified

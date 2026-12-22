@@ -1,0 +1,18 @@
+title: TIPC heap overflow (CVE-2021-43267)
+slug: tipc-heap-overflow
+category: kernel
+platform: linux
+summary: Attacker'ın kontrol ettiği keylen'i, payload boyutundan allocate edilen buffer'ı aşan özel hazırlanmış bir TIPC MSG_CRYPTO mesajı gönder; kernel heap'inde bir kmalloc chunk'ını overflow et - yerel veya uzaktan ve kimlik doğrulamasız.
+prerequisites: []
+see_also:
+  - slab-grooming
+  - kmalloc-cache-feng-shui
+  - slab-freelist-hardening
+sources:
+  - title: "CVE-2021-43267: TIPC Remote Linux Kernel Heap Overflow (SentinelOne Labs)"
+    url: https://www.sentinelone.com/labs/tipc-remote-linux-kernel-heap-overflow-allows-arbitrary-code-execution/
+  - title: "Exploiting CVE-2021-43267 (haxx.in)"
+    url: https://haxx.in/posts/pwning-tipc/
+  - title: "The Hacker News - Critical RCE Vulnerability Reported in Linux Kernel's TIPC Module"
+    url: https://thehackernews.com/2021/11/critical-rce-vulnerability-reported-in.html
+status: verified

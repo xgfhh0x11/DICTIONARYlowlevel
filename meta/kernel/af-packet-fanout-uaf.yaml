@@ -1,0 +1,11 @@
+title: "AF_PACKET TPACKET_V3 rx_owner_map double-free (CVE-2021-22600)"
+slug: af-packet-fanout-uaf
+category: kernel
+platform: linux
+summary: packet_set_ring() içinde bir double-free; packet-ring teardown'u rx_owner_map'i eşleşen bir pg_vec olmadan free ettiğinde ortaya çıkar ve local privilege escalation için exploit edilebilir.
+prerequisites: []
+see_also: [double-free, use-after-free, sk-buff-spray, universal-heap-spray, commit-creds, af-packet-tpacket-v3-ring-heap-oob-write]
+sources:
+  - {title: "NVD: CVE-2021-22600", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-22600"}
+  - {title: "Upstream fix commit ec6af094ea28", url: "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=ec6af094ea28f0f2dda1a6a33b14cd57e36a9755"}
+status: verified

@@ -1,0 +1,13 @@
+title: cred struct overwrite
+slug: cred-struct-overwrite
+category: kernel
+platform: linux
+summary: Yerinde root'a yükselmek için mevcut task'ın struct cred'inin uid/gid field'larını doğrudan sıfırla.
+prerequisites: [kernel-function-pointer-overwrite]
+see_also: [commit-creds, dirtycred-credential-swap, modprobe-path-overwrite]
+sources:
+  - title: "The Ultimate Aim of Kernel Exploitation - Process Credentials (ir0nstone)"
+    url: https://ir0nstone.gitbook.io/notes/binexp/kernel/the-ultimate-aim-of-kernel-exploitation-process-credentials
+  - title: "linux/include/linux/cred.h (torvalds/linux)"
+    url: https://github.com/torvalds/linux/blob/master/include/linux/cred.h
+status: verified

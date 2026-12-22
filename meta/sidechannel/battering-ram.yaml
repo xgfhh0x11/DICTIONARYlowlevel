@@ -1,0 +1,12 @@
+title: "Battering RAM (DDR4 interposer, dynamic aliasing 2025)"
+slug: battering-ram
+category: sidechannel
+summary: Boot zamanı trust kontrollerinden görünmez geçen, ardından runtime'da dynamic memory aliasing'i açarak şifreli DRAM'i replay/corrupt eden ve Intel SGX ile AMD SEV-SNP'yi kıran ~$50'lık bir DDR4 interposer.
+prerequisites: []
+see_also: [badram, systematic-ciphertext-side-channels-on-sev-snp, cipherleaks, rowhammer]
+sources:
+  - title: "Battering RAM project site"
+    url: https://batteringram.eu/
+  - title: "Battering RAM: Low-Cost Interposer Attacks on Confidential Computing via Dynamic Memory Aliasing (paper PDF)"
+    url: https://batteringram.eu/batteringram.pdf
+status: verified

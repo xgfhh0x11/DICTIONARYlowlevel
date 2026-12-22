@@ -1,0 +1,12 @@
+title: tcache house of spirit
+slug: tcache-house-of-spirit
+category: primitive
+summary: Size'ı tcache aralığına düşen, kontrol ettiğin bir fake chunk'a bir pointer'ı free ederek, sonraki aynı-size malloc'un senin forge ettiğin region'ı döndürmesini sağlamak.
+prerequisites: [arbitrary-write-primitive]
+see_also: [house-of-spirit, tcache-poisoning, tcache-dup, tcache-key-bypass]
+sources:
+  - title: "tcache_house_of_spirit.c (shellphish/how2heap, glibc_2.35)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.35/tcache_house_of_spirit.c
+  - title: "glibc 2.35 malloc/malloc.c (tcache free path, tcache_get aligned_OK)"
+    url: https://raw.githubusercontent.com/bminor/glibc/glibc-2.35/malloc/malloc.c
+status: verified

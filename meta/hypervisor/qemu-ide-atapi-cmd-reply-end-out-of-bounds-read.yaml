@@ -1,0 +1,13 @@
+title: QEMU ide_atapi_cmd_reply_end out-of-bounds read
+slug: qemu-ide-atapi-cmd-reply-end-out-of-bounds-read
+category: hypervisor
+summary: QEMU ATAPI emülasyonunda guest-triggerable bir out-of-bounds read (CVE-2020-29443); burada ide_atapi_cmd_reply_end(), validate edilmemiş bir buffer index'i kullanarak io_buffer'ın ötesini okur ve komşu host memory'sini guest'e sızdırır.
+prerequisites: []
+see_also:
+  - qemu-ide-atapi-heap-overflow-on-atapi-command-processing
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+  - qemu-nvme-out-of-bounds-arbitrary-memory-read
+sources:
+  - title: "NVD — CVE-2020-29443"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-29443
+status: verified

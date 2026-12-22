@@ -1,0 +1,13 @@
+title: io_uring provided-buffer spray
+slug: io-uring-provided-buffer-spray
+category: kernel
+platform: linux
+summary: io_uring provided buffer'ları kullanarak küçük bir kmalloc cache'inde çok sayıda kontrollü io_buffer object'i allocate et — free edilmiş slot'ları reclaim etmek için kullanışlı bir heap-spray primitive.
+prerequisites: [slab-grooming, kmalloc-cache-feng-shui]
+see_also: [io-uring-provided-buffer-ring-uaf, io-uring-memory-sharing-bypass, msg-msg-arbitrary-read-write-object, cross-cache-attack, setxattr-spray, universal-heap-spray]
+sources:
+  - title: "A Series of io_uring pbuf Vulnerabilities (u1f383)"
+    url: https://u1f383.github.io/linux/2025/03/02/a-series-of-io_uring-pbuf-vulnerabilities.html
+  - title: "io_uring — new code, new bugs, and a new exploit technique (STAR Labs)"
+    url: https://starlabs.sg/blog/2022/06-io_uring-new-code-new-bugs-and-a-new-exploit-technique/
+status: verified

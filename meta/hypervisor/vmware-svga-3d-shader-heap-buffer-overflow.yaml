@@ -1,0 +1,17 @@
+title: VMware SVGA 3D shader heap buffer overflow
+slug: vmware-svga-3d-shader-heap-buffer-overflow
+category: hypervisor
+summary: "Bytecode'da declare edilen constant-buffer length'lerinin host allocation'ını aşıp vmware-vmx heap'ini bozduğu bir guest-to-host SVGA3D shader heap overflow (aynı shader-processing attack surface'inde tekrar eden bug sınıfı: CVE-2017-4924, CVE-2024-22268)."
+prerequisites:
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+see_also:
+  - vmware-svga-ii-3d-modern-shader-exploitation
+  - vmware-svga-3d-guest-to-host
+  - vmware-svga-heap-overflow-pwn2own-escape
+  - vmware-svga-off-by-one-heap-overflow
+sources:
+  - title: "Comsecuris: VMware vGPU shader vulnerabilities (SVGA heap/stack overflows)"
+    url: https://comsecuris.com/blog/posts/vmware_vgpu_shader_vulnerabilities/
+  - title: "Qualys ThreatPROTECT: VMSA-2024-0010 (CVE-2024-22268)"
+    url: https://threatprotect.qualys.com/2024/05/15/vmware-patches-critical-vulnerabilities-in-workstation-and-fusion-cve-2024-22267-cve-2024-22268-cve-2024-22269-cve-2024-22270/
+status: verified

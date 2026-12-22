@@ -1,0 +1,10 @@
+title: Reptar (CVE-2023-23583)
+slug: reptar
+category: sidechannel
+summary: REP MOVSB üzerindeki redundant bir REX prefix'i, Intel core'larında tutarsız FSRM micro-op state'ini tetikler; hang'lere ve nadir CPL3'ten CPL0'a escalation'a yol açar.
+prerequisites: []
+see_also: [downfall, crosstalk]
+sources:
+  - {title: "Intel — Redundant Prefix Issue (CVE-2023-23583)", url: "https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/redundant-prefix-issue.html"}
+  - {title: "Qubes OS QSB-097: Reptar Intel redundant prefix vulnerability", url: "https://www.qubes-os.org/news/2023/11/15/qsb-097/"}
+status: verified

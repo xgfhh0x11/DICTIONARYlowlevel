@@ -1,0 +1,10 @@
+title: House of Emma
+slug: house-of-emma
+category: primitive
+summary: Whitelist'li _IO_cookie_jumps vtable'ı üzerinden FSOP; guard'ı yendikten sonra pointer-guard-mangle edilmiş bir cookie function'ı çağırır.
+prerequisites: [file-stream-oriented-programming, large-bin-attack]
+see_also: [house-of-cat, house-of-apple, fake-vtable, run-exit-handlers-abuse, house-of-apple-3, io-cookie-jumps-abuse, ptr-mangle-pointer-guard-bypass]
+sources:
+  - title: "House of Emma — Axura"
+    url: https://4xura.com/binex/pwn-heap-exploitation-house-of-emma/
+status: verified

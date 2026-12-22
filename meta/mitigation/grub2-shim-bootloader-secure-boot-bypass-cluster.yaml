@@ -1,0 +1,11 @@
+title: GRUB2 shim/bootloader secure-boot bypass cluster (post-BootHole)
+slug: grub2-shim-bootloader-secure-boot-bypass-cluster
+category: mitigation
+summary: BootHole'dan sonra açıklanan ve her biri UEFI Secure Boot chain of trust'ını bootloader katmanında kıran bir GRUB2 ve shim memory-safety ve verifier bug'ları ailesi.
+prerequisites: [boothole-grub2-config-buffer-overflow]
+see_also: [blacklotus-secure-boot-bypass, baton-drop-windows-boot-manager-rollback, secure-boot-bypass-via-custom-pe-loader, secure-boot-bypass-via-misused-nvram-variable]
+sources:
+  - {title: "There's a Hole in the Boot — Eclypsium", url: 'https://eclypsium.com/blog/theres-a-hole-in-the-boot/'}
+  - {title: 'VU#174059 — GRUB2 bootloader is vulnerable to buffer overflow — CERT/CC', url: 'https://www.kb.cert.org/vuls/id/174059'}
+  - {title: 'CVE-2022-28735 — GRUB2 shim_lock verifier — Arch Linux Security', url: 'https://security.archlinux.org/CVE-2022-28735'}
+status: verified

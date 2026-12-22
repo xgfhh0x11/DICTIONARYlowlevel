@@ -1,0 +1,13 @@
+title: refcount memory management flaw (CVE-2021-26708)
+slug: refcount-memory-management-flaw
+category: kernel
+platform: linux
+summary: net/vmw_vsock/af_vsock.c'deki yanlış locking'ten kaynaklanan birden çok AF_VSOCK race condition'ı — lock_sock()'tan önce cache'lenen stale bir vsk->transport pointer, free edilmiş belleğe 4-byte'lık bir write verir, SMEP/SMAP yenilmiş halde local root'a çevrilir.
+prerequisites: [vsock-uaf, vsock-transport-reassignment-refcount-uaf]
+see_also: [msg-msg-arbitrary-read-write-object, userfaultfd-race-window-widening, refcount-imbalance-uaf, scheduler-based-race-exploitation, commit-creds, af-packet-version-toggle-signedness-oob]
+sources:
+  - {title: "Four Bytes of Power: Exploiting CVE-2021-26708 in the Linux kernel — Alexander Popov", url: "https://a13xp0p0v.github.io/2021/02/09/CVE-2021-26708.html"}
+  - {title: "vsock: fix the race conditions in multi-transport support", url: "https://github.com/torvalds/linux/commit/c518adafa39f37858697ac9309c6cf1805581446"}
+  - {title: "oss-sec: Exploitable vulnerabilities in AF_VSOCK implementation", url: "https://seclists.org/oss-sec/2021/q1/113"}
+  - {title: "CVE-2021-26708 — NVD", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-26708"}
+status: verified

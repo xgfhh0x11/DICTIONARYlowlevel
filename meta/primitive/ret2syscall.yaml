@@ -1,0 +1,21 @@
+title: ret2syscall
+slug: ret2syscall
+category: primitive
+summary: >-
+  execve("/bin/sh", NULL, NULL) argümanlarını register'lara yükleyen ve
+  int 0x80 / syscall üzerinden doğrudan kernel'e trap eden, libc'ye hiç
+  dokunmayan bir ROP chain inşa et.
+prerequisites:
+  - stack-buffer-overflow
+  - return-oriented-programming
+see_also:
+  - ret2libc
+  - ret2csu
+  - sigreturn-oriented-programming
+  - stack-pivot
+sources:
+  - title: "CTF Wiki — Basic ROP / ret2syscall"
+    url: https://ctf-wiki.mahaloz.re/pwn/linux/stackoverflow/basic-rop/
+  - title: "CTF 101 — Return Oriented Programming"
+    url: https://ctf101.org/binary-exploitation/return-oriented-programming/
+status: verified

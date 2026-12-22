@@ -1,0 +1,13 @@
+title: multi_path (CVE-2018-4241)
+slug: multi-path
+category: kernel
+platform: xnu
+summary: XNU MPTCP connectx heap overflow from missing sockaddr bounds checking, exploited by Ian Beer to obtain the kernel task port on iOS 11.0-11.3.1.
+prerequisites: [heap-grooming-feng-shui]
+see_also: [ipc-kmsg-spray-ikm-size-corruption, kalloc-zone-grooming, kernel-task-port, mach-port-use-after-free]
+sources:
+  - title: "0neday/multi_path — CVE-2018-4241 XNU MPTCP heap overflow (Ian Beer)"
+    url: https://github.com/0neday/multi_path
+  - title: "Exploiting iOS 11.0-11.3.1 Multi-path-TCP: a walk through — Keen Security Lab"
+    url: https://keenlab.tencent.com/en/2018/07/19/Exploiting-iOS-11-0-11-3-1-Multi-path-TCP-A-walk-through/
+status: verified

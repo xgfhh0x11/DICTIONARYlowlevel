@@ -1,0 +1,11 @@
+title: "Hyper-V IDE/storage emulator guest-to-host RCE (CVE-2018-0959)"
+slug: hyper-v-ide-storage-emulator-guest-to-host-rce
+category: hypervisor
+summary: Hyper-V worker-process emulation path'inde bir guest-to-host RCE; burada bir device/instruction emulator'üne giden validate edilmemiş guest-supplied input, host (parent partition) state'ini bozar.
+prerequisites: [out-of-bounds-write, hyper-v-enlightenments]
+see_also: [hyper-v-ide-emulator-guest-to-host-escape, hyper-v-input-validation-guest-to-host-rce, heap-overflow-to-arbitrary-read-write, hyper-v-guest-to-host-rce]
+sources:
+  - {title: "NVD — CVE-2018-0959", url: "https://nvd.nist.gov/vuln/detail/CVE-2018-0959"}
+  - {title: "Microsoft Support — Hyper-V RCE security update (April 10, 2018)", url: "https://support.microsoft.com/en-us/topic/description-of-the-security-update-for-the-hyper-v-remote-code-execution-vulnerability-in-windows-server-2008-april-10-2018-6d548692-2446-4ca6-ad96-9dbdc1f68e9e"}
+  - {title: "Black Hat USA 2018 — A Dive in to Hyper-V Architecture and Vulnerabilities (slides)", url: "https://i.blackhat.com/us-18/Thu-August-9/us-18-Bialek-A-Dive-in-to-Hyper-V-Architecture-and-Vulnerabilities.pdf"}
+status: verified

@@ -1,0 +1,14 @@
+title: nf_tables one-character privesc (CVE-2026-23111)
+slug: nf-tables-one-character-privesc
+category: kernel
+alias_of: nf-tables-catchall-abort-path-uaf
+platform: linux
+summary: nft_map_catchall_activate() içindeki tek bir ters çevrilmiş negation, transaction-abort path'inin yeniden activate etmesi gereken catchall map element'lerini atlamasına neden olur; verdict element'leri hâlâ ona işaret ederken chain free edilebilene kadar chain->use reference'larını sızdırır — bir use-after-free privesc.
+prerequisites: [slab-grooming]
+see_also: [nf-tables-catchall-abort-path-uaf]
+sources:
+  - title: "Reproducing CVE-2026-23111: How One Character Can Change Everything (FuzzingLabs)"
+    url: https://fuzzinglabs.com/repro-cve-2026-23111/
+  - title: "CVE-2026-23111: Linux nf_tables flaw enables root exploits (Security Affairs)"
+    url: https://securityaffairs.com/193352/hacking/cve-2026-23111-linux-nf_tables-flaw-enables-root-exploits.html
+status: verified

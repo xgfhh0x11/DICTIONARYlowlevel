@@ -1,0 +1,14 @@
+title: "SCTP socket-buffer cgroup memory-accounting DoS (CVE-2019-3874)"
+slug: sctp-info-disclosure-oob
+category: kernel
+alias_of: sctp-cgroups-escape
+platform: linux
+summary: Linux kernel'deki SCTP socket-buffer'ları memory cgroup controller'ına charge edilmiyordu; bu da bir process'in cgroup limitinin dışında kernel belleği allocate etmesine izin veriyordu — bir memory-pressure / denial-of-service ve cgroup-isolation-escape sorunu.
+prerequisites: []
+see_also: [sctp-cgroups-escape]
+sources:
+  - title: "Red Hat Bugzilla 1686373 — CVE-2019-3874 SCTP socket buffer memory leak leading to DoS"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1686373
+  - title: "Detecting and preventing cgroups escape via SCTP — CVE-2019-3874 (Sysdig)"
+    url: https://www.sysdig.com/blog/detecting-and-preventing-cgroups-escape-via-sctp-cve-2019-3874
+status: verified

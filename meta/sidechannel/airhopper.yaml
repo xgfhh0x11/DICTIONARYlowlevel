@@ -1,0 +1,10 @@
+title: AirHopper
+slug: airhopper
+category: sidechannel
+summary: Video/display kablosundan FM radyoyu modüle edip yakındaki bir telefonun FM tuner'ında alarak air-gapped bir PC'den veri exfiltrate et.
+prerequisites: []
+see_also: [air-fi, bitwhisper, brightness, air-jumper, magneto, usbee]
+sources:
+  - title: "AirHopper: Bridging the Air-Gap between Isolated Networks and Mobile Phones using Radio Frequencies (arXiv:1411.0237)"
+    url: https://arxiv.org/abs/1411.0237
+status: verified

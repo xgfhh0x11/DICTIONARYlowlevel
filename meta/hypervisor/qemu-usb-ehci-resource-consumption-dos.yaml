@@ -1,0 +1,12 @@
+title: QEMU USB EHCI resource consumption DoS
+slug: qemu-usb-ehci-resource-consumption-dos
+category: hypervisor
+summary: EHCI isochronous transfer descriptor'larından (iTD'ler) kapalı bir döngü kuran bir guest, QEMU'nun ehci_process_itd'sinin list'i sonsuza dek gezmesine yol açar, bir host CPU'sunu %100'de sabitler ve host'u aç bırakır (CVE-2015-8558).
+prerequisites: [qemu-device-emulation-mmio-pio-callback-memory-corruption]
+see_also: [qemu-usb-ehci-reachable-assertion-dma-map-failure-dos, qemu-usb-usb-process-one-out-of-bounds-r-w-vm-escape, qemu-e1000-tx-descriptor-infinite-loop, qemu-xhci-trb-ring-infinite-loop]
+sources:
+  - title: Red Hat Bugzilla 1277983 — CVE-2015-8558 infinite loop in ehci_advance_state
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1277983
+  - title: QEMU commit 156a2e4dbffa85997636a7a39ef12da6f1b40254 — ehci_process_itd error return
+    url: https://gitlab.com/qemu-project/qemu/-/commit/156a2e4dbffa85997636a7a39ef12da6f1b40254
+status: verified

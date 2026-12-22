@@ -1,0 +1,20 @@
+title: "CrossTalk / SRBDS (CVE-2020-0543)"
+slug: crosstalk-srbds
+category: sidechannel
+summary: "Special Register Buffer Data Sampling: RDRAND/RDSEED/EGETKEY tüm core'lar tarafından paylaşılan bir offcore staging buffer'dan okur; randomness ve SGX key'lerini core'lar arasında sızdırır."
+prerequisites:
+  - flush-reload
+  - ridl-cacheout-variant-fill-buffer-stale-data
+see_also:
+  - crosstalk
+  - microarchitectural-data-sampling
+  - microarchitectural-data-sampling-uncacheable-memory
+  - cacheout
+  - foreshadow-l1-terminal-fault
+  - zombieload
+  - fallout
+  - ridl
+sources:
+  - title: "CrossTalk / SRBDS — VUSec"
+    url: https://www.vusec.net/projects/crosstalk/
+status: verified

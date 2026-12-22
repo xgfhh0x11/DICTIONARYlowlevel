@@ -1,0 +1,12 @@
+title: __free_hook overwrite
+slug: free-hook-overwrite
+category: primitive
+summary: "glibc'nin __free_hook function pointer'ını system ile overwrite et, sonra \"/bin/sh\" içeren bir chunk'ı free ederek bir shell başlat."
+prerequisites: [arbitrary-write-primitive, tcache-poisoning, address-leak]
+see_also: [malloc-hook-overwrite, run-exit-handlers-abuse, file-stream-oriented-programming]
+sources:
+  - title: "Securing malloc in glibc: Why malloc hooks had to go (Red Hat Developer)"
+    url: https://developers.redhat.com/articles/2021/08/25/securing-malloc-glibc-why-malloc-hooks-had-go
+  - title: WWW2Exec - __malloc_hook and __free_hook (HackTricks)
+    url: https://angelica.gitbook.io/hacktricks/binary-exploitation/arbitrary-write-2-exec/aw2exec-__malloc_hook
+status: verified

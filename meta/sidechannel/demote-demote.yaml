@@ -1,0 +1,16 @@
+title: Demote+Demote
+slug: demote-demote
+category: sidechannel
+summary: "İki cldemote çalıştırması (bir Flush+Flush analoğu) kullanarak, hiçbir L1/L2 miss'ine yol açmadan bir victim'in paylaşılan bir line'a erişimini tespit eden bir cross-core cache side channel'ı."
+prerequisites:
+  - flush-flush
+see_also:
+  - demote-reload
+  - demotecontention
+  - flush-reload
+sources:
+  - title: "A Systematic Evaluation of Novel and Existing Cache Side Channels (NDSS 2025)"
+    url: https://www.ndss-symposium.org/ndss-paper/a-systematic-evaluation-of-novel-and-existing-cache-side-channels/
+  - title: "Paper PDF (Rauscher et al.)"
+    url: https://fabianrauscher.com/papers/demote.pdf
+status: verified

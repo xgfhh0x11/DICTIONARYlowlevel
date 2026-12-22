@@ -1,0 +1,11 @@
+title: Linux KVM nested VMX preemption-timer UAF (CVE-2019-7221)
+slug: linux-kvm-nested-vmx-preemption-timer-uaf
+category: hypervisor
+summary: "CVE-2019-7221: KVM'in VMX preemption timer emulation'ı, bir vCPU/VM teardown edildikten sonra bir hrtimer'ı armed bırakır ve guest'i kontrol eden yerel bir kullanıcının host code execution'a doğru sürebileceği bir use-after-free verir."
+prerequisites: [use-after-free, nested-virtualization]
+see_also: [race-condition, l2-to-l1-escape, heap-spray, linux-kvm-kvm-inject-page-fault-info-leak]
+sources:
+  - {title: "NVD: CVE-2019-7221", url: "https://nvd.nist.gov/vuln/detail/CVE-2019-7221"}
+  - {title: "kernel.org commit ecec76885bcf", url: "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=ecec76885bcfe3294685dc363fd1273df0d5d65f"}
+  - {title: "Google Project Zero issue 1760", url: "https://bugs.chromium.org/p/project-zero/issues/detail?id=1760"}
+status: verified

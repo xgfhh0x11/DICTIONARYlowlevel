@@ -1,0 +1,20 @@
+title: Evict+Time
+slug: evict-time
+category: sidechannel
+summary: >-
+  Victim'in secret'a bağlı kod/verisinin belirli bir cache set'te yaşayıp
+  yaşamadığını öğrenmek için, seçilen bir cache set'i evict ettikten sonra victim'in
+  kendi execution süresini ölç — AES döneminden, shared-memory gerektirmeyen bir
+  cache attack.
+prerequisites:
+  - cache-eviction-set-construction
+see_also:
+  - evict-reload
+  - flush-reload
+  - prime-probe
+sources:
+  - title: "Cache Attacks and Countermeasures: The Case of AES (CT-RSA 2006)"
+    url: https://link.springer.com/chapter/10.1007/11605805_1
+  - title: "Cache Attacks and Countermeasures: The Case of AES (IACR ePrint 2005/271)"
+    url: https://eprint.iacr.org/2005/271.pdf
+status: verified

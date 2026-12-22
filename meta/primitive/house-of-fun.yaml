@@ -1,0 +1,11 @@
+title: House of Fun
+slug: house-of-fun
+category: primitive
+summary: Check edilmeyen fd_nextsize/bk_nextsize insertion'ını suistimal ederek arbitrary bir adrese kontrollü bir heap pointer yazan Large-bin front-link attack'ı.
+prerequisites: [large-bin-attack, overlapping-chunks, address-leak]
+see_also: [large-bin-attack]
+sources:
+  - {title: "Large Bin Attack — Axura", url: "https://4xura.com/binex/heap/large-bin-attack/"}
+  - {title: "shellphish/how2heap large_bin_attack.c", url: "https://github.com/shellphish/how2heap/blob/master/glibc_2.35/large_bin_attack.c"}
+status: verified
+alias_of: large-bin-attack

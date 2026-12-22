@@ -1,0 +1,13 @@
+title: Mach port use-after-free (port UAF)
+slug: mach-port-use-after-free
+category: kernel
+platform: xnu
+summary: Bir port name hâlâ ona referans verirken free edilen dangling bir ipc_port, bir fake port sahtelemek ve kernel read/write'a ulaşmak için attacker data'sıyla reclaim edilir.
+prerequisites: [use-after-free, heap-spray]
+see_also: [fake-mach-port-fakeport, voucher-swap, async-wake, kernel-task-port, kalloc-zone-grooming, v0rtex, zone-require]
+sources:
+  - title: "A survey of recent iOS kernel exploits — Project Zero"
+    url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+  - title: "In-the-wild iOS Exploit Chain 2 — Project Zero"
+    url: https://projectzero.google/2019/08/in-wild-ios-exploit-chain-2.html
+status: verified

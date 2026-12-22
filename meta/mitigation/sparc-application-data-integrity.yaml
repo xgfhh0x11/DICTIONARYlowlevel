@@ -1,19 +1,19 @@
 title: SPARC Application Data Integrity
 slug: sparc-application-data-integrity
 category: mitigation
-summary: Hardware memory-versioning on SPARC M7+ that tags each 64-byte block and the pointers used to
-  reach it, raising a trap when a load/store's pointer version mismatches the target memory's version.
+summary: SPARC M7+ üzerinde her 64-byte block'u ve ona ulaşmak için kullanılan pointer'ları tag'leyen, bir load/store'un pointer version'ı target memory'nin version'ı ile uyuşmadığında trap üreten hardware memory-versioning.
 prerequisites: []
 see_also:
-- arm-memory-tagging-extension
-- cheri-capabilities
-- addresssanitizer
-- memory-tagging-extension
+  - arm-memory-tagging-extension
+  - cheri-capabilities
+  - addresssanitizer
+  - memory-tagging-extension
+  - use-after-free
 sources:
-- title: Application Data Integrity (ADI) — The Linux Kernel documentation
-  url: https://docs.kernel.org/arch/sparc/adi.html
-- title: Introduction to SPARC M7 and Application Data Integrity (ADI) — Oracle
-  url: https://swisdev.oracle.com/_files/What-Is-ADI.html
-- title: Using Application Data Integrity (ADI) — Oracle Solaris 11.3 Programming Interfaces Guide
-  url: https://docs.oracle.com/cd/E53394_01/html/E54815/gqajs.html
+  - title: "Application Data Integrity (ADI) — The Linux Kernel documentation"
+    url: https://docs.kernel.org/arch/sparc/adi.html
+  - title: "Introduction to SPARC M7 and Application Data Integrity (ADI) — Oracle"
+    url: https://swisdev.oracle.com/_files/What-Is-ADI.html
+  - title: "Using Application Data Integrity (ADI) — Oracle Solaris 11.3 Programming Interfaces Guide"
+    url: https://docs.oracle.com/cd/E53394_01/html/E54815/gqajs.html
 status: verified

@@ -1,0 +1,11 @@
+title: "SLAP: Data Speculation Attacks via Load Address Prediction on Apple Silicon"
+slug: slap-data-speculation-attacks-via-load-address-prediction
+category: sidechannel
+summary: Apple Silicon'ın Load Address Predictor'ını mispredict edecek şekilde eğiten, böylece CPU'nun out-of-bounds veri üzerinde speculatively hesap yapıp onu sızdırmasına neden olan bir speculative-execution saldırısı — Safari'ye karşı uçtan uca gösterildi.
+prerequisites: [spectre-pht, flush-reload, spectre-stl]
+see_also: [spectre-stl, spectre-variant-1-on-arm, flush-reload, prime-probe]
+sources:
+  - {title: "SLAP & FLOP: predictors.fail (official attack site)", url: "https://predictors.fail/"}
+  - {title: "SLAP: Data Speculation Attacks via Load Address Prediction on Apple Silicon (paper PDF)", url: "https://yuval.yarom.org/pdfs/KimGY25.pdf"}
+  - {title: "SLAP: Data Speculation Attacks via Load Address Prediction on Apple Silicon (IEEE Xplore)", url: "https://ieeexplore.ieee.org/document/11023377/"}
+status: verified

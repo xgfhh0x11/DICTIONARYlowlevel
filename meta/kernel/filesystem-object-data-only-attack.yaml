@@ -1,0 +1,17 @@
+title: Filesystem object data-only attack
+slug: filesystem-object-data-only-attack
+category: kernel
+platform: linux
+summary: Control flow'u hijack etmek yerine file-subsystem objelerindeki data alanlarını (credentials, file mode flag'leri, page reference'ları) bozarak ya da swap'leyerek privilege escalation; böylece CFI/KASLR/SMAP devre dışı bırakılır.
+prerequisites: [slab-grooming]
+see_also: [dirtycred-credential-swap, dirtycred-file-exploitation, dirty-pagetable-page-table-data-only-attack, fuse-based-exploitation, cred-struct-overwrite, cross-cache-attack, pipe-buffer-ops-overwrite-data-only-attack]
+sources:
+  - title: "Beyond Control: Novel File System Objects for Data-Only Attacks (arXiv)"
+    url: https://arxiv.org/html/2401.17618
+  - title: "DirtyCred: Escalating Privilege in Linux Kernel (Lin, Wu, Xing; ACM CCS 2022)"
+    url: https://zplin.me/papers/DirtyCred.pdf
+  - title: "Linux Kernel PWN | 06 DirtyCred (Fernweh)"
+    url: https://blog.wohin.me/posts/linux-kernel-pwn-06/
+  - title: "The DirtyCred Vulnerability Haunting the Linux Kernel (SecurityWeek)"
+    url: https://www.securityweek.com/dirtycred-vulnerability-haunting-linux-kernel-8-years/
+status: verified

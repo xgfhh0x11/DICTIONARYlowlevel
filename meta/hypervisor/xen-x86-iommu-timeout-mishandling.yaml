@@ -1,0 +1,15 @@
+title: Xen x86 IOMMU timeout mishandling (CVE-2021-28692)
+slug: xen-x86-iommu-timeout-mishandling
+category: hypervisor
+summary: "XSA-373: Xen, IOMMU command-completion timeout'larını yanlış işler; AMD'de failure caller'lardan gizlenir, Intel'de ilgisiz bir guest crashed olarak işaretlenebilir, privesc, DoS ya da info leak riski taşır."
+prerequisites:
+  - guest-page-table-walk
+see_also:
+  - xen-unsafe-amd-iommu-pagetable-updates
+  - xen-iommu-coalesced-tlb-flush-use-after-free
+  - xen-grant-transfer-iommu-stale-mapping
+  - iommu-bypass-via-device-hotplug
+sources:
+  - title: Xen Security Advisory XSA-373 (CVE-2021-28692)
+    url: https://xenbits.xen.org/xsa/advisory-373.html
+status: verified

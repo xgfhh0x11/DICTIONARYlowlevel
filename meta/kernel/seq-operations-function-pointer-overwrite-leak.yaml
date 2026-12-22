@@ -1,0 +1,13 @@
+title: seq_operations function-pointer overwrite / leak
+slug: seq-operations-function-pointer-overwrite-leak
+category: kernel
+platform: linux
+summary: 32-byte'lık struct seq_operations'ı (/proc/self/stat gibi dosyalar açılırken allocate edilir) spray'leyerek KASLR için bir kernel .text pointer'ı leak et ya da function pointer'larını overwrite ederek read() anında control flow'u hijack et.
+prerequisites: [kmalloc-cache-feng-shui, slab-grooming]
+see_also: [kernel-function-pointer-overwrite, kernel-base-leak-via-ops-pointer, cross-cache-attack, kaslr-bruteforce, use-after-free-heap-grooming]
+sources:
+  - title: "Easy Kernel Challenge Writeup — seq_operations (Zayy)"
+    url: https://medium.com/@zayy4699/easy-kernel-challenge-writeup-1c261934204e
+  - title: "CVE-2022-0185 — heap OOB write via mount-option parsing; seq_operations technique ile exploit edildi (Will's Root)"
+    url: https://www.willsroot.io/2022/01/cve-2022-0185.html
+status: verified

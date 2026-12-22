@@ -1,0 +1,10 @@
+title: House of Rabbit
+slug: house-of-rabbit
+category: primitive
+summary: malloc_consolidate'in eksik size recheck'ini suistimal edip corrupt edilmiş bir fastbin entry'sinden fake bir free chunk (overlap veya size wrapping üzerinden en büyük-largebin chunk'ı) forge et.
+prerequisites: [fastbin-dup, heap-buffer-overflow, ptmalloc-consolidation-abuse]
+see_also: [overlapping-chunks, large-bin-attack, house-of-prime, fastbin-dup-consolidate, unsorted-bin-attack]
+sources:
+  - {title: "House of Rabbit — CTF Wiki EN", url: "https://ctf-wiki.mahaloz.re/pwn/linux/glibc-heap/house_of_rabbit/"}
+  - {title: "Overview of GLIBC heap exploitation techniques (0x434b.dev)", url: "https://0x434b.dev/overview-of-glibc-heap-exploitation-techniques/"}
+status: verified

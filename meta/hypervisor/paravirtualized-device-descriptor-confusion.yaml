@@ -1,0 +1,17 @@
+title: Paravirtualized device descriptor confusion (virtio used-ring metadata abuse)
+slug: paravirtualized-device-descriptor-confusion
+category: hypervisor
+summary: Bir tarafın diğerinden gelen split-ring metadata'sına bounds-check yapmadan güvendiği virtio bug'ları; böylece sahte bir used-ring id ya da len bir array index'i veya copy length'i olur ve trust boundary boyunca out-of-bounds corruption'a yol açar.
+prerequisites: []
+see_also:
+  - qemu-virtio-net-descriptor-use-after-free
+  - qemu-virtio-dma-reentrancy-double-free
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+  - qemu-virtio-blk-scsi-handling-heap-overflow
+  - virtio-snd-uncontrolled-heap-overflow-to-hypervisor-escape
+sources:
+  - title: "RT-Thread advisory — Malicious virtio backend can trigger guest-kernel memory corruption through unvalidated used-ring ids and lengths (issue #11326)"
+    url: https://github.com/RT-Thread/rt-thread/issues/11326
+  - title: "OASIS — Virtual I/O Device (VIRTIO) Version 1.1 (split virtqueue, used ring, vring_used_elem)"
+    url: https://docs.oasis-open.org/virtio/virtio/v1.1/csprd01/virtio-v1.1-csprd01.html
+status: verified

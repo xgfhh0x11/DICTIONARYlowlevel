@@ -1,0 +1,15 @@
+title: bhyve XHCI USB out-of-bounds read RCE (CVE-2024-41721)
+slug: bhyve-xhci-usb-out-of-bounds-read-rce
+category: hypervisor
+summary: bhyve'ın XHCI USB emulation'ında yetersiz boundary validation, host bhyve process'inde arbitrary write ve remote code execution'a yönlendirilebilen bir heap out-of-bounds read'e yol açar.
+prerequisites: []
+see_also:
+  - bhyve-xhci-usb-heap-out-of-bounds-write
+  - bhyve-virtio-scsi-ctl-use-after-free-host-code-execution
+  - vmware-xhci-usb-out-of-bounds-write
+sources:
+  - title: FreeBSD-SA-24:15.bhyve
+    url: https://www.freebsd.org/security/advisories/FreeBSD-SA-24:15.bhyve.asc
+  - title: NVD — CVE-2024-41721
+    url: https://nvd.nist.gov/vuln/detail/CVE-2024-41721
+status: verified

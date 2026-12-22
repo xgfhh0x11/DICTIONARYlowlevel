@@ -1,0 +1,10 @@
+title: Red Pill (SIDT/SGDT descriptor-table detection)
+slug: red-pill
+category: hypervisor
+summary: "Joanna Rutkowska'nın 2004 Red Pill'i: unprivileged SIDT instruction'ı IDTR base'ini guest memory'ye yazar; bir VMM altında guest'in IDTR'ı relocate edilir, dolayısıyla anormal derecede yüksek bir base address virtualization'ı ele verir."
+prerequisites: [generic-vmm-fingerprinting]
+see_also: [descriptor-table-exiting, stealth-vt-x-hypervisor-anti-detection, rdtsc-timing-detection, cpuid-hypervisor-present-bit-detection, cpu-errata-probing-for-vm-detection]
+sources:
+  - {title: "Joanna Rutkowska — Red Pill (2004), rootkovska.github.io mirror", url: "https://github.com/rootkovska/rootkovska.github.io/blob/master/papers/2004/redpill.md"}
+  - {title: "invisiblethings.org — Red Pill (ouah.org mirror)", url: "http://www.ouah.org/Red_%20Pill.html"}
+status: verified

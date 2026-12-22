@@ -1,0 +1,13 @@
+title: CROSS-X cross-cache attack
+slug: cross-x-cross-cache-attack
+category: kernel
+platform: linux
+summary: Klasik tekniğin başarısız olduğu modern kernel'lerde bile bir victim slab'i page allocator'a geri zorlamak için per-CPU partial list'i overflow eden, genelleştirilmiş ve kararlı bir cross-cache recycling stratejisi.
+prerequisites: [cross-cache-attack, slab-grooming]
+see_also: [cross-cache-via-pcp-massaging, cross-cpu-allocation-to-exploit-preempt-disabled-paths, slubstick-software-cross-cache-arbitrary-write, msg-msg-arbitrary-read-write-object]
+sources:
+  - title: "CROSS-X: Generalized and Stable Cross-Cache Attack (CCS 2025 PDF)"
+    url: https://kaist-hacking.github.io/pubs/2025/kim:crossx.pdf
+  - title: "CROSS-X (ACM CCS 2025 proceedings)"
+    url: https://dl.acm.org/doi/10.1145/3719027.3765152
+status: verified

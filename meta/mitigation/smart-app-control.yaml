@@ -1,18 +1,10 @@
 title: Smart App Control (SAC)
 slug: smart-app-control
 category: mitigation
-summary: A Windows 11 app-execution-control feature that fuses cloud/AI app-trust prediction with code-integrity
-  enforcement, blocking untrusted, unsigned, or unknown code by default.
-prerequisites:
-- app-control-for-business-wdac
-see_also:
-- code-integrity-guard
-- code-integrity-guard-signed-only-dll-loading
-- attack-surface-reduction
-- arbitrary-code-guard
+summary: Cloud/AI app-trust prediction'ı code-integrity enforcement ile birleştiren, untrusted, imzasız veya bilinmeyen kodu varsayılan olarak bloklayan bir Windows 11 app-execution-control özelliği.
+prerequisites: [app-control-for-business-wdac]
+see_also: [code-integrity-guard, code-integrity-guard-signed-only-dll-loading, attack-surface-reduction, arbitrary-code-guard]
 sources:
-- title: Smart App Control overview — Microsoft Learn
-  url: https://learn.microsoft.com/en-us/windows/apps/develop/smart-app-control/overview
-- title: Windows 11 Security Book — Application and driver control — Microsoft Learn
-  url: https://learn.microsoft.com/en-us/windows/security/book/application-security-application-and-driver-control
+  - {title: "Smart App Control overview — Microsoft Learn", url: "https://learn.microsoft.com/en-us/windows/apps/develop/smart-app-control/overview"}
+  - {title: "Windows 11 Security Book — Application and driver control — Microsoft Learn", url: "https://learn.microsoft.com/en-us/windows/security/book/application-security-application-and-driver-control"}
 status: verified

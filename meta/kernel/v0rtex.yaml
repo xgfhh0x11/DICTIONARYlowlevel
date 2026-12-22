@@ -1,0 +1,13 @@
+title: v0rtex (CVE-2017-13861)
+slug: v0rtex
+category: kernel
+platform: xnu
+summary: Siguza'nın IOSurface Mach-port over-release UAF'i; bir IOSurface property spray ile fake bir port'a yeniden allocate edilip iOS 10.x ve öncesinde kernel R/W ve tfp0'a ulaşır.
+prerequisites: [mach-port-use-after-free, iosurface-property-spray, use-after-free]
+see_also: [fake-mach-port-fakeport, kernel-task-port, heap-grooming-feng-shui, async-wake]
+sources:
+  - {title: "Siguza — v0rtex writeup", url: "https://blog.siguza.net/v0rtex/"}
+  - {title: "Siguza/v0rtex source", url: "https://github.com/Siguza/v0rtex"}
+  - {title: "Project Zero — A survey of recent iOS kernel exploits", url: "https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html"}
+  - {title: "NVD — CVE-2017-13861", url: "https://nvd.nist.gov/vuln/detail/CVE-2017-13861"}
+status: verified

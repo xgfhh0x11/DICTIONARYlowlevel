@@ -1,0 +1,16 @@
+title: S3 boot-script tampering
+slug: s3-boot-script-tampering
+category: arch
+summary: UEFI S3 Resume Boot Script çoğu zaman korumasız memory'de bırakılır, böylece ring-0 bir attacker onu kısmen unlocked resume path'i sırasında kod çalıştırmak, flash'ı unlock'lamak veya SMRAM açmak için yeniden yazabilir.
+prerequisites: []
+see_also: [spi-flash-bios-write-protection-misconfig, smram-not-locked, smrr-misconfiguration]
+sources:
+  - title: "Attacking UEFI Boot Script — Wojtczuk (Bromium) whitepaper"
+    url: https://fahrplan.events.ccc.de/congress/2014/Fahrplan/system/attachments/2566/original/venamis_whitepaper.pdf
+  - title: "Exploiting UEFI boot script table vulnerability — Cr4sh"
+    url: http://blog.cr4.sh/2015/02/exploiting-uefi-boot-script-table.html
+  - title: "chipsec common.uefi.s3bootscript module documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.uefi.s3bootscript.html
+  - title: "VU#976132 — CERT/CC"
+    url: https://www.kb.cert.org/vuls/id/976132
+status: verified

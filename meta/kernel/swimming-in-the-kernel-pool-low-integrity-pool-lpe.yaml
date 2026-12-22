@@ -1,0 +1,18 @@
+title: Swimming in the Kernel Pool - low-integrity pool LPE
+slug: swimming-in-the-kernel-pool-low-integrity-pool-lpe
+category: kernel
+platform: windows
+summary: Bir pool out-of-bounds read'i (low-integrity bir kASLR bypass'ı için) bir pool overflow ile zincirleyerek arbitrary read/write elde et; sandbox-seviyesi bir process'ten modern Windows segment-heap (kLFH) pool exploitation'ını göstererek.
+prerequisites:
+  - kernel-low-fragmentation-heap-exploitation
+  - segment-heap-exploitation
+see_also:
+  - page-table-entry-overwrite-for-smep-nx-bypass
+  - gdi-bitmap-arbitrary-r-w-primitive
+  - token-stealing-shellcode-smep-bypass
+sources:
+  - title: "Swimming In The (Kernel) Pool, Part 1 (Connor McGarr)"
+    url: https://connormcgarr.github.io/swimming-in-the-kernel-pool-part-1/
+  - title: "Swimming In The (Kernel) Pool, Part 2 (Connor McGarr)"
+    url: https://connormcgarr.github.io/swimming-in-the-kernel-pool-part-2/
+status: verified

@@ -1,0 +1,16 @@
+title: VMFUNC EPTP switching
+slug: vmfunc-eptp-switching
+category: hypervisor
+summary: Intel VM function 0, in-guest non-root kodun bir VMM'ye ait EPTP-list'ten farklı bir EPTP yüklemek için VMFUNC (EAX=0, ECX=index) çalıştırmasına ve EPT view'larını bir VM-exit olmadan değiştirmesine izin verir; hızlı dual-view stealth hook'ların temelidir.
+prerequisites: []
+see_also:
+  - ept-split
+  - ept-based-stealth-hooking
+  - slat-based-w-x-enforcement
+  - ept-switch-single-step
+sources:
+  - title: "Intel SDM Vol. 3 §25.5.5.3 — EPTP Switching (VM function 0)"
+    url: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1088.html
+  - title: "Intel SDM Vol. 3 — Convertible EPT violations / VM functions context"
+    url: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1089.html
+status: verified

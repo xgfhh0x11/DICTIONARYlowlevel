@@ -1,0 +1,14 @@
+title: tcache metadata poisoning
+slug: tcache-metadata-poisoning
+category: primitive
+summary: tcache_perthread_struct'ın kendisini (counts/entries dizilerini) corrupt ederek, allocator'ın her size class için attacker'ın seçtiği pointer'ları aynı anda dağıtmasını sağlamak.
+prerequisites: [tcache-poisoning, use-after-free]
+see_also: [tcache-relative-write, arbitrary-write-primitive, heap-buffer-overflow, safe-linking-bypass, tcache-metadata-hijacking]
+sources:
+  - title: "glibc 2.35 malloc.c (tcache_perthread_struct / tcache_put)"
+    url: https://github.com/bminor/glibc/blob/glibc-2.35/malloc/malloc.c
+  - title: "CTF-Wiki — tcache attack"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/heap/ptmalloc2/tcache-attack/
+  - title: "karimmuya — GLIBC Heap Exploitation: The Tcache"
+    url: https://karimmuya.github.io/2022/04/10/exploiting_tcaches.html
+status: verified

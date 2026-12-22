@@ -1,4 +1,4 @@
-﻿# Supermicro BMC/firmware update signing flaws
+# Supermicro BMC/firmware update signing flaws
 > Design flaws in Supermicro BMC firmware image authentication let an attacker remap signed regions so a malicious update passes signature verification and persists below the OS.
 
 ## Mechanism

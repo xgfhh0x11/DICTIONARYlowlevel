@@ -1,0 +1,12 @@
+title: SMRAM cache-poisoning (MTRR write-back attack)
+slug: smram-cache-poisoning
+category: arch
+summary: MTRR'leri yeniden programlayarak SMRAM'i write-back cacheable olarak işaretleyen bir saldırgan, cache'i SMBASE'de seçilen byte'larla doldurur; sonraki SMI gerçek SMRAM yerine zehirlenmiş cache line'larını çalıştırır (SMM kod yürütme).
+prerequisites: []
+see_also: [smrr-misconfiguration, smram-not-locked]
+sources:
+  - title: "Attacking SMM Memory via Intel CPU Cache Poisoning — Invisible Things Lab blog"
+    url: https://blog.invisiblethings.org/2009/03/19/attacking-smm-memory-via-intel-cpu.html
+  - title: "Attacking SMM memory via Intel CPU cache poisoning — Help Net Security"
+    url: https://www.helpnetsecurity.com/2009/03/19/attacking-smm-memory-via-intel-cpu-cache-poisoning/
+status: verified

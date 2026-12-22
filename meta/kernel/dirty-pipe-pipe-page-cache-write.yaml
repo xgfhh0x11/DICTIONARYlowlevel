@@ -1,0 +1,11 @@
+title: Dirty Pipe pipe page-cache write (CVE-2022-0847)
+slug: dirty-pipe-pipe-page-cache-write
+category: kernel
+platform: linux
+summary: Splice ile yüklenmiş bir pipe buffer üzerindeki bayatlamış, initialize edilmemiş bir PIPE_BUF_FLAG_CAN_MERGE flag'i, unprivileged bir process'in datayı doğrudan read-only bir dosyanın page cache'ine merge etmesine izin verir.
+prerequisites: []
+see_also: [dirty-pipe-page-cache-write, dirty-cow-memory-management-lpe, dirty-cow-copy-on-write-race, pipe-buffer-hijack, dirtycred-file-exploitation, af-alg-page-cache-write-copy-fail, rxrpc-page-cache-write-dirty-frag, xfrm-esp-in-tcp-skbfl-shared-frag-privesc]
+sources:
+  - title: "The Dirty Pipe Vulnerability (Max Kellermann)"
+    url: https://dirtypipe.cm4all.com/
+status: verified

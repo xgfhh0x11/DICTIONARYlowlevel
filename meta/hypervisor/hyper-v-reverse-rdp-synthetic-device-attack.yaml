@@ -1,0 +1,10 @@
+title: Hyper-V Reverse-RDP (Poisoned RDP) synthetic device attack
+slug: hyper-v-reverse-rdp-synthetic-device-attack
+category: hypervisor
+summary: Poisoned bir RDP server gibi davranan malicious bir guest, Hyper-V Manager'ın enhanced-session channel'ından host'a kaçmak için host RDP client'ındaki bir path-traversal'ı (CVE-2019-0887) exploit eder.
+prerequisites: []
+see_also: [hyper-v-guest-to-host-with-poc, hyper-v-ide-emulator-guest-to-host-escape]
+sources:
+  - {title: "Reverse RDP Attack: The Hyper-V Connection — Check Point Research", url: "https://research.checkpoint.com/2019/reverse-rdp-the-hyper-v-connection/"}
+  - {title: "A case study in industry collaboration: Poisoned RDP vulnerability disclosure and response — Microsoft Security Blog", url: "https://www.microsoft.com/en-us/security/blog/2019/08/07/a-case-study-in-industry-collaboration-poisoned-rdp-vulnerability-disclosure-and-response/"}
+status: verified

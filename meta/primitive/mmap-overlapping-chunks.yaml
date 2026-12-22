@@ -1,0 +1,12 @@
+title: mmap overlapping chunks
+slug: mmap-overlapping-chunks
+category: primitive
+summary: mmap-backed bir glibc chunk'ının size alanını corrupt et, böylece sonraki bir allocation hâlâ canlı bir mmapped chunk ile overlap olsun ve başka bir object üzerinde attacker-controlled bir görüş versin.
+prerequisites: [heap-buffer-overflow, arbitrary-write-primitive]
+see_also: [overlapping-chunks, heap-grooming-feng-shui, house-of-muney]
+sources:
+  - title: "shellphish/how2heap — glibc_2.31/mmap_overlapping_chunks.c"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.31/mmap_overlapping_chunks.c
+  - title: "shellphish/how2heap — README"
+    url: https://github.com/shellphish/how2heap/blob/master/README.md
+status: verified

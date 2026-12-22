@@ -1,0 +1,16 @@
+title: VM-exit handler interception
+slug: vm-exit-handler-interception
+category: hypervisor
+summary: Hypervisor'ın merkezi exit-reason dispatch loop'u; devam etmeden önce her intercepted guest event'ini emüle eder, tüm guest-to-host interception'ın ve çoğu escape bug'ının yaşadığı boğaz noktası.
+prerequisites:
+  - ept-violation-handling
+see_also:
+  - vm-exit-injection-fuzzing
+  - vmcall-inline-hook
+  - hypercall-fuzzing
+  - cr-access-vm-exit
+  - msr-bitmap-interception
+sources:
+  - title: "wbenny/hvpp — VM-exit handler architecture (README)"
+    url: https://github.com/wbenny/hvpp/blob/master/README.md
+status: verified

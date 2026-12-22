@@ -1,0 +1,13 @@
+title: call_usermodehelper privesc
+slug: call-usermodehelper-privesc
+category: kernel
+platform: linux
+summary: Bir userspace-helper path tutan yazılabilir kernel global'ini abuse ederek kernel'in attacker-controlled bir binary'yi root olarak spawn etmesini sağla.
+prerequisites: [arbitrary-overwrite-primitive-intro]
+see_also: [modprobe-path-overwrite, core-pattern-overwrite-privesc, commit-creds, af-alg-crypto-socket-attack-surface]
+sources:
+  - title: "Kernel Exploitation Techniques: modprobe_path"
+    url: https://sam4k.com/like-techniques-modprobe_path/
+  - title: "Reviving the modprobe_path Technique (Theori)"
+    url: https://theori.io/blog/reviving-the-modprobe-path-technique-overcoming-search-binary-handler-patch
+status: verified

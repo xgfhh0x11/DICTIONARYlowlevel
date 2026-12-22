@@ -1,0 +1,13 @@
+title: QEMU qemu-img info json OOB write (CVE-2024-4467)
+slug: qemu-qemu-img-info-json-oob-write
+category: hypervisor
+summary: external-data-file adı bir json:{} block-device descriptor'ı olan crafted bir qcow2 image, qemu-img info'nun onu nested bir block device olarak açmasına yol açar; DoS'a ve mevcut bir host file'ının read/write'ına olanak verir.
+prerequisites: []
+see_also:
+  - qemu-virtio-fs-device-file-host-priv-esc
+sources:
+  - title: NVD — CVE-2024-4467
+    url: https://nvd.nist.gov/vuln/detail/cve-2024-4467
+  - title: Red Hat — CVE-2024-4467
+    url: https://access.redhat.com/security/cve/cve-2024-4467
+status: verified

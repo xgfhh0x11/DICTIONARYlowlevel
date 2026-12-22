@@ -1,0 +1,12 @@
+title: QEMU MemoryRegionOps NULL deref MMIO (CVE-2020-15469)
+slug: qemu-memoryregionops-null-deref-mmio
+category: hypervisor
+summary: Bazı emulated MemoryRegionOps, I/O region'larını read veya write callback'i olmadan register ediyordu; guest'in böyle bir region'a yaptığı MMIO access NULL bir handler'ı dereference ederek QEMU'yu crash'liyor (guest-to-host DoS).
+prerequisites: [null-pointer-dereference]
+see_also: [qemu-device-emulation-mmio-pio-callback-memory-corruption, qemu-floppy-fdc-null-pointer-deref, qemu-msi-x-memory-region-cache-oob-write]
+sources:
+  - {title: "Red Hat Bugzilla — CVE-2020-15469 (MMIO ops null pointer dereference)", url: "https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2020-15469"}
+  - {title: "Debian LTS DLA-2560-1 — qemu security update", url: "https://lists.debian.org/debian-lts-announce/2021/02/msg00024.html"}
+  - {title: "OSV CVE-2020-15469", url: "https://api.osv.dev/v1/vulns/CVE-2020-15469"}
+  - {title: "NVD CVE-2020-27821 (related: memory-region cache MSI-X OOB write)", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-27821"}
+status: verified

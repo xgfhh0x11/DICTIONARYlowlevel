@@ -1,0 +1,20 @@
+title: ZenHammer
+slug: zenhammer
+category: arch
+summary: AMD Zen'in gizli DRAM addressing'ini reverse-engineer et, sonra non-uniform hammering'i refresh ile senkronize ederek Zen 2/3 (DDR4) ve Zen 4 (DDR5) üzerinde Rowhammer flip'leri landle.
+prerequisites:
+  - rowhammer
+  - dram-bank-row-addressing-reverse-engineering
+  - many-sided-rowhammer
+see_also:
+  - trrespass
+  - blacksmith
+  - zebram
+sources:
+  - title: "ZenHammer: Rowhammer Attacks on AMD Zen-based Platforms (COMSEC ETH Zurich project page)"
+    url: https://comsec.ethz.ch/research/dram/zenhammer/
+  - title: "ZenHammer (USENIX Security 2024)"
+    url: https://www.usenix.org/conference/usenixsecurity24/presentation/jattke
+  - title: "ZenHammer code repository (GitHub)"
+    url: https://github.com/comsec-group/zenhammer
+status: verified

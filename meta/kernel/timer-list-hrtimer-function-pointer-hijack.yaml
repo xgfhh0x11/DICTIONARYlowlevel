@@ -1,0 +1,17 @@
+title: timer_list / hrtimer function-pointer hijack
+slug: timer-list-hrtimer-function-pointer-hijack
+category: kernel
+platform: linux
+summary: Heap'te bulunan bir struct timer_list veya struct hrtimer object'inin function pointer'ını corrupt et; böylece timer ateşlendiğinde kernel, argüman olarak timer object'i ile attacker'ın seçtiği bir adresi çağırır.
+prerequisites: []
+see_also:
+  - timer-list-spray
+  - timerfd-ctx-spray
+  - kernel-function-pointer-overwrite
+  - arbitrary-call-via-uaf
+sources:
+  - title: "struct timer_list definition (include/linux/timer_types.h)"
+    url: https://raw.githubusercontent.com/torvalds/linux/master/include/linux/timer_types.h
+  - title: "CUCTF 2020 Hotrod — hrtimer function-pointer hijack (syst3mfailure)"
+    url: https://syst3mfailure.io/hotrod/
+status: verified

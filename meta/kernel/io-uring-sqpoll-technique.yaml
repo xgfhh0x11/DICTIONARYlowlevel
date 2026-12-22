@@ -1,0 +1,13 @@
+title: io_uring SQPOLL technique
+slug: io-uring-sqpoll-technique
+category: kernel
+platform: linux
+summary: IORING_SETUP_SQPOLL ile worker/thread affinity pinning'i birlikte kullanarak kernel-tarafı submission ve reclaim'i tek bir CPU üzerine zorla; böylece free edilmiş bir object ve onun replacement'ı aynı SLUB per-CPU slab'ine düşer — güvenilmez bir cross-CPU UAF'ı güvenilir hale getirir.
+prerequisites: [slab-grooming, kmalloc-cache-feng-shui]
+see_also: [io-uring-uaf, io-uring-reference-counting-uaf, struct-file-spray, cross-cache-attack, io-uring-dirtycred-file-exploitation]
+sources:
+  - title: "Put an io_uring on it - Exploiting the Linux Kernel (chompie)"
+    url: https://chomp.ie/Blog+Posts/Put+an+io_uring+on+it+-+Exploiting+the+Linux+Kernel
+  - title: "chompie1337/Linux_LPE_io_uring_CVE-2021-41073 (exploit source)"
+    url: https://github.com/chompie1337/Linux_LPE_io_uring_CVE-2021-41073
+status: verified

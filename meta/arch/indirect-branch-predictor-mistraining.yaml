@@ -1,0 +1,25 @@
+title: Indirect Branch Predictor Mistraining
+slug: indirect-branch-predictor-mistraining
+category: arch
+summary: >-
+  CPU'nun indirect-branch predictor'ını (BTB/global history) zehirle, böylece bir
+  victim'in indirect jump'ı speculatively attacker'ın seçtiği bir gadget'a
+  transfer olsun; Spectre v2'nin (Branch Target Injection) özü.
+prerequisites:
+  - branch-target-buffer-poisoning
+  - set-associative-cache-eviction
+see_also:
+  - btb-collision
+  - branch-history-buffer-fingerprinting
+  - branch-privilege-injection
+  - phantom-speculation
+  - spectre-btb
+  - spectre-v2-branch-target-injection
+sources:
+  - title: "Spectre Attacks: Exploiting Speculative Execution (IEEE S&P 2019)"
+    url: "https://spectreattack.com/spectre.pdf"
+  - title: "A Systematic Evaluation of Transient Execution Attacks and Defenses (USENIX Security 2019)"
+    url: "https://arxiv.org/pdf/1811.05441"
+  - title: "Indirector: High-Precision Branch Target Injection Attacks (USENIX Security 2024)"
+    url: "https://www.usenix.org/system/files/usenixsecurity24-li-luyi.pdf"
+status: verified

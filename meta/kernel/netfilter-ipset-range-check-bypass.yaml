@@ -1,0 +1,12 @@
+title: netfilter ipset range-check bypass (CVE-2024-53141)
+slug: netfilter-ipset-range-check-bypass
+category: kernel
+platform: linux
+summary: bitmap_ip_uadt'te eksik bir range check, CIDR'den türetilen bir ip'nin map->first_ip'in altına düşmesine izin verir, böylece ip_to_id underflow eder ve set_bit kmalloc'lanmış map->members bitmap'ine out-of-bounds yazar — CAP_NET_ADMIN ile reachable bir kernel heap OOB write.
+prerequisites: [slab-grooming, kmalloc-cache-feng-shui]
+see_also: [freelist-corruption, netfilter-nf-tables-hardened-exploitation, nf-tables-oob-write]
+sources:
+  - {title: "CVE-2024-53141: an OOB Write Vulnerability in Netfilter Ipset (u1f383)", url: "https://u1f383.github.io/linux/2025/01/07/cve-2024-53141-an-oob-write-vulnerability-in-netfilter-ipset.html"}
+  - {title: "netfilter: ipset: add missing range check in bitmap_ip_uadt — commit 35f56c5 (Linux)", url: "https://github.com/torvalds/linux/commit/35f56c554eb1b56b77b3cf197a6b00922d49033d"}
+  - {title: "CVE-2024-53141 — Red Hat Bugzilla 2330763", url: "https://bugzilla.redhat.com/show_bug.cgi?id=2330763"}
+status: verified

@@ -1,0 +1,18 @@
+title: "The Road to Qualcomm TrustZone Apps Fuzzing (QSEE trustlet exploitation)"
+slug: the-road-to-qualcomm-trustzone-apps-fuzzing
+category: hypervisor
+summary: Check Point Research, Qualcomm'un secure-world OS'unu reverse-engineer etti, signed trustlet'leri normal world'e taşıdı ve emülasyon altında feedback-fuzzing ile çalıştırdı; Samsung, LG ve Motorola cihazlarındaki trustlet'lerde memory-handling bug'ları buldu.
+prerequisites:
+  - trust-issues-exploiting-trustzone-tees
+see_also:
+  - teezz-fuzzing-trusted-applications-on-cots-android-devices
+  - teedfuzzer-fuzzing-the-trusted-execution-environment
+  - trustzone-kernel-privilege-escalation
+  - breaking-samsung-s-arm-trustzone
+  - downgrade-attack-on-trustzone
+sources:
+  - title: "The Road to Qualcomm TrustZone Apps Fuzzing — Check Point Research (2019)"
+    url: https://research.checkpoint.com/2019/the-road-to-qualcomm-trustzone-apps-fuzzing/
+  - title: "Qualcomm Chip Flaws Let Hackers Steal Private Data From Android Devices — The Hacker News (2019)"
+    url: https://thehackernews.com/2019/11/qualcomm-android-hacking.html
+status: verified

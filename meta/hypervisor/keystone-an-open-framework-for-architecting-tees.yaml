@@ -1,0 +1,14 @@
+title: "Keystone: An Open Framework for Architecting TEEs (PMP-based RISC-V enclave)"
+slug: keystone-an-open-framework-for-architecting-tees
+category: hypervisor
+summary: Değiştirilmemiş hardware üzerinde customizable RISC-V TEE'ler kurmak için modüler, open-source bir framework; enclave'leri güvenilmeyen OS ve hypervisor'dan izole etmek için M-mode bir Security Monitor ve PMP kullanır.
+prerequisites: []
+see_also:
+  - nested-virtualization
+  - controlled-channel-attack
+  - dorami-privilege-separating-security-monitor-on-risc-v-tees
+sources:
+  - {title: "Keystone: An Open Framework for Architecting TEEs (arXiv:1907.10119, EuroSys '20)", url: "https://arxiv.org/abs/1907.10119"}
+  - {title: "Keystone Enclave project site", url: "https://keystone-enclave.org/"}
+  - {title: "Keystone Enclave source (GitHub)", url: "https://github.com/keystone-enclave/keystone"}
+status: verified

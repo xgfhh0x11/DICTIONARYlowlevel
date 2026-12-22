@@ -1,0 +1,10 @@
+title: "VMware ESXi VMCI heap overflow TOCTOU escape (CVE-2025-22224)"
+slug: vmware-esxi-vmci-heap-overflow-toctou-escape
+category: hypervisor
+summary: VMCI channel'ındaki bir time-of-check/time-of-use race bir host heap overflow verir ve bir guest VM-admin'e host vmx process'i olarak code execution sağlar — vahşi doğadaki ESXicape zincirinin corruption çekirdeği (VMSA-2025-0004, CVSS 9.3).
+prerequisites: [heap-buffer-overflow, double-fetch-shared-memory-ring-toctou-from-guest-memory, race-condition]
+see_also: [vmware-vmci-integer-underflow-out-of-bounds-write, vmware-esxi-hgfs-out-of-bounds-read-info-disclosure, vmware-esxi-arbitrary-kernel-write-sandbox-escape, heap-grooming-feng-shui]
+sources:
+  - {title: "VMSA-2025-0004 (Broadcom support portal)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/25390"}
+  - {title: "Tenable: CVE-2025-22224/22225/22226 zero-days in VMware ESXi, Workstation and Fusion", url: "https://www.tenable.com/blog/cve-2025-22224-cve-2025-22225-cve-2025-22226-zero-day-vulnerabilities-in-vmware-esxi"}
+status: verified

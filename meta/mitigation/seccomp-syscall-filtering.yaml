@@ -1,16 +1,12 @@
 title: Seccomp syscall filtering
 slug: seccomp-syscall-filtering
 category: mitigation
-summary: Linux seccomp (`SECCOMP_MODE_STRICT` / `SECCOMP_MODE_FILTER`) installs a classic-BPF program
-  — via `prctl(PR_SET_SECCOMP, ...)` or `seccomp(2)` — that inspects each syscall's number and arguments
-  and returns an action (kill, errno, trap, allow), shrinking the kernel attack surface reachable from
-  a compromised process.
+summary: Linux seccomp (SECCOMP_MODE_STRICT / SECCOMP_MODE_FILTER), prctl(PR_SET_SECCOMP) ya da seccomp(2) aracılığıyla her syscall'ın numarasını ve argümanlarını inceleyen ve bir action (kill, errno, trap, allow) döndüren bir classic-BPF programı kurar; compromise olmuş bir process'ten ulaşılabilen kernel saldırı yüzeyini küçültür.
 prerequisites: []
-see_also:
-- kernel-control-flow-integrity
+see_also: [bpf-jit-spray, ebpf-verifier-abuse, ret2syscall, kernel-control-flow-integrity]
 sources:
-- title: seccomp(2) man page
-  url: https://man7.org/linux/man-pages/man2/seccomp.2.html
-- title: 'Kernel docs: Seccomp BPF (SECure COMPuting with filters)'
-  url: https://www.kernel.org/doc/html/latest/userspace-api/seccomp_filter.html
+  - title: "seccomp(2) man page"
+    url: https://man7.org/linux/man-pages/man2/seccomp.2.html
+  - title: "Kernel docs: Seccomp BPF (SECure COMPuting with filters)"
+    url: https://www.kernel.org/doc/html/latest/userspace-api/seccomp_filter.html
 status: verified

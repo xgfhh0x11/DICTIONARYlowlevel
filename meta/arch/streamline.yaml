@@ -1,0 +1,12 @@
+title: Streamline (flushless cache covert channel)
+slug: streamline
+category: arch
+summary: LLC'den büyük, paylaşılan read-only bir array üzerinden çalışan hızlı bir cache covert channel; cache uçuştaki bit'leri buffer'lar, clflush yoktur ve gönderici/alıcı asenkrondur.
+prerequisites: [set-associative-cache-eviction]
+see_also: [inclusive-llc-cross-core-eviction, cache-eviction-set-construction, ring-interconnect-contention, prime-probe]
+sources:
+  - title: "Streamline: A Fast, Flushless Cache Covert-Channel Attack by Enabling Asynchronous Collusion (ASPLOS 2021)"
+    url: https://asplos-conference.org/asplos2021/abstracts/asplos21-paper744-extended_abstract.pdf
+  - title: "Streamline (ACM Digital Library)"
+    url: https://dl.acm.org/doi/abs/10.1145/3445814.3446742
+status: verified

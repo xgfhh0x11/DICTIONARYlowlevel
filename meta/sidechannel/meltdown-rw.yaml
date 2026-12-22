@@ -1,0 +1,26 @@
+title: Meltdown-RW
+slug: meltdown-rw
+category: sidechannel
+summary: "Meltdown variant 1.2 (Kiriansky & Waldspurger, Speculative Buffer Overflows): page-table read-only (R/W) bit'ini transient olarak bypass eder ve #PF retire olmadan önce read-only memory'ye bir speculative store'a izin verir — code pointer'ları bozmak ve hardware read-only enforcement'ına güvenen software sandbox'ları kırmak için kullanılır."
+prerequisites:
+  - flush-reload
+  - meltdown-kernel-memory-read
+see_also:
+  - bounds-check-bypass-store
+  - load-value-injection
+  - meltdown-gp
+  - meltdown-nm
+  - spectre
+  - meltdown-br
+  - meltdown-p
+  - meltdown-pk
+sources:
+  - title: "Speculative Buffer Overflows: Attacks and Defenses (Kiriansky & Waldspurger, arXiv:1807.03757)"
+    url: https://arxiv.org/abs/1807.03757
+  - title: "Speculative Buffer Overflows (MIT mirror PDF)"
+    url: https://people.csail.mit.edu/vlk/spectre11.pdf
+  - title: "A Systematic Evaluation of Transient Execution Attacks and Defenses (Canella et al., USENIX Security 2019)"
+    url: https://gruss.cc/files/transientsok.pdf
+  - title: "arXiv:1811.05441 — A Systematic Evaluation of Transient Execution Attacks and Defenses"
+    url: https://arxiv.org/abs/1811.05441
+status: verified

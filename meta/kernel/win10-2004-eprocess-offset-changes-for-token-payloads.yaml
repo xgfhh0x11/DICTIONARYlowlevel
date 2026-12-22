@@ -1,0 +1,21 @@
+title: Win10 2004 EPROCESS offset changes for token payloads
+slug: win10-2004-eprocess-offset-changes-for-token-payloads
+category: kernel
+platform: windows
+summary: Windows 10 2004 (20H1), _EPROCESS field offset'lerini (UniqueProcessId / ActiveProcessLinks / Token) yeniden düzenleyip hard-code edilmiş token-stealing payload'larını bozdu. Build-aware offset resolution ve build-agnostic token-theft detection'a yönlendiren bir taşınabilirlik/versiyonlama dersi.
+prerequisites:
+  - eprocess-token-stealing
+  - access-token-theft-via-arbitrary-kernel-r-w
+see_also:
+  - token-stealing-shellcode-smep-bypass
+  - access-token-theft-via-arbitrary-kernel-r-w
+  - dkom-eprocess-manipulation
+  - eprocess-info-disclosure
+sources:
+  - title: "Windows 10 2004 (20H1) Token Stealing Payload and EPROCESS Changes (keramas)"
+    url: https://keramas.github.io/2020/06/21/Windows-10-2004-EPROCESS-Structure.html
+  - title: "Token Stealing Payloads Revisited on Windows 10 x64 (Connor McGarr)"
+    url: https://connormcgarr.github.io/x64-Kernel-Shellcode-Revisited-and-SMEP-Bypass/
+  - title: "Vergilius Project — Windows kernel struct layouts"
+    url: https://www.vergiliusproject.com/
+status: verified

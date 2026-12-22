@@ -1,0 +1,24 @@
+title: ret2plt ASLR Bypass (GOT/PLT leak)
+slug: ret2plt-aslr-bypass
+category: primitive
+summary: >-
+  Bilinen bir PLT stub'ını (örn. puts@plt) argümanı olarak bir libc fonksiyonunun
+  GOT girdisiyle çağırarak o fonksiyonun canlı adresini yazdır; ikinci-aşama bir
+  ret2libc'den önce library ASLR'ı atlat.
+prerequisites:
+  - stack-buffer-overflow
+  - ret2libc
+see_also:
+  - address-leak
+  - got-plt-overwrite
+  - ret2got
+  - return-oriented-programming
+  - partial-pointer-overwrite-aslr-bypass
+  - information-leak-memory-disclosure
+  - memory-leak-oracle
+sources:
+  - title: "ir0nstone — Bypassing ASLR with ret2plt"
+    url: https://ir0nstone.gitbook.io/notes/
+  - title: "pwntools docs — ROP / GOT and PLT"
+    url: https://docs.pwntools.com/en/stable/rop/rop.html
+status: verified

@@ -1,18 +1,12 @@
 title: CET Hardware-enforced Stack Protection (shadow stack)
 slug: cet-hardware-enforced-stack-protection
 category: mitigation
-summary: Intel/AMD CET shadow stacks keep a hardware-protected copy of return addresses so backward-edge
-  control-flow hijacks (ROP) are detected at `RET`.
-prerequisites:
-- data-execution-prevention
-see_also:
-- control-flow-enforcement-for-indirect-branch
-- control-flow-guard
-- extended-flow-guard
-- intel-cet-shadow-stack
+summary: Intel/AMD CET shadow stack'leri return address'lerin hardware ile korunan bir kopyasını tutar, böylece backward-edge control-flow hijack'leri (ROP) RET anında yakalanır.
+prerequisites: [return-oriented-programming, data-execution-prevention]
+see_also: [control-flow-enforcement-for-indirect-branch, control-flow-guard, extended-flow-guard, intel-cet-shadow-stack]
 sources:
-- title: Understanding Hardware-enforced Stack Protection (Microsoft)
-  url: https://techcommunity.microsoft.com/blog/windowsosplatform/understanding-hardware-enforced-stack-protection/1247815
-- title: Kernel Mode Hardware-enforced Stack Protection (Microsoft Learn)
-  url: https://learn.microsoft.com/en-us/windows-server/security/kernel-mode-hardware-stack-protection
+  - title: Understanding Hardware-enforced Stack Protection (Microsoft)
+    url: https://techcommunity.microsoft.com/blog/windowsosplatform/understanding-hardware-enforced-stack-protection/1247815
+  - title: Kernel Mode Hardware-enforced Stack Protection (Microsoft Learn)
+    url: https://learn.microsoft.com/en-us/windows-server/security/kernel-mode-hardware-stack-protection
 status: verified

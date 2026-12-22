@@ -1,0 +1,12 @@
+title: Signal handler race condition
+slug: signal-handler-race-condition
+category: primitive
+summary: Bir signal handler, non-reentrant code'u kesintiye uğratır (veya onunla state paylaşır), dolayısıyla async delivery global/heap yapılarını corrupt eder - CWE-364.
+prerequisites: []
+see_also: [race-condition, atomicity-violation, time-of-check-time-of-use, double-fetch-shared-memory-ring-toctou-from-guest-memory, use-after-free]
+sources:
+  - title: "CWE-364: Signal Handler Race Condition (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/364.html
+  - title: "signal-safety(7) - async-signal-safe functions (man7.org)"
+    url: https://man7.org/linux/man-pages/man7/signal-safety.7.html
+status: verified

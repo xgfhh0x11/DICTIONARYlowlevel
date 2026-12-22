@@ -1,0 +1,12 @@
+title: SMRR misconfiguration (SMM Range Register not locked)
+slug: smrr-misconfiguration
+category: arch
+summary: BIOS, SMM Range Register'larını enable etmeyi/yapılandırmayı başaramazsa, ring-0 software SMRAM'i cacheable yapabilir ve System Management Mode'a karşı bir cache-poisoning saldırısı kurabilir.
+prerequisites: [smram-cache-poisoning]
+see_also: [smram-not-locked, smram-cache-poisoning, toctou-smm-via-dma, system-management-mode-speculative-execution-spectre-smm]
+sources:
+  - title: "chipsec.modules.common.smrr module — CHIPSEC documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.smrr.html
+  - title: "Vulnerabilities and CHIPSEC Modules — CHIPSEC documentation"
+    url: https://chipsec.github.io/development/Vulnerabilities-and-CHIPSEC-Modules.html
+status: verified

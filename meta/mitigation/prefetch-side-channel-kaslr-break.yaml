@@ -1,0 +1,19 @@
+title: Prefetch Side-Channel KASLR Break
+slug: prefetch-side-channel-kaslr-break
+category: mitigation
+summary: prefetch instruction'ları data-dependent sürede yürütülür; latency'leri bir virtual address'in map'li olup olmadığını ve translation-cache state'ini sızdırır; kernel direct map'i ve text'i bulan, KASLR'yi yenen ayrıcalıksız bir oracle.
+prerequisites:
+  - kernel-address-space-layout-randomization
+  - prefetch-side-channel-attack
+see_also:
+  - entrybleed-kpti-kaslr-bypass
+  - prefetch-timing-kaslr-bypass
+  - kpti
+  - tlb-cache-kaslr-timing-oracle
+  - prefetch-side-channel-attack
+sources:
+  - title: "Prefetch Side-Channel Attacks: Bypassing SMAP and Kernel ASLR (Gruss et al., ACM CCS 2016)"
+    url: https://dl.acm.org/doi/10.1145/2976749.2978356
+  - title: "Prefetch Side-Channel Attacks (Graz University of Technology publication record)"
+    url: https://graz.elsevierpure.com/en/publications/prefetch-side-channel-attacks-bypassing-smap-and-kernel-aslr
+status: unverified

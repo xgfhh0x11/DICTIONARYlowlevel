@@ -1,0 +1,19 @@
+title: Nemesis
+slug: nemesis
+category: sidechannel
+summary: >-
+  Bir enclave'in instruction granülerliğindeki execution state'ini, dikkatlice
+  yerleştirilmiş bir interrupt'ın teslim edilmesinin ne kadar sürdüğünü zamanlayarak
+  recover et; çünkü interrupt'lar çalışan instruction retire olana kadar ertelenir.
+prerequisites: []
+see_also:
+  - sgx-step-single-stepping
+  - controlled-channel-attack
+  - frontal-attack
+  - copycat
+sources:
+  - title: "Nemesis: Studying Microarchitectural Timing Leaks in Rudimentary CPU Interrupt Logic (CCS 2018)"
+    url: https://researchr.org/publication/BulckPS18
+  - title: "Nemesis project repository (jovanbulck/nemesis)"
+    url: https://github.com/jovanbulck/nemesis/blob/master/README.md
+status: verified

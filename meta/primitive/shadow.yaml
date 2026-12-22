@@ -1,0 +1,14 @@
+title: Shadow (jemalloc heap exploitation framework)
+slug: shadow
+category: primitive
+summary: argp & huku (CENSUS) tarafından yazılan, canlı jemalloc metadata'sını — arena'ları, run'ları, region'ları, bin'leri, tcache'leri — introspect ederek heap grooming'e ve exploit geliştirmeye yardımcı olan debugger plugin'i; unmask_jemalloc'un halefi.
+prerequisites: [jemalloc-exploitation]
+see_also: [jemalloc-exploitation, jemalloc-run-header-corruption, jemalloc-thread-cache-corruption, pseudomonarchia-jemallocum, jemalloc-chunk-metadata-corruption, a-tale-of-two-jemallocs-exploiting-vlc]
+sources:
+  - title: "CENSUS/shadow — jemalloc heap exploitation framework (GitHub)"
+    url: https://github.com/CENSUS/shadow
+  - title: "Pseudomonarchia jemallocum (argp & huku), Phrack 68:0x0a"
+    url: http://phrack.org/issues/68/10.html
+  - title: "The Shadow over Android (Infiltrate 2017, CENSUS)"
+    url: https://census-labs.com/media/shadow-infiltrate-2017.pdf
+status: verified

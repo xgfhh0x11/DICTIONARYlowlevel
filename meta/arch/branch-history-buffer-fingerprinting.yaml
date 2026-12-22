@@ -1,0 +1,23 @@
+title: Branch History Buffer fingerprinting
+slug: branch-history-buffer-fingerprinting
+category: arch
+summary: >-
+  Bir indirect branch'in nasıl mispredict ettiğini probe'layarak global Branch History
+  Buffer (BHB)'ı — CPU'nun son ~29 taken branch'in kayan fingerprint'ini — oku ve yakın
+  geçmişteki control flow'u her seferinde 2 bit sızdır.
+prerequisites: []
+see_also:
+  - indirect-branch-predictor-mistraining
+  - branch-target-buffer-poisoning
+  - spectre-btb
+  - branch-privilege-injection
+  - branch-history-injection
+  - btb-collision
+sources:
+  - title: "Reading privileged memory with a side-channel (Google Project Zero, Jan 2018)"
+    url: https://googleprojectzero.blogspot.com/2018/01/
+  - title: "Branch History Injection (BHI / Spectre-BHB) - VUSec"
+    url: https://www.vusec.net/projects/bhi-spectre-bhb/
+  - title: "Exploiting Inaccurate Branch History in Side-Channel Attacks (USENIX Security 2025)"
+    url: https://www.usenix.org/system/files/usenixsecurity25-zhu-yuhui.pdf
+status: verified

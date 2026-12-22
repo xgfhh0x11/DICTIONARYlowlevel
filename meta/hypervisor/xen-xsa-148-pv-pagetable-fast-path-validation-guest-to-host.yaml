@@ -1,0 +1,16 @@
+title: Xen XSA-148 PV pagetable fast-path validation guest-to-host
+slug: xen-xsa-148-pv-pagetable-fast-path-validation-guest-to-host
+category: hypervisor
+summary: Xen XSA-148 / CVE-2015-7835 — bir PV guest, L2 PTE validation'ını bypass ederek writeable superpage mapping'leri oluşturur (allowsuperpage olmadan bile), PV memory safety'yi bozar ve host kontrolü sağlar.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-ouroboros-hypercall-vulnerabilities
+  - xen-xsa-182-pv-pagetable-qubes-escape
+  - xen-superpage-coalesce-race-write-to-freed
+sources:
+  - title: "Xen Security Advisory 148 — x86: Uncontrolled creation of large page mappings by PV guests"
+    url: https://xenbits.xen.org/xsa/advisory-148.html
+  - title: "NVD - CVE-2015-7835"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2015-7835
+status: verified

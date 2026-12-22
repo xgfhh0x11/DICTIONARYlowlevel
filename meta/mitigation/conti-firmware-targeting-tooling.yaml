@@ -1,0 +1,12 @@
+title: Conti firmware-targeting tooling (SPI / ME implants)
+slug: conti-firmware-targeting-tooling
+category: mitigation
+summary: Sızdırılan Conti sohbetleri, ransomware grubunun Intel ME'yi fuzz etmek ve OS'a görünmez persistence için SMM/SPI-flash implant'ları yerleştirmek üzere PoC tooling geliştirdiğini ortaya koydu.
+prerequisites: []
+see_also: [firmware-targeting-ransomware-implant-tooling, spi-flash-bios-write-protection-misconfig, spi-controller-not-locked, uefi-firmware-implant, boot-guard-toctou-vulnerability]
+sources:
+  - title: Conti Targets Critical Firmware (Eclypsium)
+    url: https://eclypsium.com/blog/conti-targets-critical-firmware/
+  - title: Conti Leaks Reveal Ransomware Gang's Interest in Firmware-based Attacks (The Hacker News)
+    url: https://thehackernews.com/2022/06/conti-leaks-reveal-ransomware-gangs.html
+status: verified

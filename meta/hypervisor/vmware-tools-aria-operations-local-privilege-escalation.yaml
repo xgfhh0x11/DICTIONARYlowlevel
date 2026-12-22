@@ -1,0 +1,10 @@
+title: VMware Tools/Aria Operations local privilege escalation (CVE-2025-41244)
+slug: vmware-tools-aria-operations-local-privilege-escalation
+category: hypervisor
+summary: Aria Operations'ın SDMP service-discovery script'indeki bir untrusted-search-path hatası, admin olmayan yerel bir kullanıcının VM içinde yerleştirilmiş bir binary'yi root olarak çalıştırmasına izin verir.
+prerequisites: []
+see_also: [vmware-esxi-active-directory-integration-authentication, vmware-vprintproxy-virtual-printer-host-privilege-escalation, parallels-desktop-winapphelper-improper-access-control-lpe]
+sources:
+  - {title: "Broadcom advisory: CVE-2025-41244", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/36149"}
+  - {title: "NVISO: You name it, VMware elevates it (CVE-2025-41244)", url: "https://blog.nviso.eu/2025/09/29/you-name-it-vmware-elevates-it-cve-2025-41244/"}
+status: verified

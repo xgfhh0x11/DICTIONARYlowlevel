@@ -1,0 +1,10 @@
+title: Integer overflow / wraparound
+slug: integer-overflow-wraparound
+category: primitive
+summary: Integer tipinin aralığını aşan aritmetik bir sonuç modulo 2^N wrap eder, böylece "daha büyük" bir değer minik ya da negatif bir değere dönüşür — en tehlikelisi o değer bir size ya da length olduğunda.
+prerequisites: []
+see_also: [integer-overflow-to-buffer-overflow, integer-underflow, numeric-truncation-error, controlled-size-allocation, heap-buffer-overflow]
+sources:
+  - {title: "CWE-190: Integer Overflow or Wraparound", url: "https://cwe.mitre.org/data/definitions/190.html"}
+  - {title: "CERT C INT30-C: Ensure that unsigned integer operations do not wrap", url: "https://cmu-sei.github.io/secure-coding-standards/sei-cert-c-coding-standard/rules/integers-int/int30-c"}
+status: verified

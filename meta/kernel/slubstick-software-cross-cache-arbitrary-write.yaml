@@ -1,0 +1,11 @@
+title: SLUBStick software cross-cache arbitrary write
+slug: slubstick-software-cross-cache-arbitrary-write
+category: kernel
+platform: linux
+summary: Bir SLUB allocator timing side channel'ı kullanarak software-only bir cross-cache attack'i güvenilir (>%99) hale getir; sınırlı bir heap güvenlik açığını arbitrary page-table read/write'a yükselt.
+prerequisites: [cross-cache-attack, slab-grooming]
+see_also: [page-table-manipulation-attack, dirty-pagetable-page-table-data-only-attack, page-level-cross-cache-attack, cross-cache-via-pcp-massaging, page-spray]
+sources:
+  - title: "SLUBStick: Arbitrary Memory Writes through Practical Software Cross-Cache Attacks within the Linux Kernel (USENIX Security 2024)"
+    url: https://www.usenix.org/conference/usenixsecurity24/presentation/maar-slubstick
+status: verified

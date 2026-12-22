@@ -1,0 +1,18 @@
+title: "Indirect Branch Predictor Barrier bypass (Post-Barrier Spectre, Intel cross-process)"
+slug: indirect-branch-predictor-barrier-bypass
+category: sidechannel
+summary: >-
+  Bazı Intel core'ları, flush etmesi gereken bir IBPB'den sonra return
+  prediction'larını korur; böylece attacker return predictor'ı barrier'dan önce
+  mistrain edip sonrasında hâlâ speculative return'leri ele geçirebilir,
+  process/privilege isolation'ı kırar (CVE-2023-38575).
+prerequisites: [rsb-poisoning, spectre-rsb, flush-reload]
+see_also: [inception, retbleed, branch-history-injection]
+sources:
+  - title: "Breaking the Barrier (ETH Zurich COMSEC project page)"
+    url: https://comsec.ethz.ch/research/microarch/breaking-the-barrier/
+  - title: "Post-barrier Return Stack Buffer Predictions / CVE-2023-38575 / INTEL-SA-00706 (Intel)"
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/post-barrier-return-stack-buffer-predictions.html
+  - title: "CVE-2023-38575 (NVD)"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2023-38575
+status: verified

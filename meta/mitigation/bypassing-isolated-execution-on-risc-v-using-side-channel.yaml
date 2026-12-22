@@ -1,0 +1,14 @@
+title: "Bypassing Isolated Execution on RISC-V using Side-Channel-Assisted Fault-Injection"
+slug: bypassing-isolated-execution-on-risc-v-using-side-channel
+category: mitigation
+summary: RISC-V PMP-based TEE'lere (Keystone dahil) yapılan, çalışan glitch parametrelerini cihazlar arası çıkarmak için side-channel bilgisini kullanan ve sonra enclave data'sını okumak için memory isolation'ı fault'layan bir fault-injection saldırısı.
+prerequisites:
+  - keystone-an-open-framework-for-architecting-tees
+see_also:
+  - bypassing-isolated-execution-on-risc-v-with-fault-injection
+  - physical-memory-please-memory-aliasing-attacks-on-risc-v-pmp
+  - voltjockey-breaching-trustzone-by-software-controlled
+sources:
+  - title: "TCHES 2022(1) — Bypassing Isolated Execution on RISC-V using Side-Channel-Assisted Fault-Injection and Its Countermeasure"
+    url: https://tches.iacr.org/index.php/TCHES/article/view/9289
+status: verified

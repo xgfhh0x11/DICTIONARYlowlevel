@@ -1,0 +1,16 @@
+title: "LeftoverLocals: Listening to LLM responses through leaked GPU local memory (CVE-2023-4969)"
+slug: leftoverlocals-listening-to-llm-responses-through-leaked
+category: arch
+summary: Trail of Bits'in GPU memory-disclosure açığı (CVE-2023-4969); GPU local memory kernel'lar ya da process'ler arasında temizlenmez, bu yüzden bir listener kernel başka bir process'in artık compute sonuçlarını, bir LLM'in inference verisi dahil, process ve container sınırlarının ötesinde okuyabilir.
+prerequisites: []
+see_also:
+  - cuda-leaks-information-leakage-in-gpu-architectures
+  - stealing-webpages-rendered-on-your-browser-by-exploiting
+sources:
+  - title: "LeftoverLocals: Listening to LLM responses through leaked GPU local memory - Trail of Bits"
+    url: https://leftoverlocals.com
+  - title: "LeftoverLocals disclosure (CVE-2023-4969, affected-vendor list) - Trail of Bits Blog"
+    url: https://blog.trailofbits.com/2024/01/16/leftoverlocals-listening-to-llm-responses-through-leaked-gpu-local-memory/
+  - title: "LeftoverLocals academic paper - arXiv:2401.16603"
+    url: https://arxiv.org/abs/2401.16603
+status: verified

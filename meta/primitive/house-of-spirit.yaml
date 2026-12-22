@@ -1,0 +1,10 @@
+title: House of Spirit
+slug: house-of-spirit
+category: primitive
+summary: Writable memory'de forge edilen sahte bir fastbin-boyutlu chunk'ı free et; böylece allocator bir sonraki malloc/calloc'ta o kontrol edilen bölgeyi geri verir.
+prerequisites: [fake-object, controlled-size-allocation, arbitrary-write-primitive]
+see_also: [tcache-house-of-spirit, fastbin-dup, house-of-einherjar]
+sources:
+  - title: "shellphish/how2heap — glibc_2.39/house_of_spirit.c"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.39/house_of_spirit.c
+status: verified

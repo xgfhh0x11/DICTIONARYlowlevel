@@ -1,0 +1,11 @@
+title: QEMU 9pfs TOCTOU use-after-free (CVE-2021-20181)
+slug: qemu-9pfs-toctou-use-after-free
+category: hypervisor
+summary: "QEMU'nun 9pfs server'ındaki bir race condition, kötü niyetli bir 9P client'ının per-client open-fd state'ini desenkronize etmesine ve host QEMU process'inde free edilmiş memory'ye ulaşmasına izin verir — bir guest-to-host use-after-free."
+prerequisites: [time-of-check-time-of-use, race-condition]
+see_also: [use-after-free, qemu-virtio-fs-device-file-host-priv-esc, qemu-virtio-dma-reentrancy-double-free]
+sources:
+  - {title: "NVD — CVE-2021-20181", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-20181"}
+  - {title: "Red Hat Bugzilla #1927007", url: "https://bugzilla.redhat.com/show_bug.cgi?id=1927007"}
+  - {title: "Upstream QEMU fix commit 89fbea87", url: "https://git.qemu.org/?p=qemu.git;a=commit;h=89fbea8737e8f7b954745a1ffc4238d377055305"}
+status: verified

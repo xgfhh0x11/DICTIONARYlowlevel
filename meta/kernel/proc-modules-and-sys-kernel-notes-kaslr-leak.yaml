@@ -1,0 +1,19 @@
+title: /proc/modules and /sys/kernel/notes KASLR leak
+slug: proc-modules-and-sys-kernel-notes-kaslr-leak
+category: kernel
+platform: linux
+summary: Kernel modüllerinin randomize load base'ini /proc/modules'tan kurtar ve kernel ELF .notes section'ını /sys/kernel/notes'tan parse ederek KASLR'yi yen.
+prerequisites: []
+see_also:
+  - proc-kallsyms-symbol-address-leak
+  - kptr-restrict-pk-pointer-leak-bypass
+  - kaslr-bruteforce
+  - kallsyms-address-restriction
+sources:
+  - title: "When ELF notes reveal too much (LWN.net)"
+    url: https://lwn.net/Articles/962782/
+  - title: "kernel/module/procfs.c at v6.6 (torvalds/linux)"
+    url: https://raw.githubusercontent.com/torvalds/linux/v6.6/kernel/module/procfs.c
+  - title: "Kernel protections (Ubuntu security documentation)"
+    url: https://documentation.ubuntu.com/security/security-features/kernel-protections/
+status: verified

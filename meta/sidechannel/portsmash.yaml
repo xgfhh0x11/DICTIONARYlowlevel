@@ -1,0 +1,15 @@
+title: "PortSmash (CVE-2018-5407)"
+slug: portsmash
+category: sidechannel
+summary: "Bir physical core'u paylaşan bir spy thread'in eş-konumlu bir victim'den bir OpenSSL ECDSA private key'i recover ettiği bir SMT execution-port contention timing channel'ı."
+prerequisites:
+  - execution-port-contention
+see_also:
+  - prime-probe
+  - flush-reload
+sources:
+  - title: "PortSmash repository (bbbrumley/portsmash)"
+    url: https://github.com/bbbrumley/portsmash
+  - title: "IACR ePrint 2018/1060 — Port Contention for Fun and Profit"
+    url: https://eprint.iacr.org/2018/1060
+status: verified

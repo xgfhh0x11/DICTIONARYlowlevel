@@ -1,0 +1,13 @@
+title: nf_tables register validation flaws (CVE-2022-1015/1016)
+slug: nf-tables-register-validation-flaws
+category: kernel
+platform: linux
+summary: nftables register index'lerinin eksik bounds validation'ı, bir CAP_NET_ADMIN kullanıcısının register array'inin ötesine yazmasına (CVE-2022-1015) ve initialize edilmemiş register/stack verisini leak etmesine (CVE-2022-1016) olanak verir.
+prerequisites: []
+see_also: [nf-tables-oob-write, nft-tables-rop-exploitation, netfilter-nf-tables-hardened-exploitation]
+sources:
+  - {title: "David Bouman: CVE-2022-1015, a validation flaw in Netfilter leading to LPE", url: "https://anatomic.rip/cve-2022-1015/"}
+  - {title: "oss-security: CVE-2022-1015, CVE-2022-1016 in nf_tables", url: "https://seclists.org/oss-sec/2022/q1/205"}
+  - {title: "oss-security (openwall mirror): CVE-2022-1015, CVE-2022-1016 in nf_tables", url: "https://www.openwall.com/lists/oss-security/2022/03/28/5"}
+  - {title: "NVD: CVE-2022-1016", url: "https://nvd.nist.gov/vuln/detail/cve-2022-1016"}
+status: verified

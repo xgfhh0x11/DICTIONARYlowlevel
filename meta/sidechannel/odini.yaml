@@ -1,0 +1,18 @@
+title: ODINI
+slug: odini
+category: sidechannel
+summary: >-
+  Faraday cage'lenmiş, air-gapped bir bilgisayardan veriyi CPU core load'unu
+  modüle ederek metal shielding'i delip geçen low-frequency magnetic field'ler
+  yayıp sızdır, yakındaki bir magnetometer üzerinde decode et.
+prerequisites: []
+see_also:
+  - magneto
+  - air-fi
+  - differential-electromagnetic-analysis
+sources:
+  - title: "ODINI: Escaping Sensitive Data from Faraday-Caged, Air-Gapped Computers via Magnetic Fields (arXiv:1802.02700)"
+    url: https://arxiv.org/abs/1802.02700
+  - title: "ODINI — IEEE Transactions on Information Forensics and Security"
+    url: https://ieeexplore.ieee.org/document/8820015/
+status: verified

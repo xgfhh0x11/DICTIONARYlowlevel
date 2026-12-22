@@ -1,0 +1,14 @@
+title: sysmalloc int_free
+slug: sysmalloc-int-free
+category: primitive
+summary: top chunk'ın size'ını corrupt ederek, heap'i büyütmenin sysmalloc'a eski wilderness'ı _int_free() ettirmesini sağlamak ve hiç free() çağırmadan neredeyse keyfi bir bin yerleştirmek.
+prerequisites: [heap-buffer-overflow]
+see_also: [house-of-orange, top-chunk-extension, unsorted-bin-attack, overlapping-chunks, tcache-poisoning]
+sources:
+  - title: "sysmalloc_int_free.c (shellphish/how2heap, glibc_2.35)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.35/sysmalloc_int_free.c
+  - title: "glibc 2.35 malloc/malloc.c (sysmalloc fencepost + _int_free old_top)"
+    url: https://raw.githubusercontent.com/bminor/glibc/glibc-2.35/malloc/malloc.c
+  - title: "glibc-2.39 malloc.c sysmalloc (bootlin elixir L2913)"
+    url: https://elixir.bootlin.com/glibc/glibc-2.39/source/malloc/malloc.c#L2913
+status: verified

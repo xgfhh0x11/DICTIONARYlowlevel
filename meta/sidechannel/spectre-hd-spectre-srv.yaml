@@ -1,0 +1,9 @@
+title: "Spectre-HD / Spectre-SRV"
+slug: spectre-hd-spectre-srv
+category: sidechannel
+summary: Speculative vectorization üzerine bir transient-execution attack'i; higher-dimensional bir iteration space genelindeki mis-speculation data sızdırır, Microarchitectural Leakage Descriptors ile modellenir ve Apple M2 üzerinde gösterilir.
+prerequisites: [flush-reload, prime-probe, spectre]
+see_also: [spectre-pht, spectre-stl, spook-js]
+sources:
+  - {title: "An Attack on The Speculative Vectorization: Leakage from Higher Dimensional Speculation (arXiv:2302.01131)", url: "https://arxiv.org/abs/2302.01131"}
+status: verified

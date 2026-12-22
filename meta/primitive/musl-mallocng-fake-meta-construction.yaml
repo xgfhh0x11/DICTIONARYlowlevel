@@ -1,0 +1,12 @@
+title: musl mallocng Fake Meta Construction
+slug: musl-mallocng-fake-meta-construction
+category: primitive
+summary: Controlled bir free/alloc path'ini sürmek için bir struct meta forge et (meta_area.check'i leak edilmiş ctx.secret'a eşit olan bir page'de).
+prerequisites: [musl-mallocng-fake-group-construction, fake-object, address-leak]
+see_also: [musl-mallocng-cycling-offset, musl-mallocng-meta-unlink-attack, musl-mallocng-exploitation]
+sources:
+  - title: "musl mallocng source — meta.h (struct meta, struct meta_area, get_meta)"
+    url: https://git.musl-libc.org/cgit/musl/tree/src/malloc/mallocng/meta.h
+  - title: "DEF CON Quals 2021 mooosl write-up (cscosu)"
+    url: https://github.com/cscosu/ctf-writeups/tree/master/2021/def_con_quals/mooosl
+status: verified

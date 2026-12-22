@@ -1,0 +1,19 @@
+title: tty_operations hijack
+slug: tty-operations-hijack
+category: kernel
+platform: linux
+summary: /dev/ptmx'ten gelen bir struct tty_struct içindeki ops pointer'ını leak'le ya da overwrite et — okumak ptm_unix98_ops'u açığa çıkarır ve KASLR'ı bozar; yeniden yönlendirmek bir function-table dispatch'ini saptırır.
+prerequisites: []
+see_also:
+  - tty-struct-spray
+  - tty-struct-ops-overwrite-rip-control
+  - kernel-function-pointer-overwrite
+  - kaslr-bruteforce
+  - kernel-base-leak-via-ops-pointer
+  - seq-operations-function-pointer-overwrite-leak
+sources:
+  - title: "kernelpwn/technique/tty_struct.md (smallkirby)"
+    url: https://github.com/smallkirby/kernelpwn/blob/master/technique/tty_struct.md
+  - title: "PAWNYABLE UAF Walkthrough — Holstein v3 (h0mbre)"
+    url: https://h0mbre.github.io/PAWNYABLE_UAF_Walkthrough/
+status: verified

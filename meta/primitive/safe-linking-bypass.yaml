@@ -1,0 +1,12 @@
+title: safe-linking bypass
+slug: safe-linking-bypass
+category: primitive
+summary: Konuma bağlı XOR key'ini kurtararak glibc'nin Safe-Linking pointer mangling'ini yen - boş bir bin'deki ilk chunk'tan kolayca ya da herhangi bir heap leak'inden addr >> 12 hesaplayarak - ve geçerli, şifrelenmiş bir fd pointer'ı forge et.
+prerequisites: [tcache-poisoning, address-leak]
+see_also: [fastbin-dup, tcache-key-bypass, tcache-metadata-poisoning, glibc-safe-linking]
+sources:
+  - title: Safe-Linking - Eliminating a 20 year-old malloc() exploit primitive (Check Point Research)
+    url: https://research.checkpoint.com/2020/safe-linking-eliminating-a-20-year-old-malloc-exploit-primitive/
+  - title: Safe Linking - ir0nstone notes
+    url: https://ir0nstone.gitbook.io/notes/binexp/heap/safe-linking
+status: verified

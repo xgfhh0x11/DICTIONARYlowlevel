@@ -1,0 +1,18 @@
+title: Xen PCID TLB flush window (CVE-2019-17346)
+slug: xen-pcid-tlb-flush-window
+category: hypervisor
+summary: Xen XSA-292 / CVE-2019-17346 — PCID acceleration ile, non-atomic bir flush-then-switch penceresi giden address space'ten stale TLB entry'lerinin hayatta kalmasına olanak tanır ve bir PV guest için info leak, host crash ya da privesc'e yol açar.
+prerequisites:
+  - guest-page-table-walk
+  - race-condition
+see_also:
+  - xen-pv-early-tlb-flush-type-ref-race-privesc
+  - xen-shadow-mode-wrong-tlb-flush-condition
+  - xen-pv-cache-incoherency-page-validation-privesc
+  - xen-iommu-coalesced-tlb-flush-use-after-free
+sources:
+  - title: "Xen Security Advisory 292 — insufficient TLB flushing when using PCID"
+    url: https://xenbits.xen.org/xsa/advisory-292.html
+  - title: "NVD - CVE-2019-17346"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2019-17346
+status: verified

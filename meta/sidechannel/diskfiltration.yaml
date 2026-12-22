@@ -1,0 +1,19 @@
+title: DiskFiltration
+slug: diskfiltration
+category: sidechannel
+summary: "Data'yı hard-disk actuator seek noise'una encode eden — speaker gerekmez — yakındaki bir smartphone tarafından okunan bir air-gap acoustic exfiltration."
+prerequisites: []
+see_also:
+  - fansmitter
+  - acoustic-cryptanalysis
+  - ctrl-alt-led
+  - air-fi
+  - airhopper
+  - odini
+  - usbee
+sources:
+  - title: "DiskFiltration: Data Exfiltration from Speakerless Air-Gapped Computers via Covert Hard Drive Noise (arXiv:1608.03431)"
+    url: https://arxiv.org/pdf/1608.03431
+  - title: "DiskFiltration — BGU Cyber project page"
+    url: https://cyber.bgu.ac.il/diskfiltration-data-exfiltration-speakerless-air-gapped-computers-covert-hard-drive-noise/
+status: verified

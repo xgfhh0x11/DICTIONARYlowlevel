@@ -1,0 +1,11 @@
+title: Linux KVM PPC HSTATE_HOST_R1 stack corruption (CVE-2020-8834)
+slug: linux-kvm-ppc-hstate-host-r1-stack-corruption
+category: hypervisor
+summary: "CVE-2020-8834: POWER8 Book3S HV KVM'de, host stack pointer slot'u HSTATE_HOST_R1 hem HV entry path'i hem de transactional-memory save/restore helper'ları tarafından yeniden kullanılır, böylece guest TM aktivitesi host stack'i corrupt eder ve L0'ı panic'letir."
+prerequisites: [out-of-bounds-write]
+see_also: [linux-kvm-memslot-deletion-use-after-free, linux-kvm-nested-vmx-l2-to-l1-emulation-leak, linux-kvm-shadow-page-permission-miscompute]
+sources:
+  - {title: "NVD: CVE-2020-8834", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-8834"}
+  - {title: "oss-security: CVE-2020-8834 HSTATE_HOST_R1 vulnerability", url: "https://www.openwall.com/lists/oss-security/2020/04/06/2"}
+  - {title: "Ubuntu Launchpad bug 1867717", url: "https://bugs.launchpad.net/ubuntu/+source/linux/+bug/1867717"}
+status: verified

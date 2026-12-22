@@ -1,0 +1,14 @@
+title: __run_exit_handlers abuse
+slug: run-exit-handlers-abuse
+category: primitive
+summary: glibc'nin exit-handler listesinde bir entry forge et ki exit() demangle edip system("/bin/sh") çağırsın - kaldırılan malloc/free hook'larının modern alternatifi.
+prerequisites: [arbitrary-write-primitive, address-leak]
+see_also: [tls-dtor-list-hijack, free-hook-overwrite, malloc-hook-overwrite, file-stream-oriented-programming, exit-handler-hijack-via-ptr-mangle-bypass, ptr-mangle-pointer-guard-bypass, run-exit-handlers-corruption]
+sources:
+  - title: "Code execution part 1: from exit to system (rop.la)"
+    url: https://blog.rop.la/en/exploiting/2024/06/11/code-exec-part1-from-exit-to-system.html
+  - title: Bypassing Pointer Guard in Linux's glibc (InfoSect)
+    url: https://blog.infosectcbr.com.au/2020/04/12/bypassing-pointer-guard-in-linuxs-glibc/
+  - title: Notes on abusing exit handlers (m101 / binholic)
+    url: https://m101.github.io/binholic/2017/05/20/notes-on-abusing-exit-handlers.html
+status: verified

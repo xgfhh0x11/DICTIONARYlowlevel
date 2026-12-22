@@ -1,0 +1,20 @@
+title: Page Table Manipulation (SMEP/SMAP defeat via PTE rewrite)
+slug: page-table-manipulation
+category: mitigation
+summary: Saldırgan page-table entry'lerini yazabildiği anda SMEP/SMAP/W^X çöker — o savunmalar tam da yeniden yazılan PTE permission bitleri üzerinden ifade edildiğinden, savunucunun asıl invariant'ı page-table integrity'dir.
+prerequisites:
+  - supervisor-mode-execution-prevention
+  - supervisor-mode-access-prevention
+see_also:
+  - pax-kernexec
+  - pax-uderef
+  - exclusive-page-frame-ownership
+  - kpti
+sources:
+  - title: "Kernel Self-Protection — The Linux Kernel documentation"
+    url: https://www.kernel.org/doc/html/latest/security/self-protection.html
+  - title: "ret2dir: Rethinking Kernel Isolation (USENIX Security 2014)"
+    url: https://cs.brown.edu/~vpk/papers/ret2dir.sec14.pdf
+  - title: "PaX KERNEXEC documentation (grsecurity)"
+    url: https://pax.grsecurity.net/docs/kernexec.txt
+status: verified

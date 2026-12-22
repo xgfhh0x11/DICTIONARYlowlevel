@@ -1,0 +1,13 @@
+title: Named pipe client PID spoofing (impersonation trick)
+slug: named-pipe-client-pid-spoofing
+category: kernel
+platform: windows
+summary: NPFS, client PID'sini bir kez connect anında connect eden thread'den kaydeder; pipe'ı hangi process'in açtığını kontrol ederek (ya da SMB üzerinden bir EA buffer sağlayarak) bir attacker, bir server'a arbitrary bir ClientProcessId okutur ve PID tabanlı access check'leri devre dışı bırakır.
+prerequisites: []
+see_also: [named-pipe-non-paged-pool-grooming, access-token-theft-via-arbitrary-kernel-r-w]
+sources:
+  - title: "Project Zero (James Forshaw) - Windows Exploitation Tricks: Spoofing Named Pipe Client PID"
+    url: https://projectzero.google/2019/09/windows-exploitation-tricks-spoofing.html
+  - title: "HackTricks - Named Pipe Client Impersonation"
+    url: https://book.hacktricks.xyz/windows-hardening/windows-local-privilege-escalation/named-pipe-client-impersonation
+status: verified

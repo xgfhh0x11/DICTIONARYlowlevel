@@ -1,0 +1,14 @@
+title: Buffer over-read
+slug: buffer-over-read
+category: primitive
+summary: Bir buffer'ın sonunu aşarak oku ve komşu memory'yi leak et (CWE-125 / CWE-126) - Heartbleed sınıfı.
+prerequisites: []
+see_also: [buffer-under-read, information-leak-memory-disclosure, address-leak, out-of-bounds-write, relative-read-write]
+sources:
+  - title: "CWE-125: Out-of-bounds Read (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/125.html
+  - title: "CWE-126: Buffer Over-read (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/126.html
+  - title: "CWE-130: Improper Handling of Length Parameter Inconsistency (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/130.html
+status: verified

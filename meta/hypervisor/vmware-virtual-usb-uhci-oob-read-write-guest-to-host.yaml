@@ -1,0 +1,18 @@
+title: "VMware virtual USB UHCI OOB read/write guest-to-host (CVE-2019-5518)"
+slug: vmware-virtual-usb-uhci-oob-read-write-guest-to-host
+category: hypervisor
+summary: VMware'in emüle ettiği USB 1.1 UHCI controller'daki bir out-of-bounds read/write, virtual USB controller'a sahip bir guest'in emulation buffer dışındaki host VMX memory'sini okumasına veya bozmasına izin vererek guest-to-host code execution'a olanak tanır.
+prerequisites:
+  - out-of-bounds-write
+  - usb-descriptor-parsing-bug-class
+see_also:
+  - vmware-uhci-usb-controller-bug
+  - vmware-virtual-usb-uhci-toctou
+  - information-leak-memory-disclosure
+  - vmware-workstation-guest-to-host-rce
+sources:
+  - {title: "NVD: CVE-2019-5518", url: "https://nvd.nist.gov/vuln/detail/CVE-2019-5518"}
+  - {title: "ZDI-19-421 (CVE-2019-5518): VMware Workstation UHCI OOB access", url: "https://www.zerodayinitiative.com/advisories/ZDI-19-421/"}
+  - {title: "Rapid7: VMSA-2019-0005 / CVE-2019-5518", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2019-0005-cve-2019-5518/"}
+  - {title: "Broadcom KB: workaround for CVE-2019-5518 and CVE-2019-5519", url: "https://knowledge.broadcom.com/external/article/318679/vmware-vsphere-esxi-workstation-and-fusi.html"}
+status: verified

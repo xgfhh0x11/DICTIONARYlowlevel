@@ -1,0 +1,14 @@
+title: "Plundervolt (CVE-2019-11157)"
+slug: plundervolt
+category: sidechannel
+summary: "Software-kontrollü CPU undervolting'i Intel SGX enclave hesaplamalarına fault enjekte eder, ayrıcalıklı enclave-dışı bir attacker'dan kriptografik sonuçları ve memory-safety invariant'larını bozar."
+prerequisites: []
+see_also:
+  - controlled-channel-attack
+  - differential-power-analysis
+sources:
+  - title: "Plundervolt project site"
+    url: https://plundervolt.com/
+  - title: "Intel Security Advisory INTEL-SA-00289 (CVE-2019-11157)"
+    url: https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00289.html
+status: verified

@@ -1,0 +1,13 @@
+title: KASLR bruteforce
+slug: kaslr-bruteforce
+category: kernel
+platform: linux
+summary: Kernel base'i düşük entropy'ye sahip olduğunda (x86-64'te yaklaşık 8-9 bit) ve başarısız bir tahmin sistemi crash etmediğinde, bir exploit'i her aday base'e karşı tekrar tekrar denemek — veya ortaya çıkan oops'tan sağ çıkmak — KASLR'ı bir information leak yerine tüketme yoluyla yener.
+prerequisites: []
+see_also: [kernel-base-leak-via-ops-pointer, kernel-function-pointer-overwrite, commit-creds, entrybleed-kpti-kaslr-bypass, prefetch-timing-kaslr-bypass, proc-kallsyms-symbol-address-leak]
+sources:
+  - title: "Randomizing the kernel (LWN.net)"
+    url: https://lwn.net/Articles/546686/
+  - title: "Linux kernel oops (Wikipedia — panic_on_oops behavior)"
+    url: https://en.wikipedia.org/wiki/Linux_kernel_oops
+status: verified

@@ -1,0 +1,11 @@
+title: "AF_PACKET TPACKET_V2/V3 LPE (CVE-2020-14386)"
+slug: af-packet-tpacket-v2-v3-lpe
+category: kernel
+platform: linux
+summary: tpacket_rcv() içindeki bir netoff integer overflow'u, özel hazırlanmış bir packet ring'in virtio-net header'ını ring frame'in ötesine yazmasına izin vererek kernel heap belleğini bozar ve local root sağlar.
+prerequisites: [heap-spray]
+see_also: [af-packet-tpacket-v3-ring-heap-oob-write, commit-creds, sk-buff-spray, packet-socket-exploitation]
+sources:
+  - {title: "NVD: CVE-2020-14386", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-14386"}
+  - {title: "Upstream fix commit acf69c946233", url: "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=acf69c946233259ab4d64f8869d4037a198c7f06"}
+status: verified

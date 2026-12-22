@@ -1,0 +1,18 @@
+title: io_uring loop_rw_iter type confusion / incorrect free (CVE-2021-41073)
+slug: io-uring-loop-rw-iter-type-confusion-incorrect-free
+category: kernel
+alias_of: io-uring-uaf
+platform: linux
+summary: io_uring provided buffers kullandığında, req->rw.addr bir io_buffer'a giden bir kernel pointer'ı tutar; loop_rw_iter() o pointer'ı koşulsuz olarak ilerletir, dolayısıyla request daha sonra yanlış kernel object'ini kfree() eder — use-after-free LPE'ye dönüşen kontrol edilebilir bir free.
+prerequisites: [heap-spray]
+see_also: [io-uring-uaf]
+sources:
+  - title: "io_uring — new code, new bugs, and a new exploit technique (STAR Labs)"
+    url: https://starlabs.sg/blog/2022/06-io_uring-new-code-new-bugs-and-a-new-exploit-technique/
+  - title: "CVE-2021-41073 Detail (NVD)"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-41073
+  - title: "Linux_LPE_io_uring_CVE-2021-41073 (chompie1337)"
+    url: https://github.com/chompie1337/Linux_LPE_io_uring_CVE-2021-41073
+  - title: "io_uring: ensure symmetry in handling iter types in loop_rw_iter() (lkml)"
+    url: https://lkml.iu.edu/hypermail/linux/kernel/2109.2/06355.html
+status: verified

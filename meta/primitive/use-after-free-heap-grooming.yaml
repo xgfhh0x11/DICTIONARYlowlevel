@@ -1,0 +1,14 @@
+title: Use-after-free heap grooming
+slug: use-after-free-heap-grooming
+category: primitive
+summary: Allocator'ı öyle şekillendir ki freed bir object aynı size class'tan attacker-controlled bir allocation tarafından reclaim edilsin (free-then-realloc veya adjacent placement), bir dangling pointer'ı kontrollü içeriğe veya bir type confusion'a çevirerek.
+prerequisites: [use-after-free, dangling-pointer]
+see_also: [heap-grooming-feng-shui, allocation-primitive-shaping, controlled-size-allocation, double-free, type-confusion, vtable-hijacking]
+sources:
+  - title: "Will's Root — Heap Exploitation Part 1: Use After Free"
+    url: https://www.willsroot.io/2019/03/heap-exploitation-part-1-use-after-free.html
+  - title: "BlackHat EU-16 — Use-After-Use-After-Free: Exploit UAF by Generating Your Own"
+    url: https://www.blackhat.com/docs/eu-16/materials/eu-16-Wen-Use-After-Use-After-Free-Exploit-UAF-By-Generating-Your-Own-wp.pdf
+  - title: "Unit 42 — Is It the Beginning of the End For Use-After-Free Exploitation?"
+    url: https://unit42.paloaltonetworks.com/beginning-end-use-free-exploitation/
+status: verified

@@ -1,0 +1,18 @@
+title: Spectre-in-eBPF Speculative Store Bypass (v4)
+slug: spectre-in-ebpf-speculative-store-bypass
+category: kernel
+platform: linux
+summary: eBPF verifier'ının Speculative Store Bypass mitigation'ını yen, böylece unprivileged bir BPF programı speculatively stale kernel belleğini okuyup onu bir side channel üzerinden sızdırsın (CVE-2021-34556 / CVE-2021-35477).
+prerequisites:
+  - memory-disambiguation-prediction-abuse
+see_also:
+  - spectre-in-ebpf-spectre-pht-gadget
+  - ebpf-verifier-abuse
+  - spectre-stl
+  - speculative-store-bypass-disable
+sources:
+  - title: "CVE-2021-34556 / CVE-2021-35477 — BPF SSB mitigation bypass (oss-security)"
+    url: https://www.openwall.com/lists/oss-security/2021/08/01/3
+  - title: "CVE-2021-34556 (CVE Details)"
+    url: https://www.cvedetails.com/cve/CVE-2021-34556/
+status: verified

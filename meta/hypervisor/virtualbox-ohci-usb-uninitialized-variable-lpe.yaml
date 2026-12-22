@@ -1,0 +1,15 @@
+title: VirtualBox OHCI USB uninitialized variable LPE (CVE-2020-2575)
+slug: virtualbox-ohci-usb-uninitialized-variable-lpe
+category: hypervisor
+summary: VirtualBox'ın OHCI USB controller emülasyonu, belleği düzgün initialize etmeden kullanır ve privileged bir guest'e host VMM context'ine bir privilege-escalation primitive'i verir.
+prerequisites: []
+see_also:
+  - access-of-uninitialized-pointer
+  - virtualbox-core-escape
+  - virtualbox-core-info-disclosure
+sources:
+  - title: NVD — CVE-2020-2575
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-2575
+  - title: 'Zero Day Initiative — ZDI-20-582'
+    url: https://www.zerodayinitiative.com/advisories/ZDI-20-582/
+status: verified

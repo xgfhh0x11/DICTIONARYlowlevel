@@ -1,19 +1,18 @@
 title: Block untrusted fonts
 slug: block-untrusted-fonts
 category: mitigation
-summary: A Windows process/system mitigation that stops GDI from loading fonts installed outside `%windir%\Fonts`,
-  shrinking the kernel-mode font-parsing attack surface that drove many EOP exploits.
+summary: GDI'nin %windir%\Fonts dışında kurulu font'ları load etmesini durduran ve birçok EOP exploit'ini besleyen kernel-mode font-parsing attack surface'ini küçülten bir Windows process/system mitigation'ı.
 prerequisites: []
 see_also:
-- block-remote-images
-- block-low-integrity-images
-- attack-surface-reduction
-- disable-win32k-system-calls
+  - block-remote-images
+  - block-low-integrity-images
+  - attack-surface-reduction
+  - disable-win32k-system-calls
 sources:
-- title: PROCESS_MITIGATION_FONT_DISABLE_POLICY (winnt.h) - Microsoft Learn
-  url: https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_font_disable_policy
-- title: The blocking untrusted fonts feature - Microsoft Learn
-  url: https://learn.microsoft.com/en-us/troubleshoot/windows-client/shell-experience/feature-to-block-untrusted-fonts
-- title: SetProcessMitigationPolicy (processthreadsapi.h) - Microsoft Learn
-  url: https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setprocessmitigationpolicy
+  - title: "PROCESS_MITIGATION_FONT_DISABLE_POLICY (winnt.h) - Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_font_disable_policy
+  - title: "The blocking untrusted fonts feature - Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/troubleshoot/windows-client/shell-experience/feature-to-block-untrusted-fonts
+  - title: "SetProcessMitigationPolicy (processthreadsapi.h) - Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-setprocessmitigationpolicy
 status: verified

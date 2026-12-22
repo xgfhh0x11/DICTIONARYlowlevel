@@ -1,0 +1,11 @@
+title: HEVD Type Confusion scenario
+slug: hevd-type-confusion-scenario
+category: kernel
+platform: windows
+summary: HEVD type-confusion IOCTL'i — user'ın sağladığı bir field daha sonra bir kernel callback function pointer'ı olarak yorumlanır ve çağrılır.
+prerequisites: [type-confusion]
+see_also: [hevd-arbitrary-write-scenario, hevd-stack-buffer-overflow-scenario, eprocess-token-stealing, kernel-rop-stack-pivot, windows-kernel-cfg]
+sources:
+  - {title: "Plackyhacker — HEVD Type Confusion", url: "https://plackyhacker.github.io/kernel/hevd.html"}
+  - {title: "HackSysExtremeVulnerableDriver (GitHub)", url: "https://github.com/hacksysteam/HackSysExtremeVulnerableDriver"}
+status: verified

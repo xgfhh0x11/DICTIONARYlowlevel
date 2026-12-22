@@ -1,0 +1,19 @@
+title: Execution Port Contention (PortSmash)
+slug: execution-port-contention
+category: sidechannel
+summary: >-
+  Paylaşılan execution port'larındaki contention'ı time'layarak birlikte yerleşik
+  bir SMT sibling'ının instruction mix'ini çıkarsa — memory ve shared cache
+  gerektirmeyen bir port-contention timing channel.
+prerequisites: []
+see_also:
+  - flush-reload
+  - cache-occupancy-channel
+  - portsmash
+  - smotherspectre
+sources:
+  - title: "PortSmash / CVE-2018-5407 (Phoronix)"
+    url: https://www.phoronix.com/news/PortSmash-CVE-2018-5407
+  - title: "PortSmash Side-Channel Vulnerability CVE-2018-5407 (Thomas-Krenn Wiki)"
+    url: https://www.thomas-krenn.com/en/wiki/PortSmash_Side-Channel_Vulnerability_CVE-2018-5407_information
+status: verified

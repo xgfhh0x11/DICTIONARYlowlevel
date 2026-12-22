@@ -1,0 +1,11 @@
+title: StackRot expand_downwards UAF (CVE-2023-3269)
+slug: stackrot-expand-downwards-uaf
+category: kernel
+platform: linux
+summary: Stack expansion, yalnızca mmap read lock altında bir maple-tree VMA node'unu değiştirir ve RCU reader'larına bir dangling reference bırakır (use-after-free-by-RCU) - Linux 6.1-6.4'te local privilege escalation için.
+prerequisites: [use-after-free, double-fetch-user-kernel-toctou]
+see_also: [tls-context-uaf, cross-cache-attack, slab-freelist-randomization, puaf-primitive, rcu-callback-uaf-read-kaslr-defeat]
+sources:
+  - {title: "StackRot disclosure (lrh2000/StackRot)", url: "https://github.com/lrh2000/StackRot"}
+  - {title: "oss-security: StackRot (CVE-2023-3269)", url: "https://www.openwall.com/lists/oss-security/2023/07/05/1"}
+status: verified

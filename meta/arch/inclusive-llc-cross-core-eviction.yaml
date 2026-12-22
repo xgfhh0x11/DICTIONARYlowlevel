@@ -1,0 +1,21 @@
+title: Inclusive LLC Cross-Core Eviction
+slug: inclusive-llc-cross-core-eviction
+category: arch
+summary: >-
+  Intel last-level cache'inin inclusion özelliğini kötüye kullan: shared LLC'den
+  bir line'ı evict etmek onu başka bir core'un private L1/L2'sinden de evict eder
+  ve shared memory olmadan Prime+Probe için cross-core bir eviction primitive'i verir.
+prerequisites:
+  - set-associative-cache-eviction
+  - cache-eviction-set-construction
+see_also:
+  - directory-attack
+  - cache-slice-selection-reverse-engineering
+  - cache-coloring
+  - ctpp-eviction-set-search
+sources:
+  - title: "Last-Level Cache Side-Channel Attacks are Practical (IEEE S&P 2015)"
+    url: "https://dl.acm.org/doi/10.1109/SP.2015.43"
+  - title: "Software-based Microarchitectural Attacks (arXiv 1706.05973)"
+    url: "https://arxiv.org/pdf/1706.05973"
+status: verified

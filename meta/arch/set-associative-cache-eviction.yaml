@@ -1,0 +1,12 @@
+title: Set-Associative Cache Eviction
+slug: set-associative-cache-eviction
+category: arch
+summary: Cache saldırılarının arkasındaki temel primitive; a-way set-associative bir cache'te, aynı set'e map'lenen a+1 adrese erişmek orada ne varsa onu evict eder.
+prerequisites: []
+see_also: [cache-eviction-set-construction, ctpp-eviction-set-search, slice-slice, inclusive-llc-cross-core-eviction]
+sources:
+  - title: "Theory and Practice of Finding Eviction Sets (IEEE S&P 2019, arXiv:1810.01497)"
+    url: https://arxiv.org/abs/1810.01497
+  - title: "Theory and Practice of Finding Eviction Sets (IEEE Xplore)"
+    url: https://ieeexplore.ieee.org/document/8835261/
+status: verified

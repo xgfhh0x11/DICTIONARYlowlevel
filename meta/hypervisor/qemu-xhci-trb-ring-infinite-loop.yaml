@@ -1,0 +1,11 @@
+title: QEMU xHCI TRB-ring infinite loop (CVE-2020-14394)
+slug: qemu-xhci-trb-ring-infinite-loop
+category: hypervisor
+summary: "Guest tarafından hazırlanmış, length hesabı asla sonlanmayan bir USB transfer ring'i QEMU'nun xHCI emulation'ını sonsuza dek döndürür ve host CPU'sunu kilitler — bir guest-to-host denial of service."
+prerequisites: []
+see_also: [qemu-lsi53c895a-scsi-infinite-loop, qemu-coldfire-fec-infinite-loop, qemu-e1000-tx-descriptor-infinite-loop, qemu-usb-ehci-resource-consumption-dos]
+sources:
+  - {title: "NVD — CVE-2020-14394", url: "https://nvd.nist.gov/vuln/detail/CVE-2020-14394"}
+  - {title: "Red Hat Bugzilla #1908004 (CVE-2020-14394)", url: "https://bugzilla.redhat.com/show_bug.cgi?id=1908004"}
+  - {title: "QEMU GitLab issue #646", url: "https://gitlab.com/qemu-project/qemu/-/issues/646"}
+status: verified

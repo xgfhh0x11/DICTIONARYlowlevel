@@ -1,0 +1,13 @@
+title: "Rooting with root cause: finding a variant of a Project Zero bug (CVE-2022-46395)"
+slug: rooting-with-root-cause-finding-a-variant-of-a-project-zero
+category: kernel
+platform: linux
+summary: A page use-after-free in the Arm Mali GPU driver's imported-user-buffer handling, found as a variant of CVE-2022-36449, giving kernel code execution and root from an untrusted app.
+prerequisites: [page-uaf, mali-gpu-iommu-race]
+see_also: [mali-gpu-kernel-code-execution, corrupting-memory-without-memory-corruption, cve-2023-4211-use-after-free-in-arm-mali-gpu-driver, page-level-uaf-fragnesia]
+sources:
+  - title: "Rooting with root cause: finding a variant of a Project Zero bug (GitHub Security Lab, Man Yue Mo)"
+    url: https://github.blog/security/vulnerability-research/rooting-with-root-cause-finding-a-variant-of-a-project-zero-bug/
+  - title: "GHSL-2022-127: Free memory access in Arm Mali — CVE-2022-46395"
+    url: https://securitylab.github.com/advisories/GHSL-2022-127_Arm_Mali/
+status: verified

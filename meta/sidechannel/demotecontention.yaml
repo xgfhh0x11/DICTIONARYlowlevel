@@ -1,0 +1,17 @@
+title: DemoteContention
+slug: demotecontention
+category: sidechannel
+summary: "Sürekli cldemote'tan kurulan, hiçbir addressing-function veya replacement-policy reverse engineering gerektirmeyen, Prime+Probe yerine sunulan bir cross-core L3 contention channel'ı."
+prerequisites:
+  - prime-probe
+see_also:
+  - demote-demote
+  - demote-reload
+  - directory-attack
+  - evict-reload
+sources:
+  - title: "A Systematic Evaluation of Novel and Existing Cache Side Channels (NDSS 2025)"
+    url: https://www.ndss-symposium.org/ndss-paper/a-systematic-evaluation-of-novel-and-existing-cache-side-channels/
+  - title: "Paper PDF (Rauscher et al.)"
+    url: https://fabianrauscher.com/papers/demote.pdf
+status: verified

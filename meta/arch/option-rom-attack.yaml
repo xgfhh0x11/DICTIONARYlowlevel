@@ -1,0 +1,14 @@
+title: Option ROM attack
+slug: option-rom-attack
+category: arch
+summary: Bir PCI/PCIe expansion kartının firmware'ini altüst ederek saldırgan kodunun boot sırasında, OS'in altında çalışmasını ve isteğe bağlı olarak platform firmware'ine kalıcılık yazmasını sağlamak.
+prerequisites: []
+see_also: [pcileech, firewire-dma-attack, iommu-bypass-via-device-hotplug, early-boot-dma-attack-on-uefi, uefi-firmware-implant-in-spi-flash, uefi-software-dma-attack-against-firmware-security]
+sources:
+  - title: "Hacking the Extensible Firmware Interface (Heasman, Black Hat USA 2007)"
+    url: https://blackhat.com/presentations/bh-usa-07/Heasman/Presentation/bh-usa-07-heasman.pdf
+  - title: "Malicious code execution in PCI expansion ROM (Infosec Institute)"
+    url: https://www.infosecinstitute.com/resources/hacking/pci-expansion-rom/
+  - title: "Thunderstrike (Trammell Hudson, 31C3 2014)"
+    url: https://trmm.net/Thunderstrike/
+status: verified

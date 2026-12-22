@@ -1,0 +1,17 @@
+title: timer_list spray
+slug: timer-list-spray
+category: kernel
+platform: linux
+summary: Bir kernel timer'ı embed eden (function pointer'ı sonradan overwrite edilen) heap object'leri spray ederek free edilmiş bir slab slot'unu reclaim et ve heap'i öngörülebilir bir layout'a groom et.
+prerequisites: []
+see_also:
+  - timer-list-hrtimer-function-pointer-hijack
+  - timerfd-ctx-spray
+  - slab-grooming
+  - kmalloc-cache-feng-shui
+sources:
+  - title: "CVE-2022-1786 — A Journey To The Dawn (kylebot)"
+    url: https://blog.kylebot.net/2022/10/16/CVE-2022-1786/
+  - title: "CUCTF 2020 Hotrod — timerfd_ctx / hrtimer reclaim (syst3mfailure)"
+    url: https://syst3mfailure.io/hotrod/
+status: verified

@@ -1,0 +1,15 @@
+title: Named pipe (PipeQueueEntry) non-paged pool grooming
+slug: named-pipe-non-paged-pool-grooming
+category: kernel
+platform: windows
+summary: Bir named pipe'a okunmamış data yazmak, NPFS.SYS'in non-paged pool'da attacker-sized, attacker-filled bir DATA_ENTRY allocate etmesine yol açar; Windows kernel pool belleğini spray'lemenin ve hole-punch'lamanın kanonik primitive'i.
+prerequisites: [heap-spray, heap-grooming-feng-shui]
+see_also: [non-paged-pool-overflow-exploitation, windows-10-19h1-pool-overflow-exploitation, kernel-pool-overflow-from-restrictive-chunk-size, named-pipe-client-pid-spoofing, low-fragmentation-heap-grooming]
+sources:
+  - title: "Alex Ionescu - Sheep Year Kernel Heap Fengshui: Spraying in the Big Kids' Pool"
+    url: https://www.alex-ionescu.com/kernel-heap-spraying-like-its-2015-swimming-in-the-big-kids-pool/
+  - title: "Exploiting HEVD x64 Use-After-Free using Generic Non-Paged Pool Feng-Shui"
+    url: https://securityinsecurity.github.io/exploiting-hevd-use-after-free/
+  - title: "Spraying arbitrary objects into the non-paged pool - Insinuator.net"
+    url: https://insinuator.net/2018/10/spraying-arbitrary-objects-into-the-non-paged-pool/
+status: verified

@@ -1,13 +1,15 @@
 title: Constant-time programming
 slug: constant-time-programming
 category: mitigation
-summary: Eliminate secret-dependent timing by ensuring control flow, memory addresses, and instruction
-  latencies never depend on secret data.
+summary: Control flow'un, memory address'lerinin ve instruction latency'lerinin asla secret data'ya bağlı olmamasını sağlayarak secret'a bağlı timing'i ortadan kaldır; hardware seviyesinde DMP prefetcher'ları tarafından yenilir.
 prerequisites: []
-see_also: []
+see_also:
+  - prefetch-side-channel-kaslr-break
+  - augury-using-data-memory-dependent-prefetchers-to-leak-data
+  - gofetch-breaking-constant-time-crypto-with-data-memory
 sources:
-- title: BearSSL — Constant-Time Crypto
-  url: https://www.bearssl.org/constanttime.html
-- title: 'GoFetch: Breaking Constant-Time Cryptographic Implementations Using DMPs (USENIX Security 2024)'
-  url: https://gofetch.fail/
+  - title: "BearSSL — Constant-Time Crypto"
+    url: https://www.bearssl.org/constanttime.html
+  - title: "GoFetch: Breaking Constant-Time Cryptographic Implementations Using DMPs (USENIX Security 2024)"
+    url: https://gofetch.fail/
 status: verified

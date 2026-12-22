@@ -1,0 +1,22 @@
+title: "Win32k ConsoleControl Offset Confusion (CVE-2022-21882)"
+slug: win32k-consolecontrol-offset-confusion
+category: kernel
+platform: windows
+summary: tagWND extra-bytes alanında, xxxClientAllocWindowClassExtraBytes user-mode callback'i ve NtUserConsoleControl üzerinden ulaşılabilen bir win32kfull type/offset confusion; CVE-2021-1732'nin local privilege escalation için in-the-wild exploit edilen bir patch bypass'ı.
+prerequisites:
+  - win32k-user-mode-callback-abuse
+  - win32k-window-object-type-confusion
+see_also:
+  - tagwnd-cbwndextra-cbwndextra-arbitrary-write-primitive
+  - eprocess-token-stealing
+  - type-confusion-wrongzone-rooting
+  - win32k-type-isolation-mitigation
+  - disable-win32k-system-calls
+sources:
+  - title: "CVE-2022-21882: Win32k Window Object Type Confusion — Project Zero 0-days In-the-Wild RCA"
+    url: "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2022/CVE-2022-21882.html"
+  - title: "Inside Win32k Exploitation: Analysis of CVE-2022-21882 and CVE-2021-1732 — Unit 42 (Part 2)"
+    url: "https://unit42.paloaltonetworks.com/win32k-analysis-part-2/"
+  - title: "Analysis of CVE-2022-21882: Win32k Window Object Type Confusion Exploit — Core Labs"
+    url: "https://www.coresecurity.com/core-labs/articles/analysis-cve-2022-21882-win32k-window-object-type-confusion-exploit"
+status: verified

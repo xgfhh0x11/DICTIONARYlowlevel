@@ -1,0 +1,14 @@
+title: tcache relative write
+slug: tcache-relative-write
+category: primitive
+summary: Bir tcache chunk'ının next pointer'ının kısmi (düşük-byte) bir overwrite'ı; tam bir adres leak'i olmadan sonraki allocation'ı yakındaki bir heap objesine yönlendirir.
+prerequisites: [tcache-poisoning, off-by-null-poison-null-byte]
+see_also: [partial-pointer-overwrite-aslr-bypass, safe-linking-bypass, heap-grooming-feng-shui, tcache-metadata-poisoning]
+sources:
+  - title: "how2heap — tcache_poisoning.c (glibc 2.35)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.35/tcache_poisoning.c
+  - title: "glibc 2.35 malloc.c (PROTECT_PTR / tcache_get)"
+    url: https://github.com/bminor/glibc/blob/glibc-2.35/malloc/malloc.c
+  - title: "CTF-Wiki — tcache attack"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/heap/ptmalloc2/tcache-attack/
+status: verified

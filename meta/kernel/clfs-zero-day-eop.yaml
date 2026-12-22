@@ -1,0 +1,11 @@
+title: CLFS zero-day EoP (CVE-2025-29824)
+slug: clfs-zero-day-eop
+category: kernel
+platform: windows
+summary: CLFS kernel driver'ında bir use-after-free; Storm-2460 (PipeMagic) tarafından in-the-wild olarak SYSTEM'a yükselmek ve ransomware aşamalarını kurmak için exploit edildi.
+prerequisites: [use-after-free, eprocess-token-stealing]
+see_also: [clfs-base-log-file-metadata-corruption-eop, clfs-oob-write-increment-eop, windows-notification-facility-arbitrary-r-w-primitive]
+sources:
+  - title: "Exploitation of CLFS zero-day leads to ransomware activity (CVE-2025-29824) — Microsoft Security Blog"
+    url: "https://www.microsoft.com/en-us/security/blog/2025/04/08/exploitation-of-clfs-zero-day-leads-to-ransomware-activity/"
+status: verified

@@ -1,0 +1,24 @@
+title: Cache Slice Selection Reverse Engineering
+slug: cache-slice-selection-reverse-engineering
+category: arch
+summary: >-
+  Bir physical address'i Intel LLC'sinin çekirdek-başına slice'larından birine map'leyen
+  belgelenmemiş hash'i geri kurtar ki eviction set'ler, page coloring ve cross-core
+  saldırılar doğru slice'ı hedefleyebilsin — Maurice ve ark.'nın performance-counter
+  yöntemi.
+prerequisites:
+  - set-associative-cache-eviction
+see_also:
+  - cache-coloring
+  - cache-eviction-set-construction
+  - inclusive-llc-cross-core-eviction
+  - prime-probe
+  - slice-slice
+sources:
+  - title: "Reverse Engineering Intel Last-Level Cache Complex Addressing Using Performance Counters (RAID 2015)"
+    url: https://cmaurice.fr/pdf/raid15_maurice.pdf
+  - title: "MIAOUS-group/slice-reverse implementation"
+    url: https://github.com/MIAOUS-group/slice-reverse
+  - title: "Mapping the Intel Last-Level Cache (IACR ePrint 2015/905)"
+    url: https://eprint.iacr.org/2015/905.pdf
+status: verified

@@ -1,0 +1,22 @@
+title: Meltdown-NM
+slug: meltdown-nm
+category: sidechannel
+summary: "LazyFP / Lazy FP State Restore (CVE-2018-3665): lazy FPU context switching TS bit'ini set bıraktığında, FPU/SIMD state'ine dokunmak bir device-not-available #NM exception'ı yükseltir — ama transient window, önceki process'in FPU/SIMD register'larını, AES-NI key materyali dahil, sızdırır."
+prerequisites:
+  - flush-reload
+  - meltdown-kernel-memory-read
+see_also:
+  - meltdown-gp
+  - meltdown-rw
+  - meltdown-pk
+  - spectre
+sources:
+  - title: "LazyFP: Leaking FPU Register State using Microarchitectural Side-Channels (Stecklina & Prescher, arXiv:1806.07480)"
+    url: https://arxiv.org/abs/1806.07480
+  - title: "Lazy FP state restore (CVE-2018-3665) — overview"
+    url: https://en.wikipedia.org/wiki/Lazy_FP_state_restore
+  - title: "A Systematic Evaluation of Transient Execution Attacks and Defenses (Canella et al., USENIX Security 2019)"
+    url: https://gruss.cc/files/transientsok.pdf
+  - title: "arXiv:1811.05441 — A Systematic Evaluation of Transient Execution Attacks and Defenses"
+    url: https://arxiv.org/abs/1811.05441
+status: verified

@@ -1,0 +1,24 @@
+title: Generalized BROP Stop/Found-Gadget Scan
+slug: generalized-brop-stop-found-gadget-scan
+category: mitigation
+summary: Binary'nin bir kopyası olmadan stop gadget'ları ve işe yarar gadget'ları bulmak için bilinmeyen bir remote binary'yi crash-vs-hang oracle ile tarayan Blind ROP tekniği.
+prerequisites:
+  - stack-reading
+  - byte-by-byte-canary-brute-force
+  - address-space-layout-randomization
+see_also:
+  - stack-reading
+  - byte-by-byte-canary-brute-force
+  - block-oriented-programming
+  - aslr-brute-force
+  - stack-canaries-stack-protector
+  - info-leak-pointer-leak-aslr-bypass
+  - blind-return-oriented-programming
+sources:
+  - title: Hacking Blind (BROP) — Bittau et al., IEEE S&P 2014 (PDF)
+    url: https://www.scs.stanford.edu/brop/bittau-brop.pdf
+  - title: Blind Return Oriented Programming (BROP) — Stanford project page
+    url: https://www.scs.stanford.edu/brop/
+  - title: Hacking Blind — IEEE S&P 2014 proceedings (ACM DL)
+    url: https://dl.acm.org/doi/10.1109/SP.2014.22
+status: verified

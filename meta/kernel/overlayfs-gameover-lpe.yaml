@@ -1,0 +1,14 @@
+title: "overlayfs GameOver(lay) LPE (CVE-2023-2640)"
+slug: overlayfs-gameover-lpe
+category: kernel
+platform: linux
+summary: Sadece Ubuntu'yu etkileyen bir OverlayFS bug'ı; unprivileged bir kullanıcı user-namespace overlay içindeki bir dosyaya security.capability xattr'ı set eder ve copy-up bunu upper dosyaya unscoped taşır, çünkü Ubuntu'nun ovl_do_setxattr'ı namespace-scoping permission check'lerini atlar.
+prerequisites: []
+see_also: [overlayfs-gameover-ubuntu-lpe, overlayfs-copy-up-uid-race, overlayfs-privilege-escalation, overlayfs-gameoverlay-privesc, overlayfs-userns-capability-privesc]
+sources:
+  - {title: "GameOver(lay): Ubuntu OverlayFS vulnerability impacts 40% of Ubuntu workloads — Wiz", url: "https://www.wiz.io/blog/ubuntu-overlayfs-vulnerability"}
+  - {title: "GameOver(lay) — Local Privilege Escalation in Ubuntu Kernel — ProjectDiscovery", url: "https://projectdiscovery.io/blog/gameover-lay-local-privilege-escalation-in-ubuntu-kernel"}
+  - {title: "New Container Exploit: Rooting Non-Root Containers with GameOver(lay) — Cloud Security Alliance", url: "https://cloudsecurityalliance.org/blog/2023/10/17/new-container-exploit-rooting-non-root-containers-with-cve-2023-2640-and-cve-2023-32629-aka-gameover-lay"}
+  - {title: "GameOver(lay) PoC and details (gist, win3zz)", url: "https://gist.github.com/win3zz/aa1ac16c4458aaaec6dd79343b8cd46f"}
+  - {title: "g1vi/CVE-2023-2640-CVE-2023-32629 PoC", url: "https://github.com/g1vi/CVE-2023-2640-CVE-2023-32629"}
+status: verified

@@ -1,0 +1,18 @@
+title: struct file spray
+slug: struct-file-spray
+category: kernel
+platform: linux
+summary: Çok sayıda file descriptor aç ve dedicated filp slab cache'ini taze struct file object'leriyle doldur; free edilmiş bir struct file slot'unu reclaim ederek controlled ya da privileged bir file takas et (file-based DirtyCred'in arkasındaki çekirdek primitive).
+prerequisites: []
+see_also:
+  - dirtycred-file-object-swap
+  - slab-grooming
+  - page-spray
+  - modprobe-path-overwrite
+  - dirtycred-credential-swap
+sources:
+  - title: "A new method for container escape using file-based DirtyCred (STAR Labs)"
+    url: https://starlabs.sg/blog/2023/07-a-new-method-for-container-escape-using-file-based-dirtycred/
+  - title: "Beyond Control: Novel File System Objects for Data-Only Attacks on Linux (arXiv)"
+    url: https://arxiv.org/html/2401.17618v2
+status: verified

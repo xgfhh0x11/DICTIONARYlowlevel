@@ -1,0 +1,21 @@
+title: VMware SVGA3D / guestrpc guest-to-host escape class (RWCTF 2018 Station-Escape;
+  SVGA3D CVE-2017-4902/4903)
+slug: vmware-svga-3d-guest-to-host
+category: hypervisor
+summary: Validate edilmemiş guest state'inin vmware-vmx belleğini bozduğu VMware SVGA3D
+  / guestrpc guest-to-host escape sınıfı (örn. RWCTF 2018 Station-Escape double-free/UAF);
+  not CVE-2017-4901 aslında drag-and-drop bug'ıdır, SVGA3D dönemi CVE'leri 2017-4902/4903'tür.
+prerequisites:
+- qemu-device-emulation-mmio-pio-callback-memory-corruption
+see_also:
+- vmware-svga-ii-3d-modern-shader-exploitation
+- vmware-svga-3d-shader-heap-buffer-overflow
+- vmware-drag-and-drop-out-of-bounds-memory-guest-to-host-rce
+- vmware-svga-device-use-after-free-guest-to-host-rce
+- vmware-workstation-backdoor-rpci-uninitialized-memory-escape
+sources:
+- title: 'nafod: Pwning VMware, Part 1 — RWCTF 2018 Station-Escape'
+  url: https://nafod.net/blog/2019/12/21/station-escape-vmware-pwn.html
+- title: 'Rapid7: VMSA-2017-0005 / CVE-2017-4901 (drag-and-drop OOB)'
+  url: https://www.rapid7.com/db/vulnerabilities/vmsa-2017-0005-cve-2017-4901-workstation/
+status: verified

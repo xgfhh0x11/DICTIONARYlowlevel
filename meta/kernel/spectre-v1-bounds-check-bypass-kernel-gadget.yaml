@@ -1,0 +1,11 @@
+title: Spectre v1 bounds-check bypass kernel gadget
+slug: spectre-v1-bounds-check-bypass-kernel-gadget
+category: kernel
+platform: linux
+summary: Syscall'dan erişilebilen bir bounds check'in ötesine speculatively execute et (Spectre-PHT / CVE-2017-5753), böylece kernel geçici olarak out-of-bounds bellek okusun ve onu bir cache side channel üzerinden sızdırsın.
+prerequisites: []
+see_also: [spectre-v2-branch-target-injection, spectre-in-ebpf-spectre-pht-gadget, memory-disambiguation-prediction-abuse, bounds-check-bypass-store, spectre-pht-same-address-space-in-place, spectre-variant-1-on-arm]
+sources:
+  - title: "Spectre Side Channels — Linux kernel documentation"
+    url: https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/spectre.html
+status: verified

@@ -1,18 +1,10 @@
 title: W^X / kernel DEP
 slug: w-x-kernel-dep
 category: mitigation
-summary: Memory is either writable or executable, never both — extended into kernel space so corrupted
-  kernel data cannot become injected kernel code.
+summary: Bellek ya writable ya executable'dır, asla her ikisi birden değil — kernel space'e genişletilir ki corrupt olmuş kernel data'sı inject edilmiş kernel koduna dönüşemesin.
 prerequisites: []
-see_also:
-- virtualization-based-security
-- hypervisor-protected-code-integrity
-- pxn-on-apple
-- pan-on-apple
-- kernel-control-flow-guard
+see_also: [virtualization-based-security, hypervisor-protected-code-integrity, pxn-on-apple, pan-on-apple, kernel-control-flow-guard]
 sources:
-- title: W^X — Grokipedia
-  url: https://grokipedia.com/page/W%5EX
-- title: Supervisor Mode Execution Protection (SMEP) — seandeaton.com
-  url: https://www.seandeaton.com/smep/
+  - {title: "W^X — Grokipedia", url: "https://grokipedia.com/page/W%5EX"}
+  - {title: "Supervisor Mode Execution Protection (SMEP) — seandeaton.com", url: "https://www.seandeaton.com/smep/"}
 status: verified

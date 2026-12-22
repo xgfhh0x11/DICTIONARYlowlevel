@@ -1,0 +1,18 @@
+title: EPT-hook page-table monitoring (non-writable PTE trap)
+slug: ept-hook-page-table-monitoring
+category: hypervisor
+summary: Guest'in kendi page-table page'lerini EPT'de non-writable işaretleyerek her PTE modifikasyonunun hypervisor'a trap etmesini sağlamak — EPT hook'larını saptamak ve guest altta yatan fiziksel page'i remap ettiğinde bir virtual-address hook'unu geçerli tutmak için kullanılır.
+prerequisites:
+  - ept-violation-handling
+  - guest-page-table-walk
+see_also:
+  - ept-based-stealth-hooking
+  - ept-split
+  - ept-remapping
+  - cr3-target-value-matching-cr3-load-exiting
+sources:
+  - title: "Monitor Trap Flag (MTF) Usage in EPT-based Guest Physical Memory Monitoring — hypervsir"
+    url: http://hypervsir.blogspot.com/2014/11/monitor-trap-flag-mtf-usage-in-ept.html
+  - title: "Hypervisor From Scratch – Part 7: Using EPT & Page-Level Monitoring Features"
+    url: https://rayanfam.com/topics/hypervisor-from-scratch-part-7/
+status: verified

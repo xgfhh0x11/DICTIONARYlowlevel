@@ -1,0 +1,12 @@
+title: Function-Oriented Programming (FOP)
+slug: function-oriented-programming
+category: primitive
+summary: CFI'dan kaçınmak için return-address manipülasyonundan kaçınarak, bir dispatcher aracılığıyla bütün fonksiyonları gadget olarak zincirleyen code-reuse attack.
+prerequisites: [arbitrary-write-primitive]
+see_also: [return-oriented-programming, jump-oriented-programming, call-oriented-programming, ret2libc, data-oriented-programming]
+sources:
+  - title: "Function-Oriented Programming: A New Class of Code Reuse Attack in C Applications (IEEE CNS 2018)"
+    url: https://ieeexplore.ieee.org/document/8433189/
+# Coarse-grained CFI bypass is sourced (Guo/Chen/Shi CNS 2018); the shadow-stack
+# scope claim is mechanistically derived, not verbatim-confirmed from the paper.
+status: unverified

@@ -1,0 +1,10 @@
+title: RDTSC timing detection (rdtsc;cpuid;rdtsc delta)
+slug: rdtsc-timing-detection
+category: hypervisor
+summary: "Bir guest, zorlanmış bir VM-exit'in (örn. CPUID) cycle maliyetini onu RDTSC ile bracket'leyerek ölçer; native hardware'a kıyasla şişmiş delta, bir hypervisor altında çalıştığını ele verir."
+prerequisites: [cpuid-hypervisor-present-bit-detection]
+see_also: [vm-exit-latency-fingerprinting, tsc-offset-tsc-scaling-emulation, generic-vmm-fingerprinting, cpu-errata-probing-for-vm-detection, red-pill, stealth-vt-x-hypervisor-anti-detection]
+sources:
+  - {title: "Christian Rossow et al. — Detecting Hardware-Assisted Virtualization (DIMVA 2016)", url: "https://www.christian-rossow.de/publications/detectvt-dimva2016.pdf"}
+  - {title: "cuckoo-modified issue #41 — rdtsc VM-exit timing detection", url: "https://github.com/spender-sandbox/cuckoo-modified/issues/41"}
+status: verified

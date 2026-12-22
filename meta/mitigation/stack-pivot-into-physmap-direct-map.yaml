@@ -1,0 +1,22 @@
+title: Stack Pivot into physmap/direct-map
+slug: stack-pivot-into-physmap-direct-map
+category: mitigation
+summary: "ret2dir tehdit modeli: physmap (direct map) aliasing bir payload'a kernel-resident bir synonym kazandırır ve stack pointer o alias'a pivot edilerek SMEP/SMAP baypas edilir — XPFO ve physmap KASLR gibi mitigation'ların hedeflediği tehdit, savunma perspektifinden."
+prerequisites: [physmap-spraying]
+see_also: [exclusive-page-frame-ownership, smap-bypass-via-kernel-resident-payload, kernel-address-space-layout-randomization, disable-smep-via-cr4-rop, ret2dir, ret2usr]
+sources:
+  - title: "Exclusive page-frame ownership (LWN.net)"
+    url: https://lwn.net/Articles/700647/
+  - title: "Add support for eXclusive Page Frame Ownership (XPFO) (LWN.net)"
+    url: https://lwn.net/Articles/699116/
+  - title: "XPFO v6 — lazy TLB flush performance (LWN.net)"
+    url: https://lwn.net/Articles/784839/
+  - title: "x86-64 memory map (Documentation/x86/x86_64/mm.txt, kernel.org)"
+    url: https://www.kernel.org/doc/Documentation/x86/x86_64/mm.txt
+  - title: "Kernel Exploitation Techniques: Turning The (Page) Tables (sam4k)"
+    url: https://sam4k.com/page-table-kernel-exploitation/
+  - title: "Linux Kernel PWN | 05 ret2dir (Fernweh)"
+    url: https://blog.wohin.me/posts/linux-kernel-pwn-05/
+  - title: "CVE-2017-11176: A step-by-step Linux Kernel exploitation, part 4/4 (Lexfo)"
+    url: https://blog.lexfo.fr/cve-2017-11176-linux-kernel-exploitation-part4.html
+status: verified

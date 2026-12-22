@@ -1,0 +1,17 @@
+title: Hyper-V vmswitch VmsPtpIpsecTranslateAddv2toAddv2Ex OOB read
+slug: hyper-v-vmswitch-vmsptpipsectranslateaddv2toaddv2ex-oob-read
+category: hypervisor
+summary: Guest-controlled bir IPsec offload OID request, vmswitch.sys'te bir out-of-bounds read'i sürer ve root partition'ı bir child VM'den çökertir.
+prerequisites: [hypercall-fuzzing]
+see_also: [hyper-v-vmswitch-vmsvmnichandlerssparameterschange-oob-read, hyper-v-vmswitch-rndis-oid-arbitrary-host-read, hyper-v-vmswitch-vmsmpcommonpvthandlemulticastoids-kernel]
+sources:
+  - title: "Hyper-V Researches History (gerhart01/Hyper-V-Internals)"
+    url: https://github.com/gerhart01/Hyper-V-Internals/blob/master/HyperResearchesHistory.md
+  - title: "Microsoft Security Bulletin MS16-045: Security Update for Windows Hyper-V"
+    url: https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-045
+status: unverified
+# CVE not publicly verifiable: "CVE-2016-0690"/"CVE-2016-0689" in older drafts were a mis-transcription
+# of Google Project Zero issue numbers (#690/#689); those real CVE IDs are Oracle product CVEs. MS16-045's
+# Hyper-V CVEs are CVE-2016-0088/0089/0090, but this function's exact CVE mapping is not verifiable from a
+# primary source, so no CVE ID is asserted. The prior BFS-SA-2021-001 reference covered CVE-2021-28476
+# (RNDIS/WPP), an unrelated 2021 bug, and was removed.

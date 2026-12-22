@@ -1,0 +1,18 @@
+title: Instruction emulation hyper-breakpoint
+slug: instruction-emulation-hyper-breakpoint
+category: hypervisor
+summary: Guest memory'sini un-patch etmek yerine original instruction'ı hypervisor içinde decode edip emulate eden bir hyper-breakpoint varyantı, böylece int3'ün hiçbir zaman re-arm edilmesi gerekmez.
+prerequisites:
+  - hyper-breakpoint
+  - vm-exit-handler-interception
+see_also:
+  - instruction-repair-hyper-breakpoint
+  - ept-switch-single-step
+  - drakvuf-stealth-int3-breakpoint-injection
+  - guest-single-stepping
+sources:
+  - title: "EPT Switching vs. Instruction Repair vs. Instruction Emulation: A Performance Comparison of Hyper-Breakpoint Variants (MDPI Engineering 2025)"
+    url: https://www.mdpi.com/2673-4117/6/10/278
+  - title: "Benchmarking Hyper-Breakpoints for Efficient Virtual Machine Introspection (MDPI Electronics 2025)"
+    url: https://www.mdpi.com/2079-9292/14/3/534
+status: verified

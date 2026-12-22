@@ -1,17 +1,10 @@
 title: Force randomization for images (Mandatory ASLR)
 slug: force-randomization-for-images
 category: mitigation
-summary: A Windows Exploit Protection / EMET setting that forces relocation of executable images that
-  did not opt in to ASLR via /DYNAMICBASE.
-prerequisites:
-- address-space-layout-randomization
-see_also:
-- high-entropy-aslr
-- emet
-- position-independent-executable
+summary: /DYNAMICBASE üzerinden ASLR'ye opt-in olmamış executable image'lerin relocation'ını zorlayan bir Windows Exploit Protection / EMET ayarı.
+prerequisites: [address-space-layout-randomization]
+see_also: [high-entropy-aslr, emet, position-independent-executable, info-leak-pointer-leak-aslr-bypass]
 sources:
-- title: Exploit protection reference — Microsoft Learn
-  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
-- title: Customize exploit protection — Microsoft Learn
-  url: https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/customize-exploit-protection.md
+  - {title: 'Exploit protection reference — Microsoft Learn', url: 'https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference'}
+  - {title: 'Customize exploit protection — Microsoft Learn', url: 'https://github.com/MicrosoftDocs/defender-docs/blob/public/defender-endpoint/customize-exploit-protection.md'}
 status: verified

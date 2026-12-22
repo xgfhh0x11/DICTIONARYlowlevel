@@ -1,0 +1,21 @@
+title: SGX-Step single-stepping
+slug: sgx-step-single-stepping
+category: sidechannel
+summary: "Local APIC timer'ı artı user-space page-table düzenlemelerini kullanarak bir SGX enclave'i tek instruction'dan sonra kesen ve böylece instruction-granular, interrupt-driven side channel'ları mümkün kılan açık bir framework (Van Bulck et al., SysTEX 2017)."
+prerequisites:
+  - controlled-channel-attack
+see_also:
+  - foreshadow-ng
+  - copycat
+  - frontal-attack
+  - nemesis
+  - sgx-lego-controlled-channel-attack
+  - sgx-step-a-practical-attack-framework-for-precise-enclave
+sources:
+  - title: "SGX-Step: A Practical Attack Framework for Precise Enclave Execution Control (SysTEX 2017)"
+    url: https://dl.acm.org/doi/10.1145/3152701.3152706
+  - title: "SGX-Step GitHub repository"
+    url: https://github.com/jovanbulck/sgx-step
+  - title: "SGX-Step README (build/run instructions)"
+    url: https://github.com/jovanbulck/sgx-step/blob/master/README.md
+status: verified

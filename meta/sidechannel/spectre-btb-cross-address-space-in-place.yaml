@@ -1,0 +1,12 @@
+title: Spectre-BTB cross-address-space in-place
+slug: spectre-btb-cross-address-space-in-place
+category: sidechannel
+summary: BTB-CA-IP — attacker'ın, farklı bir address space'ten, victim'in branch'iyle AYNI virtual address'te bir shadow branch çalıştırarak paylaşılan Branch Target Buffer'ı poison'ladığı Spectre-BTB mistraining'i.
+prerequisites: [spectre, spectre-btb]
+see_also: [spectre-btb, spectre-btb-cross-address-space-out-of-place, spectre, spectre-btb-same-address-space-in-place, spectre-btb-same-address-space-out-of-place]
+sources:
+  - title: "Canella, Van Bulck, Schwarz et al., A Systematic Evaluation of Transient Execution Attacks and Defenses (USENIX Security 2019 / arXiv:1811.05441)"
+    url: https://arxiv.org/abs/1811.05441
+  - title: "Kocher et al., Spectre Attacks: Exploiting Speculative Execution (IEEE S&P 2019 / arXiv:1801.01203)"
+    url: https://arxiv.org/abs/1801.01203
+status: verified

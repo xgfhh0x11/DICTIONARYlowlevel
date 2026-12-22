@@ -1,0 +1,13 @@
+title: Format String Bug
+slug: format-string-bug
+category: primitive
+summary: Bir printf ailesi fonksiyona format argümanı olarak verilen attacker-controlled input, %x/%p/%s ile memory leak eder ve %n ile arbitrary değerler yazar.
+prerequisites: []
+see_also: [uncontrolled-format-string]
+sources:
+  - title: "Format String Vulnerability — CTF Wiki"
+    url: https://ctf-wiki.mahaloz.re/pwn/linux/fmtstr/fmtstr_intro/
+  - title: "Format string attack — OWASP"
+    url: https://owasp.org/www-community/attacks/Format_string_attack
+status: verified
+alias_of: uncontrolled-format-string

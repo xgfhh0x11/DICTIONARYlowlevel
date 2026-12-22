@@ -1,0 +1,17 @@
+title: QEMU tulip NIC OOB write (CVE-2020-11102)
+slug: qemu-tulip-nic-oob-write
+category: hypervisor
+summary: Emüle tulip (21143) NIC, guest tarafından tanımlanan frame data'sını toplam uzunluğu zorlamadan sabit boyutlu internal buffer'lara kopyalar ve host process'inde bir out-of-bounds write'a izin verir.
+prerequisites: []
+see_also:
+  - out-of-bounds-write
+  - qemu-tulip-dma-reentrancy-overflow
+  - qemu-e1000-large-packet-buffer-overflow
+  - qemu-pcnet-network-device-emulation-overflow
+  - qemu-rtl8139-network-device-emulation-overflow
+sources:
+  - title: NVD — CVE-2020-11102
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-11102
+  - title: oss-security — CVE-2020-11102
+    url: http://www.openwall.com/lists/oss-security/2020/04/06/1
+status: verified

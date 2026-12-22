@@ -1,0 +1,12 @@
+title: fastbin dup
+slug: fastbin-dup
+category: primitive
+summary: Bir fastbin chunk'ını double-free ederek aynı pointer'ın iki kez verilmesini sağla.
+prerequisites: [double-free]
+see_also: [fastbin-dup-consolidate, fastbin-dup-into-stack, fastbin-reverse-into-tcache, tcache-dup, safe-linking-bypass]
+sources:
+  - title: "fastbin_dup.c (glibc_2.35)"
+    url: https://raw.githubusercontent.com/shellphish/how2heap/master/glibc_2.35/fastbin_dup.c
+  - title: "CTF-Wiki: fastbin attack"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/heap/ptmalloc2/fastbin-attack/
+status: verified

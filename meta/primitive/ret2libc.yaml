@@ -1,0 +1,18 @@
+title: ret2libc (Return-into-libc)
+slug: ret2libc
+category: primitive
+summary: >-
+  Non-executable bir stack'i, return address'i var olan bir library
+  fonksiyonuyla (örn. system) overwrite edip argümanlarını sahteleyerek atlat.
+prerequisites: []
+see_also:
+  - ret2dir
+  - address-leak
+  - ret2syscall
+  - return-oriented-programming
+sources:
+  - title: "nergal — The advanced return-into-lib(c) exploits (Phrack 58:4)"
+    url: https://phrack.org/issues/58/4.html
+  - title: "Solar Designer — Getting around non-executable stack (Bugtraq, 1997)"
+    url: https://seclists.org/bugtraq/1997/Aug/63
+status: verified

@@ -1,0 +1,15 @@
+title: bpf_probe_read arbitrary kernel memory read
+slug: bpf-probe-read-arbitrary-kernel-memory-read
+category: kernel
+platform: linux
+summary: Bir tracing BPF program'ı, attacker'ın seçtiği bir kernel address'iyle bpf_probe_read helper'ını çağırarak fault-safe şekilde arbitrary kernel memory okur ve bunu bir BPF map üzerinden dışarı sızdırır.
+prerequisites: []
+see_also:
+  - bpf-jit-spray
+  - proc-kallsyms-symbol-address-leak
+sources:
+  - title: "bpf-helpers(7) — Linux manual page"
+    url: https://man7.org/linux/man-pages/man7/bpf-helpers.7.html
+  - title: "BPF Design Q&A (kernel.org)"
+    url: https://www.kernel.org/doc/html/latest/bpf/bpf_design_QA.html
+status: verified

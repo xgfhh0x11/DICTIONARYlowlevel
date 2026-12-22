@@ -1,0 +1,20 @@
+title: Generic VMM fingerprinting (MATRIX cross-VMM)
+slug: generic-vmm-fingerprinting
+category: hypervisor
+summary: Kodun herhangi bir hypervisor altında çalıştığını vendor-agnostik biçimde tespit etmek; herhangi bir x86 VMM'in gerçek hardware'e karşı sergilediği kaçınılmaz compatibility-vs-transparency açıklarını — logical, resource ve timing discrepancy'lerini — gözlemleyerek.
+prerequisites: []
+see_also:
+  - rdtsc-timing-detection
+  - vm-exit-latency-fingerprinting
+  - cpuid-hypervisor-present-bit-detection
+  - cpuid-hypervisor-vendor-id-leaf-probing
+  - stealth-vt-x-hypervisor-anti-detection
+  - cpu-errata-probing-for-vm-detection
+sources:
+  - title: 'Garfinkel, Adams, Warfield, Franklin — "Compatibility is Not Transparency: VMM Detection Myths and Realities" (HotOS 2007), abstract'
+    url: http://xenon.stanford.edu/~talg/papers/HOTOS07/abstract.html
+  - title: 'USENIX listing — "Compatibility is Not Transparency: VMM Detection Myths and Realities"'
+    url: https://www.usenix.org/legacyurl/compatibility-not-transparency-vmm-detection-myths-and-realities
+  - title: "Jakob Engblom — notes on VMM detection myths and realities"
+    url: https://jakob.engbloms.se/archives/97
+status: verified

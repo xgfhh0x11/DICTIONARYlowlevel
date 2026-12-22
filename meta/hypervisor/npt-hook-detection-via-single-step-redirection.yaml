@@ -1,0 +1,19 @@
+title: NPT-hook detection via single-step redirection
+slug: npt-hook-detection-via-single-step-redirection
+category: hypervisor
+summary: Read view ile execute view'ın uyuşmamasını zorlayarak (content divergence) ya da yeniden yönlendirmenin maliyeti olan ekstra VM-exit/single-step latency'sini zamanlayarak NPT/EPT stealth hook'larını tespit etme.
+prerequisites:
+  - npt-based-hooking
+see_also:
+  - ept-based-stealth-hooking
+  - hypervisor-assisted-hook-detection
+  - vm-exit-latency-fingerprinting
+  - rdtsc-timing-detection
+  - ept-switch-single-step
+  - guest-single-stepping
+sources:
+  - title: "Maurice Heumann — Detecting Hypervisor-assisted Hooking"
+    url: https://momo5502.com/posts/2022-05-02-detecting-hypervisor-assisted-hooking/
+  - title: "secret.club — Hypervisors for Memory Introspection and Reverse Engineering"
+    url: https://secret.club/2025/06/02/hypervisors-for-memory-introspection-and-reverse-engineering.html
+status: verified

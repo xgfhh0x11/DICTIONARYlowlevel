@@ -1,0 +1,19 @@
+title: ASM.js / ASM.JS-targeted JIT Spray
+slug: asm-js-asm-js-targeted-jit-spray
+category: mitigation
+summary: >-
+  Firefox'un asm.js JIT'ini istismar ederek attacker'ın seçtiği integer constant'ları
+  executable page'lere aynen emit et; o constant'ların ortasına jump etmek gizli
+  instruction byte'larını execute eder ve ASLR ile DEP'i bypass eder (CVE-2017-5400).
+prerequisites:
+  - jit-spray
+  - no-execute-data-execution-prevention
+see_also:
+  - constant-embedded-gadget-jit-spray
+  - address-space-layout-randomization
+sources:
+  - title: "Mozilla Bug 1334933 (CVE-2017-5400): targeted ASM.JS JIT-Spray"
+    url: https://bugzilla.mozilla.org/show_bug.cgi?id=1334933
+  - title: "rh0dev: The Return of the JIT"
+    url: https://rh0dev.github.io/blog/2017/the-return-of-the-jit/
+status: verified

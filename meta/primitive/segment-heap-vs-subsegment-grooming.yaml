@@ -1,0 +1,12 @@
+title: Segment Heap VS subsegment (VS) grooming
+slug: segment-heap-vs-subsegment-grooming
+category: primitive
+summary: Segment Heap'in Variable Size allocator'ını — _HEAP_VS_SUBSEGMENT'leri ve best-fit free tree'sini — şekillendirerek, encode'lu VS chunk header'larına rağmen bir victim object'in attacker'ın kontrol ettiği data'ya komşu düşmesini sağla.
+prerequisites: [segment-heap, heap-grooming-feng-shui]
+see_also: [segment-heap-exploitation, low-fragmentation-heap, controlled-size-allocation, allocation-primitive-shaping, heap-buffer-overflow, overlapping-chunks]
+sources:
+  - title: "Windows 10 Segment Heap Internals (white paper, PDF) — Mark Vincent Yason, Black Hat USA 2016"
+    url: https://blackhat.com/docs/us-16/materials/us-16-Yason-Windows-10-Segment-Heap-Internals-wp.pdf
+  - title: "Windows Segment Heap: Attacking the VS Allocator — Bluefrost Security Labs (arşiv kopyası; orijinal host artık erisilemiyor)"
+    url: https://web.archive.org/web/20250904231915/https://labs.bluefrostsecurity.de/blog.html/2022/08/16/windows-segment-heap-attacking-the-vs-allocator/
+status: verified

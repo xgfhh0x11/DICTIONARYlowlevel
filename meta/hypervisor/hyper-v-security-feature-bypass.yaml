@@ -1,0 +1,12 @@
+title: Hyper-V security feature bypass (CVE-2022-21900)
+slug: hyper-v-security-feature-bypass
+category: hypervisor
+summary: "Bir Windows Hyper-V security-feature-bypass açığı, virtualization boundary'sinde adjacent/authenticated bir saldırganın (NVD CVSS v3.1 AV:A/AC:L/PR:L/UI:N — AV:A guest-to-hypervisor gibi virtualization-adjacent konum, internet uzaktan erişim değil) hypervisor-enforced bir korumayı atlamasına izin verir ve kendi başına code execution vermeden bir isolation garantisini zayıflatır (CVE-2022-21900, CVE-2022-21905'ten farklı)."
+prerequisites: []
+see_also: [hyper-v-eop, hyper-v-elevation-of-privilege, hyper-v-memory-handling-eop]
+sources:
+  - {title: "MSRC — CVE-2022-21900 Windows Hyper-V Security Feature Bypass Vulnerability", url: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-21900"}
+  - {title: "Rapid7 — CVE-2022-21900", url: "https://www.rapid7.com/db/vulnerabilities/msft-cve-2022-21900/"}
+  - {title: "CVE Details — CVE-2022-21900", url: "https://www.cvedetails.com/cve/CVE-2022-21900/"}
+  - {title: "NVD — CVE-2022-21900 (CVSS v3.1 AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L)", url: "https://nvd.nist.gov/vuln/detail/CVE-2022-21900"}
+status: verified

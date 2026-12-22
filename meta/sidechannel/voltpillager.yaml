@@ -1,0 +1,10 @@
+title: VoltPillager
+slug: voltpillager
+category: sidechannel
+summary: Intel SGX enclave'lerini undervolt-glitch'lemek için CPU-to-VRM SVID bus'ına mesaj inject eden, tamamen patch'lenmiş software-undervolting karşı önlemlerini bile yenen ~30$'lık bir hardware fault-injection saldırısı.
+prerequisites: [plundervolt]
+see_also: [plundervolt, voltjockey-breaching-trustzone-by-software-controlled, clkscrew-exposing-the-perils-of-security-oblivious-energy]
+sources:
+  - {title: "VoltPillager (USENIX Security 2021)", url: "https://www.usenix.org/conference/usenixsecurity21/presentation/chen-zitai"}
+  - {title: "VoltPillager project page", url: "https://zt-chen.github.io/voltpillager/"}
+status: verified

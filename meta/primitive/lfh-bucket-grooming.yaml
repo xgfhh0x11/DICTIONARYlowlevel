@@ -1,0 +1,12 @@
+title: LFH bucket grooming
+slug: lfh-bucket-grooming
+category: primitive
+summary: Belirli bir LFH size-class bucket'ını groom et ki kontrol edilebilir bir obje same-size bir victim'e komşu düşsün.
+prerequisites: [low-fragmentation-heap, lfh-grooming]
+see_also: [lfh-userblocks-manipulation, low-fragmentation-heap-grooming, heap-grooming-feng-shui, controlled-size-allocation]
+sources:
+  - title: "Chris Valasek — Understanding the Low Fragmentation Heap (Black Hat USA 2010)"
+    url: https://www.illmatics.com/Understanding_the_LFH.pdf
+  - title: "Mark Vincent Yason — Windows 10 Segment Heap Internals (Black Hat USA 2016)"
+    url: https://blackhat.com/docs/us-16/materials/us-16-Yason-Windows-10-Segment-Heap-Internals-wp.pdf
+status: verified

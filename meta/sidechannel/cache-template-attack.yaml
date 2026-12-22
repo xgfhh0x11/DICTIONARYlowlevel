@@ -1,0 +1,12 @@
+title: Cache Template Attack
+slug: cache-template-attack
+category: sidechannel
+summary: Flush+Reload üzerinden hangi cache line'larının hangi secret'ları sızdırdığını otomatik profile et (event x address template inşa ederek), sonra exploit için yalnızca o line'ları izle.
+prerequisites: [flush-reload]
+see_also: [flush-reload, keystroke-timing-attack, evict-reload, cache-occupancy-channel, template-attack]
+sources:
+  - title: "Cache Template Attacks: Automating Attacks on Inclusive Last-Level Caches (USENIX Security 2015)"
+    url: https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/gruss
+  - title: "cache_template_attacks source (IAIK/TU Graz)"
+    url: https://github.com/IAIK/cache_template_attacks
+status: verified

@@ -1,0 +1,13 @@
+title: The Android kernel mitigations obstacle race (CVE-2022-22057)
+slug: the-android-kernel-mitigations-obstacle-race
+category: kernel
+platform: linux
+summary: Qualcomm kgsl GPU driver'ında bir reference-counting kaynaklı use-after-free; modern Android kernel mitigation'larının tüm engel parkurundan geçirilerek anlatılıyor.
+prerequisites: [use-after-free, slab-grooming]
+see_also: [qualcomm-adreno-gpu-uaf-rooting-gpuaf, attacking-the-qualcomm-adreno-gpu, cve-2023-33107-qualcomm-adreno-gpu-kgsl-ioctl-gpuobj-import, kernel-control-flow-integrity, the-way-to-android-root-exploiting-your-gpu-on-smartphone, scheduler-based-race-exploitation]
+sources:
+  - title: "GHSL-2022-037: Use After Free (UAF) in Qualcomm kgsl driver - CVE-2022-22057"
+    url: https://securitylab.github.com/advisories/GHSL-2022-037_msm_kernel/
+  - title: "The Android kernel mitigations obstacle race - GitHub Security Lab"
+    url: https://github.blog/security/vulnerability-research/the-android-kernel-mitigations-obstacle-race/
+status: verified

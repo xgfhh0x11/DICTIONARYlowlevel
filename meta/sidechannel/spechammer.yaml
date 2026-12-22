@@ -1,0 +1,12 @@
+title: SpecHammer
+slug: spechammer
+category: sidechannel
+summary: SpecHammer, attacker-kontrollü değerleri bir victim'in kendi belleğine enjekte etmek için Rowhammer bit flip'lerini kullanır; böylece Spectre'nin attacker ile victim'in bir değişkeni paylaşması gerektiği yönündeki olağan şartını ortadan kaldırır ve taint-tracking savunmalarını kırar.
+prerequisites: [spectre, spectre-pht, rowhammer]
+see_also: [flush-reload, prime-probe, spectre-variant-1-on-arm]
+sources:
+  - title: "SpecHammer: Combining Spectre and Rowhammer for New Speculative Attacks (NSF PAR record, IEEE S&P 2022)"
+    url: https://par.nsf.gov/biblio/10350382-spechammer-combining-spectre-rowhammer-new-speculative-attacks
+  - title: "SpecHammer (IEEE Xplore, DOI 10.1109/SP46214.2022.9833802)"
+    url: https://ieeexplore.ieee.org/document/9833802/
+status: verified

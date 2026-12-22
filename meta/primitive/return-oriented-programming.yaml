@@ -1,0 +1,12 @@
+title: Return-Oriented Programming (ROP)
+slug: return-oriented-programming
+category: primitive
+summary: Executable bellekte zaten var olan, her biri ret ile biten kısa instruction dizilerini ("gadget'lar") zincirle; stack'i sentetik bir instruction pointer gibi kullanarak code inject etmeden arbitrary hesaplama yap.
+prerequisites: [stack-buffer-overflow, no-execute-data-execution-prevention]
+see_also: [ret2libc, ret2csu, ret2syscall, blind-return-oriented-programming, stack-pivot, one-gadget, sigreturn-oriented-programming]
+sources:
+  - title: ired.team - ROP / Return-Oriented Programming chaining
+    url: https://www.ired.team/offensive-security/code-injection-process-injection/binary-exploitation/rop-chaining-return-oriented-programming
+  - title: ROP Emporium - ret2win challenge
+    url: https://ropemporium.com/challenge/ret2win.html
+status: verified

@@ -1,0 +1,9 @@
+title: LED-it-GO / optical LED exfiltration
+slug: led-it-go-optical-led-exfiltration
+category: sidechannel
+summary: Bir air-gapped bilgisayardan, hard-drive activity LED'ini modüle ederek data exfiltrate etmek; malware bu LED'i bir insana görünmeyecek ama bir kamera veya optical sensor tarafından okunabilecek kadar hızlı yakıp söndürebilir.
+prerequisites: []
+see_also: [diskfiltration, airhopper, brightness, ctrl-alt-led, etherled]
+sources:
+  - {title: "LED-it-GO: Leaking (a lot of) Data from Air-Gapped Computers via the (small) Hard Drive LED (Guri et al., DIMVA 2017)", url: "https://arxiv.org/abs/1702.06715"}
+status: verified

@@ -1,0 +1,12 @@
+title: House of Force
+slug: house-of-force
+category: primitive
+summary: Top chunk (wilderness) size'ını devasa bir değerle ezerek hazırlanmış büyük bir request'in top pointer'ını arbitrary bir adrese taşımasını sağlamak.
+prerequisites: [heap-buffer-overflow, address-leak]
+see_also: [top-chunk-extension, sysmalloc-int-free, arbitrary-write-primitive, integer-overflow-wraparound]
+sources:
+  - title: "how2heap/glibc_2.27/house_of_force.c — shellphish/how2heap"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.27/house_of_force.c
+  - title: "Last orders at the House of Force — GitHub Security Lab"
+    url: https://securitylab.github.com/resources/last-orders-at-the-house-of-force/
+status: verified

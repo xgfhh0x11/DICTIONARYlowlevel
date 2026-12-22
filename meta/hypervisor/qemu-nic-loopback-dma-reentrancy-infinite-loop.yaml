@@ -1,0 +1,11 @@
+title: QEMU NIC loopback DMA-reentrancy infinite loop (CVE-2021-3416)
+slug: qemu-nic-loopback-dma-reentrancy-infinite-loop
+category: hypervisor
+summary: Loopback mode'da, birkaç QEMU NIC emulator'ü transmit edilen bir frame'i kendi receive path'lerine geri teslim eder; böylece reentrant-DMA check'leri bypass edilir ve host QEMU process'ini crash'leyen bir infinite loop / stack overflow üretilir.
+prerequisites: [qemu-address-space-map-dma-reentrancy-reentry-into-device]
+see_also: [qemu-tulip-dma-reentrancy-overflow, qemu-e1000-tx-descriptor-infinite-loop, qemu-e1000e-dma-reentrancy-use-after-free]
+sources:
+  - {title: "CVE-2021-3416 — NVD", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-3416"}
+  - {title: "Red Hat Bugzilla 1932827 — CVE-2021-3416 QEMU net infinite loop in loopback mode", url: "https://bugzilla.redhat.com/show_bug.cgi?id=1932827"}
+  - {title: "oss-security: CVE-2021-3416 disclosure", url: "https://www.openwall.com/lists/oss-security/2021/02/26/1"}
+status: verified

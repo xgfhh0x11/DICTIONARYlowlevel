@@ -1,0 +1,27 @@
+title: V4L2 vivid driver UAF (CVE-2019-18683)
+slug: v4l2-vivid-driver-uaf
+category: kernel
+platform: linux
+summary: >-
+  V4L2 vivid test driver'ında stream-stop sırasındaki race condition'lar queue'daki bir
+  vb2_buffer'ı free eder; /dev/video0 üzerinden LPE için istismar edilebilir bir kmalloc-1k use-after-free verir.
+prerequisites:
+  - userfaultfd-setxattr-race
+  - page-uaf
+see_also:
+  - userfaultfd-race-window-widening
+  - setxattr-spray
+  - kernel-function-pointer-overwrite
+  - slab-grooming
+  - kaslr-bruteforce
+  - arbitrary-call-via-uaf
+  - can-bcm-race-condition-lpe
+  - gsm-0710-multiplexing-race-uaf
+sources:
+  - title: "CVE-2019-18683: Exploiting a Linux kernel vulnerability in the V4L2 subsystem (Alexander Popov)"
+    url: https://a13xp0p0v.github.io/2020/02/15/CVE-2019-18683.html
+  - title: "NVD - CVE-2019-18683"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2019-18683
+  - title: "PT-2019-05: Local privilege escalation (Positive Technologies)"
+    url: https://www.ptsecurity.com/ww-en/analytics/threatscape/pt-2019-05/
+status: verified

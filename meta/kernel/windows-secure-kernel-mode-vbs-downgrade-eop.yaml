@@ -1,0 +1,11 @@
+title: Windows Secure Kernel Mode VBS downgrade EoP (CVE-2024-21302)
+slug: windows-secure-kernel-mode-vbs-downgrade-eop
+category: kernel
+platform: windows
+summary: Admin yetkisine sahip bir aktör, VBS binary'lerini eski vulnerable sürümlere geri alarak secure kernel'ı "unpatch" eder; OS ise hâlâ kendisini fully updated olarak raporlar.
+prerequisites: []
+see_also: [cve-2016-7255-one-bit-pte-flip-privesc, baton-drop-windows-boot-manager-rollback, credential-guard, hypervisor-protected-code-integrity, virtualization-based-security]
+sources:
+  - {title: "SafeBreach — Update on Windows Downdate (downgrade attacks)", url: "https://www.safebreach.com/blog/update-on-windows-downdate-downgrade-attacks/"}
+  - {title: "Qualys — Understanding CVE-2024-21302 Secure Kernel Mode EoP", url: "https://blog.qualys.com/vulnerabilities-threat-research/2024/08/12/understanding-the-new-windows-secure-kernel-mode-elevation-of-privilege-vulnerability-cve-2024-21302"}
+status: verified

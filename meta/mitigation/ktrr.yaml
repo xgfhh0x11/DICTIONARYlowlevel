@@ -1,21 +1,10 @@
-title: KTRR (Kernel Text Read-Only Region)
+title: "KTRR (Kernel Text Read-Only Region)"
 slug: ktrr
 category: mitigation
-summary: 'Apple''s A10+ hardware-enforced kernel code integrity: the memory controller and CPU cores lock
-  kernel text and read-only data immutable after boot, preventing — not just detecting — runtime patching.'
-prerequisites:
-- kpp
-- strict-kernel-rwx
-see_also:
-- ctrr
-- amcc-rorgn
-- read-only-after-init
-- arm-pointer-authentication
-- arm-pacbti
-- memory-integrity-enforcement-enhanced-mte
+summary: Apple'ın A10+ hardware-enforced kernel code integrity'si — memory controller ve CPU core'ları boot'tan sonra kernel text'ini ve read-only data'sını değişmez kilitler ve runtime patching'i yalnızca tespit etmek yerine engeller.
+prerequisites: [kpp, strict-kernel-rwx]
+see_also: [ctrr, amcc-rorgn, read-only-after-init, arm-pointer-authentication, arm-pacbti, memory-integrity-enforcement-enhanced-mte]
 sources:
-- title: KTRR — Siguza's Blog
-  url: https://blog.siguza.net/KTRR/
-- title: 'KTRW: The journey to build a debuggable iPhone — Google Project Zero'
-  url: https://projectzero.google/2019/10/ktrw-journey-to-build-debuggable-iphone.html
+  - {title: "KTRR — Siguza's Blog", url: "https://blog.siguza.net/KTRR/"}
+  - {title: "KTRW: The journey to build a debuggable iPhone — Google Project Zero", url: "https://projectzero.google/2019/10/ktrw-journey-to-build-debuggable-iphone.html"}
 status: verified

@@ -1,0 +1,16 @@
+title: VP_INDEX enlightenment (HV_X64_MSR_VP_INDEX)
+slug: vp-index-enlightenment
+category: hypervisor
+summary: Hyper-V synthetic MSR HV_X64_MSR_VP_INDEX (0x40000002), bir guest'in hypercall'larda VP'leri adlandırmak için virtual-processor index'ini okumasına olanak tanır; aynı zamanda bir hypervisor-presence detection sinyalidir.
+prerequisites:
+  - hyper-v-enlightenments
+see_also:
+  - synthetic-cluster-ipi-hypercall
+  - cpuid-hypervisor-present-bit-detection
+  - cpuid-hypervisor-vendor-id-leaf-probing
+  - hypercall-fuzzing
+  - linux-kvm-synic-stimer-msr-null-deref
+sources:
+  - title: "Virtual Processor (Hyper-V TLFS) — Microsoft Learn"
+    url: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/vp-properties
+status: verified

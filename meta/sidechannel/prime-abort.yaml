@@ -1,0 +1,24 @@
+title: Prime+Abort
+slug: prime-abort
+category: sidechannel
+summary: >-
+  Timer'sız bir Prime+Probe varyantı: bir LLC eviction set'ini bir Intel TSX
+  transaction içinde prime'la ve izlenen line evict edildiği an hardware'in
+  transaction'ı abort etmesine izin ver — clflush yok, timer yok, probe adımı yok.
+prerequisites:
+  - prime-probe
+  - cache-eviction-set-construction
+see_also:
+  - prime-probe
+  - prime-scope
+  - flush-reload
+  - inclusive-llc-cross-core-eviction
+  - cache-occupancy-channel
+  - evict-reload
+  - flush-flush
+sources:
+  - title: "Prime+Abort: A Timer-Free High-Precision L3 Cache Attack using Intel TSX (USENIX Security 2017)"
+    url: https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/disselkoen
+  - title: "Prime+Abort paper PDF (UCSD)"
+    url: https://cseweb.ucsd.edu/~tullsen/primeabort.pdf
+status: verified

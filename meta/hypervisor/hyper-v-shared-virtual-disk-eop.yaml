@@ -1,0 +1,12 @@
+title: Hyper-V Shared Virtual Disk EoP (CVE-2024-43624)
+slug: hyper-v-shared-virtual-disk-eop
+category: hypervisor
+summary: Windows Hyper-V Shared Virtual Disk handling'indeki bir untrusted-pointer-dereference, low-privileged bir saldırganın Shared Virtual Disk işlevselliğinin context'inde SYSTEM'e yükselmesine izin verir (CVE-2024-43624, CWE-822, CVSS 8.8).
+prerequisites: []
+see_also: [hyper-v-eop, hyper-v-elevation-of-privilege, hyper-v-memory-handling-eop, out-of-bounds-write]
+sources:
+  - {title: "MSRC — CVE-2024-43624 Windows Hyper-V Shared Virtual Disk Elevation of Privilege Vulnerability", url: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43624"}
+  - {title: "Wiz — CVE-2024-43624", url: "https://www.wiz.io/vulnerability-database/cve/cve-2024-43624"}
+  - {title: "Rapid7 — CVE-2024-43624", url: "https://www.rapid7.com/db/vulnerabilities/microsoft-windows-cve-2024-43624/"}
+  - {title: "NVD — CVE-2024-43624 (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H, 8.8)", url: "https://nvd.nist.gov/vuln/detail/CVE-2024-43624"}
+status: verified

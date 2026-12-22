@@ -1,0 +1,15 @@
+title: QEMU virtio-snd heap buffer overflow (virtio_snd_pcm_in_cb)
+slug: qemu-virtio-snd-heap-buffer-overflow
+category: hypervisor
+summary: "CVE-2024-7730: QEMU'nun virtio-snd PCM input callback'indeki eksik bir maximum-size bounds check, receive iovec'inde audio data için yer olmadığında bir guest'in host tarafı bir heap buffer overflow'u zorlamasına izin veriyor."
+prerequisites: [qemu-device-emulation-mmio-pio-callback-memory-corruption]
+see_also: [virtio-snd-uncontrolled-heap-overflow-to-hypervisor-escape, qemu-virtio-crypto-sym-op-helper-heap-overflow, qemu-virtio-net-descriptor-use-after-free, snapshot-based-greybox-hypervisor-fuzzing, cross-domain-hypervisor-exploitation]
+sources:
+  - {title: "NVD — CVE-2024-7730", url: "https://nvd.nist.gov/vuln/detail/cve-2024-7730"}
+  - {title: "Red Hat Bugzilla 2304289 (CVE-2024-7730)", url: "https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2024-7730"}
+  - {title: "QEMU fix commit 98e77e3d — virtio-snd: add max size bounds check in input cb", url: "https://gitlab.com/qemu-project/qemu/-/commit/98e77e3dd8dd6e7aa9a7dffa60f49c8c8a49d4e3"}
+  - {title: "QEMU issue #2427", url: "https://gitlab.com/qemu-project/qemu/-/issues/2427"}
+  - {title: "osec.io — From virtio-snd 0-Day to Hypervisor Escape", url: "https://osec.io/blog/2026-03-17-virtio-snd-qemu-hypervisor-escape/"}
+  - {title: "Ubuntu USN-8161-1 — QEMU vulnerabilities (CVE-2026-3195, incomplete fix for CVE-2024-7730)", url: "https://ubuntu.com/security/notices/USN-8161-1"}
+  - {title: "NVD — CVE-2026-3195 (virtio-snd input cb incomplete fix for CVE-2024-7730)", url: "https://nvd.nist.gov/vuln/detail/CVE-2026-3195"}
+status: verified

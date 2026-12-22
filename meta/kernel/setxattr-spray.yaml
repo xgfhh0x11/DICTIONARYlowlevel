@@ -1,0 +1,13 @@
+title: setxattr spray
+slug: setxattr-spray
+category: kernel
+platform: linux
+summary: setxattr()/lsetxattr()'ı kontrollü boyutta bir value buffer ile generic bir kmalloc heap-spray primitive olarak kullan; allocation boyutu value length'ine eşittir ve içerik tamamen attacker-kontrollüdür.
+prerequisites: [slab-grooming]
+see_also: [setxattr-userfaultfd-universal-heap-spray, simple-xattr-spray, sendmsg-ancillary-data-spray, msg-msg-arbitrary-read-write-object, kmalloc-cache-feng-shui]
+sources:
+  - title: "Linux Kernel universal heap spray (Vitaly Nikolenko, duasynt)"
+    url: https://duasynt.com/blog/linux-kernel-heap-spray
+  - title: "Four Bytes of Power: Exploiting CVE-2021-26708 (Alexander Popov)"
+    url: https://a13xp0p0v.github.io/2021/02/09/CVE-2021-26708.html
+status: verified

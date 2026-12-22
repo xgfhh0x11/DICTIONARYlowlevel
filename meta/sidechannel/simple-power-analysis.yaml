@@ -1,0 +1,15 @@
+title: Simple Power Analysis
+slug: simple-power-analysis
+category: sidechannel
+summary: "SPA (Kocher, Jaffe & Jun, CRYPTO 1999), key-dependent operasyonları görsel olarak ayırt ederek secret'ları tek bir ya da birkaç power trace'inden doğrudan okur — klasik olarak RSA modular exponentiation'da square vs. multiply."
+prerequisites: []
+see_also:
+  - differential-power-analysis
+  - correlation-power-analysis
+  - differential-electromagnetic-analysis
+sources:
+  - title: "Kocher, Jaffe & Jun — Differential Power Analysis (CRYPTO 1999)"
+    url: https://www.paulkocher.com/doc/DifferentialPowerAnalysis.pdf
+  - title: "Power analysis — overview of SPA and the RSA square/multiply example"
+    url: https://en.wikipedia.org/wiki/Power_analysis
+status: verified

@@ -1,0 +1,14 @@
+title: Xen hypercall_create_continuation BUG() crash (CVE-2019-18420)
+slug: xen-hypercall-create-continuation-bug-crash
+category: hypervisor
+summary: Variadic hypercall_create_continuation() içindeki malformed bir format specifier (VCPUOP_initialise üzerinden) BUG()'ı tetikler ve hypervisor'ı crash eder.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-grant-v2-to-v1-bug-host-crash
+  - xen-dmop-ioreq-rangeset-missing-checks
+  - xen-invpcid-non-canonical-address-host-crash
+sources:
+  - title: Xen Security Advisory XSA-296
+    url: https://xenbits.xen.org/xsa/advisory-296.html
+status: verified

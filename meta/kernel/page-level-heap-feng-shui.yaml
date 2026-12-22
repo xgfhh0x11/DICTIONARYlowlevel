@@ -1,0 +1,17 @@
+title: Page-level heap feng shui
+slug: page-level-heap-feng-shui
+category: kernel
+platform: linux
+summary: Belleği buddy allocator'da 4 KB physical page'ler granülaritesinde grooming ederek, free edilen bir page'in attacker'ın corrupt etmek istediği slab cache veya object tarafından deterministik şekilde reclaim edilmesini sağlamak.
+prerequisites: [page-spray, slab-grooming]
+see_also: [pagejack-page-level-uaf, page-uaf, cross-cache-attack, cross-cache-via-pcp-massaging, page-level-cross-cache-attack]
+sources:
+  - title: "A novel page-UAF exploit strategy (Phrack 71:13)"
+    url: https://phrack.org/issues/71/13
+  - title: "Take a Step Further: Understanding Page Spray in Linux Kernel Exploitation (arXiv:2406.02624)"
+    url: https://arxiv.org/html/2406.02624v2
+  - title: "PageJack: A Powerful Exploit Technique With Page-Level UAF (Black Hat USA 2024)"
+    url: https://i.blackhat.com/BH-US-24/Presentations/US24-Qian-PageJack-A-Powerful-Exploit-Technique-With-Page-Level-UAF-Thursday.pdf
+  - title: "CVE-2023-5345 — Linux kernel fs/smb/client use-after-free LPE (Red Hat)"
+    url: https://access.redhat.com/security/cve/cve-2023-5345
+status: verified

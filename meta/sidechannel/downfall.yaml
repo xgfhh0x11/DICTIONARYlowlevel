@@ -1,0 +1,18 @@
+title: Downfall (Gather Data Sampling, CVE-2022-40982)
+slug: downfall
+category: sidechannel
+summary: >-
+  gather instruction'ının bir internal vector buffer'ı yeniden kullanmasını
+  suistimal ederek, aynı physical core üzerindeki diğer context'lerin geride
+  bıraktığı data'yı sample'lar.
+prerequisites:
+  - flush-reload
+see_also:
+  - downfall-gather-data-sampling
+sources:
+  - title: "Downfall: official site (CVE-2022-40982)"
+    url: https://downfall.page/
+  - title: "Intel advisory INTEL-SA-00828 — Gather Data Sampling"
+    url: https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00828.html
+status: verified
+alias_of: downfall-gather-data-sampling

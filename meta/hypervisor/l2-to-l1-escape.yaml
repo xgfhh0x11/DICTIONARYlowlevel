@@ -1,0 +1,20 @@
+title: L2-to-L1 escape (nested KVM guest escape)
+slug: l2-to-l1-escape
+category: hypervisor
+summary: L1'in nested-virtualization emulation'ındaki (VMREAD/VMWRITE/vmcs12 handling) bir memory-safety bug'ını suistimal ederek iki kat nested bir guest'ten (L2) guest hypervisor'a (L1) kaçma.
+prerequisites:
+  - nested-virtualization
+  - vmcs-shadowing
+see_also:
+  - kvm-nested-svm-nested-svm-vmrun-host-msr-control
+  - nested-ept
+  - nested-virtualization-fuzzing-via-harness-vms
+  - vmcs-manipulation
+  - linux-kvm-nested-vmx-preemption-timer-uaf
+  - vmcs-multiplexing-for-nesting
+sources:
+  - title: "corCTF 2024 - Trojan Turtles: A KVM Escape Exploit from the L2 Guest to the L1 Hypervisor"
+    url: https://www.willsroot.io/2024/08/trojan-turtles.html
+  - title: "The Turtles Project: Design and Implementation of Nested Virtualization (OSDI 2010)"
+    url: https://www.cs.utexas.edu/~witchel/380L/papers/benyehuda10osdi-turtles.pdf
+status: unverified

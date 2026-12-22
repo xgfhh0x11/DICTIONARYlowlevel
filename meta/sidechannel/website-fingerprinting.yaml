@@ -1,0 +1,10 @@
+title: Website Fingerprinting (cache)
+slug: website-fingerprinting
+category: sidechannel
+summary: JavaScript'ten last-level-cache occupancy'sini ölçerek ve sonuçtaki aktivite trace'lerini deep learning ile sınıflandırarak bir victim'in hangi website'i yüklediğini belirleme.
+prerequisites: [cache-occupancy-channel, javascript-prime-probe]
+see_also: [prime-probe, cache-occupancy-channel, javascript-prime-probe]
+sources:
+  - {title: "Shusterman et al., Robust Website Fingerprinting Through the Cache Occupancy Channel — USENIX Security 2019", url: "https://www.usenix.org/conference/usenixsecurity19/presentation/shusterman"}
+  - {title: "Robust Website Fingerprinting Through the Cache Occupancy Channel (arXiv:1811.07153)", url: "https://arxiv.org/abs/1811.07153"}
+status: verified

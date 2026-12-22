@@ -1,0 +1,18 @@
+title: Stride/IP Prefetcher Leakage (AfterImage)
+slug: stride-ip-prefetcher-leakage
+category: arch
+summary: Per-IP stride prefetcher'ın paylaşılan history table'ını mistrain ederek bir victim'in control flow'unu sızdırmak ve load operasyonlarını izlemek.
+prerequisites:
+  - set-associative-cache-eviction
+  - cache-eviction-set-construction
+see_also:
+  - data-memory-dependent-prefetcher-leak
+  - cross-core-prefetcher-channel
+  - prefetch-side-channel
+  - indirect-branch-predictor-mistraining
+sources:
+  - title: "AfterImage: Leaking Control Flow Data and Tracking Load Operations via the Hardware Prefetcher (ASPLOS 2023)"
+    url: https://www.comp.nus.edu.sg/~tcarlson/pdfs/chen2023lcfivthp.pdf
+  - title: "AfterImage — ACM Digital Library (doi:10.1145/3575693.3575719)"
+    url: https://dl.acm.org/doi/10.1145/3575693.3575719
+status: verified

@@ -1,20 +1,19 @@
 title: SLAB freelist randomization
 slug: slab-freelist-randomization
 category: mitigation
-summary: Shuffles the per-slab freelist so freshly allocated kernel objects no longer come back in sequential
-  address order, weakening heap-layout determinism.
+summary: Per-slab freelist'i karıştırır, böylece yeni allocate edilen kernel object'leri artık sıralı adres sırasında geri gelmez ve heap-layout determinizmini zayıflatır.
 prerequisites: []
 see_also:
-- slab-freelist-hardening
-- init-on-free
-- init-on-alloc
-- hardened-usercopy
-- grsecurity-autoslab
+  - slab-freelist-hardening
+  - init-on-free
+  - init-on-alloc
+  - hardened-usercopy
+  - grsecurity-autoslab
 sources:
-- title: 'mm: SLAB freelist randomization (LWN.net)'
-  url: https://lwn.net/Articles/685047/
-- title: CONFIG_SLAB_FREELIST_RANDOM — Linux Kernel Driver DataBase
-  url: https://cateee.net/lkddb/web-lkddb/SLAB_FREELIST_RANDOM.html
-- title: Randomizing the Linux kernel heap freelists — Thomas Garnier
-  url: https://mxatone.medium.com/randomizing-the-linux-kernel-heap-freelists-b899bb99c767
+  - title: "mm: SLAB freelist randomization (LWN.net)"
+    url: https://lwn.net/Articles/685047/
+  - title: "CONFIG_SLAB_FREELIST_RANDOM — Linux Kernel Driver DataBase"
+    url: https://cateee.net/lkddb/web-lkddb/SLAB_FREELIST_RANDOM.html
+  - title: "Randomizing the Linux kernel heap freelists — Thomas Garnier"
+    url: https://mxatone.medium.com/randomizing-the-linux-kernel-heap-freelists-b899bb99c767
 status: verified

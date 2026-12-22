@@ -1,0 +1,14 @@
+title: Tcache Metadata Hijacking
+slug: tcache-metadata-hijacking
+category: primitive
+summary: tcache_perthread_struct kontrol yapısını — counts[]/entries[] dizilerini ve chunk-içi next head'lerini — corrupt ederek, allocator'ın kendi metadata'sının sonraki malloc()'u attacker'ın seçtiği bir adrese yönlendirmesini sağlamak.
+prerequisites: [tcache-poisoning, use-after-free, heap-overflow-to-arbitrary-read-write]
+see_also: [tcache-metadata-poisoning, tcache-relative-write, safe-linking-bypass, arbitrary-write-primitive, allocation-primitive-shaping]
+sources:
+  - title: "glibc malloc.c — tcache_perthread_struct / tcache_get"
+    url: https://github.com/bminor/glibc/blob/glibc-2.35/malloc/malloc.c
+  - title: "CTF-Wiki — tcache attack"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/heap/ptmalloc2/tcache-attack/
+  - title: "shellphish how2heap"
+    url: https://github.com/shellphish/how2heap
+status: verified

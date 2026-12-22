@@ -1,0 +1,16 @@
+title: Xen CMPXCHG8B operand-size emulator infoleak (CVE-2016-9932)
+slug: xen-cmpxchg8b-operand-size-emulator-infoleak
+category: hypervisor
+summary: x86 emulator'ı CMPXCHG8B/16B için aşırı genel bir operand boyutu kullandı ve guest'e fazladan uninitialized hypervisor stack byte'ları leak etti.
+prerequisites: []
+see_also:
+  - uninitialized-stack-variable-infoleak
+  - info-leak-pointer-leak-aslr-bypass
+  - xen-vmfunc-emulation-null-deref-crash
+  - xen-pv-descriptor-table-limit-emulation-privesc
+  - qemu-ohci-usb-stack-over-read
+  - vmware-vmxnet3-uninitialized-stack-info-leak
+sources:
+  - title: Xen Security Advisory XSA-200
+    url: https://xenbits.xen.org/xsa/advisory-200.html
+status: verified

@@ -1,0 +1,16 @@
+title: VM-exit latency fingerprinting
+slug: vm-exit-latency-fingerprinting
+category: hypervisor
+summary: VM-exit + handler + entry round-trip'i native'den çok daha fazla cycle'a mal olan trap eden instruction'ları (ör. CPUID) timing yaparak bir hypervisor'ı tespit etmek; bir timing red pill.
+prerequisites:
+  - vm-exit-handler-interception
+see_also:
+  - rdtsc-timing-detection
+  - red-pill
+  - tsc-offset-tsc-scaling-emulation
+  - stealth-vt-x-hypervisor-anti-detection
+  - cpuid-hypervisor-present-bit-detection
+sources:
+  - title: "C. Rossow et al. — Detecting Hardware-Assisted Virtualization (DIMVA 2016)"
+    url: https://www.christian-rossow.de/publications/detectvt-dimva2016.pdf
+status: verified

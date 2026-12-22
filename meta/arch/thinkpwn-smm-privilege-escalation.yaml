@@ -1,0 +1,14 @@
+title: ThinkPwn SMM privilege escalation (SystemSmmRuntimeRt)
+slug: thinkpwn-smm-privilege-escalation
+category: arch
+summary: SystemSmmRuntimeRt UEFI driver'ındaki bir SMI handler, attacker-controlled communication buffer'dan okunan bir function pointer üzerinden çağrı yapar ve keyfi System Management Mode (ring -2) kod yürütmesi sağlar.
+prerequisites: [commbuffer-smm-pointer-not-in-smram]
+see_also: [smm-callout, commbuffer-smm-pointer-not-in-smram, smram-write-via-smm-memory-corruption, smram-not-locked, toctou-race-against-smm-commbuffer]
+sources:
+  - title: "Cr4sh/ThinkPwn — README / PoC"
+    url: https://github.com/Cr4sh/ThinkPwn/blob/master/README.TXT
+  - title: "Lenovo ThinkPad SMM Arbitrary Code Execution — Exploit-DB 40040"
+    url: https://www.exploit-db.com/exploits/40040
+  - title: "Cr4sh — Exploring and exploiting Lenovo firmware secrets (mid-2014 Intel EDK2/Quark fix)"
+    url: http://blog.cr4.sh/2016/06/exploring-and-exploiting-lenovo.html
+status: verified

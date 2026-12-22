@@ -1,0 +1,20 @@
+title: Page-level cross-cache attack
+slug: page-level-cross-cache-attack
+category: kernel
+platform: linux
+summary: Page-allocator granülaritesinde bir cross-cache varyantı — bir slab page'i buddy allocator'a free et ve onu farklı türde bir page olarak (başka bir slab veya bir hardware page table) reclaim et; yalnızca slab cache'ler yerine object type'ları arasında geçiş yap.
+prerequisites:
+  - cross-cache-attack
+  - page-uaf
+see_also:
+  - nf-tables-flipping-pages-double-free
+  - dirty-pagetable-page-table-data-only-attack
+  - page-table-manipulation-attack
+  - cross-cache-via-pcp-massaging
+  - modprobe-path-overwrite
+sources:
+  - title: "Flipping Pages: An analysis of CVE-2024-1086 and hardened exploitation techniques"
+    url: https://pwning.tech/nftables/
+  - title: "Dirty Pagetable (Nicolas Wu / yanglingxi1993)"
+    url: https://yanglingxi1993.github.io/dirty_pagetable/dirty_pagetable.html
+status: verified

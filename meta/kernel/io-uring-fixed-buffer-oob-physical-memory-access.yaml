@@ -1,0 +1,17 @@
+title: io_uring fixed-buffer OOB physical memory access (CVE-2023-2598)
+slug: io-uring-fixed-buffer-oob-physical-memory-access
+category: kernel
+platform: linux
+summary: io_uring fixed-buffer registration'ındaki hatalı bir folio-coalescing optimizasyonu, çok kez map'lenen tek bir physical page olan bir buffer'ın fiziksel olarak contiguous gibi ele alınmasına izin verir, böylece READ_FIXED/WRITE_FIXED o page'in ötesindeki physical memory'yi okur ve yazar.
+prerequisites: [proc-pid-pagemap-physical-address-leak]
+see_also: [io-uring-ioring-op-provide-buffers-oob, io-uring-uaf, call-usermodehelper-privesc, kernel-function-pointer-overwrite]
+sources:
+  - title: "Conquering the memory through io_uring — Analysis of CVE-2023-2598 (anatomic.rip)"
+    url: https://anatomic.rip/cve-2023-2598/
+  - title: "io_uring_LPE-CVE-2023-2598 write-up (ysanatomic)"
+    url: https://github.com/ysanatomic/io_uring_LPE-CVE-2023-2598/blob/main/writeup.md
+  - title: "oss-security — io_uring out-of-bounds access to physical memory"
+    url: https://seclists.org/oss-sec/2023/q2/132
+  - title: "NVD — CVE-2023-2598"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2023-2598
+status: verified

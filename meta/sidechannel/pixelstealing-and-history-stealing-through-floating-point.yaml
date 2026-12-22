@@ -1,0 +1,12 @@
+title: "Pixelstealing and history-stealing through floating-point timing side channel with SVG filters (CVE-2017-5407)"
+slug: pixelstealing-and-history-stealing-through-floating-point
+category: sidechannel
+summary: "floating point kullanan Firefox SVG lighting filter'ları subnormal operand'larda daha yavaş çalıştı, dolayısıyla pixel-başına render timing'i cross-origin pixel renklerini sızdırdı ve SOP bypass'ı ile history sniffing'i mümkün kıldı."
+prerequisites: []
+see_also: [pixel-thief-exploiting-svg-filter-leakage-in-firefox-and, website-fingerprinting]
+sources:
+  - title: "Mozilla Bug 1336622 (CVE-2017-5407)"
+    url: https://bugzilla.mozilla.org/show_bug.cgi?id=1336622
+  - title: "On Subnormal Floating Point and Abnormal Timing (Kohlbrenner & Shacham, S&P 2017)"
+    url: https://cseweb.ucsd.edu/~mandrysc/pub/subnormal.pdf
+status: verified

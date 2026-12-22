@@ -1,0 +1,21 @@
+title: Cache Coloring
+slug: cache-coloring
+category: arch
+summary: >-
+  Physically-indexed bir cache'i, örtüşen page-frame / set-index bitleri ("color"ları)
+  farklı olan physical page'leri allocate ederek partition'la; güvenlik domain'lerini
+  ayrık cache set'lerine izole et — bir savunma ve bir side-channel merceği.
+prerequisites:
+  - cache-eviction-set-construction
+see_also:
+  - cache-slice-selection-reverse-engineering
+  - prime-probe
+  - set-associative-cache-eviction
+  - inclusive-llc-cross-core-eviction
+  - intel-cache-allocation-technology
+sources:
+  - title: "Mapping the Intel Last-Level Cache (IACR ePrint 2015/905)"
+    url: https://eprint.iacr.org/2015/905.pdf
+  - title: "Last-Level Cache Side-Channel Attacks are Practical (IEEE S&P 2015)"
+    url: https://www.cse.iitb.ac.in/~biswa/courses/CS773/lectures/primeprobe.pdf
+status: verified

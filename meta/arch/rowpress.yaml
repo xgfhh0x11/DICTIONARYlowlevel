@@ -1,0 +1,12 @@
+title: RowPress
+slug: rowpress
+category: arch
+summary: DRAM bit flip'lerini, Rowhammer'daki gibi tekrar tekrar açıp kapatarak değil, bir aggressor row'u uzun süre open tutarak (uzun tAggON) indükleme.
+prerequisites: [rowhammer]
+see_also: [double-sided-rowhammer, memory-templating, spyhammer]
+sources:
+  - title: "RowPress: Amplifying Read Disturbance in Modern DRAM Chips (ISCA 2023)"
+    url: https://people.inf.ethz.ch/omutlu/pub/RowPress_isca23.pdf
+  - title: "RowPress (extended version, arXiv:2306.17061)"
+    url: https://arxiv.org/abs/2306.17061
+status: verified

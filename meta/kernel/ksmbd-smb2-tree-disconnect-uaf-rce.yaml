@@ -1,0 +1,17 @@
+title: ksmbd SMB2_TREE_DISCONNECT UAF RCE (CVE-2022-47939)
+slug: ksmbd-smb2-tree-disconnect-uaf-rce
+category: kernel
+platform: linux
+summary: Linux in-kernel SMB3 server'ında (ksmbd) SMB2_TREE_DISCONNECT handler'ı üzerinden ulaşılabilen, remote kernel code execution'a izin veren bir pre-authentication use-after-free.
+prerequisites: [use-after-free, slab-grooming]
+see_also: [double-free, heap-spray, cross-cache-attack]
+sources:
+  - title: NVD — CVE-2022-47939
+    url: https://nvd.nist.gov/vuln/detail/CVE-2022-47939
+  - title: ZDI-22-1690 advisory
+    url: https://www.zerodayinitiative.com/advisories/ZDI-22-1690/
+  - title: Ubuntu Security — CVE-2022-47939
+    url: https://ubuntu.com/security/CVE-2022-47939
+  - title: SUSE — CVE-2022-47939
+    url: https://www.suse.com/security/cve/CVE-2022-47939.html
+status: verified

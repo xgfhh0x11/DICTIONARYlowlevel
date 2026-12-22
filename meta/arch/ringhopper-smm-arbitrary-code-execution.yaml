@@ -1,0 +1,12 @@
+title: RingHopper SMM arbitrary code execution (CVE-2021-33625)
+slug: ringhopper-smm-arbitrary-code-execution
+category: arch
+summary: EFI_SMM_COMMUNICATION_PROTOCOL.Communicate() üzerinden bir comm buffer alan SMI handler'ları, bunu re-validate etmezse (veya DMA ile race ederse), admin bir attacker'ın SMRAM'e yazmasına ve SMM içinde code execute etmesine izin verir.
+prerequisites: [smm-callout]
+see_also: [ringhopper-style-smi-handler-exploitation, toctou-race-against-smm-commbuffer, toctou-smm-via-dma, commbuffer-smm-pointer-not-in-smram]
+sources:
+  - title: "VU#434994 — Multiple race conditions due to TOCTOU flaws in UEFI implementations — CERT/CC"
+    url: https://kb.cert.org/vuls/id/434994
+  - title: "Insyde SA-2022014 (CVE-2021-33625)"
+    url: https://www.insyde.com/security-pledge/SA-2022014
+status: verified

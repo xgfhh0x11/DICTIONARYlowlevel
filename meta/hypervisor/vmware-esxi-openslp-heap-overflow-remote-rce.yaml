@@ -1,0 +1,16 @@
+title: VMware ESXi OpenSLP heap-overflow remote RCE (ESXiArgs)
+slug: vmware-esxi-openslp-heap-overflow-remote-rce
+category: hypervisor
+summary: ESXi'nin port 427'deki gömülü OpenSLP servisindeki network'ten erişilebilir bir heap overflow (CVE-2021-21974), remote code execution için bir host heap buffer'ını taşırır; ESXiArgs ransomware tarafından kitlesel olarak exploit edildi.
+prerequisites: []
+see_also:
+  - vmware-vmxnet3-integer-overflow-host-code-execution
+  - vmware-vmci-integer-underflow-out-of-bounds-write
+  - vmware-esxi-active-directory-integration-authentication
+  - vmware-esxi-vmci-heap-overflow-toctou-escape
+sources:
+  - title: "Rapid7: OpenSLP heap-overflow vulnerability (VMSA-2021-0002 / CVE-2021-21974)"
+    url: https://www.rapid7.com/db/vulnerabilities/vmsa-2021-0002-cve-2021-21974/
+  - title: "Gatewatcher: CVE-2021-21974 VMware ESXi OpenSLP heap-overflow vulnerability"
+    url: https://www.gatewatcher.com/en/lab/cve-2021-21974-vmware-esxi-open-slp-heap-overflow-vulnerability/
+status: verified

@@ -1,0 +1,22 @@
+title: IOMMU bypass via device hotplug
+slug: iommu-bypass-via-device-hotplug
+category: arch
+summary: >-
+  IOMMU açıkken bile kötü niyetli, hot-plug edilmiş bir peripheral
+  (Thunderbolt/PCIe) host memory'ye ulaşır, çünkü varsayılan olarak
+  kapalı/passthrough'dur, page granularity'de map'ler, lazy unmapping yüzünden
+  stale window'lar bırakır ya da hassas veriyi DMA buffer'larıyla aynı yere koyar.
+prerequisites: []
+see_also:
+  - thunderclap
+  - firewire-dma-attack
+  - pcileech
+  - early-boot-dma-attack-on-uefi
+sources:
+  - title: "Thunderclap: Exploring Vulnerabilities in OS IOMMU Protection via DMA from Untrustworthy Peripherals (NDSS 2019)"
+    url: "https://www.ndss-symposium.org/ndss-paper/thunderclap-exploring-vulnerabilities-in-operating-system-iommu-protection-via-dma-from-untrustworthy-peripherals/"
+  - title: "The Thunderclap vulnerabilities (LWN)"
+    url: "https://lwn.net/Articles/782381/"
+  - title: "Kernel DMA Protection (Microsoft Learn)"
+    url: "https://learn.microsoft.com/en-us/windows/security/hardware-security/kernel-dma-protection-for-thunderbolt"
+status: verified

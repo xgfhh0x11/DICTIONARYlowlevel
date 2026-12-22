@@ -1,0 +1,10 @@
+title: Training Solo (CVE-2024-28956, CVE-2025-24495)
+slug: training-solo
+category: sidechannel
+summary: "Self-training Spectre-v2: bir victim domain kendi indirect-branch predictor'ını eğiterek, hardware domain isolation olsa bile cross-privilege branch-target injection'ı yeniden mümkün kılar; Indirect Target Selection (ITS) ve bir Lion Cove predictor açığı tarafından ortaya çıkarıldı."
+prerequisites: [spectre-btb, flush-reload]
+see_also: [spectre-btb-cross-address-space-in-place, branch-history-injection, retbleed]
+sources:
+  - {title: "VUSec — Training Solo", url: "https://www.vusec.net/projects/training-solo/"}
+  - {title: "Training Solo paper (S&P 2025)", url: "https://download.vusec.net/papers/trainingsolo_sp25.pdf"}
+status: verified

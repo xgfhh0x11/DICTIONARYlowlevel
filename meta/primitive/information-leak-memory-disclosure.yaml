@@ -1,0 +1,9 @@
+title: Information leak / memory disclosure
+slug: information-leak-memory-disclosure
+category: primitive
+summary: Hassas byte'ları — pointer'lar, sırlar ya da uninitialized memory — görmemesi gereken bir tarafa ifşa etmek; ASLR'ı yenip sonraki corruption'ın ihtiyaç duyduğu adres bilgisini sağlar.
+prerequisites: []
+see_also: [address-leak, arbitrary-read-primitive, buffer-over-read, use-of-uninitialized-variable]
+sources:
+  - {title: "CWE-200: Exposure of Sensitive Information to an Unauthorized Actor", url: "https://cwe.mitre.org/data/definitions/200.html"}
+status: verified

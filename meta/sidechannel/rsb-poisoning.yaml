@@ -1,0 +1,20 @@
+title: RSB Poisoning (ret2spec)
+slug: rsb-poisoning
+category: sidechannel
+summary: >-
+  Return Stack Buffer'ı, bir ret'in speculatively attacker'ın seçtiği bir target'a
+  atlaması için poison etmek; recursion'la sürülen RSB overflow (aynı process) ya
+  da bir SMT sibling boyunca RSB paylaşımı yoluyla, bir cache covert channel ile
+  geri çıkarılan Spectre sınıfı speculative read'ler verir.
+prerequisites:
+  - spectre
+  - spectre-btb
+  - flush-reload
+see_also:
+  - retbleed
+  - spectre-btb
+  - spectre
+sources:
+  - title: "ret2spec: Speculative Execution Using Return Stack Buffers (CCS 2018, PDF)"
+    url: https://christian-rossow.de/publications/ret2spec-ccs2018.pdf
+status: verified

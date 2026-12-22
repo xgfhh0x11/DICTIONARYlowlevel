@@ -1,0 +1,13 @@
+title: RDS atomic_op_unmap_sg data-only attack (CVE-2022-3910)
+slug: rds-atomic-op-unmap-sg-data-only-attack
+category: kernel
+platform: linux
+summary: CVE-2022-3910, bir io_uring IORING_OP_MSG_RING refcount-underflow use-after-free'idir — handler, sahibi olmadığı bir reference'ı bir fixed (registered) file üzerinde drop eder ve ring'de hâlâ canlı bir struct file'ı free eder, file-based DirtyCred data-only attack olarak exploit edilebilir.
+prerequisites: [io-uring-uaf, refcount-imbalance-uaf]
+see_also: [dirtycred-credential-swap, filesystem-object-data-only-attack, io-uring-race-condition-lpe, refcount-overflow-use-after-free, userfaultfd-race-window-widening]
+sources:
+  - {title: "CVE-2022-3910 — NVD", url: "https://nvd.nist.gov/vuln/detail/CVE-2022-3910"}
+  - {title: "io_uring/msg_ring: check file type before putting", url: "https://github.com/torvalds/linux/commit/fc7222c3a9f56271fba02aabbfbae999042f1679"}
+  - {title: "CVE-2022-3910 — Red Hat Bugzilla 2144960", url: "https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2022-3910"}
+  - {title: "A new method for container escape using file-based DirtyCred — STAR Labs", url: "https://starlabs.sg/blog/2023/07-a-new-method-for-container-escape-using-file-based-dirtycred/"}
+status: verified

@@ -1,0 +1,15 @@
+title: bhyve E1000 checksum-offset out-of-bounds write (CVE-2022-23087)
+slug: bhyve-e1000-checksum-offset-out-of-bounds-write
+category: hypervisor
+summary: bhyve'ın emüle edilmiş Intel e1000 NIC'inde guest tarafından kontrol edilen, validate edilmemiş bir checksum offset'i, host bhyve process'indeki on-stack header buffer'ının ötesine yazar — guest-to-host bir memory-corruption primitive'i.
+prerequisites: []
+see_also:
+  - qemu-e1000-large-packet-buffer-overflow
+  - bhyve-virtio-device-models-uninitialized-iovec-memory
+  - bhyve-xhci-usb-heap-out-of-bounds-write
+sources:
+  - title: FreeBSD-SA-22:05.bhyve
+    url: https://www.freebsd.org/security/advisories/FreeBSD-SA-22:05.bhyve.asc
+  - title: NVD — CVE-2022-23087
+    url: https://nvd.nist.gov/vuln/detail/CVE-2022-23087
+status: verified

@@ -1,0 +1,10 @@
+title: House of Roman
+slug: house-of-roman
+category: primitive
+summary: __malloc_hook'a bir one-gadget yerleştirmek için partial overwrite'lar üzerinden bir fastbin attack, bir pointer-to-libc relative overwrite ve bir unsorted-bin attack'i zincirleyen leakless PIE exploitation'ı.
+prerequisites: [fastbin-dup, unsorted-bin-attack, partial-pointer-overwrite-aslr-bypass]
+see_also: [malloc-hook-overwrite, free-hook-overwrite, house-of-pie, house-of-force]
+sources:
+  - {title: "house_of_roman.c — shellphish/how2heap (glibc_2.23)", url: "https://github.com/shellphish/how2heap/blob/master/glibc_2.23/house_of_roman.c"}
+  - {title: "House_of_Roman.md — romanking98 original writeup", url: "https://gist.github.com/romanking98/9aab2804832c0fb46615f025e8ffb0bc"}
+status: verified

@@ -1,0 +1,13 @@
+title: SCTP cgroups escape (CVE-2019-3874)
+slug: sctp-cgroups-escape
+category: kernel
+platform: linux
+summary: SCTP socket-buffer belleği memory cgroup'a charge edilmez; dolayısıyla container içindeki bir process, cgroup limitinin ötesinde kernel belleği allocate edip host'u tüketebilir.
+prerequisites: []
+see_also: [sctp-info-disclosure-oob, ebpf-alu32-bounds-tracking-container-escape, waitid-lpe-container-escape]
+sources:
+  - title: "Red Hat Bugzilla 1686373 — CVE-2019-3874"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1686373
+  - title: "Detecting and preventing cgroups escape via SCTP — CVE-2019-3874 (Sysdig)"
+    url: https://www.sysdig.com/blog/detecting-and-preventing-cgroups-escape-via-sctp-cve-2019-3874
+status: verified

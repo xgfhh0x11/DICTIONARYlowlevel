@@ -1,0 +1,10 @@
+title: 'TruSense: Information Leakage from TrustZone'
+slug: trusense-information-leakage-from-trustzone
+category: sidechannel
+summary: Normal world'den — unprivileged user app'leri de dahil — gelen, shared-cache contention üzerinden ARM TrustZone secure-world kodundan tam bir AES-128 key gibi secret'ları recover eden timing-based bir cache side channel.
+prerequisites: [prime-probe]
+see_also: [downgrade-attack-on-trustzone, flush-reload, controlled-channel-attack, cachezoom, truspy-cache-side-channel-leakage-from-the-secure-world-on]
+sources:
+  - {title: "TruSense: Information Leakage from TrustZone (IEEE INFOCOM 2018)", url: "https://csis.gmu.edu/ksun/publications/trusense-infocom18.pdf"}
+  - {title: "IEEE Xplore record", url: "https://ieeexplore.ieee.org/document/8486293/"}
+status: verified

@@ -1,0 +1,12 @@
+title: Format string write (%n write-what-where)
+slug: format-string-write
+category: primitive
+summary: Herhangi bir yere arbitrary değerler yazmak için attacker-controlled bir format string ile %n / %hn kullan.
+prerequisites: [uncontrolled-format-string]
+see_also: [format-string-read, arbitrary-write-primitive, got-plt-overwrite, fini-array-overwrite, malloc-hook-overwrite]
+sources:
+  - title: "CWE-134: Use of Externally-Controlled Format String"
+    url: https://cwe.mitre.org/data/definitions/134.html
+  - title: "CTF-Wiki: Format string introduction"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/fmtstr/fmtstr-intro/
+status: verified

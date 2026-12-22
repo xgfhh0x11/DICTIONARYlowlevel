@@ -1,0 +1,12 @@
+title: Branch History Injection
+slug: branch-history-injection
+category: sidechannel
+summary: Spectre-BHB/BHI — global branch history'yi user mode'dan zehirle, böylece bir kernel indirect branch bir disclosure gadget'ına yanlış tahmin etsin ve eIBRS/CSV2'yi bypass etsin.
+prerequisites: [spectre, spectre-btb]
+see_also: [spectre-btb, intra-mode-branch-target-injection, flush-reload, btb-covert-channel, retbleed]
+sources:
+  - title: "Branch History Injection (VUSec project page)"
+    url: https://www.vusec.net/projects/bhi-spectre-bhb/
+  - title: "Intel: Branch History Injection and Intra-mode Branch Target Injection"
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/branch-history-injection.html
+status: verified

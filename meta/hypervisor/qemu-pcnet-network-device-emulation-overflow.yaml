@@ -1,0 +1,12 @@
+title: QEMU PCNET network device emulation overflow
+slug: qemu-pcnet-network-device-emulation-overflow
+category: hypervisor
+summary: "QEMU'nun AMD PC-Net II pcnet emulation'ında bir heap buffer overflow (CVE-2015-7504): ADDFCS'li bir loopback-mode frame, sabit 4096-byte'lık buffer'ın ötesine bir CRC ekleyerek host'taki komşu bir qemu_irq pointer'ını corrupt eder."
+prerequisites: []
+see_also: [qemu-rtl8139-network-device-emulation-overflow, qemu-device-emulation-mmio-pio-callback-memory-corruption, venom, qemu-slirp-guest-to-host-escape-chain]
+sources:
+  - title: "Talbi & Fariello, VM escape — QEMU Case Study, Phrack 70:5"
+    url: https://phrack.org/issues/70/5
+  - title: "Red Hat Bugzilla (CVE-2015-7504 pcnet heap overflow / XSA-162)"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2015-7504
+status: verified

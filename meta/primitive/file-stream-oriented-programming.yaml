@@ -1,0 +1,12 @@
+title: File Stream Oriented Programming (FSOP)
+slug: file-stream-oriented-programming
+category: primitive
+summary: exit'te flush edilen glibc FILE struct'larını forge ederek control flow'u hijack et.
+prerequisites: [fake-vtable, arbitrary-write-primitive]
+see_also: [house-of-apple, io-2-1-stdout-leak, vtable-hijacking, counterfeit-object-oriented-programming, fsop-via-io-list-all-io-flush-all-lockp, io-str-overflow]
+sources:
+  - title: "CTF-Wiki: FSOP"
+    url: https://ctf-wiki.mahaloz.re/pwn/linux/io_file/fsop/
+  - title: "faraz.faith: FSOP & _IO_str_overflow walkthrough"
+    url: https://faraz.faith/2020-10-13-FSOP-lazynote/
+status: verified

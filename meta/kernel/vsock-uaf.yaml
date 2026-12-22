@@ -1,0 +1,13 @@
+title: vsock UAF (CVE-2025-21756)
+slug: vsock-uaf
+category: kernel
+alias_of: vsock-transport-reassignment-refcount-uaf
+platform: linux
+summary: vsock transport reassignment'taki bir reference-counting hatası, unbound bir socket'i bind table'dan iki kez çıkarıyor ve struct vsock_sock üzerinde bir use-after-free doğuruyor ("Attack of the Clones").
+prerequisites: [use-after-free, refcount-imbalance-uaf]
+see_also: [vsock-transport-reassignment-refcount-uaf]
+sources:
+  - {title: "NVD: CVE-2025-21756", url: "https://nvd.nist.gov/vuln/detail/CVE-2025-21756"}
+  - {title: "Wiz vulnerability database: CVE-2025-21756", url: "https://www.wiz.io/vulnerability-database/cve/cve-2025-21756"}
+  - {title: "CVE-2025-21756 n-day analysis (HackMD)", url: "https://hackmd.io/@ktranowl/H1XRm4zBxl"}
+status: verified

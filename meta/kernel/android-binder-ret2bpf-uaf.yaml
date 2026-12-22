@@ -1,0 +1,25 @@
+title: "Android Binder ret2bpf UAF (CVE-2021-0399)"
+slug: android-binder-ret2bpf-uaf
+category: kernel
+platform: linux
+summary: >-
+  A locking race in Android's xt_qtaguid frees a uid_tag_data/tag_ref object
+  while a dangling reference survives (UAF); with CONFIG_ARM64_UAO blocking
+  addr_limit overwrite, the exploit pivots to ret2bpf — a JIT-compiled eBPF
+  program as kernel payload — for arbitrary R/W and root.
+prerequisites:
+  - use-after-free
+  - refcount-imbalance-uaf
+see_also:
+  - bpf-jit-spray
+  - ebpf-jit-spray
+  - addr-limit-overwrite-arbitrary-r-w
+  - slab-grooming
+sources:
+  - title: "NVD — CVE-2021-0399"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-0399
+  - title: "HITB SecConf 2021 — The Art of Exploiting UAF by Ret2bpf in Android Kernel"
+    url: https://i.blackhat.com/EU-21/Wednesday/EU-21-Jin-The-Art-of-Exploiting-UAF-by-Ret2bpf-in-Android-Kernel-wp.pdf
+  - title: "chromium-os-checkins — qtaguid: Fix the UAF problem with tag_ref_tree"
+    url: https://groups.google.com/a/chromium.org/g/chromium-os-checkins/c/3Ezujjx3UMs/m/vOMs_-7TAwAJ
+status: verified

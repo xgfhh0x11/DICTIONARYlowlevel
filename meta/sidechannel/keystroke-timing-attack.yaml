@@ -1,0 +1,10 @@
+title: Keystroke Timing Attack
+slug: keystroke-timing-attack
+category: sidechannel
+summary: Bir kullanıcının ne yazdığını keystroke'lar arasındaki timing'den çıkarmak; her keypress'in kendi packet'inde gittiği encrypted SSH üzerinden bile gözlemlenebilir.
+prerequisites: []
+see_also: [flush-reload, cache-template-attack, website-fingerprinting, netcat]
+sources:
+  - {title: "Timing Analysis of Keystrokes and Timing Attacks on SSH (Song, Wagner, Tian, USENIX Security 2001)", url: "https://www.usenix.org/conference/10th-usenix-security-symposium/timing-analysis-keystrokes-and-timing-attacks-ssh"}
+  - {title: "Paper PDF (Berkeley)", url: "https://people.eecs.berkeley.edu/~daw/papers/ssh-use01.pdf"}
+status: verified

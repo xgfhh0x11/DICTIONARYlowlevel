@@ -1,0 +1,15 @@
+title: nf_tables catchall abort-path UAF (CVE-2026-23111)
+slug: nf-tables-catchall-abort-path-uaf
+category: kernel
+platform: linux
+summary: Abort path'indeki ters çevrilmiş bir catchall koşulu chain->use'un geri yüklenmesini atlar, sonunda hâlâ reference edilen bir chain'i free eder — root'a giden tek karakterlik bir UAF.
+prerequisites: [slab-grooming]
+see_also: [nf-tables-anonymous-set-uaf, seq-operations-function-pointer-overwrite-leak, kernel-rop-stack-pivot, core-pattern-overwrite-privesc, nf-tables-one-character-privesc]
+sources:
+  - title: "Reproducing CVE-2026-23111: How One Character Can Change Everything (FuzzingLabs)"
+    url: https://fuzzinglabs.com/repro-cve-2026-23111/
+  - title: "CVE-2026-23111: Linux nf_tables Flaw Enables Root Exploits (Security Affairs)"
+    url: https://securityaffairs.com/193352/hacking/cve-2026-23111-linux-nf_tables-flaw-enables-root-exploits.html
+  - title: "CVE-2026-23111 Detail (NVD)"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2026-23111
+status: verified

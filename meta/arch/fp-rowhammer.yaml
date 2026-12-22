@@ -1,0 +1,20 @@
+title: FP-Rowhammer
+slug: fp-rowhammer
+category: arch
+summary: >-
+  Fingerprint a device from the unique spatial distribution of its
+  Rowhammer-induced bit flips, a hardware-rooted identifier that survives
+  software/config normalization, shown at ~99.9% accuracy across 98 DRAM modules.
+prerequisites:
+  - rowhammer
+  - memory-templating
+see_also:
+  - spyhammer
+  - hammerscope
+  - fault-probe
+sources:
+  - title: "FP-Rowhammer: DRAM-Based Device Fingerprinting (arXiv 2307.00143)"
+    url: "https://arxiv.org/abs/2307.00143"
+  - title: "FP-Rowhammer (UC Davis Computer Architecture)"
+    url: "https://arch.cs.ucdavis.edu/security/2023/06/30/centauri.html"
+status: verified

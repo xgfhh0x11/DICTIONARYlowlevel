@@ -1,0 +1,15 @@
+title: VMCS (Virtual Machine Control Structure) manipulation
+slug: vmcs-manipulation
+category: hypervisor
+summary: Bir vCPU'nun isolation sınırını tanımlamak veya kurcalamak için VMREAD/VMWRITE üzerinden Intel VT-x VMCS guest-state, host-state ve control field'larını okumak/yazmak.
+prerequisites: []
+see_also:
+  - vmcs-shadowing
+  - vmcs-multiplexing-for-nesting
+  - vmcb-manipulation
+sources:
+  - title: "felixcloutier: VMWRITE — Write Field to Virtual-Machine Control Structure"
+    url: https://www.felixcloutier.com/x86/vmwrite
+  - title: "felixcloutier: VMREAD — Read Field from Virtual-Machine Control Structure"
+    url: https://www.felixcloutier.com/x86/vmread
+status: verified

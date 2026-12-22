@@ -1,0 +1,20 @@
+title: "Registry hive double-fetch under memory pressure (CVE-2024-43452, CVE-2024-43641 refcount variant)"
+slug: registry-hive-double-fetch-under-memory-pressure
+category: kernel
+platform: windows
+summary: Windows registry hive'larına karşı bir False-File-Immutability / double-fetch sınıfı — kernel bir hive page'ini bir kez validate eder, sonra page out edildikten sonra onu yeniden okur ve attacker-controlled network-backed bir file'ın ikinci fetch'te farklı byte'lar döndürmesine ve hive state'ini corrupt etmesine izin verir.
+prerequisites: []
+see_also:
+  - registry-hive-cell-corruption-lpe
+  - registry-hive-memory-corruption-arbitrary-r-w
+  - registry-hive-corruption-lpe
+sources:
+  - title: "Introducing a New Vulnerability Class: False File Immutability — Elastic Security Labs"
+    url: https://www.elastic.co/security-labs/false-file-immutability
+  - title: "The Windows Registry Adventure #5: The regf file format"
+    url: https://projectzero.google/2024/12/the-windows-registry-adventure-5-regf.html
+  - title: "The Windows Registry Adventure #7: Attack surface analysis"
+    url: https://projectzero.google/2025/05/the-windows-registry-adventure-7-attack-surface.html
+  - title: "CVE-2024-43641 Detail — NVD"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2024-43641
+status: verified

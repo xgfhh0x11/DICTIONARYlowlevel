@@ -1,0 +1,14 @@
+title: "Power Side-Channel Analysis of the CVA6 RISC-V Core at RTL Level (VeriSide)"
+slug: power-side-channel-analysis-of-the-cva6-risc-v-core-at-rtl
+category: sidechannel
+summary: "Açık kaynaklı CVA6 RISC-V core'undaki software AES, VeriSide framework'ü ile Correlation Power Analysis kullanılarak RTL simülasyon aşamasında tespit edilebilen power side channel'lar üzerinden key material sızdırır."
+prerequisites:
+  - correlation-power-analysis
+see_also:
+  - differential-power-analysis
+  - simple-power-analysis
+  - recovering-information-on-cva6-risc-v-via-a-baremetal-micro
+sources:
+  - title: "arXiv:2512.21362 — Power Side-Channel Analysis of the CVA6 RISC-V Core at the RTL Level Using VeriSide"
+    url: https://arxiv.org/abs/2512.21362
+status: verified

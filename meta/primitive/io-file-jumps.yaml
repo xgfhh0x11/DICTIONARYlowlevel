@@ -1,0 +1,10 @@
+title: _IO_file_jumps
+slug: io-file-jumps
+category: primitive
+summary: Disk-destekli glibc stream'leri için varsayılan vtable; onu kullanan bir FILE forge etmek __overflow/__underflow'u attacker-kontrollü buffer pointer'ları üzerinden yönlendirir.
+prerequisites: []
+see_also: [io-vtable-check-bypass, io-2-1-stdout-leak, fsop-via-io-list-all-io-flush-all-lockp, file-vtable-hijack, io-str-overflow-io-str-jumps-abuse]
+sources:
+  - title: "glibc libio/fileops.c (_IO_file_jumps, _IO_new_file_overflow/underflow)"
+    url: https://elixir.bootlin.com/glibc/latest/source/libio/fileops.c
+status: verified

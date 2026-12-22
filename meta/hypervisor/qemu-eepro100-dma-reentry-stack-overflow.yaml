@@ -1,0 +1,19 @@
+title: QEMU eepro100 DMA-reentry stack overflow (CVE-2021-20255)
+slug: qemu-eepro100-dma-reentry-stack-overflow
+category: hypervisor
+summary: QEMU'nun emüle Intel i8255x (eepro100) NIC'inde guest-to-host bir denial of service; burada guest-programlanan DMA, device'ın controller-command handler'ına re-enter ederek host QEMU process'i stack'ini tüketene dek sınırsız recursion yapar.
+prerequisites:
+  - qemu-address-space-map-dma-reentrancy-reentry-into-device
+see_also:
+  - qemu-address-space-map-dma-reentrancy-reentry-into-device
+  - qemu-e1000e-mmio-address-use-after-free
+  - qemu-e1000-tx-descriptor-infinite-loop
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+sources:
+  - title: "oss-security — CVE-2021-20255 (eepro100 stack overflow via infinite recursion)"
+    url: https://www.openwall.com/lists/oss-security/2021/02/25/1
+  - title: "Red Hat Bugzilla 1930646 — CVE-2021-20255"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1930646
+  - title: "SUSE Bugzilla 1182651 — CVE-2021-20255"
+    url: https://bugzilla.suse.com/show_bug.cgi?id=1182651
+status: verified

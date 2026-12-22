@@ -1,0 +1,10 @@
+﻿title: Software Mitigation of RISC-V Spectre Attacks (Spectre-BTI / Spectre-RSB on BOOM)
+slug: software-mitigation-of-risc-v-spectre-attacks
+category: sidechannel
+summary: Speculation tabanlı Spectre-BTI ve Spectre-RSB saldırıları, açık RISC-V BOOM core'unda tıpkı x86'daki gibi çalışır ve düşük-overhead, compiler-inserted fence'lerle körleştirilebilir, Spectre-RSB için önerilen ilk software mitigation dahil.
+prerequisites: [spectre, spectre-btb, spectre-rsb]
+see_also: [flush-reload, prime-probe, spectre-v2-branch-target-injection, retpoline, rsb-stuffing-rsb-filling]
+sources:
+  - title: "Software Mitigation of RISC-V Spectre Attacks (arXiv:2206.04507)"
+    url: https://arxiv.org/abs/2206.04507
+status: verified

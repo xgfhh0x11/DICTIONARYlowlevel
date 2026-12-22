@@ -1,0 +1,14 @@
+title: CAN ISOTP UAF LPE (CVE-2021-32606)
+slug: can-isotp-uaf-lpe
+category: kernel
+alias_of: can-isotp-socket-lpe
+platform: linux
+summary: CAN ISO-TP socket'inde kilitsiz bir setsockopt, bind ile race ediyor; socket free edildikten sonra geride dangling bir CAN receiver bırakarak root'a yükseltilebilir bir use-after-free veriyor.
+prerequisites: [double-fetch-user-kernel-toctou, setxattr-userfaultfd-universal-heap-spray]
+see_also: [can-isotp-socket-lpe]
+sources:
+  - title: "oss-security disclosure (Norbert Slusarek)"
+    url: https://www.openwall.com/lists/oss-security/2021/05/11/16
+  - title: "CVE-2021-32606 exploitation writeup (nrb547)"
+    url: https://github.com/nrb547/kernel-exploitation/blob/main/cve-2021-32606/cve-2021-32606.md
+status: verified

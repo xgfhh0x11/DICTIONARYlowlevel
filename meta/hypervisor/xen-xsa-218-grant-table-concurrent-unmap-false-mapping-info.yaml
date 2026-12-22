@@ -1,0 +1,16 @@
+title: Xen XSA-218 grant-table concurrent unmap false mapping info leak
+slug: xen-xsa-218-grant-table-concurrent-unmap-false-mapping-info
+category: hypervisor
+summary: Xen XSA-218 (CVE-2017-10913/10914) — grant-table unmap'teki race'ler "no further mappings"i çok erken raporlar (cross-domain info leak) ve bir maptrack entry'i double-free edebilir (DoS).
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-fifo-event-channel-use-after-free
+  - xen-xsa-182-pv-pagetable-qubes-escape
+  - xen-grant-table-excessive-iteration-dos
+  - xen-grant-table-misaligned-l1-pagetable-update
+  - xen-grant-transfer-iommu-stale-mapping
+sources:
+  - title: "Xen Security Advisory 218 — Races in the grant table unmap code"
+    url: https://xenbits.xen.org/xsa/advisory-218.html
+status: verified

@@ -1,0 +1,18 @@
+title: Throwhammer
+slug: throwhammer
+category: arch
+summary: Uzak bir sunucuda Rowhammer bit flip'lerini, bir RDMA NIC'in doğrudan DRAM'e DMA'ladığı network paketleri göndererek tetiklemek; kod yürütmesi gerektirmez.
+prerequisites:
+  - rowhammer
+  - memory-templating
+see_also:
+  - thunderhammer
+  - thunderclap
+  - zebram
+  - nethammer
+sources:
+  - title: "Throwhammer: Rowhammer Attacks over the Network and Defenses (USENIX ATC 2018)"
+    url: https://www.usenix.org/conference/atc18/presentation/tatar
+  - title: "Throwhammer paper PDF (VUSec)"
+    url: https://download.vusec.net/papers/throwhammer_atc18.pdf
+status: verified

@@ -1,0 +1,18 @@
+title: Guest CR3 / kpgd resolution
+slug: guest-cr3-kpgd-resolution
+category: hypervisor
+summary: Bir guest'in top-level page-table base'inin (CR3 / kernel page global directory) physical address'ini guest dışından bulmak; bir introspection engine'e herhangi bir guest virtual address'i translate etmek için gereken root'u vermek.
+prerequisites:
+  - memory-introspection
+see_also:
+  - guest-page-table-walk
+  - guest-state-reconstruction
+  - cr-access-vm-exit
+  - cr3-target-value-matching-cr3-load-exiting
+  - hypervisor-memory-introspection
+sources:
+  - title: "LibVMI — libvmi/os/windows/core.c (get_kpgd_method0/1/2, DirectoryTableBase resolution)"
+    url: https://github.com/libvmi/libvmi/blob/master/libvmi/os/windows/core.c
+  - title: "Carter Yagemann — Getting the CR3 value for a PID in Linux"
+    url: https://carteryagemann.com/pid-to-cr3.html
+status: verified

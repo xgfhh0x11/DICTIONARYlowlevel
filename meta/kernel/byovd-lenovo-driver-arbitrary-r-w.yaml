@@ -1,0 +1,13 @@
+title: BYOVD - Lenovo driver arbitrary R/W (CVE-2025-8061)
+slug: byovd-lenovo-driver-arbitrary-r-w
+category: kernel
+platform: windows
+summary: Lenovo'nun signed LnvMSRIO.sys Dispatcher driver'ını arbitrary MSR/physical-memory erişimi ve SYSTEM escalation için kötüye kullanma.
+prerequisites: [byovd-rtcore64-sys-arbitrary-kernel-r-w]
+see_also: [byovd-capcom-sys-smep-disable-code-exec, byovd-dell-dbutil-2-3-sys-lpe, byovd-msi-center-rtcore64, access-token-theft-via-arbitrary-kernel-r-w, eprocess-token-stealing, token-stealing-shellcode-smep-bypass]
+sources:
+  - title: "BYOVD to the next level (part 1) — exploiting a vulnerable driver (CVE-2025-8061), Quarkslab"
+    url: https://blog.quarkslab.com/exploiting-lenovo-driver-cve-2025-8061.html
+  - title: "BYOVD to the next level (part 2) — rootkit like it's 2025, Quarkslab"
+    url: https://blog.quarkslab.com/exploiting-lenovo-driver-cve-2025-8061_part2.html
+status: verified

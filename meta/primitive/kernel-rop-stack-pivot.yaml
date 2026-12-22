@@ -1,0 +1,10 @@
+title: Kernel ROP stack pivot
+slug: kernel-rop-stack-pivot
+category: primitive
+summary: SMEP'i bypass eden bir ROP chain'i sahnelemek için kernel stack pointer'ını attacker-controlled memory'ye yönlendir.
+prerequisites: [return-oriented-programming, stack-pivot]
+see_also: [stack-pivot, disable-smep-via-cr4-rop, token-stealing-shellcode-smep-bypass, stack-pivoting, stack-pivot-into-physmap-direct-map]
+sources:
+  - title: "Exploit Development: Panic! At The Kernel — Token Stealing Payloads Revisited and Bypassing SMEP (Connor McGarr)"
+    url: https://connormcgarr.github.io/x64-Kernel-Shellcode-Revisited-and-SMEP-Bypass/
+status: verified

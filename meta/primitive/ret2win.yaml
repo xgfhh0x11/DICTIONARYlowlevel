@@ -1,0 +1,10 @@
+title: ret2win
+slug: ret2win
+category: primitive
+summary: Bir stack buffer'ı overflow'layarak saved return address'i, binary'de var olan ama hiçbir zaman meşru şekilde çağrılmayan bir "win" fonksiyonunun adresiyle overwrite et.
+prerequisites: [stack-buffer-overflow]
+see_also: [return-oriented-programming, ret2libc, ret2syscall, address-space-layout-randomization]
+sources:
+  - title: ROP Emporium - ret2win challenge
+    url: https://ropemporium.com/challenge/ret2win.html
+status: verified

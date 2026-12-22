@@ -1,0 +1,10 @@
+title: Bounds Check Bypass Store
+slug: bounds-check-bypass-store
+category: sidechannel
+summary: Spectre v1.1 — bir store'un bounds check'ini speculative olarak bypass edip transient bir out-of-bounds yazma gerçekleştir, speculative control flow'u yönlendirmek için pointer'ları üzerine yaz.
+prerequisites: [spectre]
+see_also: [spectre, flush-reload, predictive-store-forwarding-abuse, branch-history-injection]
+sources:
+  - title: "Speculative Buffer Overflows: Attacks and Defenses (Kiriansky & Waldspurger, arXiv:1807.03757)"
+    url: https://arxiv.org/abs/1807.03757
+status: verified

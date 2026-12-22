@@ -1,0 +1,27 @@
+title: net/sched cls_tcindex UAF (CVE-2023-1829)
+slug: net-sched-cls-tcindex-uaf
+category: kernel
+platform: linux
+summary: tcindex traffic-control classifier'ında bir double-free/use-after-free — bir perfect-hash filter'ını silmek, filter'ı deactivate etmeden tcf_exts action'larını free eder, teardown'da tekrar free eder — bir unprivileged local root primitive'i.
+prerequisites:
+  - use-after-free
+  - heap-grooming-feng-shui
+see_also:
+  - net-sched-sch-hfsc-uaf
+  - net-sched-cake-qdisc-oob-write
+  - cls-tcindex-traffic-control-uaf
+  - modprobe-path-overwrite
+  - cross-cache-attack
+  - call-usermodehelper-privesc
+  - heap-grooming-feng-shui
+  - use-after-free
+sources:
+  - title: "STAR Labs — Breaking the Code: Exploiting and Examining CVE-2023-1829 in cls_tcindex"
+    url: https://starlabs.sg/blog/2023/06-breaking-the-code-exploiting-and-examining-cve-2023-1829-in-cls_tcindex-classifier-vulnerability/
+  - title: "oss-security — CVE-2023-1281, CVE-2023-1829: tcindex classifier vulnerabilities"
+    url: https://seclists.org/oss-sec/2023/q2/14
+  - title: "Ubuntu Security — CVE-2023-1829"
+    url: https://ubuntu.com/security/CVE-2023-1829
+  - title: "commit 8c710f75256b — net/sched: Retire tcindex classifier"
+    url: https://github.com/torvalds/linux/commit/8c710f75256bb3cf05ac7b1672c82b92c43f3d28
+status: verified

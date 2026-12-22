@@ -1,0 +1,24 @@
+title: XFRM ESP-in-TCP SKBFL_SHARED_FRAG privesc (CVE-2026-46300)
+slug: xfrm-esp-in-tcp-skbfl-shared-frag-privesc
+category: kernel
+platform: linux
+summary: '"Fragnesia": skb_try_coalesce() içinde düşürülen bir SKBFL_SHARED_FRAG marker''ı, ESP-in-TCP''nin page-cache-backed fragment''lar üzerinde in-place decrypt yapmasına izin veriyor; bu da unprivileged bir local user''a read-only dosyaların page cache''ine arbitrary write veriyor.'
+prerequisites: []
+see_also:
+  - dirty-pipe-page-cache-write
+  - xfrm-xfrmi-changelink-uaf
+  - sk-buff-spray
+  - page-cache-write-dirty-frag
+  - dirty-pipe-pipe-page-cache-write
+  - page-level-uaf-fragnesia
+  - xfrm-cross-border-state-oob
+sources:
+  - title: "Tenable — Fragnesia (CVE-2026-46300) FAQ: Linux Kernel XFRM ESP-in-TCP Priv Esc"
+    url: https://www.tenable.com/blog/fragnesia-cve-2026-46300-faq-about-new-linux-kernel-xfrm-esp-in-tcp-priv-esc
+  - title: "TuxCare — Fragnesia (CVE-2026-46300): A New Linux Kernel LPE in the Dirty Frag Family"
+    url: https://tuxcare.com/blog/fragnesia-cve-2026-46300/
+  - title: "SOC Prime — CVE-2026-46300: Fragnesia Linux Kernel Flaw"
+    url: https://socprime.com/blog/cve-2026-46300-fragnesia-linux-kernel-flaw/
+  - title: "Ubuntu — USN-8373-1: Linux kernel vulnerabilities"
+    url: https://ubuntu.com/security/notices/USN-8373-1
+status: verified

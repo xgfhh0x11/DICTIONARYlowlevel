@@ -1,0 +1,14 @@
+title: Spectre-RSB Underflow / RSB stuffing bypass
+slug: spectre-rsb-underflow-rsb-stuffing-bypass
+category: sidechannel
+summary: Return Stack Buffer'ı kurut, böylece bir ret underflow eder ve farklı bir predictor'a (BTB) fallback eder; yalnızca RSB'yi refill eden ya da dengeleyen savunmaları atlatarak.
+prerequisites: [spectre, spectre-rsb, flush-reload]
+see_also: [rsb-poisoning, rsb-stuffing-rsb-filling, retpoline, indirect-branch-restricted-speculation, retbleed, spectre-btb]
+sources:
+  - title: "Spectre Returns! Speculation Attacks using the Return Stack Buffer (Koruyeh et al., WOOT 2018)"
+    url: https://www.usenix.org/system/files/conference/woot18/woot18-paper-koruyeh.pdf
+  - title: "ret2spec: Speculative Execution Using Return Stack Buffers (Maisuradze & Rossow, CCS 2018)"
+    url: https://christian-rossow.de/publications/ret2spec-ccs2018.pdf
+  - title: "Spectre Side Channels — The Linux Kernel documentation"
+    url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
+status: verified

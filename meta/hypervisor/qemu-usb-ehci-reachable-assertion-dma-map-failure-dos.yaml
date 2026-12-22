@@ -1,0 +1,14 @@
+title: QEMU USB EHCI reachable assertion / DMA map failure DoS
+slug: qemu-usb-ehci-reachable-assertion-dma-map-failure-dos
+category: hypervisor
+summary: QEMU'nun EHCI USB controller emülasyonundaki kontrol edilmeyen bir DMA-map failure, bir guest'in bir USB packet'i, sonraki usb_packet_unmap()'in bir reachable assertion'a çarptığı bir state'e sürüklemesine ve host QEMU process'ini abort etmesine izin verir (CVE-2020-25723).
+prerequisites: [qemu-device-emulation-mmio-pio-callback-memory-corruption]
+see_also: [qemu-usb-ehci-resource-consumption-dos, qemu-usb-usb-process-one-out-of-bounds-r-w-vm-escape, snapshot-based-greybox-hypervisor-fuzzing]
+sources:
+  - title: "oss-security: CVE-2020-25723 assertion failure via usb_packet_unmap() in hw/usb/hcd-ehci.c"
+    url: https://www.openwall.com/lists/oss-security/2020/12/22/1
+  - title: Red Hat Bugzilla 1898579 — CVE-2020-25723
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1898579
+  - title: Ubuntu CVE-2020-25723
+    url: https://ubuntu.com/security/CVE-2020-25723
+status: verified

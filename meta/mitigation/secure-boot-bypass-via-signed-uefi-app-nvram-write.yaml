@@ -1,0 +1,17 @@
+title: Secure Boot bypass via signed UEFI app NVRAM write (CVE-2025-3052)
+slug: secure-boot-bypass-via-signed-uefi-app-nvram-write
+category: mitigation
+summary: Microsoft tarafından imzalı bir DTResearch BIOS-flashing UEFI app'i, attacker'ın kontrol ettiği IhisiParamBuffer NVRAM variable'ını write pointer olarak okuyor ve gSecurity2'yi üzerine yazarak bir bring-your-own-vulnerable-signed-binary bypass'ında Secure Boot'u devre dışı bırakıyor (CVE-2025-3052).
+prerequisites:
+  - secure-boot-bypass
+see_also:
+  - secure-boot-bypass-via-misused-nvram-variable
+sources:
+  - title: "CVE-2025-3052 - Wiz Vulnerability Database"
+    url: https://www.wiz.io/vulnerability-database/cve/cve-2025-3052
+  - title: "VU#806555 - CERT/CC"
+    url: https://kb.cert.org/vuls/id/806555
+  - title: "Another Crack in the Chain of Trust: Uncovering (Yet Another) Secure Boot Bypass - Binarly"
+    url: https://www.binarly.io/blog/another-crack-in-the-chain-of-trust
+status: verified
+alias_of: secure-boot-bypass-via-misused-nvram-variable

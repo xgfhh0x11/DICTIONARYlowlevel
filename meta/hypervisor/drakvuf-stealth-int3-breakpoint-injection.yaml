@@ -1,0 +1,24 @@
+title: DRAKVUF stealth INT3 breakpoint injection
+slug: drakvuf-stealth-int3-breakpoint-injection
+category: hypervisor
+summary: Bir guest'e INT3 (0xCC) breakpoint'leri yerleştirip shadow page + altp2m/EPT
+  split ile in-guest read'lerden gizleyen bir DRAKVUF VMI tekniği; read'ler orijinal
+  byte'ı görür, yalnızca execution trap eder.
+prerequisites:
+- altp2m-views
+- ept-split
+- vmi-breakpoint-injection
+see_also:
+- guest-single-stepping
+- guest-page-table-walk
+- guest-cr3-kpgd-resolution
+- memory-introspection
+- shadow-page-mapping
+sources:
+- title: https://github.com/tklengyel/drakvuf/wiki/Xen-altp2m
+  url: https://github.com/tklengyel/drakvuf/wiki/Xen-altp2m
+- title: https://xenproject.org/2016/04/13/stealthy-monitoring-with-xen-altp2m
+  url: https://xenproject.org/2016/04/13/stealthy-monitoring-with-xen-altp2m
+- title: https://www.acsac.org/2014/program-final/oc_multifile/3/52.pdf
+  url: https://www.acsac.org/2014/program-final/oc_multifile/3/52.pdf
+status: verified

@@ -1,0 +1,10 @@
+title: VMware shader out-of-bounds read (CVE-2020-3970)
+slug: vmware-shader-out-of-bounds-read
+category: hypervisor
+summary: 3D-graphics shader path'indeki bir out-of-bounds read, non-admin bir guest'in VMX process'ini crash etmesine izin verir (partial DoS).
+prerequisites: []
+see_also: [vmware-shader-translator-out-of-bounds-read, vmware-shader-translator-multiple-oob-reads, vmware-3d-shader-out-of-bounds-read-dos-info-leak]
+sources:
+  - {title: "VMSA-2020-0015", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23581"}
+  - {title: "Tenable: CVE-2020-3970", url: "https://www.tenable.com/cve/CVE-2020-3970"}
+status: verified

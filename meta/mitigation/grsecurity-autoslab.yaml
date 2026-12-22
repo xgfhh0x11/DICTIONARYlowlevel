@@ -1,18 +1,20 @@
 title: grsecurity AUTOSLAB
 slug: grsecurity-autoslab
 category: mitigation
-summary: grsecurity compiler-plugin feature that gives each generic kernel allocation site its own dedicated
-  SLAB cache, breaking the cross-cache reuse and heap-spray primitives most kernel exploits rely on.
+summary: >-
+  Her generic kernel allocation site'ına kendine ait dedike bir SLAB cache veren,
+  çoğu kernel exploit'inin dayandığı cross-cache reuse ve heap-spray
+  primitive'lerini kıran grsecurity compiler-plugin özelliği.
 prerequisites: []
 see_also:
-- slab-freelist-hardening
-- slab-freelist-randomization
-- randstruct-structure-layout-randomization
-- init-on-free
-- kalloc-type
+  - slab-freelist-hardening
+  - slab-freelist-randomization
+  - randstruct-structure-layout-randomization
+  - init-on-free
+  - kalloc-type
 sources:
-- title: 'grsecurity: How AUTOSLAB Changes the Memory Unsafety Game'
-  url: https://grsecurity.net/how_autoslab_changes_the_memory_unsafety_game
-- title: 'LWN.net: Per-call-site slab caches for heap-spraying protection'
-  url: https://lwn.net/Articles/986174/
+  - title: "grsecurity: How AUTOSLAB Changes the Memory Unsafety Game"
+    url: https://grsecurity.net/how_autoslab_changes_the_memory_unsafety_game
+  - title: "LWN.net: Per-call-site slab caches for heap-spraying protection"
+    url: https://lwn.net/Articles/986174/
 status: verified

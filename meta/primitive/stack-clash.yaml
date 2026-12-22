@@ -1,0 +1,12 @@
+title: Stack clash
+slug: stack-clash
+category: primitive
+summary: "Bir process'in `stack`'ini komşu bir memory region ile çarpışana kadar büyütüp, sonra `guard page`'in üzerinden atlayarak o region ile overlap edip onu corrupt etmek."
+prerequisites: []
+see_also: [stack-buffer-overflow, out-of-bounds-write, arbitrary-write-primitive, unbounded-recursion-stack-exhaustion]
+sources:
+  - title: "Qualys Security Advisory — The Stack Clash (CVE-2017-1000364)"
+    url: https://www.qualys.com/2017/06/19/stack-clash/stack-clash.txt
+  - title: "Qualys blog — The Stack Clash"
+    url: https://blog.qualys.com/vulnerabilities-threat-research/2017/06/19/the-stack-clash
+status: verified

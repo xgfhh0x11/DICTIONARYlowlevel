@@ -1,0 +1,12 @@
+title: Partial Pointer Overwrite ASLR Bypass
+slug: partial-pointer-overwrite-aslr-bypass
+category: primitive
+summary: Saklanan bir pointer'ın ya da return address'in yalnızca low byte'(lar)ını üzerine yazarak onu bilinen bir aralık içinde yönlendirmek, hiçbir information leak olmadan, çünkü ASLR page offset'i asla randomize etmez.
+prerequisites: [out-of-bounds-write, off-by-one-error]
+see_also: [ret2plt-aslr-bypass, off-by-null-poison-null-byte, format-string-write, information-leak-memory-disclosure, tcache-poisoning]
+sources:
+  - title: "guyinatuxedo/nightmare — ASLR/PIE & partial overwrite (insomnihack18_onewrite)"
+    url: https://github.com/guyinatuxedo/nightmare/blob/master/modules/17-stack_pivot/insomnihack18_onewrite/readme.md
+  - title: "guyinatuxedo/nightmare — ASLR/PIE mitigation overview"
+    url: https://guyinatuxedo.github.io/5.1-mitigation_aslr_pie/index.html
+status: verified

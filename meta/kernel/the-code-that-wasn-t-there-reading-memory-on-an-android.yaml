@@ -1,0 +1,13 @@
+title: "The code that wasn't there: Reading memory on an Android device by accident (CVE-2022-25664)"
+slug: the-code-that-wasn-t-there-reading-memory-on-an-android
+category: kernel
+platform: linux
+summary: Qualcomm Adreno GPU'daki bir cache-coherency açığı, zero-permission bir app'in stale physical page'leri (kernel memory dahil) okumasına ve KASLR'ı bypass etmesine imkân verir.
+prerequisites: [information-leak-memory-disclosure]
+see_also: [attacking-the-qualcomm-adreno-gpu, kptr-restrict-pk-pointer-leak-bypass, the-android-kernel-mitigations-obstacle-race, cve-2023-26083-arm-mali-gpu-kernel-pointer-leak, qualcomm-adreno-gpu-uaf-rooting-gpuaf]
+sources:
+  - title: "GHSL-2022-092: Physical memory access by untrusted app in Qualcomm Adreno GPU - CVE-2022-25664"
+    url: https://securitylab.github.com/advisories/GHSL-2022-092_Adreno_GPU/
+  - title: "The code that wasn't there: Reading memory on an Android device by accident - GitHub Security Lab"
+    url: https://github.blog/2023-02-23-the-code-that-wasnt-there-reading-memory-on-an-android-device-by-accident/
+status: verified

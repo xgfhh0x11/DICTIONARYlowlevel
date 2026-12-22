@@ -1,0 +1,22 @@
+title: Secure Boot bypass (general boot chain-of-trust subversion)
+slug: secure-boot-bypass
+category: mitigation
+summary: UEFI Secure Boot'un measured chain of trust'ını altüst eden tekniklerin genel sınıfı — firmware hâlâ Secure Boot'u etkin bildirirken pre-OS ortamında saldırgan kodu çalıştırmak.
+prerequisites:
+  - data-execution-prevention
+see_also:
+  - boothole-grub2-config-buffer-overflow
+  - baton-drop-windows-boot-manager-rollback
+  - blacklotus-secure-boot-bypass
+  - hypervisor-protected-code-integrity
+  - code-integrity-guard
+  - secure-boot-bypass-via-custom-pe-loader
+  - uefi-firmware-implant
+sources:
+  - title: "There's a Hole in the Boot — BootHole (CVE-2020-10713), Eclypsium"
+    url: https://eclypsium.com/blog/theres-a-hole-in-the-boot/
+  - title: "Guidance for investigating attacks using CVE-2022-21894: The BlackLotus campaign — Microsoft Security Blog"
+    url: https://www.microsoft.com/en-us/security/blog/2023/04/11/guidance-for-investigating-attacks-using-cve-2022-21894-the-blacklotus-campaign/
+  - title: "How to manage Windows Boot Manager revocations for CVE-2023-24932 — Microsoft Support"
+    url: https://support.microsoft.com/en-us/topic/how-to-manage-the-windows-boot-manager-revocations-for-secure-boot-changes-associated-with-cve-2023-24932-41a975df-beb2-40c1-99a3-b3ff139f832d
+status: verified

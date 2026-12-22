@@ -1,0 +1,12 @@
+title: "Spy in the GPU-box: Covert and Side Channel Attacks on Multi-GPU Systems"
+slug: spy-in-the-gpu-box-covert-and-side-channel-attacks-on-multi
+category: sidechannel
+summary: NVLink-bağlı multi-GPU sunucularda bir GPU üzerindeki bir attacker başka bir GPU'nun L2 cache'ini contend edebilir, bir cross-GPU covert channel (~3.95 MB/s) ve victim GPU'nun workload'unu fingerprint eden remote bir Prime+Probe side channel verir.
+prerequisites: [prime-probe]
+see_also: [prime-probe, cache-occupancy-channel, gpu-cache-side-channel-attack, managed-a-novel-tlb-based-covert-channel-on-gpus, constructing-and-characterizing-covert-channels-on-gpgpus]
+sources:
+  - title: "Spy in the GPU-box: Covert and Side Channel Attacks on Multi-GPU Systems (arXiv:2203.15981)"
+    url: https://arxiv.org/abs/2203.15981
+  - title: "Spy in the GPU-box (Proceedings of the 50th ISCA 2023, ACM DL)"
+    url: https://dl.acm.org/doi/10.1145/3579371.3589080
+status: verified

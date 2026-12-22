@@ -1,0 +1,12 @@
+title: AF_VSOCK transport-reassignment UAF LPE (CVE-2024-50264)
+slug: perf-events-race-condition-lpe
+category: kernel
+platform: linux
+summary: 'AF_VSOCK''ta connect() ile bir POSIX signal arasındaki bir race, dangling bir vsk->trans pointer''ı bırakır ve bir kworker''ın hâlâ yazdığı bir virtio_vsock_sock object''ini free eder — local privilege escalation için exploit edilebilir bir use-after-free.'
+prerequisites: [vsock-uaf]
+see_also: [vsock-uaf, vsock-transport-reassignment-refcount-uaf, cross-cache-attack, pool-feng-shui, perf-events-preempt-disabled-exploit]
+sources:
+  - {title: 'PT SWARM — Kernel-hack-drill and a new approach to exploiting CVE-2024-50264', url: 'https://swarm.ptsecurity.com/kernel-hack-drill-and-a-new-approach-to-exploiting-cve-2024-50264-in-the-linux-kernel/'}
+  - {title: 'Alexander Popov — Kernel-hack-drill and CVE-2024-50264', url: 'https://a13xp0p0v.github.io/2025/09/02/kernel-hack-drill-and-CVE-2024-50264.html'}
+  - {title: 'Red Hat — CVE-2024-50264', url: 'https://www.rapid7.com/db/vulnerabilities/redhat_linux-cve-2024-50264/'}
+status: verified

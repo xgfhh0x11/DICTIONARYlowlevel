@@ -1,22 +1,16 @@
 title: Windows Code Integrity Guard
 slug: windows-code-integrity-guard
 category: mitigation
-summary: CIG is a Windows process-mitigation policy that lets only properly signed images (Microsoft /
-  Windows Store / WHQL) load into a process, blocking attacker DLLs at map time.
+summary: Bir process'e yalnızca Microsoft/Store/WHQL-signed image'ların yüklenmesine izin veren Windows process-mitigation policy'si (binary signature policy).
 prerequisites: []
-see_also:
-- windows-arbitrary-code-guard
-- windows-control-flow-guard
-- intel-cet-shadow-stack
-- module-signature-enforcement
-- hypervisor-protected-code-integrity
+see_also: [windows-arbitrary-code-guard, windows-control-flow-guard, intel-cet-shadow-stack, module-signature-enforcement, hypervisor-protected-code-integrity]
 sources:
-- title: Microsoft Learn - PROCESS_MITIGATION_BINARY_SIGNATURE_POLICY (winnt.h)
-  url: https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_binary_signature_policy
-- title: Microsoft Edge Blog - Mitigating arbitrary native code execution in Microsoft Edge
-  url: https://blogs.windows.com/msedgedev/2017/02/23/mitigating-arbitrary-native-code-execution/
-- title: Microsoft Learn - Exploit protection reference
-  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
-- title: Morphisec - CIGslip, A New Method to Bypass Microsoft Code Integrity Guard (CIG)
-  url: https://www.morphisec.com/blog/new-method-to-bypass-microsoft-cig/
+  - title: Microsoft Learn - PROCESS_MITIGATION_BINARY_SIGNATURE_POLICY (winnt.h)
+    url: https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_binary_signature_policy
+  - title: Microsoft Edge Blog - Mitigating arbitrary native code execution in Microsoft Edge
+    url: https://blogs.windows.com/msedgedev/2017/02/23/mitigating-arbitrary-native-code-execution/
+  - title: Microsoft Learn - Exploit protection reference
+    url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+  - title: Morphisec - CIGslip, A New Method to Bypass Microsoft Code Integrity Guard (CIG)
+    url: https://www.morphisec.com/blog/new-method-to-bypass-microsoft-cig/
 status: verified

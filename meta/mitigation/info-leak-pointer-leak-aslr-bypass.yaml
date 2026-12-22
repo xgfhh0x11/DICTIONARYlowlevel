@@ -1,0 +1,28 @@
+title: Info Leak / Pointer Leak ASLR Bypass
+slug: info-leak-pointer-leak-aslr-bypass
+category: mitigation
+summary: >-
+  In-bounds tek bir pointer'ı leak etmek (format string, OOB read veya
+  uninitialized memory yoluyla) bir modül/library/kernel base'ini açığa çıkarır
+  ve iç offset'ler sabit olduğundan ASLR/KASLR'yi brute force olmadan yener.
+prerequisites:
+  - address-space-layout-randomization
+  - kernel-address-space-layout-randomization
+see_also:
+  - heap-stack-spray-to-reduce-aslr-entropy
+  - aslr-brute-force
+  - format-string-canary-leak
+  - stack-reading
+  - kptr-restrict
+  - kallsyms-address-restriction
+  - hashed-kernel-pointers
+  - position-independent-executable
+  - no-execute-data-execution-prevention
+  - init-on-alloc
+  - init-on-free
+sources:
+  - title: "Fun With Info-Leaks (rh0dev)"
+    url: "https://rh0dev.github.io/blog/2015/fun-with-info-leaks/"
+  - title: "On the Effectiveness of Address-Space Randomization, Shacham et al., CCS 2004"
+    url: "https://hovav.net/ucsd/papers/sppgmb04.html"
+status: verified

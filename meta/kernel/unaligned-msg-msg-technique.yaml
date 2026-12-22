@@ -1,0 +1,16 @@
+title: Unaligned msg_msg technique
+slug: unaligned-msg-msg-technique
+category: kernel
+platform: linux
+summary: Bir System V msg_msg nesnesinin m_ts size alanını ya da next segment pointer'ını corrupt et — çoğu zaman sadece küçük/kısmi bir overwrite ile — onu bir out-of-bounds read'e ya da userfaultfd ile slab boyunca bir arbitrary read/write'a çevirmek için.
+prerequisites: []
+see_also:
+  - msg-msg-arbitrary-read-write-object
+  - userfaultfd-exploitation
+  - cred-struct-overwrite
+sources:
+  - title: "corCTF 2021 Wall Of Perdition — msg_msg arbitrary R/W (syst3mfailure)"
+    url: https://syst3mfailure.io/wall-of-perdition/
+  - title: "corCTF 2021 Fire of Salvation Writeup — msg_msg arbitrary R/W (Will's Root)"
+    url: https://www.willsroot.io/2021/08/corctf-2021-fire-of-salvation-writeup.html
+status: verified

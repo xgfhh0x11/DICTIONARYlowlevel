@@ -1,0 +1,12 @@
+title: Spectre
+slug: spectre
+category: sidechannel
+summary: Bir victim'i, architecturally çalıştırmayacağı instruction'ları transiently yürütmeye yönlendir, secret'ı microarchitectural state'e encode et ve onu bir covert channel üzerinden kurtar.
+prerequisites: [flush-reload]
+see_also: [spectre-btb, flush-reload, prime-probe, meltdown-us, spectre-rsb, spectre-stl]
+sources:
+  - title: "Kocher et al., Spectre Attacks: Exploiting Speculative Execution (IEEE S&P 2019 / arXiv:1801.01203)"
+    url: https://arxiv.org/abs/1801.01203
+  - title: "Canella, Van Bulck, Schwarz et al., A Systematic Evaluation of Transient Execution Attacks and Defenses (USENIX Security 2019 / arXiv:1811.05441)"
+    url: https://arxiv.org/abs/1811.05441
+status: verified

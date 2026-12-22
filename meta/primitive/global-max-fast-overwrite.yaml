@@ -1,0 +1,12 @@
+title: global_max_fast overwrite
+slug: global-max-fast-overwrite
+category: primitive
+summary: ptmalloc'un global_max_fast threshold'unu devasa bir değerle overwrite et ki büyük free()'ler out-of-bounds index'lenen fastbin insert'lerine dönüşsün ve neredeyse arbitrary bir pointer write üretsin.
+prerequisites: [unsorted-bin-attack, arbitrary-write-primitive]
+see_also: [house-of-corrosion, fastbin-dup, arbitrary-write-primitive, partial-pointer-overwrite-aslr-bypass]
+sources:
+  - title: "House of Corrosion — README (CptGibbon)"
+    url: https://github.com/CptGibbon/House-of-Corrosion/blob/master/README.md
+  - title: "how2heap — README (shellphish)"
+    url: https://github.com/shellphish/how2heap/blob/master/README.md
+status: verified

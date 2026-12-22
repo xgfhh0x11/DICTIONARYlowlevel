@@ -1,0 +1,23 @@
+title: Execute-only EPT page (hidden breakpoint)
+slug: execute-only-ept-page
+category: hypervisor
+summary: Read/write temizlenmiş ama execute set olan bir EPT entry'si; böylece page normal çalışır ama her data read ya da write hypervisor'a trap eder — in-guest read'lere görünmez bir stealth breakpoint ya da detour'un temeli.
+prerequisites:
+  - ept-violation-handling
+  - slat-based-w-x-enforcement
+see_also:
+  - ept-split
+  - ept-based-stealth-hooking
+  - altp2m-views
+  - hyper-breakpoint
+  - ept-switch-single-step
+  - guest-single-stepping
+  - shadow-page-mapping
+sources:
+  - title: "Design of !epthook (hidden hook with EPT - stealth breakpoints) — HyperDbg docs"
+    url: https://docs.hyperdbg.org/design/features/vmm-module/design-of-epthook
+  - title: "Design of !epthook2 (hidden hook with EPT - detours) — HyperDbg docs"
+    url: https://docs.hyperdbg.org/design/features/vmm-module/design-of-epthook2
+  - title: "!epthook2 command reference (kernel-mode only) — HyperDbg docs"
+    url: https://docs.hyperdbg.org/commands/extension-commands/epthook2
+status: verified

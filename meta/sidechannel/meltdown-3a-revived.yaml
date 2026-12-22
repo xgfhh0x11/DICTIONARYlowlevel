@@ -1,0 +1,12 @@
+title: Meltdown 3a Revived
+slug: meltdown-3a-revived
+category: sidechannel
+summary: Privileged system register'ları transient olarak okumak (Meltdown-CPL-REG / Variant 3a, CVE-2018-3640) ve leak'in modern CPU'larda vendor mitigation'larını atlattığını göstererek counter tabanlı saldırıları yeniden mümkün kılmak.
+prerequisites: [meltdown-us]
+see_also: [meltdown-us, microarchitectural-data-sampling, meltdown-gp]
+sources:
+  - title: Intel - Rogue System Register Read / CVE-2018-3640 / INTEL-SA-00115
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/rogue-system-register-read.html
+  - title: Reviving Meltdown 3a (ESORICS 2023, arXiv:2310.04192)
+    url: https://arxiv.org/abs/2310.04192
+status: verified

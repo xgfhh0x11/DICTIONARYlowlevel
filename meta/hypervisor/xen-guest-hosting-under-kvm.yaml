@@ -1,0 +1,15 @@
+title: Xen-guest hosting under KVM (hypercall interception)
+slug: xen-guest-hosting-under-kvm
+category: hypervisor
+summary: KVM, Xen ABI'sini emüle ederek Xen PV/HVM guest'lerini barındırır — hypercall page'ine sahip olur, hypercall'ları KVM_EXIT_XEN üzerinden intercept eder ve event channel'ları ile shared-info/runstate'i KVM_XEN_* ioctl'leri aracılığıyla emüle eder.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - kvm-paravirtualized-spinlocks
+  - hypercall-fuzzing
+sources:
+  - title: "The Definitive KVM API Documentation (Documentation/virt/kvm/api.rst)"
+    url: https://raw.githubusercontent.com/torvalds/linux/master/Documentation/virt/kvm/api.rst
+  - title: "Linux commit: KVM: x86/xen: intercept xen hypercalls if enabled"
+    url: https://github.com/0day-ci/linux/commit/9e109a13c92b207e4edbaf4b8ccb22a32ffcb587
+status: verified

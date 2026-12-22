@@ -1,0 +1,15 @@
+title: VirtualBox Core info disclosure (CVE-2022-21295)
+slug: virtualbox-core-info-disclosure
+category: hypervisor
+summary: Windows host'larında VirtualBox Core'daki bir improper-input-validation açığı, low-privileged lokal bir user'ın VirtualBox'a erişilebilir data'nın bir alt kümesini okumasına izin verir.
+prerequisites: []
+see_also:
+  - information-leak-memory-disclosure
+  - virtualbox-core-improper-privilege-management
+  - virtualbox-e1000-out-of-bounds-read-info-disclosure
+sources:
+  - title: NVD — CVE-2022-21295
+    url: https://nvd.nist.gov/vuln/detail/CVE-2022-21295
+  - title: NVD — CVE-2021-2306
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-2306
+status: verified

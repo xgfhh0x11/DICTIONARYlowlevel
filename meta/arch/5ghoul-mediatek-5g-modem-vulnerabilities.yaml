@@ -1,0 +1,18 @@
+title: "5Ghoul: MediaTek 5G modem vulnerabilities (CVE-2023-32842/32844/20702/32846/32841/32843/32845)"
+slug: 5ghoul-mediatek-5g-modem-vulnerabilities
+category: arch
+summary: Sahte (rogue) bir 5G baz istasyonu, NAS security kurulmadan önce bozuk downlink RRC/RLC frame'leri göndererek MediaTek Dimensity 5G modem firmware'ini havadan (over the air) crash ettirir veya reboot'a sokar.
+prerequisites: []
+see_also:
+  - 5ghoul-qualcomm-5g-modem-vulnerabilities
+  - baseband-attacks-remote-exploitation-of-memory-corruptions
+  - firmwire-transparent-dynamic-analysis-for-cellular-baseband
+  - basespec-comparative-analysis-of-baseband-software-and
+sources:
+  - title: "5Ghoul disclosure (ASSET Research Group, NUS)"
+    url: https://asset-group.github.io/disclosures/5ghoul/disclosure.html
+  - title: "5ghoul-5g-nr-attacks (source / PoC)"
+    url: https://github.com/asset-group/5ghoul-5g-nr-attacks
+  - title: "NVD — CVE-2023-20702"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2023-20702
+status: verified

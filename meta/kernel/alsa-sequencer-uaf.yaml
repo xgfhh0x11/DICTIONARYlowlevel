@@ -1,0 +1,31 @@
+title: "mq_notify() netlink socket double sock_put UAF (CVE-2017-11176)"
+slug: alsa-sequencer-uaf
+category: kernel
+platform: linux
+summary: >-
+  mq_notify() fails to NULL the sock pointer before its retry jump, so a racing
+  close() causes a second sock_put() on a netlink socket — a refcount-driven
+  use-after-free escalated to an arbitrary call and root. Known alias: "ALSA
+  sequencer UAF".
+prerequisites:
+  - use-after-free
+  - refcount-imbalance-uaf
+see_also:
+  - mq-notify-netlink-sock-double-sock-put-uaf
+  - sendmsg-ancillary-data-spray
+  - commit-creds
+  - use-after-free-heap-grooming
+sources:
+  - title: "Lexfo — CVE-2017-11176 step-by-step Linux Kernel exploitation (part 1/4)"
+    url: https://blog.lexfo.fr/cve-2017-11176-linux-kernel-exploitation-part1.html
+  - title: "Lexfo — CVE-2017-11176 step-by-step Linux Kernel exploitation (part 2/4)"
+    url: https://blog.lexfo.fr/cve-2017-11176-linux-kernel-exploitation-part2.html
+  - title: "Lexfo — CVE-2017-11176 step-by-step Linux Kernel exploitation (part 3/4)"
+    url: https://blog.lexfo.fr/cve-2017-11176-linux-kernel-exploitation-part3.html
+  - title: "Lexfo — CVE-2017-11176 step-by-step Linux Kernel exploitation (part 4/4)"
+    url: https://blog.lexfo.fr/cve-2017-11176-linux-kernel-exploitation-part4.html
+  - title: "Red Hat Bugzilla 1470659 — CVE-2017-11176 UAF in sys_mq_notify()"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1470659
+  - title: "CVE Details — CVE-2017-11176"
+    url: https://www.cvedetails.com/cve/CVE-2017-11176/
+status: verified

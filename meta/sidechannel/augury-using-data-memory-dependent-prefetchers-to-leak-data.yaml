@@ -1,0 +1,14 @@
+title: "Augury: Using Data Memory-Dependent Prefetchers to Leak Data at Rest"
+slug: augury-using-data-memory-dependent-prefetchers-to-leak-data
+category: sidechannel
+summary: "Apple A14/M1 CPU'ları, memory'den 64-bit pointer'a benzeyen değerleri okuyup dereference eden bir Data Memory-Dependent Prefetcher (DMP) içerir; Augury bunu, core'un hiçbir zaman architectural ya da speculative olarak erişmediği \"data at rest\"i leak etmek için suistimal eder."
+prerequisites: [flush-reload, prime-probe, prefetch-side-channel]
+see_also: [data-memory-dependent-prefetcher-leak, stride-ip-prefetcher-leakage, prefetch-side-channel-attack, slam-spectre-based-on-linear-address-masking, gofetch-breaking-constant-time-crypto-with-data-memory]
+sources:
+  - title: "Augury project site (prefetchers.info)"
+    url: https://www.prefetchers.info/
+  - title: "Augury: Using Data Memory-Dependent Prefetchers to Leak Data at Rest (paper PDF, IEEE S&P 2022)"
+    url: https://jose-sv.github.io/assets/augury_csaw_for_web.pdf
+  - title: "FPSG-UIUC/augury artifact repository"
+    url: https://github.com/FPSG-UIUC/augury
+status: verified

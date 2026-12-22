@@ -1,0 +1,13 @@
+title: Cross-cache attack (slab type confusion via page reuse)
+slug: cross-cache-attack
+category: kernel
+platform: linux
+summary: Bir slab'in tamamını free et ki page'leri buddy allocator'a dönsün, sonra o page'i farklı bir cache'e reallocate ederek başka bir type'tan bir victim object'ini bir dangling reference'ın üzerine yerleştir.
+prerequisites: [slab-grooming, kmalloc-cache-feng-shui]
+see_also: [cross-cache-via-pcp-massaging, cross-x-cross-cache-attack, cross-cpu-allocation-to-exploit-preempt-disabled-paths, slubstick-software-cross-cache-arbitrary-write, seq-operations-function-pointer-overwrite-leak]
+sources:
+  - title: "Linux Kernel Exploitation - Cross-Cache Attack (r1ru)"
+    url: https://r1ru.github.io/posts/1/
+  - title: "Prevent cross-cache attacks in the SLUB allocator (LWN)"
+    url: https://lwn.net/Articles/944647/
+status: verified

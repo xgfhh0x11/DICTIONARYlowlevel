@@ -1,0 +1,12 @@
+title: SMI handlers / SMI configuration not locked (chipsec common.bios_smi)
+slug: smi-handlers-smi-configuration-not-locked
+category: arch
+summary: Chipset'in SMI-enable yapılandırması kilitsiz bırakılırsa, ring-0 software Global SMI Enable'ı temizleyerek tüm SMI'ları devre dışı bırakabilir, SMM_BWP BIOS write protection gibi SMM-uygulamalı korumaları etkisiz kılar.
+prerequisites: []
+see_also: [spi-flash-bios-write-protection-misconfig, smram-not-locked, smm-callout, bios-top-swap-boot-block-protection-not-set]
+sources:
+  - title: "chipsec common.bios_smi module documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.bios_smi.html
+  - title: "chipsec/chipsec common/bios_smi.py source"
+    url: https://github.com/chipsec/chipsec/blob/chipsec2/chipsec/modules/common/bios_smi.py
+status: verified

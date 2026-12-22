@@ -1,0 +1,15 @@
+title: Hyper-V vkrnlintvsp.sys heap overflow + I/O ring (CVE-2025-21333)
+slug: hyper-v-vkrnlintvsp-sys-heap-overflow-i-o-ring
+category: kernel
+platform: windows
+summary: >-
+  vkrnlintvsp.sys'teki paged-pool heap overflow'u WNF state data ile groom edilir ve
+  komşu bir I/O ring'in RegBuffers array'ini bozarak kernel R/W'ye dönüştürülür (CVE-2025-21333).
+prerequisites: []
+see_also: [i-o-ring-single-entry-overwrite-r-w-primitive, i-o-ring-regbuffers-arbitrary-r-w-primitive, windows-notification-facility-arbitrary-r-w-primitive, hyper-v-nt-kernel-integration-vsp-heap-overflow-eop]
+sources:
+  - title: "CVE-2025-21333 PoC — WNF state data + I/O ring (MrAle98)"
+    url: https://github.com/MrAle98/CVE-2025-21333-POC
+  - title: "CVE-2025-21333 breakdown (pwnfuzz labs)"
+    url: https://labs.pwnfuzz.com/breakdowns/cve-2025-21333/
+status: verified

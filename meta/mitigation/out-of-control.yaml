@@ -1,0 +1,18 @@
+title: Out Of Control (CS/EP gadget CFI bypass)
+slug: out-of-control
+category: mitigation
+summary: Goktas et al. (S&P 2014), CFI policy'sine uyan ama bir Turing-complete set oluşturan Call-Site (CS) ve Entry-Point (EP) gadget'larını kullanarak coarse-grained CFI'yı bypass eder.
+prerequisites:
+  - clang-cfi
+  - block-oriented-programming
+see_also:
+  - out-of-control-call-site-reuse-out-of-control-kernel-writeup
+  - intel-cet-shadow-stack
+  - clang-cfi
+  - pax-grsecurity-rap
+sources:
+  - title: "Out Of Control: Overcoming Control-Flow Integrity (Goktas et al., IEEE S&P 2014)"
+    url: https://www.ieee-security.org/TC/SP2014/papers/OutOfControl_c_OvercomingControl-FlowIntegrity.pdf
+  - title: "Out of Control — Semantic Scholar"
+    url: https://www.semanticscholar.org/paper/Out-of-Control:-Overcoming-Control-Flow-Integrity-G%C3%B6ktas-Athanasopoulos/dbbdd8fbf65f87107690a160a0d297f04fcc440d
+status: verified

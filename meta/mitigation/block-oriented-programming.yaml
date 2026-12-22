@@ -1,0 +1,22 @@
+title: Block-Oriented Programming (BOP/BOPC)
+slug: block-oriented-programming
+category: mitigation
+summary: >-
+  Tek bir memory-write primitive'inden valid execution path'leri boyunca tüm basic
+  block'ları zincirleyerek data-only saldırıları otomatikleştirir; CFI veya
+  shadow-stack policy'lerini hiç ihlal etmeden bir attacker payload'ını çalıştırır.
+prerequisites: []
+see_also:
+  - clang-cfi
+  - control-flow-bending
+  - intel-cet-shadow-stack
+  - code-pointer-integrity
+  - data-oriented-programming
+  - return-oriented-programming
+  - shadow-stack-aware-rop
+sources:
+  - title: "Block Oriented Programming: Automating Data-Only Attacks (CCS 2018, arXiv)"
+    url: https://arxiv.org/abs/1805.04767
+  - title: "HexHive/BOPC: Block Oriented Programming Compiler"
+    url: https://github.com/HexHive/BOPC
+status: verified

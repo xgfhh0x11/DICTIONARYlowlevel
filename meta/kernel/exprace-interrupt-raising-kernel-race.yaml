@@ -1,0 +1,23 @@
+title: ExpRace interrupt-raising kernel race
+slug: exprace-interrupt-raising-kernel-race
+category: kernel
+platform: linux
+summary: >-
+  Başka türlü kazanılamaz bir kernel race window'unu genişletmek için, userspace'in racing bir
+  thread'i çalıştıran core'da (sched_setaffinity, mprotect, membarrier ya da device I/O ile)
+  bir IPI/IRQ yükseltmesini sağla.
+prerequisites: []
+see_also:
+  - double-fetch-user-kernel-toctou
+  - fuse-race-window-widening-primitive
+  - gsm-0710-multiplexing-race-uaf
+  - scheduler-based-race-exploitation
+  - userfaultfd-race-window-widening
+sources:
+  - title: "ExpRace: Exploiting Kernel Races through Raising Interrupts (USENIX Security '21)"
+    url: https://lifeasageek.github.io/papers/yoochan-exprace.pdf
+  - title: "USENIX Security '21 presentation page"
+    url: https://www.usenix.org/conference/usenixsecurity21/presentation/lee-yoochan
+  - title: "ExpRace slides"
+    url: https://lifeasageek.github.io/papers/yoochan-exprace-slides.pdf
+status: verified

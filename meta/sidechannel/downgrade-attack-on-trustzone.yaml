@@ -1,0 +1,9 @@
+title: "Downgrade Attack on TrustZone"
+slug: downgrade-attack-on-trustzone
+category: sidechannel
+summary: Loader'da anti-rollback olmadığı için, geçerli imzalı ama eski ve vulnerable bir Trusted Application, yamalı (patched) bir TrustZone cihazına yeniden yüklenebilir.
+prerequisites: []
+see_also: [trusense-information-leakage-from-trustzone, voltjockey-breaching-trustzone-by-software-controlled, hardware-backed-heist-extracting-ecdsa-keys-from-qualcomm-s, breaking-samsung-s-arm-trustzone, trust-issues-exploiting-trustzone-tees, trustzone-kernel-privilege-escalation]
+sources:
+  - {title: "Downgrade Attack on TrustZone (arXiv:1707.05082, RAID 2017)", url: "https://arxiv.org/abs/1707.05082"}
+status: verified

@@ -1,0 +1,10 @@
+title: VMware SVGA out-of-bounds read guest-to-host RCE (CVE-2018-6974)
+slug: vmware-svga-out-of-bounds-read-guest-to-host-rce
+category: hypervisor
+summary: SVGA video device emulation'ındaki bir out-of-bounds read, guest yazılımının host üzerinde kod çalıştırmasına izin verebilir.
+prerequisites: [info-leak-pointer-leak-aslr-bypass]
+see_also: [vmware-svga-out-of-bounds-write-guest-to-host-rce, vmware-svga-heap-overflow-pwn2own-escape, vmware-3d-shader-out-of-bounds-read-dos-info-leak, vmware-shader-out-of-bounds-read, vmware-svga-device-use-after-free-guest-to-host-rce]
+sources:
+  - {title: "VMSA-2018-0026", url: "https://www.vmware.com/security/advisories/VMSA-2018-0026.html"}
+  - {title: "Rapid7: CVE-2018-6974", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2018-0026-cve-2018-6974-workstation/"}
+status: verified

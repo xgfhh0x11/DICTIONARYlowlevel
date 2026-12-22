@@ -1,0 +1,10 @@
+title: Backend freelist (FreeLists) manipulation
+slug: backend-freelist-manipulation
+category: primitive
+summary: FreeLists[] _HEAP_FREE_ENTRY list'lerini ve FreeListsInUseBitmap'i corrupt ederek Windows NT backend heap'ini yönlendir; böylece bir sonraki allocation'da kontrollü bir chunk döndürülür ya da unlink edilir.
+prerequisites: [heap-entry-unlink]
+see_also: [heap-entry-unlink, low-fragmentation-heap, safe-linking-bypass, nt-heap-unlink, overlapping-chunks, windows-lfh-freelistinuse-bitmap-flip]
+sources:
+  - title: "Practical Windows XP/2003 Heap Exploitation — McDonald & Valasek, Black Hat USA 2009"
+    url: https://blackhat.com/presentations/bh-usa-09/MCDONALD/BHUSA09-McDonald-WindowsHeap-PAPER.pdf
+status: verified

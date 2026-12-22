@@ -1,0 +1,10 @@
+title: "RIDL (CVE-2018-12127, CVE-2018-12130, CVE-2019-11091)"
+slug: ridl
+category: sidechannel
+summary: "Rogue In-Flight Data Load: küçük CPU buffer'ları (line-fill buffer'lar, load port'lar) içinde hâlâ in-flight olan veriyi keyfi security boundary'ler boyunca sızdıran MDS sınıfı bir transient saldırı."
+prerequisites: [flush-reload, microarchitectural-data-sampling]
+see_also: [microarchitectural-fill-buffer-data-sampling, microarchitectural-load-port-data-sampling, ridl-cacheout-variant-fill-buffer-stale-data, cacheout, microarchitectural-data-sampling, fallout]
+sources:
+  - {title: "RIDL and MDS attacks (mdsattacks.com)", url: "https://mdsattacks.com/"}
+  - {title: "Intel: Microarchitectural Data Sampling (INTEL-SA-00233)", url: "https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00233.html"}
+status: verified

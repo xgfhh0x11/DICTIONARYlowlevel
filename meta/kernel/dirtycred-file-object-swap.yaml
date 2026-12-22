@@ -1,0 +1,24 @@
+title: DirtyCred file-object swap
+slug: dirtycred-file-object-swap
+category: kernel
+platform: linux
+summary: >-
+  DirtyCred swap primitive'i: yazılabilir bir struct file'ı write sırasında free et ve free
+  edilen filp_cache slot'unu privileged read-only bir dosyayla yeniden allocate et ki onaylı
+  write yönlensin.
+prerequisites:
+  - dirtycred-credential-swap
+  - cross-cache-attack
+  - fuse-based-exploitation
+see_also:
+  - dirtycred-file-exploitation
+  - dirtycred-credential-swap
+  - io-uring-dirtycred-uaf
+  - fuse-race-window-widening-primitive
+  - userfaultfd-exploitation
+sources:
+  - title: "DirtyCred: Escalating Privilege in Linux Kernel (CCS '22)"
+    url: https://zplin.me/papers/DirtyCred.pdf
+  - title: "CVE-2021-4154 exploit and writeup (Markakd)"
+    url: https://github.com/Markakd/CVE-2021-4154
+status: verified

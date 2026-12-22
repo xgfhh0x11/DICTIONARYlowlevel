@@ -1,0 +1,15 @@
+title: VirtualBox VRDP USB-request network memory-corruption RCE (CVE-2023-22018)
+slug: virtualbox-core-rdp-guest-to-host-escape
+category: hypervisor
+summary: VirtualBox'ın VRDP USB-request handling'inde network'ten erişilebilen bir memory-corruption açığı; VRDP servis context'inde remote code execution'a yol açar.
+prerequisites: []
+see_also:
+  - virtualbox-core-escape
+  - virtualbox-core-takeover
+  - virtualbox-ohci-usb-uninitialized-variable-lpe
+sources:
+  - title: NVD — CVE-2023-22018
+    url: https://nvd.nist.gov/vuln/detail/CVE-2023-22018
+  - title: 'Zero Day Initiative — ZDI-23-982'
+    url: https://www.zerodayinitiative.com/advisories/ZDI-23-982/
+status: verified

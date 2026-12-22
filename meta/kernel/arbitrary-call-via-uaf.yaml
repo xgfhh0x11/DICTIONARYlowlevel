@@ -1,0 +1,16 @@
+title: Arbitrary call via UAF
+slug: arbitrary-call-via-uaf
+category: kernel
+platform: linux
+summary: Bir function pointer gömen bir kernel objesini free et, slot'unu attacker'ın kontrol ettiği data ile reclaim et, sonra indirect call'u tetikleyerek RIP kontrolü elde et.
+prerequisites: []
+see_also:
+  - kernel-function-pointer-overwrite
+  - tty-struct-ops-overwrite-rip-control
+  - msg-msg-arbitrary-read-write-object
+  - kmalloc-cache-feng-shui
+  - kernel-base-leak-via-ops-pointer
+sources:
+  - title: "PAWNYABLE UAF Walkthrough (Holstein v3)"
+    url: https://h0mbre.github.io/PAWNYABLE_UAF_Walkthrough/
+status: verified

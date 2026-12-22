@@ -1,0 +1,12 @@
+title: Spectre-PHT same-address-space in-place
+slug: spectre-pht-same-address-space-in-place
+category: sidechannel
+summary: Klasik Spectre v1 bounds-check bypass'ı -- attacker ve victim aynı process'tir ve attacker tam olarak victim branch'ini in-bounds input'larla eğitir, sonra bounds check'in ötesine speculate etmek için out-of-bounds bir input verir.
+prerequisites: [spectre, pattern-history-table-collision, flush-reload]
+see_also: [spectre-pht-same-address-space-out-of-place, spectre-pht-cross-address-space-in-place, bounds-check-bypass-store, retpoline]
+sources:
+  - title: "Kocher et al., Spectre Attacks: Exploiting Speculative Execution (IEEE S&P 2019)"
+    url: https://spectreattack.com/spectre.pdf
+  - title: "Canella et al., A Systematic Evaluation of Transient Execution Attacks and Defenses (USENIX Security 2019)"
+    url: https://arxiv.org/abs/1811.05441
+status: verified

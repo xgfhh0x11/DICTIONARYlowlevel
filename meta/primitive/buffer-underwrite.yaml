@@ -1,0 +1,10 @@
+title: Buffer underwrite
+slug: buffer-underwrite
+category: primitive
+summary: Bir buffer'ın başının öncesine yaz; negatif bir index ya da base'inin altına decrement edilmiş bir pointer üzerinden (CWE-124).
+prerequisites: []
+see_also: [buffer-under-read, out-of-bounds-write, arbitrary-write-primitive, off-by-null-poison-null-byte, heap-buffer-overflow, improper-validation-of-array-index, off-by-one-error]
+sources:
+  - title: "CWE-124: Buffer Underwrite ('Buffer Underflow') (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/124.html
+status: verified

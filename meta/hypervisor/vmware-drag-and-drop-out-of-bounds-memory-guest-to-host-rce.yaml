@@ -1,0 +1,12 @@
+title: "VMware drag-and-drop out-of-bounds memory guest-to-host RCE (CVE-2016-7461)"
+slug: vmware-drag-and-drop-out-of-bounds-memory-guest-to-host-rce
+category: hypervisor
+summary: VMware drag-and-drop backdoor channel'ındaki bir out-of-bounds memory access, bir guest'in host Workstation/Fusion process'inde kod çalıştırmasına izin verir - PwnFest 2016'da gösterilen tam bir VM escape.
+prerequisites: [out-of-bounds-write, heap-grooming-feng-shui]
+see_also: [vmware-esxi-vmx-privilege-escalation, double-fetch-shared-memory-ring-toctou-from-guest-memory, vmware-pvnvram-use-after-free, cross-domain-hypervisor-exploitation]
+sources:
+  - {title: "VMSA-2016-0019 (VMware advisory)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23496"}
+  - {title: "Full Disclosure: VMSA-2016-0019 (seclists)", url: "https://seclists.org/fulldisclosure/2016/Nov/68"}
+  - {title: "ISC SANS diary: CVE-2016-7461", url: "https://isc.sans.edu/diary/CVE20167461+VMware+Workstation+and+Fusion+updates+address+critical+outofbounds+memory+access+vulnerability/21711"}
+  - {title: "McAfee Labs: Analyzing a patch of a VMware VM escape", url: "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/analyzing-patch-of-a-virtual-machine-escape-on-vmware/"}
+status: verified

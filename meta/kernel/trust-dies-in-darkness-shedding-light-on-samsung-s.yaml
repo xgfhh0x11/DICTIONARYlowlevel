@@ -1,0 +1,13 @@
+title: "Trust Dies in Darkness: Shedding Light on Samsung's TrustZone Keymaster Design (CVE-2021-25444)"
+slug: trust-dies-in-darkness-shedding-light-on-samsung-s
+category: kernel
+platform: linux
+summary: Samsung'un TrustZone Keymaster Trusted Application'ındaki bir AES-GCM IV-reuse açığı, IV'yi kontrol eden privileged bir attacker'ın hardware-protected key blob'larını decrypt etmesine izin verir; eşlik eden bir downgrade attack ise patch'lenmiş cihazlarda bug'ı yeniden etkinleştirir.
+prerequisites: [breaking-samsung-s-arm-trustzone, trust-issues-exploiting-trustzone-tees]
+see_also: [trustzone-kernel-privilege-escalation, downgrade-attack-on-trustzone]
+sources:
+  - title: "Trust Dies in Darkness: Shedding Light on Samsung's TrustZone Keymaster Design (USENIX Security 2022)"
+    url: https://www.usenix.org/system/files/sec22fall_shakevsky.pdf
+  - title: "shakevsky/keybuster (GitHub)"
+    url: https://github.com/shakevsky/keybuster
+status: verified

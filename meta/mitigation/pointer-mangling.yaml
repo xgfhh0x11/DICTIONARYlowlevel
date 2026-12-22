@@ -1,17 +1,18 @@
 title: Pointer mangling (glibc PTR_MANGLE)
 slug: pointer-mangling
 category: mitigation
-summary: glibc scrambles sensitive stored function pointers (longjmp targets, atexit/exit handlers, TLS
-  destructors) with `PTR_MANGLE` — XOR against a per-process random `pointer_guard` in the TCB then a
-  bit-rotate — so an attacker who overwrites the pointer cannot supply a usable address without first
-  leaking the guard.
-prerequisites: []
+summary: glibc, hassas saklanmış function pointer'larını (longjmp hedefleri, atexit/exit handler'ları, TLS destructor'ları) PTR_MANGLE ile karıştırır — TCB'deki process başına rastgele bir pointer_guard'a karşı XOR, ardından bir bit-rotate — böylece pointer'ın üzerine yazan bir saldırgan, önce guard'ı leak etmeden kullanılabilir bir adres sağlayamaz.
+prerequisites:
+  - function-pointer-overwrite
+  - information-leak-memory-disclosure
 see_also:
-- arm-pointer-authentication
-- glibc-safe-linking
+  - run-exit-handlers-abuse
+  - tls-dtor-list-hijack
+  - arm-pointer-authentication
+  - glibc-safe-linking
 sources:
-- title: Notes on abusing exit handlers, bypassing pointer mangling and glibc ptmalloc hooks
-  url: https://m101.github.io/binholic/2017/05/20/notes-on-abusing-exit-handlers.html
-- title: 'CVE-2013-4788: Eglibc PTR_MANGLE vulnerability'
-  url: https://hmarco.org/bugs/CVE-2013-4788.html
+  - title: "Notes on abusing exit handlers, bypassing pointer mangling and glibc ptmalloc hooks"
+    url: https://m101.github.io/binholic/2017/05/20/notes-on-abusing-exit-handlers.html
+  - title: "CVE-2013-4788: Eglibc PTR_MANGLE vulnerability"
+    url: https://hmarco.org/bugs/CVE-2013-4788.html
 status: verified

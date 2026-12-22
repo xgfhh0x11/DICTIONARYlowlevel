@@ -1,20 +1,24 @@
-title: 'PARTS: Pointer Integrity using ARM Pointer Authentication'
+title: "PARTS: Pointer Integrity using ARM Pointer Authentication"
 slug: parts-pointer-integrity-using-arm-pointer-authentication
 category: mitigation
-summary: An LLVM-based runtime-safety framework ("PAC it up") that signs code and data pointers with ARM
-  Pointer Authentication using the pointer's static **type** as the PAC modifier, so a signed pointer
-  can only be used as its correct type.
+summary: >-
+  Code ve data pointer'larını, PAC modifier'ı olarak pointer'ın static type'ını
+  kullanarak ARM Pointer Authentication ile imzalayan LLVM tabanlı bir
+  runtime-safety framework'ü ("PAC it up"); böylece imzalanmış bir pointer yalnızca
+  kendi doğru type'ı olarak kullanılabilir.
 prerequisites:
-- arm-pointer-authentication
-- pac
+  - arm-pointer-authentication
+  - pac
 see_also:
-- pacstack-an-authenticated-call-stack
-- pactight-tightly-seal-your-sensitive-pointers-with-pac
-- arm-branch-target-identification
-- code-pointer-integrity
+  - pacstack-an-authenticated-call-stack
+  - pactight-tightly-seal-your-sensitive-pointers-with-pac
+  - return-oriented-programming
+  - pacman
+  - arm-branch-target-identification
+  - code-pointer-integrity
 sources:
-- title: 'PAC it up: Towards Pointer Integrity using ARM Pointer Authentication (USENIX Security 2019)'
-  url: https://www.usenix.org/conference/usenixsecurity19/presentation/liljestrand
-- title: 'PAC it up: Towards Pointer Integrity using ARM Pointer Authentication (arXiv:1811.09189)'
-  url: https://arxiv.org/abs/1811.09189
+  - title: "PAC it up: Towards Pointer Integrity using ARM Pointer Authentication (USENIX Security 2019)"
+    url: https://www.usenix.org/conference/usenixsecurity19/presentation/liljestrand
+  - title: "PAC it up: Towards Pointer Integrity using ARM Pointer Authentication (arXiv:1811.09189)"
+    url: https://arxiv.org/abs/1811.09189
 status: verified

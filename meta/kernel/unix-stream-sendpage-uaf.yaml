@@ -1,0 +1,15 @@
+title: unix_stream_sendpage UAF (CVE-2023-4622)
+slug: unix-stream-sendpage-uaf
+category: kernel
+platform: linux
+summary: unix_stream_sendpage(), queue lock'unu tutmadan peer'in son receive-queue skb'sine append eder ve o skb'yi free ediyor olabilecek AF_UNIX garbage collection'ı ile race eder, LPE'ye yükseltilebilir bir use-after-free.
+prerequisites: [use-after-free, race-condition]
+see_also: [cross-cache-attack, heap-grooming-feng-shui, double-fetch-user-kernel-toctou]
+sources:
+  - title: "CVE-2023-4622 - Ubuntu Security"
+    url: https://ubuntu.com/security/CVE-2023-4622
+  - title: "CVE-2023-4622 - SUSE"
+    url: https://www.suse.com/security/cve/CVE-2023-4622.html
+  - title: "CVE-2023-4622 - Amazon Linux ALAS"
+    url: https://alas.aws.amazon.com/cve/html/CVE-2023-4622.html
+status: verified

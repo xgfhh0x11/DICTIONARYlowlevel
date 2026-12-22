@@ -1,4 +1,4 @@
-﻿# UEFI firmware implant in SPI flash (MoonBounce / LoJax)
+# UEFI firmware implant in SPI flash (MoonBounce / LoJax)
 > SPI-flash-resident UEFI implants that modify a DXE firmware component to hook the boot chain and inject OS-level malware, persisting beneath the operating system.
 
 ## Mechanism

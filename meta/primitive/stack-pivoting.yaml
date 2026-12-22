@@ -1,0 +1,14 @@
+title: Stack Pivoting
+slug: stack-pivoting
+category: primitive
+summary: rsp'yi attacker'ın kontrol ettiği bir buffer'a yönlendirerek bir fake stack / ROP chain çalıştırmak; gerçek overflow alanı tam chain'i tutamayacak kadar küçük olduğunda kullanılır.
+prerequisites: [arbitrary-write-primitive]
+see_also: [stack-pivot, kernel-rop-stack-pivot, srop-mprotect, svcudp-reply-gadget, return-oriented-programming]
+sources:
+  - title: "ROP Emporium - pivot challenge"
+    url: https://ropemporium.com/challenge/pivot.html
+  - title: "Stack Pivoting - HackTricks"
+    url: https://hacktricks.wiki/en/binary-exploitation/stack-overflow/stack-pivoting.html
+  - title: "Basic ROP Techniques and Tricks - TrustFoundry"
+    url: https://trustfoundry.net/2019/07/18/basic-rop-techniques-and-tricks/
+status: verified

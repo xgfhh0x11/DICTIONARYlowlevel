@@ -1,19 +1,16 @@
 title: Stack canaries (kernel stack protector)
 slug: stack-canaries
 category: mitigation
-summary: A random guard value placed between local buffers and the saved return address, checked on return,
-  to detect linear stack buffer overflows in userland and kernel.
-prerequisites: []
-see_also:
-- stack-canaries-stack-protector
-- gs-stack-cookie
+summary: Local buffer'lar ile saved return address arasına yerleştirilen ve return'de kontrol edilen rastgele bir guard değeri; userland ve kernel'de linear stack buffer overflow'ları tespit etmek için.
+prerequisites: [stack-buffer-overflow]
+see_also: [stack-canaries-stack-protector, gs-stack-cookie, stack-canary-leak, byte-by-byte-canary-brute-force, return-oriented-programming, format-string-canary-leak, master-tls-canary-overwrite, structures-before-canary-overwrite]
 sources:
-- title: '"Strong" stack protection for GCC — LWN.net'
-  url: https://lwn.net/Articles/584225/
-- title: -fstack-protector-strong — outflux.net (Kees Cook)
-  url: https://outflux.net/blog/archives/2014/01/27/fstack-protector-strong/
-- title: CONFIG_STACKPROTECTOR — Linux Kernel Driver DataBase
-  url: https://cateee.net/lkddb/web-lkddb/STACKPROTECTOR.html
-- title: 'OSDev Wiki: Stack Smashing Protector'
-  url: https://wiki.osdev.org/Stack_Smashing_Protector
+  - title: '"Strong" stack protection for GCC — LWN.net'
+    url: https://lwn.net/Articles/584225/
+  - title: -fstack-protector-strong — outflux.net (Kees Cook)
+    url: https://outflux.net/blog/archives/2014/01/27/fstack-protector-strong/
+  - title: CONFIG_STACKPROTECTOR — Linux Kernel Driver DataBase
+    url: https://cateee.net/lkddb/web-lkddb/STACKPROTECTOR.html
+  - title: "OSDev Wiki: Stack Smashing Protector"
+    url: https://wiki.osdev.org/Stack_Smashing_Protector
 status: verified

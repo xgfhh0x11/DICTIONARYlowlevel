@@ -1,18 +1,18 @@
 title: Function Granular KASLR
 slug: function-granular-kaslr
 category: mitigation
-summary: Per-function reordering of kernel `.text` at boot so a single leaked code address no longer reveals
-  the layout of the whole kernel.
+summary: Tek bir leak'lenmiş code address'in artık tüm kernel'in layout'unu açığa çıkarmaması için boot'ta kernel .text'inin fonksiyon bazında yeniden sıralanması.
 prerequisites:
-- kernel-address-space-layout-randomization
+  - kernel-address-space-layout-randomization
 see_also:
-- kernel-address-space-layout-randomization
-- address-space-layout-randomization
-- kptr-restrict
-- hashed-kernel-pointers
+  - kernel-address-space-layout-randomization
+  - address-space-layout-randomization
+  - info-leak-pointer-leak-aslr-bypass
+  - kptr-restrict
+  - hashed-kernel-pointers
 sources:
-- title: Function Granular KASLR — LWN.net
-  url: https://lwn.net/Articles/824307/
-- title: '[PATCH v6 kspp-next 00/22] Function Granular KASLR'
-  url: https://patchwork.kernel.org/project/linux-kbuild/cover/20210831144114.154-1-alexandr.lobakin@intel.com/
+  - title: Function Granular KASLR — LWN.net
+    url: https://lwn.net/Articles/824307/
+  - title: "[PATCH v6 kspp-next 00/22] Function Granular KASLR"
+    url: https://patchwork.kernel.org/project/linux-kbuild/cover/20210831144114.154-1-alexandr.lobakin@intel.com/
 status: verified

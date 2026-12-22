@@ -1,22 +1,11 @@
-title: Memory Integrity Enforcement (MIE) / Enhanced MTE (EMTE)
+title: "Memory Integrity Enforcement (MIE) / Enhanced MTE (EMTE)"
 slug: memory-integrity-enforcement-enhanced-mte
 category: mitigation
-summary: 'Apple''s always-on, synchronous memory-safety architecture (A19, 2025): Enhanced Memory Tagging
-  Extension plus Tag Confidentiality Enforcement, built on secure typed allocators, enforcing spatial
-  and temporal memory safety in hardware across the kernel and key userland surfaces.'
-prerequisites:
-- arm-memory-tagging-extension
-- kalloc-type
-- kheap-segregation
-see_also:
-- arm-pointer-authentication
-- ktrr
+summary: Apple'ın always-on, synchronous memory-safety mimarisi (A19, 2025) — secure typed allocator'lar üzerinde Enhanced Memory Tagging Extension artı Tag Confidentiality Enforcement, spatial ve temporal memory safety'yi donanımda zorunlu kılar.
+prerequisites: [arm-memory-tagging-extension, kalloc-type, kheap-segregation]
+see_also: [arm-pointer-authentication, mte-tag-brute-force, ktrr]
 sources:
-- title: 'Memory Integrity Enforcement: A complete vision for memory safety in Apple devices — Apple Security
-    Research'
-  url: https://security.apple.com/blog/memory-integrity-enforcement/
-- title: 'Towards the next generation of XNU memory safety: kalloc_type — Apple Security Research'
-  url: https://security.apple.com/blog/towards-the-next-generation-of-xnu-memory-safety/
-- title: Apple's New Memory Integrity Enforcement — Schneier on Security
-  url: https://www.schneier.com/blog/archives/2025/09/apples-new-memory-integrity-enforcement.html
+  - {title: "Memory Integrity Enforcement: A complete vision for memory safety in Apple devices — Apple Security Research", url: "https://security.apple.com/blog/memory-integrity-enforcement/"}
+  - {title: "Towards the next generation of XNU memory safety: kalloc_type — Apple Security Research", url: "https://security.apple.com/blog/towards-the-next-generation-of-xnu-memory-safety/"}
+  - {title: "Apple's New Memory Integrity Enforcement — Schneier on Security", url: "https://www.schneier.com/blog/archives/2025/09/apples-new-memory-integrity-enforcement.html"}
 status: verified

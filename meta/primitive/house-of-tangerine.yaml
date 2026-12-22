@@ -1,0 +1,12 @@
+title: House of Tangerine
+slug: house-of-tangerine
+category: primitive
+summary: Top chunk size'ını corrupt et; böylece oversized bir istek sysmalloc'un eski top'u unsorted bin/tcache'e free etmesine yol açar ve hiç free() olmadan bir leak artı tcache poisoning verir.
+prerequisites: [top-chunk-extension, heap-buffer-overflow, address-leak]
+see_also: [tcache-poisoning, tcache-metadata-poisoning, house-of-orange, safe-linking-bypass]
+sources:
+  - title: "shellphish/how2heap — glibc_2.39/house_of_tangerine.c"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.39/house_of_tangerine.c
+  - title: "born0monday — A Journey to the House of Tangerine"
+    url: https://born0monday.me/posts/house-of-tangerine/
+status: verified

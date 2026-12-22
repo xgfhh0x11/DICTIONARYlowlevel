@@ -1,0 +1,13 @@
+title: Heap localization
+slug: heap-localization
+category: kernel
+platform: linux
+summary: Bir L1-cache Prime+Probe side channel'ı kullanarak bir kernel heap objesinin tam intra-page slot'unu kurtar; böylece SLUB grooming'i hiçbir memory disclosure olmadan deterministik hale getir.
+prerequisites: [slab-grooming]
+see_also: [cross-cache-attack, msg-msg-arbitrary-read-write-object, freelist-poisoning, prime-probe]
+sources:
+  - title: "Heap Localization: Cache Side-Channel based Linux Kernel Heap Exploit Techniques (IEEE S&P 2026)"
+    url: https://leeyoochan.github.io/assets/pdf/Heap_Localization_SP_2026.pdf
+  - title: "xairy/linux-kernel-exploitation (README)"
+    url: https://github.com/xairy/linux-kernel-exploitation/blob/master/README.md?plain=1
+status: verified

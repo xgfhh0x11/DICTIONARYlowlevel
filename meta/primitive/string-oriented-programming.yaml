@@ -1,0 +1,14 @@
+title: String-Oriented Programming
+slug: string-oriented-programming
+category: primitive
+summary: Bir format-string vulnerability'sini, bir code-reuse dispatcher enjekte eden ve mevcut gadget'ları zincirleyen otomatik bir motor olarak kullanmak; ASLR, DEP ve canary'lerin hepsi etkinken bile.
+prerequisites: [arbitrary-read-primitive, arbitrary-write-primitive]
+see_also: [data-oriented-programming, call-oriented-programming, blind-return-oriented-programming, jump-oriented-programming]
+sources:
+  - title: "Payer & Gross, String Oriented Programming: When ASLR is not Enough (PPREW'13)"
+    url: https://nebelwelt.net/files/13PPREW.pdf
+  - title: "String Oriented Programming - ACM (PPREW'13)"
+    url: https://dl.acm.org/doi/10.1145/2430553.2430555
+  - title: "28C3: String Oriented Programming (talk)"
+    url: https://fahrplan.events.ccc.de/congress/2011/Fahrplan/events/4817.en.html
+status: verified

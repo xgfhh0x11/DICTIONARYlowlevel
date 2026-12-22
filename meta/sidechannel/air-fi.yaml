@@ -1,0 +1,10 @@
+title: AIR-FI
+slug: air-fi
+category: sidechannel
+summary: Air-gapped bir bilgisayarın DDR memory bus'ını, on-off-keyed memory aktivitesiyle gizli bir 2.4 GHz Wi-Fi-band vericisine dönüştür.
+prerequisites: []
+see_also: [airhopper, bitwhisper, brightness, magneto]
+sources:
+  - title: "AIR-FI: Generating Covert Wi-Fi Signals from Air-Gapped Computers (arXiv:2012.06884)"
+    url: https://arxiv.org/abs/2012.06884
+status: verified

@@ -1,0 +1,21 @@
+title: Elastic objects
+slug: elastic-objects
+category: kernel
+platform: linux
+summary: >-
+  Attacker-controlled allocation size'ı ve in-band length field'ı olan kernel object'leri;
+  herhangi bir kmalloc cache'ine spray edilebilir ve out-of-bounds read'e bozulabilir.
+prerequisites: []
+see_also:
+  - arbitrary-read-via-msg-msg
+  - heap-localization
+  - freelist-poisoning
+  - cross-cache-attack
+sources:
+  - title: "A Systematic Study of Elastic Objects in Kernel Exploitation (CCS '20)"
+    url: https://zplin.me/papers/ELOISE.pdf
+  - title: "ACM DL: 10.1145/3372297.3423353"
+    url: https://dl.acm.org/doi/10.1145/3372297.3423353
+  - title: "Wall of Perdition (syst3mfailure)"
+    url: https://syst3mfailure.io/wall-of-perdition/
+status: verified

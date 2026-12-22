@@ -1,0 +1,18 @@
+title: Microarchitectural Load Port Data Sampling
+slug: microarchitectural-load-port-data-sampling
+category: sidechannel
+summary: "MLPDS (CVE-2018-12127): CPU'nun load port'larından core'a girerken geçen bayat veriyi sızdırır — fill buffer ya da store buffer yerine load-port yolunu örnekleyen MDS leaf'i."
+prerequisites:
+  - microarchitectural-data-sampling
+  - flush-reload
+see_also:
+  - microarchitectural-fill-buffer-data-sampling
+  - microarchitectural-store-buffer-data-sampling
+  - zombieload
+  - cacheout
+sources:
+  - title: "RIDL: Rogue In-Flight Data Load (mdsattacks.com)"
+    url: https://mdsattacks.com/
+  - title: "Linux kernel admin-guide: MDS (CVE-2018-12127, MLPDS)"
+    url: https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/mds.html
+status: verified

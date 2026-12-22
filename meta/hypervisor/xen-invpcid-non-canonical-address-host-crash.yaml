@@ -1,0 +1,14 @@
+title: Xen INVPCID non-canonical address host crash (CVE-2018-19965)
+slug: xen-invpcid-non-canonical-address-host-crash
+category: hypervisor
+summary: Guest tarafından ulaşılabilen bir TLB-flush path'i INVPCID'ye non-canonical bir address geçirir, #GP(0) yükseltir ve host'u crash eder (PCID/Meltdown-mitigation regression'ı).
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-pcid-tlb-flush-window
+  - xen-hypercall-create-continuation-bug-crash
+  - xen-iret-in-multicall-pv-mode-confusion
+sources:
+  - title: Xen Security Advisory XSA-279
+    url: https://xenbits.xen.org/xsa/advisory-279.html
+status: verified

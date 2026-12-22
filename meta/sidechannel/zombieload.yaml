@@ -1,0 +1,16 @@
+title: ZombieLoad (fill buffer data sampling)
+slug: zombieload
+category: sidechannel
+summary: "CPU'nun Line Fill Buffer'ından stale değerleri transient olarak sample eden ve onları bir Flush+Reload covert channel'ı üzerinden exfiltrate eden Meltdown-type bir MDS saldırısı; process'ler, kernel, VM'ler ve SMT sibling'ler boyunca sızdırır. ZombieLoad'un asıl leaf'i fill-buffer sampling/MFBDS (CVE-2018-12130); ilgili uncacheable-memory varyantı MDSUM (CVE-2019-11091) mechanism'de ayrı bir MDS leaf olarak ele alınır."
+prerequisites: [flush-reload]
+see_also: [microarchitectural-fill-buffer-data-sampling, microarchitectural-load-port-data-sampling, microarchitectural-store-buffer-data-sampling, zombieload-v2, mds-buffer-clear, ridl]
+sources:
+  - title: "ZombieLoad: Cross-Privilege-Boundary Data Sampling"
+    url: https://zombieloadattack.com/
+  - title: "RIDL / MDS family (mdsattacks.com)"
+    url: https://mdsattacks.com/
+  - title: "Microarchitectural Data Sampling — Wikipedia"
+    url: https://en.wikipedia.org/wiki/Microarchitectural_Data_Sampling
+  - title: "Red Hat: MDS vulnerability advisory"
+    url: https://access.redhat.com/security/vulnerabilities/mds
+status: verified

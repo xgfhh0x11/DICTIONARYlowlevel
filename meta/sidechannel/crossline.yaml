@@ -1,0 +1,15 @@
+title: "CrossLine (AMD SEV)"
+slug: crossline
+category: sidechannel
+summary: "Kötü niyetli bir hypervisor, kendi VM'ini victim'in ASID'iyle yeniden etiketler ve beklenen crash'ten önce kısa süre çalışır; victim'in key'ini kullanarak encrypted memory'sini decrypt eder veya üzerinde işlem yapar."
+prerequisites: []
+see_also:
+  - sevurity
+  - cipherleaks
+  - tlb-poisoning-attacks-on-amd-sev
+  - severity-code-injection-attacks-against-encrypted-vms
+  - sev-step
+sources:
+  - title: "CrossLine: Breaking \"Security-by-Crash\" based Memory Isolation in AMD SEV — arXiv 2008.00146"
+    url: https://arxiv.org/abs/2008.00146
+status: verified

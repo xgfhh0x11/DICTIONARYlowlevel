@@ -1,0 +1,18 @@
+title: Master/TLS Canary Overwrite
+slug: master-tls-canary-overwrite
+category: mitigation
+summary: Bir stack overflow, thread'in TLS'te yerleşik "master" canary'sine ulaşacak kadar uzun olduğunda, saldırgan hem on-stack kopyayı hem de referans değeri overwrite edebilir, böylece forge edilmiş canary yine de __stack_chk_fail'i geçer.
+prerequisites:
+  - stack-canaries-stack-protector
+see_also:
+  - stack-canary-leak
+  - format-string-canary-leak
+  - byte-by-byte-canary-brute-force
+  - stack-canaries-stack-protector
+  - structures-before-canary-overwrite
+sources:
+  - title: "Stack canary — CTF Wiki"
+    url: https://ctf-wiki.mahaloz.re/pwn/linux/mitigation/canary/
+  - title: "glibc part of stack protector (Jakub Jelinek, libc-hacker)"
+    url: https://sourceware.org/legacy-ml/libc-hacker/2005-06/msg00011.html
+status: verified

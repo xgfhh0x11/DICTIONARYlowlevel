@@ -1,0 +1,11 @@
+title: Kernel pool overflow from restrictive chunk size (CVE-2021-31969)
+slug: kernel-pool-overflow-from-restrictive-chunk-size
+category: kernel
+platform: windows
+summary: CVE-2021-31969 — bir cldflt.sys integer-underflow paged-pool overflow'u ve küçük izole bir chunk'tan bir TOKEN/WNF komşusuna kaçmakta kullanılan LFH/VS subsegment grooming'i.
+prerequisites: [pool-feng-shui]
+see_also: [kernel-low-fragmentation-heap-exploitation, windows-notification-facility-arbitrary-r-w-primitive, swimming-in-the-kernel-pool-low-integrity-pool-lpe, eprocess-token-stealing]
+sources:
+  - {title: "CVE-2021-31969: Underflowing in the Clouds (Zero Day Initiative)", url: "https://www.thezdi.com/blog/2021/7/19/cve-2021-31969-underflowing-in-the-clouds"}
+  - {title: "Exploitation of a kernel pool overflow from a restrictive chunk size — CVE-2021-31969 (STAR Labs)", url: "https://starlabs.sg/blog/2023/11-exploitation-of-a-kernel-pool-overflow-from-a-restrictive-chunk-size-cve-2021-31969/"}
+status: verified

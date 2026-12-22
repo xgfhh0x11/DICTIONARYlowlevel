@@ -1,0 +1,10 @@
+title: Windows FreeList[0] Insert Attack
+slug: windows-freelist-0-insert-attack
+category: primitive
+summary: Oversize bir free chunk'ın Flink/Blink'ini corrupt ederek, classic heap'in FreeList[0]'ına yapılan sorted insertion'ın attacker-controlled bir pointer write gerçekleştirmesini sağlamak.
+prerequisites: [nt-heap, heap-buffer-overflow, heap-grooming-feng-shui]
+see_also: [windows-heap-safe-unlinking-bypass, windows-listhead-overwrite, arbitrary-write-primitive, low-fragmentation-heap]
+sources:
+  - {title: "Windows Heap Overflows — David Litchfield (Black Hat 2004)", url: "https://brant-ruan.github.io/images/0day/54473267732EFADF62E7A8E13D2F0F7F.pdf"}
+  - {title: "Practical Windows XP/2003 Heap Exploitation — McDonald & Valasek (Black Hat USA 2009)", url: "https://blackhat.com/presentations/bh-usa-09/MCDONALD/BHUSA09-McDonald-WindowsHeap-PAPER.pdf"}
+status: verified

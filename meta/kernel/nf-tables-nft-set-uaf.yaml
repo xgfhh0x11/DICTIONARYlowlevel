@@ -1,0 +1,16 @@
+title: nf_tables nft_set UAF (CVE-2022-32250)
+slug: nf-tables-nft-set-uaf
+category: kernel
+alias_of: nf-tables-limited-uaf
+platform: linux
+summary: Geç bir NFT_STATEFUL_EXPR kontrolü, reddedilen bir expression'ı set->bindings'de linkli kalırken free eder — mqueue/user_key_payload aracılığıyla reclaim edilip root'a giden bir dangling reference.
+prerequisites: [slab-grooming]
+see_also: [nf-tables-limited-uaf]
+sources:
+  - title: "NVD — CVE-2022-32250"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2022-32250
+  - title: "torvalds/linux commit 520778042ccc — disallow non-stateful expression in sets earlier"
+    url: https://github.com/torvalds/linux/commit/520778042ccca019f3ffa136dd0ca565c486cedd
+  - title: "Theori — Linux kernel exploit CVE-2022-32250 with mqueue"
+    url: https://theori.io/blog/linux-kernel-exploit-cve-2022-32250-with-mqueue
+status: verified

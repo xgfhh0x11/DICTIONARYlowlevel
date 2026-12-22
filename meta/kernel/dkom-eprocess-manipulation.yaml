@@ -1,0 +1,10 @@
+title: DKOM EPROCESS manipulation (ActiveProcessLinks)
+slug: dkom-eprocess-manipulation
+category: kernel
+platform: windows
+summary: Bir _EPROCESS'i komşularının Flink/Blink'ini yeniden yazarak ActiveProcessLinks doubly-linked list'inden unlink et; thread çalışmaya ve schedule edilmeye devam ederken process'i list'i dolaşan her enumerator'dan gizle.
+prerequisites: [arbitrary-overwrite-primitive-intro]
+see_also: [access-token-theft-via-arbitrary-kernel-r-w, eprocess-info-disclosure, eprocess-token-stealing]
+sources:
+  - {title: "ired.team Manipulating ActiveProcessLinks to Unlink Processes in Userland", url: "https://www.ired.team/miscellaneous-reversing-forensics/windows-kernel-internals/manipulating-activeprocesslinks-to-unlink-processes-in-userland"}
+status: verified

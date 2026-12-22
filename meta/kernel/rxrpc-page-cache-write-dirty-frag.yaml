@@ -1,0 +1,14 @@
+title: rxrpc page-cache write Dirty Frag (CVE-2026-43500)
+slug: rxrpc-page-cache-write-dirty-frag
+category: kernel
+platform: linux
+summary: rxrpc'nin DATA/RESPONSE handler'ları, externally-owned paged fragment taşıyan non-cloned bir skb'yi yalnızca cloned olduğunda un-share ediyor; bu yüzden in-place AEAD decrypt, splice() ile pin'lenmiş read-only page-cache page'ler üzerine yazıyor — dosyaları düzenleyip root veren Dirty-Pipe sınıfı bir page-cache write.
+prerequisites: [dirty-pipe-page-cache-write]
+see_also: [dirty-pipe-pipe-page-cache-write, af-alg-page-cache-write-copy-fail, page-uaf, filesystem-object-data-only-attack, xfrm-esp-in-tcp-skbfl-shared-frag-privesc, page-cache-write-dirty-frag]
+sources:
+  - {title: "CVE-2026-43500 — NVD", url: "https://nvd.nist.gov/vuln/detail/CVE-2026-43500"}
+  - {title: "rxrpc: Also unshare DATA/RESPONSE packets when paged frags are present", url: "https://github.com/torvalds/linux/commit/3711382a77342a9a1c3d2e7330dcfc7ea927f568"}
+  - {title: "V4bel/dirtyfrag — PoC and write-up", url: "https://github.com/V4bel/dirtyfrag"}
+  - {title: "The Dirty Pipe Vulnerability — Max Kellermann (CVE-2022-0847)", url: "https://dirtypipe.cm4all.com/"}
+  - {title: "Dirty Frag (CVE-2026-43284 and CVE-2026-43500) — Sysdig", url: "https://www.sysdig.com/blog/dirty-frag-cve-2026-43284-and-cve-2026-43500-detecting-unpatched-local-privilege-escalation-via-linux-kernel-esp-and-rxrpc"}
+status: verified

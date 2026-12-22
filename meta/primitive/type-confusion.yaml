@@ -1,0 +1,14 @@
+title: Type confusion
+slug: type-confusion
+category: primitive
+summary: Bir tip olarak allocate edilen bir kaynağa daha sonra uyumsuz bir tip üzerinden erişilir, böylece field/vtable/pointer erişimleri yanlış offset'lere iner ve out-of-bounds read/write ya da hijack edilmiş bir code pointer verir.
+prerequisites: []
+see_also: [vtable-hijacking, fake-vtable, use-after-free, arbitrary-write-primitive]
+sources:
+  - title: "CWE-843: Access of Resource Using Incompatible Type ('Type Confusion')"
+    url: https://cwe.mitre.org/data/definitions/843.html
+  - title: "0-days In-the-Wild: CVE-2020-16009 Chrome TurboFan Type Confusion after Map Deprecation"
+    url: https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-16009.html
+  - title: "0-days In-the-Wild: CVE-2021-30551 Chrome Type Confusion in V8"
+    url: https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2021/CVE-2021-30551.html
+status: verified

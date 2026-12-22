@@ -1,0 +1,15 @@
+title: Xen #DB movss-shadow syscall privesc (CVE-2018-8897)
+slug: xen-db-movss-shadow-syscall-privesc
+category: hypervisor
+summary: "Bir PV syscall privilege geçişinden sonra gelen gecikmeli bir #DB debug exception'ı, bir PV guest'in hypervisor privilege'ına yükselmesine izin verir."
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-iret-in-multicall-pv-mode-confusion
+  - xen-sysenter-double-gp-injection
+  - xen-failsafe-callback-stack-overlap
+  - xen-amd-dbext-debug-mask-gdt-breakpoint
+sources:
+  - title: Xen Security Advisory XSA-260
+    url: https://xenbits.xen.org/xsa/advisory-260.html
+status: verified

@@ -1,0 +1,20 @@
+title: Spectre-BTB same-address-space out-of-place
+slug: spectre-btb-same-address-space-out-of-place
+category: sidechannel
+summary: >-
+  Spectre-BTB (branch target injection / Variant 2)'nin, vulnerable branch'in
+  kendisi yerine farklı (aliasing) bir virtual address'teki congruent bir branch
+  çalıştırılarak victim'in kendi address space'i içinde mistrain edildiği hali.
+prerequisites:
+  - spectre
+  - spectre-btb
+see_also:
+  - spectre-btb
+  - spectre-btb-same-address-space-in-place
+  - spectre-btb-cross-address-space-out-of-place
+sources:
+  - title: "A Systematic Evaluation of Transient Execution Attacks and Defenses (USENIX Security 2019)"
+    url: https://www.usenix.org/conference/usenixsecurity19/presentation/canella
+  - title: "Canella et al. (arXiv:1811.05441)"
+    url: https://arxiv.org/abs/1811.05441
+status: verified

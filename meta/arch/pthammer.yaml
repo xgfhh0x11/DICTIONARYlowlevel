@@ -1,0 +1,14 @@
+title: PThammer
+slug: pthammer
+category: arch
+summary: Attacker'ın doğrudan access edemediği kernel page-table entry'lerini hammer'layan bir confused-deputy Rowhammer; bunu, page-table walk sırasında implicit DRAM access'leri zorlayarak başarır.
+prerequisites: [memory-templating, page-table-spraying-for-rowhammer]
+see_also: [nethammer, one-location-hammering, phys-feng-shui, rowhammer, softtrr, telehammer]
+sources:
+  - title: "PThammer: Cross-User-Kernel-Boundary Rowhammer through Implicit Accesses (arXiv:2007.08707)"
+    url: https://arxiv.org/abs/2007.08707
+  - title: "PThammer (MICRO 2020: 28-41) — DBLP record confirming venue"
+    url: https://dblp.org/rec/conf/micro/0001CLN0Y20.html
+  - title: "SoftTRR: Protect Page Tables Against RowHammer Attacks (USENIX ATC 2022)"
+    url: https://www.usenix.org/system/files/atc22-zhang-zhi.pdf
+status: verified

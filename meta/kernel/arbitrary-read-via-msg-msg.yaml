@@ -1,0 +1,17 @@
+title: Arbitrary read via msg_msg
+slug: arbitrary-read-via-msg-msg
+category: kernel
+platform: linux
+summary: Bir System V struct msg_msg'in m_ts size field'ını corrupt et; böylece msgrcv(..., MSG_COPY) orijinal allocation'ın ötesine kopyalar ve relative bir out-of-bounds kernel read elde edersin.
+prerequisites: []
+see_also:
+  - msg-msg-arbitrary-read-write-object
+  - msg-msgseg-spray
+  - kmalloc-cache-feng-shui
+  - slab-grooming
+sources:
+  - title: "corCTF 2021 Fire of Salvation: msg_msg arbitrary read/write (Will's Root)"
+    url: https://www.willsroot.io/2021/08/corctf-2021-fire-of-salvation-writeup.html
+  - title: "corCTF 2021 Wall Of Perdition: msg_msg arbitrary read/write (syst3mfailure)"
+    url: https://syst3mfailure.io/wall-of-perdition/
+status: verified

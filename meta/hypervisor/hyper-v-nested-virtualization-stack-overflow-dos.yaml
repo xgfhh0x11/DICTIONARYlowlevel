@@ -1,0 +1,20 @@
+title: "Hyper-V nested virtualization VP Assist Page null-dereference DoS (historical alias: 'stack overflow' — actual root cause is a null-dereference)"
+slug: hyper-v-nested-virtualization-stack-overflow-dos
+category: hypervisor
+summary: "CVE-2020-0890: Hyper-V'nin nested-virtualization path'inde guest tarafından tetiklenebilen bir host DoS — doğrulanmamış bir VP Assist Page artı vmlaunch, hvix64.exe'yi fault'a sokar ve host'u bugcheck eder (HYPERVISOR_ERROR); Eylül 2020'de patch'lendi."
+prerequisites:
+  - nested-virtualization
+  - enlightened-vmcs-for-nested-hyper-v
+see_also:
+  - hyper-v-enlightenments
+  - nested-virtualization
+  - vp-index-enlightenment
+  - hyper-v-guest-to-host-dos
+sources:
+  - title: "Hyper-V Internals — Windows Hyper-V DoS in nested virtualization component (CVE-2020-0890)"
+    url: "https://hvinternals.blogspot.com/2020/09/hyper-v-nested-virtualization-dos.html"
+  - title: "gerhart01/hyperv_local_dos_poc — CVE-2020-0890 PoC"
+    url: "https://github.com/gerhart01/hyperv_local_dos_poc"
+  - title: "NVD — CVE-2020-0890"
+    url: "https://nvd.nist.gov/vuln/detail/CVE-2020-0890"
+status: verified

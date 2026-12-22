@@ -1,0 +1,24 @@
+title: Intel CET Shadow Stack Bypass via Counterfeit Objects
+slug: intel-cet-shadow-stack-bypass-via-counterfeit-objects
+category: mitigation
+summary: >-
+  Counterfeit Object-Oriented Programming (COOP): mevcut tüm C++ virtual
+  fonksiyonlarını meşru vtable call site'ları üzerinden chain'le; böylece hiçbir
+  return address bozulmaz ve CET shadow stack tamamen atlatılır.
+prerequisites:
+  - intel-cet-shadow-stack
+see_also:
+  - intel-cet-indirect-branch-tracking
+  - coop-for-intel-cet-bypass
+  - block-oriented-programming
+  - fineibt
+  - clang-cfi
+  - counterfeit-object-oriented-programming
+sources:
+  - title: "Counterfeit Object-oriented Programming (IEEE S&P 2015)"
+    url: https://www.ieee-security.org/TC/SP2015/papers-archived/6949a745.pdf
+  - title: "dangokyo: Counterfeit Object-oriented Programming (COOP)"
+    url: https://dangokyo.wordpress.com/2018/06/28/counterfeit-object-oriented-programming/
+  - title: "Bypassing Intel CET with Counterfeit Objects (OffSec / Matteo Malvica)"
+    url: https://www.offsec.com/blog/bypassing-intel-cet-with-counterfeit-objects/
+status: verified

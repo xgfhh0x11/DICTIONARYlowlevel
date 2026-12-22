@@ -1,0 +1,17 @@
+title: SGAxe
+slug: sgaxe
+category: sidechannel
+summary: "SGAxe, CacheOut/L1D Eviction Sampling'i (CVE-2020-0549) genişleterek Intel'in üretim Quoting Enclave'inden SGX sealing ve attestation key'lerini çıkarır; geçerli attestation quote'ları forge eder ve remote attestation'ı alt eder."
+prerequisites:
+  - cacheout
+see_also:
+  - foreshadow-ng
+  - controlled-channel-attack
+sources:
+  - title: "SGAxe: How SGX Fails in Practice"
+    url: https://sgaxe.com/files/SGAxe.pdf
+  - title: "SGAxe project page"
+    url: https://sgaxe.com/
+  - title: "CacheOut: Leaking Data on Intel CPUs via Cache Evictions"
+    url: https://cacheoutattack.com/
+status: verified

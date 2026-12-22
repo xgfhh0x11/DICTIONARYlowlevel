@@ -1,0 +1,10 @@
+title: BranchScope (directional predictor attack)
+slug: branchscope
+category: sidechannel
+summary: Bir victim conditional branch'in taken/not-taken yönünü, paylaşılan directional predictor (PHT) içinde onunla collide ederek ve misprediction'ları timing'leyerek infer et.
+prerequisites: []
+see_also: [btb-covert-channel, pattern-history-table-collision, branch-history-injection, jump-over-aslr]
+sources:
+  - title: "BranchScope: A New Side-Channel Attack on Directional Branch Predictor (ASPLOS 2018)"
+    url: https://www.cs.ucr.edu/~nael/pubs/asplos18.pdf
+status: verified

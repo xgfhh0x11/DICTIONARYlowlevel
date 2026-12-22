@@ -1,0 +1,21 @@
+title: Foreshadow-NG (L1 Terminal Fault)
+slug: foreshadow-ng
+category: sidechannel
+summary: >-
+  Foreshadow'un L1TF leak'ini SGX'in ötesinde OS/SMM'e ve VM boundary'leri
+  boyunca genelleştir: bir non-present page-fault, raw PTE physical bit'leri
+  tarafından adreslenen L1D cache içeriğini transiently forward eder ve L1'de
+  resident olan herhangi bir data'yı leak eder.
+prerequisites:
+  - flush-reload
+see_also:
+  - foreshadow-l1-terminal-fault
+  - cacheout
+  - aepic-leak
+  - meltdown-p
+sources:
+  - title: "Foreshadow / Foreshadow-NG official site"
+    url: https://foreshadowattack.eu/
+  - title: "Intel L1 Terminal Fault analysis"
+    url: https://www.intel.com/content/www/us/en/architecture-and-technology/l1tf.html
+status: verified

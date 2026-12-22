@@ -1,0 +1,15 @@
+title: Xen IOMMU coalesced TLB flush use-after-free (CVE-2020-27671)
+slug: xen-iommu-coalesced-tlb-flush-use-after-free
+category: hypervisor
+summary: Page removal'ları için IOMMU TLB flush'larını coalesce etmek, deferred flush'tan önce son reference'ı düşürür ve in-flight DMA'nın freed bir page'i read/write etmesine olanak tanır.
+prerequisites:
+  - use-after-free
+see_also:
+  - xen-unsafe-amd-iommu-pagetable-updates
+  - xen-x86-iommu-timeout-mishandling
+  - xen-grant-transfer-iommu-stale-mapping
+  - iommu-bypass-via-device-hotplug
+sources:
+  - title: Xen Security Advisory XSA-346
+    url: https://xenbits.xen.org/xsa/advisory-346.html
+status: verified

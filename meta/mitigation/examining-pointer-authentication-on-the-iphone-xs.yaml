@@ -1,0 +1,12 @@
+title: Examining Pointer Authentication on the iPhone XS (kernel PAC bypasses / brute-force)
+slug: examining-pointer-authentication-on-the-iphone-xs
+category: mitigation
+summary: Brandon Azad'ın Apple A12 PAC implementasyonuna dair Project Zero analizi; arbitrary bir kernel R/W primitive'inin A-key PAC signature'larını nasıl forge edebileceğini (ve naive PAC'ın neden brute-force edilebilir olduğunu) gösterir.
+prerequisites: [arm-pointer-authentication]
+see_also: [pac-signing-gadget-bypass, ctrr, arm-pointer-authentication, pac-signing-oracle-reuse, pacman]
+sources:
+  - title: Examining Pointer Authentication on the iPhone XS (Project Zero)
+    url: https://googleprojectzero.blogspot.com/2019/02/examining-pointer-authentication-on.html
+  - title: iOS Kernel PAC, One Year Later (Brandon Azad, Black Hat USA 2020)
+    url: https://bazad.github.io/presentations/BlackHat-USA-2020-iOS_Kernel_PAC_One_Year_Later.pdf
+status: verified

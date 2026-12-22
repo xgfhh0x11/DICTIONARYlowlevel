@@ -1,0 +1,19 @@
+title: Flush+Reload
+slug: flush-reload
+category: sidechannel
+summary: >-
+  Bir shared cache line'ın reload süresini ölç ve victim'ın ona dokunup
+  dokunmadığını öğren — high-resolution, low-noise bir last-level-cache side
+  channel.
+prerequisites: []
+see_also:
+  - kpti
+  - evict-reload
+  - flush-flush
+  - prime-probe
+sources:
+  - title: "FLUSH+RELOAD: A High Resolution, Low Noise, L3 Cache Side-Channel Attack (USENIX Security 2014)"
+    url: https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/yarom
+  - title: "Flush+Reload full paper (IACR ePrint 2013/448)"
+    url: https://eprint.iacr.org/2013/448
+status: verified

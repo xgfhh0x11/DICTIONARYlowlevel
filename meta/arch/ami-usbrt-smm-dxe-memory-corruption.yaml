@@ -1,0 +1,16 @@
+title: "Insyde InsydeH2O SMM/DXE memory corruption (CVE-2020-27339, AMI UsbRt-class defect)"
+slug: ami-usbrt-smm-dxe-memory-corruption
+category: arch
+summary: Birleşik bir DXE/SMM driver'ı SMM communication buffer'ını (CommBuffer / CommBufferSize) validate etmeyi atlar; bu da privileged bir OS caller'ının ring-0 -> SMM (ring -2) sınırını aşarak firmware veya OS memory'sini corrupt etmesine izin verir.
+prerequisites: []
+see_also:
+  - smm-callout
+  - commbuffer-smm-pointer-not-in-smram
+sources:
+  - title: "CVE-2020-27339 (NVD)"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-27339
+  - title: "Insyde advisory SA-2021001"
+    url: https://www.insyde.com/security-pledge/SA-2021001
+  - title: "Repeatable Failures: AMI UsbRt (Binarly)"
+    url: https://www.binarly.io/blog/ami-usbrt-repeatable-failures-a-6-year-old-attack-vector-still-affecting-millions-of-enterprise-devices
+status: verified

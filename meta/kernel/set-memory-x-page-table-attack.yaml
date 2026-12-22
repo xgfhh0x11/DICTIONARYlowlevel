@@ -1,0 +1,13 @@
+title: set_memory_x page table attack
+slug: set-memory-x-page-table-attack
+category: kernel
+platform: linux
+summary: set_memory_x()'i kötüye kullan (ya da NX bit'ini temizlemek için page-table entry'lerini doğrudan corrupt et); böylece writable bir kernel page'i executable hale gelir ve enjekte edilen shellcode kernel mode'da çalışır.
+prerequisites: [page-table-manipulation-attack]
+see_also: [dirty-pagetable-page-table-data-only-attack, bpf-jit-spray, ret2usr, page-table-entry-overwrite-for-smep-nx-bypass]
+sources:
+  - title: "Linux source: arch/x86/include/asm/set_memory.h"
+    url: https://raw.githubusercontent.com/torvalds/linux/master/arch/x86/include/asm/set_memory.h
+  - title: "Linux source: include/linux/set_memory.h"
+    url: https://raw.githubusercontent.com/torvalds/linux/master/include/linux/set_memory.h
+status: verified

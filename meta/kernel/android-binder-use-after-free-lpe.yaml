@@ -1,0 +1,13 @@
+title: "Android Binder use-after-free LPE (CVE-2023-20938)"
+slug: android-binder-use-after-free-lpe
+category: kernel
+platform: linux
+summary: "Unaligned bir offsets_size, binder'ın object processing'i atlamasına ama yine de failure cleanup'ını çalıştırmasına yol açar; bir binder_node ref'i double-decrement edilir ve bir transaction buffer hâlâ ona pointer tutarken node free edilir."
+prerequisites: [refcount-imbalance-uaf, use-after-free, cross-cache-attack]
+see_also: [page-level-cross-cache-attack, slab-grooming, commit-creds, refcount-overflow-use-after-free]
+sources:
+  - title: "Attacking Android Binder: Analysis and Exploitation of CVE-2023-20938 (Android Offensive Security)"
+    url: https://androidoffsec.withgoogle.com/posts/attacking-android-binder-analysis-and-exploitation-of-cve-2023-20938/
+  - title: "CVE-2023-20938 (cvedetails)"
+    url: https://www.cvedetails.com/cve/CVE-2023-20938/
+status: verified

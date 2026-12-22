@@ -1,0 +1,17 @@
+title: Kernel base leak via ops pointer
+slug: kernel-base-leak-via-ops-pointer
+category: kernel
+platform: linux
+summary: Freed bir slab chunk'ını kernel function pointer'larıyla dolu bir nesneyle (örn. seq_operations) reclaim et, bu pointer'lardan birini geri oku ve compile-time offset'ini çıkararak KASLR base'ini kurtar.
+prerequisites: [kmalloc-cache-feng-shui, slab-grooming]
+see_also: [seq-operations-function-pointer-overwrite-leak, kernel-function-pointer-overwrite, kaslr-bruteforce, kptr-restrict-pk-pointer-leak-bypass, cross-cache-attack, dmesg-kernel-log-buffer-pointer-leak, proc-kallsyms-symbol-address-leak]
+sources:
+  - title: "The seq_file Interface — Linux kernel documentation"
+    url: https://www.kernel.org/doc/html/v5.8/filesystems/seq_file.html
+  - title: "CVE-2022-0185 — seq_operations ile KASLR base leak (Will's Root)"
+    url: https://www.willsroot.io/2022/01/cve-2022-0185.html
+  - title: "CVE-2026-23111: nf_tables catchall UAF privesc (TheCyberSec Guru) — leak tekniği bu CVE'nin exploit chain'inde kullanılabilir"
+    url: https://thecybersecguru.com/news/cve-2026-23111-linux-kernel-nftables-privilege-escalation/
+  - title: "CVE-2026-23111 Detail — NVD (nf_tables inverted activity check UAF)"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2026-23111
+status: verified

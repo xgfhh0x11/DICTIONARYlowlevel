@@ -1,0 +1,14 @@
+title: musl mallocng Meta Unlink Attack
+slug: musl-mallocng-meta-unlink-attack
+category: primitive
+summary: Bir write primitive elde etmek için attacker-controlled prev/next'e sahip forge edilmiş bir struct meta üzerinde dequeue()'yu sür — mallocng'nin safe-unlink kontrolü yoktur.
+prerequisites: [musl-mallocng-fake-meta-construction, unsafe-unlink]
+see_also: [musl-mallocng-cycling-offset, musl-mallocng-fake-group-construction, musl-mallocng-exploitation, arbitrary-write-primitive, glibc-safe-linking]
+sources:
+  - title: "musl mallocng source — meta.h (dequeue / queue)"
+    url: https://git.musl-libc.org/cgit/musl/tree/src/malloc/mallocng/meta.h
+  - title: "DEF CON Quals 2021 mooosl write-up (cscosu)"
+    url: https://github.com/cscosu/ctf-writeups/tree/master/2021/def_con_quals/mooosl
+  - title: "Pumping Iron on the Musl Heap — CVE-2022-24834 (NCC Group / Fox-IT)"
+    url: https://www.nccgroup.com/research-blog/pumping-iron-on-the-musl-heap-real-world-cve-2022-24834-exploitation-on-an-alpine-mallocng-heap/
+status: verified

@@ -1,0 +1,10 @@
+title: 'TruSpy: Cache Side-Channel Leakage from the Secure World on ARM'
+slug: truspy-cache-side-channel-leakage-from-the-secure-world-on
+category: sidechannel
+summary: ARM TrustZone'a karşı ilk timing-based cache side channel — normal-world bir attacker, herhangi bir shared memory olmadan secure-world secret'larını (bir AES key) çıkarmak için shared cache üzerinde Prime+Probe kullanır.
+prerequisites: [prime-probe]
+see_also: [downgrade-attack-on-trustzone, flush-reload, controlled-channel-attack, cache-template-attack, trusense-information-leakage-from-trustzone]
+sources:
+  - {title: "TruSpy (IACR ePrint 2016/980)", url: "https://eprint.iacr.org/2016/980.pdf"}
+  - {title: "dblp record", url: "https://dblp.org/rec/journals/iacr/ZhangSSLH16.html"}
+status: verified

@@ -1,0 +1,12 @@
+title: tcmalloc Insert to FreeList[X]
+slug: tcmalloc-insert-to-freelist-x
+category: primitive
+summary: Klasik 4-to-N byte overflow primitive'ini tcmalloc'ta diriltmek — freed bir object'in ilk word'üne yapılan minik bir overflow bir size-class free list head'ini yeniden yönlendirir, böylece o class'ın sonraki allocation'ı attacker'ın etkilediği bir region döndürür ve ~4-byte'lık bir bozulmayı kontrollü bir N-byte write'a yükseltir.
+prerequisites: [heap-buffer-overflow, controlled-size-allocation]
+see_also: [tcmalloc-exploitation, tcmalloc-arbitrary-address-return, tcmalloc-insert-to-lookaside, tcache-poisoning, arbitrary-write-primitive]
+sources:
+  - title: "Exploit Necromancy in TCMalloc — Reviving the 4-to-N Byte Overflow Primitive with Insert to FreeList[X] — Sean Heelan (2011)"
+    url: https://sean.heelan.io/2011/04/14/exploit-necromancy-in-tcmalloc-reviving-the-4-to-n-byte-overflow-primitive-with-insert-to-freelistx/
+  - title: "Utilize TCMalloc's Necromancy to Bring Back the 4-to-N Byte Overflow Primitive with Insert to FreeList — Jose Jardin (2025)"
+    url: https://josejardin.medium.com/utilize-tcmallocs-necromancy-to-bring-back-the-4-to-n-byte-overflow-primitive-with-insert-to-9c1a1527c138
+status: verified

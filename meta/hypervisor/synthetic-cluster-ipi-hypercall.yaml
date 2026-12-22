@@ -1,0 +1,15 @@
+title: Synthetic cluster IPI hypercall (HvCallSendSyntheticClusterIpi)
+slug: synthetic-cluster-ipi-hypercall
+category: hypervisor
+summary: Bir vector'ü bir vCPU kümesine (tek çağrıda >64) teslim eden ve her biri bir VM-exit'e neden olacak birçok APIC write'ının yerini alan bir Hyper-V paravirtualized IPI hypercall'ı.
+prerequisites:
+  - hyper-v-enlightenments
+see_also:
+  - hyper-v-enlightenments
+  - hypercall-fuzzing
+  - vm-exit-injection-fuzzing
+  - vp-index-enlightenment
+sources:
+  - title: "QEMU — Hyper-V Enlightenments (hv-ipi / HvCallSendSyntheticClusterIpi)"
+    url: https://qemu.readthedocs.io/en/v9.1.3/system/i386/hyperv.html
+status: verified

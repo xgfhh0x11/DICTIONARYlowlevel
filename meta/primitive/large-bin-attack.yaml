@@ -1,0 +1,24 @@
+title: large bin attack
+slug: large-bin-attack
+category: primitive
+summary: >-
+  Bir large bin chunk'ının bk_nextsize pointer'ını corrupt et ki glibc'nin
+  _int_malloc large-bin insertion path'i kontrollü bir chunk adresini
+  attacker-chosen bir konuma yazsın; bu da tek bir arbitrary write verir.
+prerequisites: []
+see_also:
+  - unsorted-bin-attack
+  - house-of-storm
+  - house-of-fun
+  - house-of-husk
+  - arbitrary-write-primitive
+sources:
+  - title: shellphish/how2heap — glibc_2.35/large_bin_attack.c
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.35/large_bin_attack.c
+  - title: shellphish/how2heap — glibc_2.35/large_bin_attack.c (raw PoC, includes _int_malloc source quote)
+    url: https://raw.githubusercontent.com/shellphish/how2heap/master/glibc_2.35/large_bin_attack.c
+  - title: Large Bin Attack — Axura
+    url: https://4xura.com/binex/heap/large-bin-attack/
+  - title: Overview of GLIBC heap exploitation techniques — 0x434b
+    url: https://0x434b.dev/overview-of-glibc-heap-exploitation-techniques/
+status: verified

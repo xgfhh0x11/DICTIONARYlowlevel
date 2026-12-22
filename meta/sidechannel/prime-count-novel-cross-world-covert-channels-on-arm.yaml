@@ -1,0 +1,18 @@
+title: "Prime+Count: Novel Cross-world Covert Channels on ARM TrustZone"
+slug: prime-count-novel-cross-world-covert-channels-on-arm
+category: sidechannel
+summary: "Bir TrustZone secure-world trojan'ının world-paylaşımlı cache'te işgal edilen line'ların sayısını modüle ederek bir normal-world process'ine sinyal verdiği, naif Prime+Probe'u yenen gürültüye direnen bir cross-world covert channel."
+prerequisites:
+  - prime-probe
+see_also:
+  - flush-reload
+  - controlled-channel-attack
+  - cache-occupancy-channel
+  - trusense-information-leakage-from-trustzone
+  - truspy-cache-side-channel-leakage-from-the-secure-world-on
+sources:
+  - title: "Prime+Count (ACSAC 2018) — PDF"
+    url: https://zzm7000.github.io/publication/prime+count-acsac18.pdf
+  - title: "ACM DL — Prime+Count: Novel Cross-world Covert Channels on ARM TrustZone"
+    url: https://dl.acm.org/doi/10.1145/3274694.3274704
+status: verified

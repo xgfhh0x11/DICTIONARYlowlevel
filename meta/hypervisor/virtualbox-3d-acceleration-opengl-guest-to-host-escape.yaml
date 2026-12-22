@@ -1,0 +1,17 @@
+title: VirtualBox 3D acceleration OpenGL (HGCM Chromium) guest-to-host escape
+slug: virtualbox-3d-acceleration-opengl-guest-to-host-escape
+category: hypervisor
+summary: HGCM üzerinden 3D-accel OpenGL/Chromium servisi yoluyla bir VirtualBox guest-to-host escape; unchecked command unpacking bir OOB read infoleak artı bir write-what-where verir.
+prerequisites:
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+see_also:
+  - virtualbox-hgcm-pwn2own-2023-guest-to-host-escape
+  - virtualbox-vbva-hgsmi-double-fetch-escape
+  - vmware-svga-3d-guest-to-host
+  - virtualbox-vmsvga3d-integer-overflow-vm-escape
+sources:
+  - title: "phoenhex — Better slow than sorry: VirtualBox 3D acceleration considered harmful"
+    url: https://phoenhex.re/2018-07-27/better-slow-than-sorry
+  - title: "Zero Day Initiative — VirtualBox 3D Acceleration: An accelerated attack surface"
+    url: https://www.thezdi.com/blog/2018/8/28/virtualbox-3d-acceleration-an-accelerated-attack-surface
+status: verified

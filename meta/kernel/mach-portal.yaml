@@ -1,0 +1,24 @@
+title: mach_portal (CVE-2016-7644)
+slug: mach-portal
+category: kernel
+platform: xnu
+summary: >-
+  Ian Beer'in iOS 10 chain'i: bir Mach port'unda (set_dp_control_port) bir
+  missing-lock use-after-free, port-name ve notification bug'larıyla birleşip
+  kernel task port'unu (tfp0) ele geçirir.
+prerequisites:
+  - use-after-free
+  - mach-port-use-after-free
+see_also:
+  - mach-port-oriented-programming
+  - voucher-swap
+  - kernel-task-port
+  - kernel-address-space-layout-randomization
+sources:
+  - title: "A survey of recent iOS kernel exploits (Project Zero)"
+    url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+  - title: "mach_portal source / writeup (Project Zero issue 965)"
+    url: https://github.com/Jailbreaks/mach_portal
+  - title: "mach_portal set_dp_control_port UAF exploit — Ian Beer, Project Zero (Exploit-DB 40931; chains CVE-2016-7644/-7637/-7661)"
+    url: https://www.exploit-db.com/exploits/40931
+status: verified

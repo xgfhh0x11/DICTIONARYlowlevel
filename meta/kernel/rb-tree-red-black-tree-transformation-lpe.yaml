@@ -1,0 +1,12 @@
+title: RB-tree red-black tree transformation LPE (CVE-2025-38001)
+slug: rb-tree-red-black-tree-transformation-lpe
+category: kernel
+platform: linux
+summary: Reentrant bir HFSC enqueue, aynı class'ı scheduler'ın red-black eligible tree'sine iki kez ekler, böylece sonraki bir rotation/erase bir page pointer'ını bir victim node'a kopyalar — double-insertion'ı bir page use-after-free ve root'a çevirir.
+prerequisites: [net-sched-sch-hfsc-uaf, page-uaf]
+see_also: [net-sched-cls-tcindex-uaf, cross-cache-attack, kalloc-zone-grooming, commit-creds, page-spray]
+sources:
+  - {title: "CVE-2025-38001 — NVD", url: "https://nvd.nist.gov/vuln/detail/CVE-2025-38001"}
+  - {title: "rbtree family drama: CVE-2025-38001 writeup (syst3mfailure.io)", url: "https://syst3mfailure.io/rbtree-family-drama/"}
+  - {title: "net_sched: hfsc: Address reentrant enqueue adding class to eltree twice", url: "https://github.com/torvalds/linux/commit/2f2190ce4ca972051cac6a8d7937448f8cb9673c"}
+status: verified

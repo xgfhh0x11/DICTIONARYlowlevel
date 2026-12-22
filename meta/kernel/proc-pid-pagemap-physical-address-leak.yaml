@@ -1,0 +1,15 @@
+title: /proc/PID/pagemap physical address leak
+slug: proc-pid-pagemap-physical-address-leak
+category: kernel
+platform: linux
+summary: /proc/PID/pagemap içindeki page başına 64-bit girişler üzerinden bir virtual address'i physical frame number'ına çevir, userspace'e bir virtual-to-physical oracle ver.
+prerequisites: []
+see_also:
+  - proc-slabinfo-allocator-state-oracle
+  - memory-templating
+  - page-table-spraying-for-rowhammer
+  - rowhammer
+sources:
+  - title: "Examining Process Page Tables — pagemap.rst (kernel.org v4.19)"
+    url: https://www.kernel.org/doc/html/v4.19/_sources/admin-guide/mm/pagemap.rst.txt
+status: verified

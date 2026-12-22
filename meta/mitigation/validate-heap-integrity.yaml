@@ -1,12 +1,17 @@
 title: Validate heap integrity
 slug: validate-heap-integrity
 category: mitigation
-summary: Heap metadata corruption tespit edildiğinde bir process'i terminate eden, saldırganlara groom
-  edecek stabil bir heap vermeyen bir Windows exploit-protection mitigation'ı.
-prerequisites: []
+summary: Heap metadata corruption tespit edildiğinde bir process'i terminate eden, saldırganlara groom edecek stabil bir heap vermeyen bir Windows exploit-protection mitigation'ı.
+prerequisites:
+  - nt-heap
 see_also:
-- guard-pages
+  - nt-heap
+  - segment-heap
+  - heap-entry-unlink
+  - nt-heap-unlink
+  - windows-heap-safe-unlinking-bypass
+  - guard-pages
+  - heap-grooming-feng-shui
 sources:
-- title: Exploit protection reference — Validate heap integrity (Microsoft Learn)
-  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+  - {title: "Exploit protection reference — Validate heap integrity (Microsoft Learn)", url: "https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference"}
 status: verified

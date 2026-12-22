@@ -1,0 +1,15 @@
+title: Xen evtchn_reset FIFO unbounded preemption (CVE-2020-25601)
+slug: xen-evtchn-reset-fifo-unbounded-preemption
+category: hypervisor
+summary: FIFO event-channel teardown'u preemption noktalarından yoksundur ve bir guest'in bir CPU'yu neredeyse sınırsız bir süre tekeline almasına olanak tanır (sistem geneli DoS).
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-2-level-event-channel-32-bit-limit-corruption
+  - xen-grant-table-excessive-iteration-dos
+  - xen-pv-unbounded-pagetable-iteration-dos
+  - xen-xsa-107-fifo-event-channel-control-block-mishandling-dos
+sources:
+  - title: Xen Security Advisory XSA-344
+    url: https://xenbits.xen.org/xsa/advisory-344.html
+status: verified

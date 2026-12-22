@@ -1,0 +1,22 @@
+title: Integer overflow to buffer overflow
+slug: integer-overflow-to-buffer-overflow
+category: primitive
+summary: >-
+  Bir size hesaplamasındaki aritmetik bir overflow, amaçlanandan-daha-küçük bir
+  allocation'a yol açar; böylece tam istenen size'ı varsayan sonraki write'lar
+  buffer'ın sonunu aşar.
+prerequisites:
+  - integer-overflow-wraparound
+see_also:
+  - heap-buffer-overflow
+  - controlled-size-allocation
+  - integer-overflow-wraparound
+  - out-of-bounds-write
+sources:
+  - title: "CWE-680: Integer Overflow to Buffer Overflow"
+    url: https://cwe.mitre.org/data/definitions/680.html
+  - title: "CWE-190: Integer Overflow or Wraparound"
+    url: https://cwe.mitre.org/data/definitions/190.html
+  - title: "CERT C INT30-C: Ensure that unsigned integer operations do not wrap"
+    url: https://cmu-sei.github.io/secure-coding-standards/sei-cert-c-coding-standard/rules/integers-int/int30-c
+status: verified

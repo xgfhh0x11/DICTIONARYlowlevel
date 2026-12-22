@@ -1,0 +1,13 @@
+title: Prime+Retouch
+slug: prime-retouch
+category: sidechannel
+summary: >-
+  Veri yerine replacement-policy metadata'sını (Tree-PLRU) okuyarak victim cache
+  erişimlerini sızdır — böylece victim'in line'ları hiç evict edilmez, eviction
+  tabanlı ve locking/prefetch savunmaları alt edilir.
+prerequisites: [prime-probe, set-associative-cache-eviction]
+see_also: [prime-scope, prime-probe, prime-prune-probe, flush-reload, reload-refresh]
+sources:
+  - title: "Prime+Retouch: When Cache is Locked and Leaked (Lee, Sang, Kim — arXiv:2402.15425, 2024)"
+    url: https://arxiv.org/abs/2402.15425
+status: verified

@@ -1,0 +1,12 @@
+title: Hyper-V status-code-handling guest-to-host RCE (CVE-2024-49117)
+slug: hyper-v-status-code-handling-guest-to-host-rce
+category: hypervisor
+summary: Low-privileged bir guest, Hyper-V'nin bir status code'u yayarken (CWE-393) yanlış ele aldığı crafted request'ler verir ve bir tenant'ın VM boundary'sini aşmasına ve host root partition üzerinde kod çalıştırmasına izin verir.
+prerequisites: [hyper-v-enlightenments]
+see_also: [hyper-v-guest-to-host-rce, hyper-v-use-after-free-guest-to-host-rce, hyper-v-input-validation-guest-to-host-rce]
+sources:
+  - {title: "CVE-2024-49117 — Microsoft Security Update Guide (MSRC)", url: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49117"}
+  - {title: "The December 2024 Security Update Review — Zero Day Initiative", url: "https://www.zerodayinitiative.com/blog/2024/12/10/the-december-2024-security-update-review"}
+  - {title: "CVE-2024-49117 — Rapid7 Vulnerability Database", url: "https://www.rapid7.com/db/vulnerabilities/microsoft-windows-cve-2024-49117/"}
+  - {title: "CVE-2024-49117 Detail — NVD", url: "https://nvd.nist.gov/vuln/detail/CVE-2024-49117"}
+status: verified

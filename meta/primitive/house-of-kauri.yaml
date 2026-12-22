@@ -1,0 +1,12 @@
+title: House of Kauri
+slug: house-of-kauri
+category: primitive
+summary: Freed bir chunk bir bin'de otururken size'ını değiştirerek tcache double-free check'ini şaşırt; böylece duplicate-detection scan'i yanlış size index'ine karşı çalışır.
+prerequisites: [double-free, heap-buffer-overflow]
+see_also: [tcache-poisoning, tcache-dup, tcache-key-bypass, house-of-io, double-free]
+sources:
+  - title: House of Kauri — awarau
+    url: https://awaraucom.wordpress.com/2020/06/20/house-of-kauri/
+  - title: houseofkauri.c — Ruia-ruia/Exploits
+    url: https://github.com/Ruia-ruia/Exploits/blob/master/houseofkauri.c
+status: verified

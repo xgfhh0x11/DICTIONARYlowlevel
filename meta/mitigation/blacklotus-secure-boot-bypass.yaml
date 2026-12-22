@@ -1,0 +1,18 @@
+title: BlackLotus Secure Boot bypass (CVE-2022-21894 + CVE-2023-24932)
+slug: blacklotus-secure-boot-bypass
+category: mitigation
+summary: Baton Drop rollback'ini silahlandıran, persistence için kendi MOK sertifikasını enroll eden, HVCI/BitLocker/Defender'ı disable eden ve KB5025885 DB/DBX trust-anchor rotation'ıyla remediate edilen, doğada görülen UEFI bootkit'i.
+prerequisites:
+  - baton-drop-windows-boot-manager-rollback
+  - secure-boot-bypass
+see_also:
+  - hypervisor-protected-code-integrity
+  - secure-boot-bypass-via-custom-pe-loader
+sources:
+  - title: "How to manage Windows Boot Manager revocations for CVE-2023-24932 (KB5025885) - Microsoft Support"
+    url: https://support.microsoft.com/en-us/topic/how-to-manage-the-windows-boot-manager-revocations-for-secure-boot-changes-associated-with-cve-2023-24932-41a975df-beb2-40c1-99a3-b3ff139f832d
+  - title: "BlackLotus UEFI bootkit: Myth confirmed - ESET WeLiveSecurity"
+    url: https://www.welivesecurity.com/2023/03/01/blacklotus-uefi-bootkit-myth-confirmed/
+  - title: "Guidance for investigating attacks using CVE-2022-21894: The BlackLotus campaign - Microsoft Security Blog"
+    url: https://www.microsoft.com/en-us/security/blog/2023/04/11/guidance-for-investigating-attacks-using-cve-2022-21894-the-blacklotus-campaign/
+status: verified

@@ -1,0 +1,18 @@
+title: QEMU savevm/loadvm VMState buffer overflow
+slug: qemu-savevm-loadvm-vmstate-buffer-overflow
+category: hypervisor
+summary: QEMU snapshot restore / incoming migration sırasında device state'i deserialize
+  ederken yetersiz bounds validation'ı, VMState load path'inde bir host heap buffer'ını
+  overflow edebilir.
+prerequisites: []
+see_also:
+- qemu-slirp-guest-to-host-escape-chain
+- qemu-device-emulation-mmio-pio-callback-memory-corruption
+- qemu-load-device-tree-signed-int-heap-overflow
+- qemu-virtio-crypto-sym-op-helper-heap-overflow
+sources:
+- title: https://www.qemu.org/docs/master/devel/migration/index.html
+  url: https://www.qemu.org/docs/master/devel/migration/index.html
+- title: https://www.qemu.org/docs/master/devel/migration/main.html
+  url: https://www.qemu.org/docs/master/devel/migration/main.html
+status: unverified

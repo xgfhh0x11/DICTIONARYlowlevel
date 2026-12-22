@@ -1,0 +1,15 @@
+title: kmalloc cache feng shui
+slug: kmalloc-cache-feng-shui
+category: kernel
+platform: linux
+summary: SLUB allocator'ın per-cache freelist'ini, seçilen bir boyutta nesneleri spray'leyip seçici biçimde free edip reclaim ederek bilinen bir state'e sür, böylece bir vulnerable nesne ile bir attacker-controlled nesne şansla değil, inşa yoluyla bitişik ya da overlapping olarak düşsün.
+prerequisites: [slab-grooming]
+see_also: [cross-cache-attack, freelist-poisoning, freelist-corruption, page-spray, kernel-base-leak-via-ops-pointer]
+sources:
+  - title: "Linux kernel heap feng shui in 2022 (Vitaly Nikolenko / duasynt)"
+    url: https://duasynt.com/blog/linux-kernel-heap-feng-shui-2022
+  - title: "Linux Kernel universal heap spray (Vitaly Nikolenko / duasynt)"
+    url: https://duasynt.com/blog/linux-kernel-heap-spray
+  - title: "Linux kernel heap quarantine versus use-after-free exploits (Alexander Popov)"
+    url: https://a13xp0p0v.github.io/2020/11/30/slab-quarantine.html
+status: verified

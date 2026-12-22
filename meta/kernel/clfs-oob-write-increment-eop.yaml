@@ -1,0 +1,11 @@
+title: CLFS OOB write/increment EoP (CVE-2023-28252)
+slug: clfs-oob-write-increment-eop
+category: kernel
+platform: windows
+summary: An out-of-bounds write in the CLFS base-log-file metadata-block extension path, exploited as a 0day by Nokoyawa ransomware operators to gain SYSTEM and deploy ransomware.
+prerequisites: [out-of-bounds-write, pool-feng-shui]
+see_also: [clfs-base-log-file-metadata-corruption-eop, clfs-zero-day-eop, eprocess-token-stealing]
+sources:
+  - title: "Nokoyawa ransomware attacks with Windows zero-day (CVE-2023-28252) — Securelist / Kaspersky"
+    url: "https://securelist.com/nokoyawa-ransomware-attacks-with-windows-zero-day/109483/"
+status: verified

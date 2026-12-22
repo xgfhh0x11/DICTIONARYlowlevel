@@ -1,0 +1,12 @@
+title: "Windows Lookaside List Insert (and tcmalloc FreeList[X] Revival)"
+slug: tcmalloc-insert-to-lookaside
+category: primitive
+summary: Klasik Windows-XP lookaside-list overflow primitive'i — singly-linked, hafif kontrol edilen bir per-thread cache'teki freed bir chunk'ın FLink'ini overwrite ederek sonraki bir allocation'ın attacker'ın seçtiği bir adresi döndürmesini sağlamak — ve tcmalloc'un FreeList[X] insertion'ının kavramsal atası.
+prerequisites: [heap-buffer-overflow, controlled-size-allocation]
+see_also: [tcmalloc-insert-to-freelist-x, tcmalloc-arbitrary-address-return, tcmalloc-exploitation, tcache-poisoning, arbitrary-write-primitive, lookaside-list-abuse, windows-lookaside-list-overwrite]
+sources:
+  - title: "Practical Windows XP/2003 Heap Exploitation — McDonald & Valasek (BlackHat USA 2009)"
+    url: https://blackhat.com/presentations/bh-usa-09/MCDONALD/BHUSA09-McDonald-WindowsHeap-PAPER.pdf
+  - title: "Exploit Necromancy in TCMalloc — Insert to FreeList[X] (Insert to Lookaside analogy) — Sean Heelan (2011)"
+    url: https://sean.heelan.io/2011/04/14/exploit-necromancy-in-tcmalloc-reviving-the-4-to-n-byte-overflow-primitive-with-insert-to-freelistx/
+status: verified

@@ -1,0 +1,16 @@
+title: io_uring race-condition LPE (CVE-2024-0582)
+slug: io-uring-race-condition-lpe
+category: kernel
+alias_of: io-uring-provided-buffer-ring-uaf
+platform: linux
+summary: mmap'lenmiş bir io_uring provided-buffer ring'i, userspace hâlâ onu map'li tutarken page allocator'a geri verilir; böylece attacker kernel'ın yeniden kullandığı page'lere read/write erişimini korur — arbitrary kernel R/W veren bir page-level use-after-free.
+prerequisites: [page-spray, struct-file-spray]
+see_also: [io-uring-provided-buffer-ring-uaf]
+sources:
+  - title: "Mind the Patch Gap: Exploiting an io_uring Vulnerability in Ubuntu (Exodus Intelligence)"
+    url: https://blog.exodusintel.com/2024/03/27/mind-the-patch-gap-exploiting-an-io_uring-vulnerability-in-ubuntu/
+  - title: "CVE-2024-0582 — Linux kernel use-after-free vulnerability in io_uring, writeup and exploit strategy (oss-security)"
+    url: https://www.openwall.com/lists/oss-security/2024/04/24/3
+  - title: "CVE-2024-0582: io_uring page use-after-free vulnerability via buffer ring mmap (Red Hat Bugzilla)"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=2254050
+status: verified

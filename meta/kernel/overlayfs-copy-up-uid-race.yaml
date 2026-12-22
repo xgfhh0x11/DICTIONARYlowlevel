@@ -1,0 +1,13 @@
+title: "overlayfs copy-up UID race (CVE-2023-0386)"
+slug: overlayfs-copy-up-uid-race
+category: kernel
+platform: linux
+summary: Unprivileged bir kullanıcı, FUSE lower layer'dan root sahipli bir setuid binary'sini OverlayFS upper directory'sine kopyalar; kernel setuid bit'ini korur çünkü dosyanın UID/GID'sinin caller'ın user namespace'inde map'li olup olmadığını hiç kontrol etmez.
+prerequisites: [overlayfs-privilege-escalation, fuse-based-exploitation]
+see_also: [overlayfs-gameover-lpe, overlayfs-gameover-ubuntu-lpe, overlayfs-privilege-escalation, overlayfs-gameoverlay-privesc, overlayfs-userns-capability-privesc]
+sources:
+  - {title: "The OverlayFS vulnerability CVE-2023-0386 — Datadog Security Labs", url: "https://securitylabs.datadoghq.com/articles/overlayfs-cve-2023-0386/"}
+  - {title: "DataDog/security-labs-pocs: overlayfs-cve-2023-0386", url: "https://github.com/DataDog/security-labs-pocs/tree/main/proof-of-concept-exploits/overlayfs-cve-2023-0386"}
+  - {title: "CVE-2023-0386: Linux kernel OverlayFS Privilege Escalation — Armis", url: "https://www.armis.com/threat-alert/linux-kernel-overlayfs-privilege-escalation-vulnerability/"}
+  - {title: "CVE-2023-0386: A Linux kernel bug in overlayfs — vsociety", url: "https://vsociety.medium.com/cve-2023-0386-a-linux-kernel-bug-in-overlayfs-4dc60520fc36"}
+status: verified

@@ -1,0 +1,10 @@
+title: aIR-Jumper
+slug: air-jumper
+category: sidechannel
+summary: Gözetim kamerası IR LED'lerini, air-gapped network'lerden veri exfiltrate etmek ve içlerine komut infiltrate etmek için insana görünmez bir optik kanal olarak kullan.
+prerequisites: []
+see_also: [brightness, airhopper, bitwhisper, air-fi, air-viber, ctrl-alt-led, odini]
+sources:
+  - title: "aIR-Jumper: Covert Air-Gap Exfiltration/Infiltration via Security Cameras & Infrared (arXiv:1709.05742)"
+    url: https://arxiv.org/abs/1709.05742
+status: verified

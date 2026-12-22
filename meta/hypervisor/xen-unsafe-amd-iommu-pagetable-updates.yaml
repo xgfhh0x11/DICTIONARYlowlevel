@@ -1,0 +1,16 @@
+title: Xen unsafe AMD IOMMU pagetable updates (CVE-2020-27670)
+slug: xen-unsafe-amd-iommu-pagetable-updates
+category: hypervisor
+summary: "XSA-347: AMD/Hygon IOMMU page-table ve Device Table entry'leri canlıyken field-by-field değiştirilir; bu da IOMMU'nun yırtık (torn), kısmen güncellenmiş entry'leri gözlemlemesine olanak verir."
+prerequisites:
+  - guest-page-table-walk
+see_also:
+  - xen-iommu-coalesced-tlb-flush-use-after-free
+  - xen-x86-iommu-timeout-mishandling
+  - xen-grant-transfer-iommu-stale-mapping
+  - iommu-bypass-via-device-hotplug
+  - xen-non-atomic-ept-pte-modification-race
+sources:
+  - title: Xen Security Advisory XSA-347 (CVE-2020-27670)
+    url: https://xenbits.xen.org/xsa/advisory-347.html
+status: verified

@@ -1,0 +1,19 @@
+title: Xen PV hypercalls (event channel / shared-memory ABI)
+slug: xen-pv-hypercalls
+category: hypervisor
+summary: Xen paravirtual ABI — hypercall page, event channel'lar (virtual IRQ'lar), grant table'lar (shared-memory capability'leri) ve shared-info page — split PV driver'ların ve çoğu Xen XSA'sının substrate'i.
+prerequisites: []
+see_also:
+  - xen-ouroboros-hypercall-vulnerabilities
+  - xen-fifo-event-channel-use-after-free
+  - xen-guest-hosting-under-kvm
+sources:
+  - title: "Hypercall ABI — Xen documentation"
+    url: https://xenbits.xen.org/docs/unstable/guest-guide/x86/hypercall-abi.html
+  - title: "Xen public header event_channel.h"
+    url: https://xenbits.xen.org/docs/4.18-testing/hypercall/x86_64/include,public,event_channel.h.html
+  - title: "Xen public header grant_table.h"
+    url: https://xenbits.xen.org/docs/4.18-testing/hypercall/x86_64/include,public,grant_table.h.html
+  - title: "Xen public header xen.h"
+    url: https://xenbits.xen.org/docs/4.18-testing/hypercall/x86_64/include,public,xen.h.html
+status: verified

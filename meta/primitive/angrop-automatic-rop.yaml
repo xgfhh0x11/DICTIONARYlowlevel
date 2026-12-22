@@ -1,0 +1,10 @@
+title: angrop automatic ROP
+slug: angrop-automatic-rop
+category: primitive
+summary: angrop'u, angr tabanlı bir ROP-chain builder'ı, kullanarak gadget'ları symbolic execution ile keşfet ve register-setting / memory-writing / function-call chain'lerini otomatik olarak sentezle.
+prerequisites: [return-oriented-programming]
+see_also: [return-oriented-programming, ret2csu, ret2syscall, stack-pivot, blind-return-oriented-programming, ret2libc]
+sources:
+  - title: "angr/angrop — GitHub"
+    url: https://github.com/angr/angrop
+status: verified

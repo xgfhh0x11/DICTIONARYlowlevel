@@ -1,0 +1,12 @@
+title: Function pointer overwrite
+slug: function-pointer-overwrite
+category: primitive
+summary: Saklanan bir code pointer'ı (callback, vtable slot) overwrite ederek bir indirect call'un saldırganın seçtiği koda atlamasını sağlama.
+prerequisites: [arbitrary-write-primitive]
+see_also: [vtable-hijacking, fake-vtable, got-plt-overwrite, type-confusion, use-after-free, counterfeit-object-oriented-programming, free-hook-overwrite, heap-buffer-overflow]
+sources:
+  - title: "CWE-822: Untrusted Pointer Dereference"
+    url: https://cwe.mitre.org/data/definitions/822.html
+  - title: "CWE-843: Access of Resource Using Incompatible Type ('Type Confusion')"
+    url: https://cwe.mitre.org/data/definitions/843.html
+status: verified

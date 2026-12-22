@@ -1,0 +1,10 @@
+title: Windows Heap Safe Unlinking Bypass
+slug: windows-heap-safe-unlinking-bypass
+category: primitive
+summary: Klasik write-4 unlink primitive'i — bir free chunk'ın Flink/Blink'ini forge ederek coalesce/unlink'in bir write-what-where vermesini sağlamak — ve Microsoft'un safe-unlink consistency check'ini yenen teknikler.
+prerequisites: [nt-heap, heap-buffer-overflow, nt-heap-unlink]
+see_also: [nt-heap-unlink, heap-entry-unlink, windows-freelist-0-insert-attack, arbitrary-write-primitive, validate-heap-integrity, nt-heap]
+sources:
+  - {title: "Windows Heap Overflows — David Litchfield (Black Hat 2004)", url: "https://brant-ruan.github.io/images/0day/54473267732EFADF62E7A8E13D2F0F7F.pdf"}
+  - {title: "Practical Windows XP/2003 Heap Exploitation — McDonald & Valasek (Black Hat USA 2009)", url: "https://blackhat.com/presentations/bh-usa-09/MCDONALD/BHUSA09-McDonald-WindowsHeap-PAPER.pdf"}
+status: verified

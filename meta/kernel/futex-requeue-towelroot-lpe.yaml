@@ -1,0 +1,13 @@
+title: futex requeue Towelroot LPE (CVE-2014-3153)
+slug: futex-requeue-towelroot-lpe
+category: kernel
+platform: linux
+summary: Linux futex_requeue() priority-inheritance path'indeki bir logic flaw, free edilmiş kernel-stack memory'sine referans veren dangling bir rt_waiter bırakır — geohot tarafından Towelroot Android root'u olarak paketlenmiştir.
+prerequisites: [use-after-free, addr-limit-overwrite-arbitrary-r-w]
+see_also: [commit-creds, addr-limit-overwrite-arbitrary-r-w]
+sources:
+  - title: "Exploiting CVE-2014-3153 (Towelroot) — Elon Gliksberg"
+    url: "https://elongl.github.io/exploitation/2021/01/08/cve-2014-3153.html"
+  - title: "CVE-2014-3153 — CVE Details"
+    url: "https://www.cvedetails.com/cve/CVE-2014-3153/"
+status: verified

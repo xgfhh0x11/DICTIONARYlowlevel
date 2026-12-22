@@ -1,0 +1,15 @@
+title: "CommBuffer / SMM pointer not-in-SMRAM (confused deputy)"
+slug: commbuffer-smm-pointer-not-in-smram
+category: arch
+summary: CommBuffer'ı - ya da içindeki nested bir pointer'ı - SMRAM'e karşı doğrulamayan bir SMI handler, ring-0 kodun handler'ı kendi korunan belleğini okumaya ya da yazmaya zorlamasına izin verir; bu da SMM'i bir confused deputy'ye dönüştürür.
+prerequisites: []
+see_also:
+  - binarly-smm-callout-class
+  - smm-callout
+  - toctou-race-against-smm-commbuffer
+sources:
+  - title: "NCC Group - A Race to Report a TOCTOU: Analysis of a Bug Collision in Intel SMM"
+    url: https://www.nccgroup.com/research-blog/a-race-to-report-a-toctou-analysis-of-a-bug-collision-in-intel-smm/
+  - title: "SentinelOne Labs - Zen and the Art of SMM Bug Hunting: Finding, Mitigating and Detecting UEFI Vulnerabilities"
+    url: https://www.sentinelone.com/labs/zen-and-the-art-of-smm-bug-hunting-finding-mitigating-and-detecting-uefi-vulnerabilities/
+status: verified

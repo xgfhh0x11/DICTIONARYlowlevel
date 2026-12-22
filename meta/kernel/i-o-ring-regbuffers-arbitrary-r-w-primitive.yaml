@@ -1,0 +1,13 @@
+title: I/O Ring (_IORING_OBJECT) RegBuffers arbitrary R/W primitive
+slug: i-o-ring-regbuffers-arbitrary-r-w-primitive
+category: kernel
+platform: windows
+summary: Bir _IORING_OBJECT'in RegBuffers pointer'ını (ve RegBuffersCount'unu) sahte bir IOP_MC_BUFFER_ENTRY structure array'i ile overwrite etmek, bir kernel write'ı tam bir arbitrary read/write primitive'ine dönüştürür, çünkü registered I/O-ring buffer'larına index ile güvenilir ve asla tekrar probe edilmezler.
+prerequisites: []
+see_also: [i-o-ring-single-entry-overwrite-r-w-primitive, hyper-v-vkrnlintvsp-sys-heap-overflow-i-o-ring, access-token-theft-via-arbitrary-kernel-r-w]
+sources:
+  - title: "One I/O Ring to Rule Them All — Yarden Shafir (Windows Internals)"
+    url: https://windows-internals.com/one-i-o-ring-to-rule-them-all-a-full-read-write-exploit-primitive-on-windows-11/
+  - title: "collateral-damage — I/O Ring exploitation (DeepWiki, exploits-forsale)"
+    url: https://deepwiki.com/exploits-forsale/collateral-damage/4.4-io-ring-exploitation
+status: verified

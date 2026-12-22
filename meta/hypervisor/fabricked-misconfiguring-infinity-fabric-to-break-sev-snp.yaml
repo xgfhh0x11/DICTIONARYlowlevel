@@ -1,0 +1,17 @@
+title: 'FABRICKED: Misconfiguring Infinity Fabric to Break SEV-SNP (CVE-2025-54510)'
+slug: fabricked-misconfiguring-infinity-fabric-to-break-sev-snp
+category: hypervisor
+summary: Software-only deterministik bir saldırı; malicious bir hypervisor, SEV-SNP init sırasında Infinity Fabric routing'ini bozarak PSP write'larını düşürür, Reverse Map Table'ı insecure default'larla bırakır ve confidential VM'lerin içinde arbitrary read/write elde eder.
+prerequisites: []
+see_also:
+  - breakfast-confused-deputy-on-infinity-fabric-to-break-sev
+  - heckler-breaking-confidential-vms-with-malicious-interrupts
+  - wesee-malicious-vc-interrupts-break-sev-snp
+  - tlb-poisoning-attacks-on-amd-sev
+  - sevurity
+sources:
+  - title: Fabricked — XCA project page (CVE-2025-54510)
+    url: https://xca-attacks.github.io/fabricked/
+  - title: FABRICKED paper PDF
+    url: https://www.shwetashinde.org/publications/fabricked_usenix26.pdf
+status: verified

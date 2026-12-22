@@ -1,0 +1,19 @@
+title: tty_struct ops overwrite RIP control
+slug: tty-struct-ops-overwrite-rip-control
+category: kernel
+platform: linux
+summary: Bir UAF ya da overflow kmalloc-1024'teki bir tty_struct üzerine saldırgan verisini yerleştirdikten sonra, onun ops pointer'ını sahte bir tty_operations tablosuna overwrite et; ardından bir ioctl() bunun üzerinden dispatch eder ve tty_struct'ı argüman olarak vererek RIP kontrolü sağlar.
+prerequisites:
+  - tty-operations-hijack
+see_also:
+  - tty-struct-spray
+  - cross-cache-attack
+  - kernel-function-pointer-overwrite
+  - arbitrary-call-via-uaf
+  - commit-creds
+sources:
+  - title: "PAWNYABLE UAF Walkthrough — Holstein v3 tty_struct RIP control (h0mbre)"
+    url: https://h0mbre.github.io/PAWNYABLE_UAF_Walkthrough/
+  - title: "kernelpwn/technique/tty_struct.md (smallkirby)"
+    url: https://github.com/smallkirby/kernelpwn/blob/master/technique/tty_struct.md
+status: verified

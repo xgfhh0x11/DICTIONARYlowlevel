@@ -1,0 +1,14 @@
+title: Xen AMD DBEXT debug-mask GDT breakpoint (CVE-2023-34327)
+slug: xen-amd-dbext-debug-mask-gdt-breakpoint
+category: hypervisor
+summary: Yanlış işlenen AMD DBEXT debug-mask state'i bir HVM guest'in bayat debug context devralmasına (crash) yol açar; ilgili bir PV açığı ise CPU'yu kilitleyen bir live-GDT breakpoint'ine olanak tanır.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-db-movss-shadow-syscall-privesc
+  - xen-vlapic-error-recursive-lock-deadlock
+  - xen-pv-descriptor-table-limit-emulation-privesc
+sources:
+  - title: Xen Security Advisory XSA-444
+    url: https://xenbits.xen.org/xsa/advisory-444.html
+status: verified

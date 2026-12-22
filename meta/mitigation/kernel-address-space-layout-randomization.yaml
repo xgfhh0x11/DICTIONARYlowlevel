@@ -1,19 +1,19 @@
 title: Kernel Address Space Layout Randomization
 slug: kernel-address-space-layout-randomization
 category: mitigation
-summary: Randomize the kernel image's load address (and memory region bases) once per boot so attackers
-  cannot hardcode the location of kernel code and data.
+summary: Kernel image'ının yükleme adresini (ve memory region base'lerini) boot başına bir kez randomize et ki saldırganlar kernel kodunun ve data'sının konumunu hardcode edemesin.
 prerequisites:
-- address-space-layout-randomization
+  - address-space-layout-randomization
 see_also:
-- function-granular-kaslr
-- kptr-restrict
-- kallsyms-address-restriction
-- kpti
-- dmesg-restrict
+  - function-granular-kaslr
+  - kptr-restrict
+  - kallsyms-address-restriction
+  - aslr-brute-force
+  - kpti
+  - dmesg-restrict
 sources:
-- title: CONFIG_RANDOMIZE_BASE — Randomize the address of the kernel image (KASLR)
-  url: https://www.kernelconfig.io/config_randomize_base
-- title: 'LKDDB: CONFIG_RANDOMIZE_BASE'
-  url: https://cateee.net/lkddb/web-lkddb/RANDOMIZE_BASE.html
+  - title: "CONFIG_RANDOMIZE_BASE — Randomize the address of the kernel image (KASLR)"
+    url: https://www.kernelconfig.io/config_randomize_base
+  - title: "LKDDB: CONFIG_RANDOMIZE_BASE"
+    url: https://cateee.net/lkddb/web-lkddb/RANDOMIZE_BASE.html
 status: verified

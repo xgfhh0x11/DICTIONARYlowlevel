@@ -1,0 +1,15 @@
+title: Landa (kfd PUAF)
+slug: landa
+category: kernel
+platform: xnu
+summary: XNU'da bir VM-copy race'i (CVE-2023-41974), freed physical page'lere işaret eden dangling PTE'ler bırakır — kfd'nin kernel read/write'a çevirdiği bir physical use-after-free.
+prerequisites: [use-after-free, puaf-primitive]
+see_also: [physpuppet, smith, puaf-primitive, arbitrary-read-primitive, arbitrary-write-primitive]
+sources:
+  - title: "kfd writeups/landa.md — felix-pb/kfd"
+    url: https://github.com/felix-pb/kfd/blob/main/writeups/landa.md
+  - title: "kfd writeups/exploiting-puafs.md — felix-pb/kfd"
+    url: https://github.com/felix-pb/kfd/blob/main/writeups/exploiting-puafs.md
+  - title: "kfd README — felix-pb/kfd"
+    url: https://github.com/felix-pb/kfd/blob/main/README.md
+status: verified

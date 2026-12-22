@@ -1,0 +1,16 @@
+title: "iLeakage: Timerless Speculative Execution Attacks on Apple Devices"
+slug: ileakage-timerless-speculative-execution-attacks-on-apple
+category: sidechannel
+summary: >-
+  Apple Silicon üzerinde Safari'nin timer/addressing/value-poisoning
+  savunmalarını, timing'i timerless bir race-condition cache distinguisher ile
+  değiştirerek çökerten browser tabanlı bir Spectre sınıfı attack; ardından
+  speculative type confusion ile cross-origin secret'ları sızdırır.
+prerequisites: [flush-reload, prime-probe, spectre-btb]
+see_also: [spectre-pht-cross-address-space-in-place, evict-reload, website-fingerprinting, javascript-prime-probe, speculative-type-confusion]
+sources:
+  - title: "iLeakage project site"
+    url: https://ileakage.com/
+  - title: "iLeakage: Browser-based Timerless Speculative Execution Attacks on Apple Devices (ACM CCS 2023)"
+    url: https://dl.acm.org/doi/10.1145/3576915.3616611
+status: verified

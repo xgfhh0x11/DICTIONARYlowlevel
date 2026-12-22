@@ -1,0 +1,28 @@
+title: machswap / machswap2 (CVE-2019-6225)
+slug: machswap-machswap2
+category: kernel
+platform: xnu
+summary: >-
+  Ben Sparkes'in iOS 11-12.1.2 kernel exploit'leri: task_swap_mach_voucher()'daki
+  bir MIG reference-counting bug'ını dangling bir voucher'a, sonra fake bir
+  kernel task port'una (tfp0) çevirir.
+prerequisites:
+  - use-after-free
+  - mach-port-oriented-programming
+see_also:
+  - voucher-swap
+  - v0rtex
+  - kernel-task-port
+  - arbitrary-write-primitive
+  - arm-pointer-authentication
+  - ool-ports-array-spray
+sources:
+  - title: "A survey of recent iOS kernel exploits (Project Zero)"
+    url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+  - title: "voucher_swap: Exploiting MIG reference counting in iOS 12 (Project Zero)"
+    url: https://projectzero.google/2019/01/voucherswap-exploiting-mig-reference.html
+  - title: "machswap README (PsychoTea)"
+    url: https://github.com/PsychoTea/machswap/blob/master/README.md
+  - title: "machswap2 (PsychoTea)"
+    url: https://github.com/PsychoTea/machswap2
+status: verified

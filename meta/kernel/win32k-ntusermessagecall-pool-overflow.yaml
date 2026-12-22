@@ -1,0 +1,21 @@
+title: "Win32k NtUserMessageCall pool UAF (MS15-061)"
+slug: win32k-ntusermessagecall-pool-overflow
+category: kernel
+platform: windows
+summary: xxxSetClassLong / message-dispatch path'inde user-mode callback etrafında eksik bir window-class lock'tan kaynaklanan bir win32k.sys use-after-free; aynı aile (CVE-2015-2360) Duqu 2.0 platformu tarafından local privilege escalation için kullanıldı.
+prerequisites:
+  - use-after-free
+  - win32k-user-mode-callback-abuse
+see_also:
+  - heap-grooming-feng-shui
+  - kernel-low-fragmentation-heap-exploitation
+  - eprocess-token-stealing
+  - disable-win32k-system-calls
+sources:
+  - title: "Exploiting MS15-061 Use-After-Free Windows Kernel Vulnerability — NCC Group"
+    url: "https://www.nccgroup.com/research-blog/exploiting-ms15-061-use-after-free-windows-kernel-vulnerability/"
+  - title: "Microsoft Security Bulletin MS15-061 — Microsoft Learn"
+    url: "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-061"
+  - title: "Duqu 2.0 Win32k Exploit Analysis — Virus Bulletin 2015 (Oh / Florio)"
+    url: "https://www.virusbulletin.com/uploads/pdf/conference_slides/2015/OhFlorio-VB2015.pdf"
+status: verified

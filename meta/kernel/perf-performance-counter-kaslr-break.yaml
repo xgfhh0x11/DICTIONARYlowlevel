@@ -1,0 +1,15 @@
+title: perf performance-counter KASLR break
+slug: perf-performance-counter-kaslr-break
+category: kernel
+platform: linux
+summary: perf_event_open / rdpmc üzerinden unprivileged CPU performance counter'ları KASLR kernel base'ini sızdırır; bir page-walk counter map'lenmiş kernel'i non-present address'lerden ayırt eder ve eski kernel'ler PERF_SAMPLE_IP üzerinden ham kernel IP'lerini sızdırırdı.
+prerequisites: []
+see_also: [prefetch-timing-kaslr-bypass, prefetch-side-channel-kaslr-break, entrybleed-kpti-kaslr-bypass, kaslr-bruteforce, kernel-base-leak-via-ops-pointer, proc-modules-and-sys-kernel-notes-kaslr-leak]
+sources:
+  - title: "Breaking KASLR with perf (Lizzie Dixon, 2017)"
+    url: https://blog.lizzie.io/kaslr-and-perf.html
+  - title: "KASLR: Break It, Fix It, Repeat (ASIA CCS 2020)"
+    url: https://gruss.cc/files/kaslrbfr.pdf
+  - title: "Reviving Meltdown 3a / CounterLeak (arXiv:2310.04192)"
+    url: https://arxiv.org/pdf/2310.04192
+status: verified

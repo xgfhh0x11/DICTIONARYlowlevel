@@ -1,0 +1,17 @@
+title: BPF JIT Spray (ret2bpf)
+slug: bpf-jit-spray
+category: kernel
+platform: linux
+summary: Shellcode byte'larını BPF immediate constant'larının içine encode et; kernel JIT bunları executable kernel memory'ye yerleştirsin, sonra JITlenmiş bir instruction'ın ortasına atlayıp çalıştır, böylece SMEP bypass edilir.
+prerequisites: []
+see_also:
+  - ebpf-jit-spray
+  - commit-creds
+  - arbitrary-call-via-uaf
+  - ret2usr
+sources:
+  - title: "Attacking hardened Linux systems with kernel JIT spraying"
+    url: http://mainisusuallyafunction.blogspot.com/2012/11/attacking-hardened-linux-systems-with.html
+  - title: "security things in Linux v4.7 — bpf_jit_harden (Kees Cook)"
+    url: https://outflux.net/blog/archives/2016/10/03/security-things-in-linux-v4-7/
+status: verified

@@ -1,0 +1,14 @@
+title: Uncontrolled format string
+slug: uncontrolled-format-string
+category: primitive
+summary: Attacker-controlled veriyi printf ailesinden bir fonksiyonun format argument'ı olarak geçmek, %p/%x'in variadic argument slot'larını okumasına (stack leak) ve %n/%hn'in yazdırılan karakter sayısını attacker'ın seçtiği bir adrese yazmasına olanak verir; %N$ direct parameter access slot'ları hassasça seçer.
+prerequisites: []
+see_also: [format-string-read, format-string-write, got-plt-overwrite, arbitrary-write-primitive]
+sources:
+  - title: "CWE-134: Use of Externally-Controlled Format String"
+    url: https://cwe.mitre.org/data/definitions/134.html
+  - title: "CTF-Wiki: Format String Vulnerability"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/fmtstr/fmtstr-intro/
+  - title: "Format string attack — OWASP"
+    url: https://owasp.org/www-community/attacks/Format_string_attack
+status: verified

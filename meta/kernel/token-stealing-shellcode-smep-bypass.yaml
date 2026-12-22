@@ -1,0 +1,19 @@
+title: Token-stealing shellcode + SMEP bypass (x64)
+slug: token-stealing-shellcode-smep-bypass
+category: kernel
+platform: windows
+summary: Klasik Windows x64 kernel finisher ikilisi - bir user-mode payload'ın ring 0'da çalışabilmesi için CR4'teki SMEP bit'ini temizleyen bir ROP stub'ı ve SYSTEM process token'ını mevcut process'in token'ı üzerine kopyalayan bir token-stealing payload'u.
+prerequisites:
+  - eprocess-token-stealing
+  - disable-smep-via-cr4-rop
+see_also:
+  - page-table-entry-overwrite-for-smep-nx-bypass
+  - kernel-rop-stack-pivot
+  - supervisor-mode-execution-prevention
+  - win10-2004-eprocess-offset-changes-for-token-payloads
+sources:
+  - title: "Panic! At The Kernel - Token Stealing Payloads Revisited and SMEP Bypass (Connor McGarr)"
+    url: https://connormcgarr.github.io/x64-Kernel-Shellcode-Revisited-and-SMEP-Bypass/
+  - title: "PINKPANTHER - Windows x64 token-stealing kernel shellcode (GitHub)"
+    url: https://github.com/winterknife/PINKPANTHER
+status: verified

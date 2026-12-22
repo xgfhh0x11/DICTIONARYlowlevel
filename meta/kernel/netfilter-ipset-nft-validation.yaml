@@ -1,0 +1,17 @@
+title: nf_tables NF_INET_INGRESS stale-hook UAF (CVE-2024-26808)
+slug: netfilter-ipset-nft-validation
+category: kernel
+alias_of: nf-tables-uaf-leads-to-lpe
+platform: linux
+summary: Bir nf_tables use-after-free — bir NF_INET_INGRESS basechain hook'u NETDEV_UNREGISTER'da yıkılmaz, free edilmiş bir net_device'a dangling bir nft_hook->ops.dev bırakır ve leak ile arbitrary-free local root sağlar.
+prerequisites:
+  - use-after-free
+  - cross-cache-attack
+see_also:
+  - nf-tables-uaf-leads-to-lpe
+sources:
+  - title: "google/security-research — CVE-2024-26808 kernelCTF exploit writeup"
+    url: https://github.com/google/security-research/blob/master/pocs/linux/kernelctf/CVE-2024-26808_cos/docs/exploit.md
+  - title: "Red Hat — RHSA-2024:5257 (CVE-2024-26808)"
+    url: https://access.redhat.com/errata/RHSA-2024:5257
+status: verified

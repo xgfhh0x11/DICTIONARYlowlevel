@@ -1,0 +1,24 @@
+title: watch_queue OOB write "Blue Klotski" (CVE-2022-0995)
+slug: watch-queue-oob-write-blue-klotski
+category: kernel
+platform: linux
+summary: An inconsistent bit-width bounds check in watch_queue filter handling lets a gap-range filter type bypass allocation sizing yet pass validation, producing a slab out-of-bounds __set_bit write that public exploits groom into a page-level UAF for LPE. Note the alias CVE-2021-3573 is actually the unrelated Bluetooth HCI UAF; the watch_queue OOB write is CVE-2022-0995.
+prerequisites:
+  - out-of-bounds-write
+  - heap-grooming-feng-shui
+see_also:
+  - page-spray
+  - kernel-low-fragmentation-heap-exploitation
+  - page-uaf
+  - cross-cache-attack
+  - slab-grooming
+sources:
+  - title: "PageJack in Action: CVE-2022-0995 exploit (Quarkslab)"
+    url: https://blog.quarkslab.com/pagejack-in-action-cve-2022-0995-exploit.html
+  - title: "CVE-2022-0995 — Ubuntu security tracker"
+    url: https://ubuntu.com/security/CVE-2022-0995
+  - title: "CVE-2022-0995 — GitHub Advisory GHSA-q5p3-3mpm-hppr"
+    url: https://github.com/advisories/GHSA-q5p3-3mpm-hppr
+  - title: "CVE-2021-3573 (Bluetooth HCI UAF, distinct bug) — NVD"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-3573
+status: verified

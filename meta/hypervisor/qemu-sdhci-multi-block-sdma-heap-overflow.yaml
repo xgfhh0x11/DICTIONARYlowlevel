@@ -1,0 +1,16 @@
+title: QEMU SDHCI multi-block SDMA heap overflow (CVE-2020-17380)
+slug: qemu-sdhci-multi-block-sdma-heap-overflow
+category: hypervisor
+summary: QEMU'nun SDHCI emülasyonu üzerinden özenle hazırlanmış multi-block bir SDMA transfer'i, data'yı host process'indeki device'a ait heap FIFO buffer'ının ötesine taşır.
+prerequisites: []
+see_also:
+  - heap-buffer-overflow
+  - out-of-bounds-write
+  - qemu-sdhci-blksize-heap-overflow
+  - qemu-sdhci-ineffective-patch-oob-r-w
+sources:
+  - title: NVD — CVE-2020-17380
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-17380
+  - title: Red Hat Bugzilla 1862167 — CVE-2020-17380
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1862167
+status: verified

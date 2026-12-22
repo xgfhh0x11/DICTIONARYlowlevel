@@ -1,0 +1,14 @@
+title: CipherLeaks (CVE-2020-12966)
+slug: cipherleaks
+category: sidechannel
+summary: AMD SEV'e karşı bir ciphertext side channel'ı — guest memory physical address başına deterministik encrypt edildiğinden, VMSA'nın ciphertext'ini okuyan privileged bir hypervisor register-state değişikliklerini infer edebilir ve constant-time RSA/ECDSA key'lerini geri kazanabilir.
+prerequisites: []
+see_also: [systematic-ciphertext-side-channels-on-sev-snp, sev-step, cachewarp, sevurity, heracles-chosen-plaintext-attack-on-amd-sev-snp]
+sources:
+  - title: "CIPHERLEAKs project site"
+    url: https://cipherleaks.com/
+  - title: "CIPHERLEAKS: Breaking Constant-time Cryptography on AMD SEV via the Ciphertext Side Channel (USENIX Security '21)"
+    url: https://www.usenix.org/conference/usenixsecurity21/presentation/li-mengyuan
+  - title: "AMD Security Bulletin AMD-SB-1013"
+    url: https://www.amd.com/en/corporate/product-security/bulletin/amd-sb-1013
+status: verified

@@ -1,0 +1,16 @@
+title: Xen XSA-107 FIFO event-channel control-block mishandling DoS
+slug: xen-xsa-107-fifo-event-channel-control-block-mishandling-dos
+category: hypervisor
+summary: Xen XSA-107 / CVE-2014-6268 — hypervisor, bir event'i bind/move etmeden önce bir FIFO event-channel control block'unun var olduğunu doğrulayamaz, böylece bir guest evtchn_fifo_set_pending() aracılığıyla host'u crash edebilir (DoS).
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-fifo-event-channel-use-after-free
+  - xen-xsa-359-fifo-event-channel-reordered-read-null-deref
+  - xen-2-level-event-channel-32-bit-limit-corruption
+sources:
+  - title: "Xen Security Advisory 107 — Mishandling of uninitialised FIFO-based event channel control blocks"
+    url: https://xenbits.xen.org/xsa/advisory-107.html
+  - title: "NVD - CVE-2014-6268"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2014-6268
+status: verified

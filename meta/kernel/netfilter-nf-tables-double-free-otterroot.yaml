@@ -1,0 +1,13 @@
+title: netfilter nf_tables double-free OtterRoot (CVE-2024-26809)
+slug: netfilter-nf-tables-double-free-otterroot
+category: kernel
+platform: linux
+summary: pipapo set destroy path'i, match ve clone arasında paylaşılan element'leri double-free eder; OtterRoot tarafından symbol'süz universal bir root'a dönüştürüldü.
+prerequisites: [cross-cache-attack, slab-grooming]
+see_also: [msg-msg-arbitrary-read-write-object, pipe-buffer-hijack, nft-pipapo-inactive-element-uaf, core-pattern-overwrite-privesc, modprobe-path-overwrite]
+sources:
+  - title: "OtterRoot: Netfilter Universal Root 1-day (OtterSec / Pedro Pinto)"
+    url: https://osec.io/blog/2024-11-25-netfilter-universal-root-1-day/
+  - title: "CVE-2024-26809 Detail — NVD"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2024-26809
+status: verified

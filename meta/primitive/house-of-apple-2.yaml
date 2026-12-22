@@ -1,0 +1,14 @@
+title: House of Apple 2
+slug: house-of-apple-2
+category: primitive
+summary: Forge edilmiş bir FILE'ın vtable'ını aralık içindeki _IO_wfile_jumps'a ayarla ve _IO_wfile_overflow'u tetikle ki _IO_wdoallocbuf, attacker-controlled bir _wide_data->_wide_vtable'ı dereference etsin; bu da hook olmadan kontrollü bir call verir.
+prerequisites: [file-stream-oriented-programming, arbitrary-write-primitive]
+see_also: [house-of-apple, house-of-apple-3, io-wfile-jumps, io-vtable-check-bypass, fsop-via-io-list-all-io-flush-all-lockp]
+sources:
+  - title: "关于 House of Apple 的学习总结 — ZIKH26"
+    url: https://zikh26.github.io/posts/19609dd.html
+  - title: "HTB University CTF — FSOP advanced heap & FILE struct exploitation"
+    url: https://medium.com/@omarelsayed161/htb-universty-ctf-fsop-advanced-heap-file-struct-exploitation-64fc646bd6d6
+  - title: "glibc 2.35 pwn — house of apple v2 — hornos3 / CoLin's BLOG"
+    url: https://hornos3.github.io/2023/03/20/glibc-2-35-pwn%E2%80%94%E2%80%94house-of-apple-v2-%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F/
+status: verified

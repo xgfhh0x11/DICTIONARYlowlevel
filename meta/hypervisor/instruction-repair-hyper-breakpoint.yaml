@@ -1,0 +1,18 @@
+title: Instruction repair hyper-breakpoint
+slug: instruction-repair-hyper-breakpoint
+category: hypervisor
+summary: Orijinal byte'ı geri yükleyen, instruction'ı Monitor Trap Flag ile single-step'leyen ve ardından trap'i yeniden kurmak için int3'ü tekrar enjekte eden bir hyper-breakpoint varyantı.
+prerequisites:
+  - hyper-breakpoint
+  - guest-single-stepping
+see_also:
+  - instruction-emulation-hyper-breakpoint
+  - ept-switch-single-step
+  - drakvuf-stealth-int3-breakpoint-injection
+  - vm-exit-handler-interception
+sources:
+  - title: "EPT Switching vs. Instruction Repair vs. Instruction Emulation: A Performance Comparison of Hyper-Breakpoint Variants (MDPI Engineering 2025)"
+    url: https://www.mdpi.com/2673-4117/6/10/278
+  - title: "Scalability, Fidelity and Stealth in the DRAKVUF Dynamic Malware Analysis System"
+    url: https://www.semanticscholar.org/paper/Scalability,-fidelity-and-stealth-in-the-DRAKVUF-Lengyel-Maresca/5ac89c685bbedd673ddce73b55e54803c328bec8
+status: verified

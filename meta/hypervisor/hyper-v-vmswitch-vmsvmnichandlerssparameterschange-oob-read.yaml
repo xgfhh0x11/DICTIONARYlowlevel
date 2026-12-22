@@ -1,0 +1,12 @@
+title: Hyper-V vmswitch VmsVmNicHandleRssParametersChange OOB read
+slug: hyper-v-vmswitch-vmsvmnichandlerssparameterschange-oob-read
+category: hypervisor
+summary: Guest tarafından sağlanan bir RSS parameters OID'i, host'un vmswitch.sys içinde out-of-bounds okuma yapmasına yol açar; bir child VM'den root partition bug-check'e sokulur.
+prerequisites: [hypercall-fuzzing]
+see_also: [hyper-v-vmswitch-vmsptpipsectranslateaddv2toaddv2ex-oob-read, hyper-v-vmswitch-rndis-oid-arbitrary-host-read, hyper-v-vmswitch-vmsmpcommonpvthandlemulticastoids-kernel]
+sources:
+  - title: "Hyper-V Researches History (gerhart01/Hyper-V-Internals)"
+    url: https://github.com/gerhart01/Hyper-V-Internals/blob/master/HyperResearchesHistory.md
+  - title: "Blue Frost Security advisory BFS-SA-2021-001: Multiple vulnerabilities in vmswitch.sys (Wayback arşiv kopyası)"
+    url: https://web.archive.org/web/20250910070717/https://labs.bluefrostsecurity.de/advisories/bfs-sa-2021-001/
+status: verified

@@ -1,0 +1,11 @@
+title: "SEV-Step (single-stepping framework for AMD SEV)"
+slug: sev-step
+category: sidechannel
+summary: "Kötü niyetli bir hypervisor'ın AMD SEV/SEV-SNP confidential VM'leri her seferinde bir instruction olacak şekilde single-step etmesini sağlayan yeniden kullanılabilir bir framework; page-fault tracking ve cache-attack primitive'lerini açığa çıkarır — SGX-Step'in SEV analoğu."
+prerequisites: [sgx-step-single-stepping, controlled-channel-attack]
+see_also: [sgx-step-single-stepping, controlled-channel-attack, prime-probe, tdxdown-single-stepping-and-instruction-counting-against, tdxploit-single-stepping-and-cache-attacks-on-intel-tdx]
+sources:
+  - {title: "SEV-Step: A Single-Stepping Framework for AMD-SEV (arXiv:2307.14757)", url: "https://arxiv.org/abs/2307.14757"}
+  - {title: "SEV-Step (IACR TCHES 2024)", url: "https://tches.iacr.org/index.php/TCHES/article/view/11250"}
+  - {title: "sev-step project repository", url: "https://github.com/sev-step/sev-step"}
+status: verified

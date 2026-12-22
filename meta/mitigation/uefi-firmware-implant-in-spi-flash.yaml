@@ -1,0 +1,15 @@
+title: UEFI firmware implant in SPI flash (MoonBounce)
+slug: uefi-firmware-implant-in-spi-flash
+category: mitigation
+summary: Boot chain'i hook'lamak ve OS seviyesinde malware inject etmek için bir DXE firmware bileşenini değiştiren, işletim sisteminin altında persist eden SPI-flash-resident UEFI implant'ları.
+prerequisites: []
+see_also:
+  - uefi-firmware-implant
+  - intel-boot-guard-bypass-key-leak
+  - spi-flash-bios-write-protection-misconfig
+  - vulnerable-signed-firmware-access-drivers
+  - secure-boot-bypass
+sources:
+  - {title: "MoonBounce: the dark side of UEFI firmware — Kaspersky Securelist", url: "https://securelist.com/moonbounce-the-dark-side-of-uefi-firmware/105468/"}
+  - {title: "LoJax: First UEFI rootkit found in the wild, courtesy of the Sednit group — ESET WeLiveSecurity", url: "https://www.welivesecurity.com/2018/09/27/lojax-first-uefi-rootkit-found-wild-courtesy-sednit-group/"}
+status: verified

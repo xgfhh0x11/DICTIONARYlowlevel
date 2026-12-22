@@ -1,0 +1,12 @@
+title: Load+Reload
+slug: load-reload
+category: sidechannel
+summary: Load+Reload, AMD'nin L1D cache way predictor'ını suistimal ederek aynı physical core'daki bir victim'in memory access'lerini cache-line eviction olmadan gizlice trace eder; attacker ile victim arasında shared memory gerektirir.
+prerequisites: [amd-l1d-way-predictor-reverse-engineering]
+see_also: [collide-probe, flush-reload, prime-probe]
+sources:
+  - title: "Take A Way: Exploring the Security Implications of AMD's Cache Way Predictors (AsiaCCS 2020, PDF)"
+    url: https://mlq.me/download/takeaway.pdf
+  - title: "ACM DL: Take A Way (doi:10.1145/3320269.3384746)"
+    url: https://dl.acm.org/doi/10.1145/3320269.3384746
+status: verified

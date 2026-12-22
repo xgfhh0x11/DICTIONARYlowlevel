@@ -1,0 +1,10 @@
+title: House of Prime
+slug: house-of-prime
+category: primitive
+summary: Arena'nın max_fast/global_max_fast ve fastbin index'ini corrupt et ki büyük free'ler fastbin'lere yanlış sort edilsin ve kontrollü bir write ile arena hijack versin.
+prerequisites: [heap-buffer-overflow, fastbin-dup]
+see_also: [house-of-corrosion, unsorted-bin-attack, arbitrary-write-primitive]
+sources:
+  - {title: "The Malloc Maleficarum (Phantasmal Phantasmagoria)", url: "https://seclists.org/bugtraq/2005/Oct/118"}
+  - {title: "Overview of GLIBC heap exploitation techniques (0x434b.dev)", url: "https://0x434b.dev/overview-of-glibc-heap-exploitation-techniques/"}
+status: verified

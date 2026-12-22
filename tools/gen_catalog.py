@@ -22,9 +22,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 META = os.path.join(ROOT, "meta")
 OUT = os.path.join(ROOT, "docs", "catalog.md")
 
-# Only the public-sample category ships here; keep the generator category-aware
-# so it keeps working if more categories are published later.
-CATEGORIES = ("mitigation",)
+# The full corpus ships now; the generator discovers every published category
+# from meta/ so the catalog stays in lockstep as categories are added/removed.
+CATEGORIES = tuple(
+    d for d in sorted(os.listdir(META))
+    if os.path.isdir(os.path.join(META, d))
+)
 
 
 def load_entries() -> list[dict]:
@@ -114,8 +117,9 @@ def build(entries: list[dict]) -> str:
         out.append("| Entry | Referenced by |")
         out.append("|---|---:|")
         for slug, deg in hubs:
-            title = by_slug[slug]["title"]
-            out.append(f"| [{md_escape(title)}](mitigation/{slug}.md) | {deg} |")
+            hub = by_slug[slug]
+            title = hub["title"]
+            out.append(f"| [{md_escape(title)}]({hub['_cat']}/{slug}.md) | {deg} |")
         out.append("")
 
     # Full index.
@@ -130,7 +134,7 @@ def build(entries: list[dict]) -> str:
         nsee = len(e.get("see_also") or [])
         npre = len(e.get("prerequisites") or [])
         out.append(
-            f"| [{title}](mitigation/{slug}.md) | {summary} | {nsee} | {npre} |"
+            f"| [{title}]({e['_cat']}/{slug}.md) | {summary} | {nsee} | {npre} |"
         )
     out.append("")
     return "\n".join(out)

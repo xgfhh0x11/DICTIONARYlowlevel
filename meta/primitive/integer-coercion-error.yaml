@@ -1,0 +1,10 @@
+title: Integer coercion error
+slug: integer-coercion-error
+category: primitive
+summary: Bir integer'ı tipler arasında cast etmek, extend etmek ya da truncate etmek, onun değerini veya işaretini çevre mantığın beklemediği şekilde değiştirir; çoğu zaman geçilmiş bir bounds check'i bir overflow'a çevirir.
+prerequisites: []
+see_also: [numeric-truncation-error, signed-to-unsigned-conversion-error, unsigned-to-signed-conversion-error, integer-overflow-to-buffer-overflow]
+sources:
+  - {title: "CWE-192: Integer Coercion Error", url: "https://cwe.mitre.org/data/definitions/192.html"}
+  - {title: "CERT C INT31-C: Ensure that integer conversions do not result in lost or misinterpreted data", url: "https://cmu-sei.github.io/secure-coding-standards/sei-cert-c-coding-standard/rules/integers-int/int31-c"}
+status: verified

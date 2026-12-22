@@ -1,0 +1,18 @@
+title: "LogoFAIL Phoenix image parser (CVE-2023-5058)"
+slug: logofail-phoenix-image-parser
+category: arch
+summary: LogoFAIL'in Phoenix-firmware örneği (CVE-2023-5058); Phoenix SecureCore kullanıcının sağladığı bir boot splash-screen image'ını işlerken improper input validation, boot sırasında firmware seviyesinde denial of service ya da arbitrary code execution'a izin verir.
+prerequisites: []
+see_also:
+  - logofail-uefi-image-parser-bugs
+  - logofail-additional-parser-cves
+  - ueficanhazbufferoverflow-phoenix-securecore-tpm-variable
+  - spi-flash-bios-write-protection-misconfig
+sources:
+  - title: "Finding LogoFAIL: The Dangers of Image Parsing During System Boot - Binarly"
+    url: https://www.binarly.io/blog/finding-logofail-the-dangers-of-image-parsing-during-system-boot
+  - title: "CVE-2023-5058 (Phoenix SecureCore splash-screen processing) - Tenable"
+    url: https://www.tenable.com/cve/CVE-2023-5058
+  - title: "LogoFAIL - Wikipedia"
+    url: https://en.wikipedia.org/wiki/LogoFAIL
+status: verified

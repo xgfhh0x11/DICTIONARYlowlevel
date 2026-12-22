@@ -1,0 +1,10 @@
+title: Cache Sniper (timed eviction control)
+slug: cache-sniper
+category: sidechannel
+summary: Bir victim operasyonunun tam başlangıcını tespit etmek için Intel TSX'i ve bir hedef cache line'ı tam bir anda evict etmek için reverse-engineer edilmiş replacement policy'yi kullan.
+prerequisites: [prime-probe]
+see_also: [prime-probe, flush-reload, evict-time, cachebleed, prime-abort]
+sources:
+  - title: "CACHE SNIPER: Accurate Timing Control of Cache Evictions (arXiv:2008.12188)"
+    url: https://arxiv.org/abs/2008.12188
+status: verified

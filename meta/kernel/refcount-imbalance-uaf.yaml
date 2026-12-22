@@ -1,0 +1,13 @@
+title: Refcount imbalance UAF
+slug: refcount-imbalance-uaf
+category: kernel
+platform: linux
+summary: Bir reference-counting imbalance (eksik increment ya da gereksiz decrement), canlı reference'lar dururken bir objenin count'unu sıfıra düşürür, onu erken free eder ve use-after-free için dangling bir pointer bırakır.
+prerequisites: [page-uaf, slab-grooming]
+see_also: [refcount-overflow-use-after-free, cross-cache-attack, dirtycred-credential-swap, kmalloc-cache-feng-shui, dirtycred-file-object-swap, io-uring-dirtycred-uaf]
+sources:
+  - title: "Two approaches to reference count hardening (LWN)"
+    url: https://lwn.net/Articles/693038/
+  - title: "LinKRID: Vetting Imbalance Reference Counting in Linux kernel (USENIX Security 2022)"
+    url: https://www.usenix.org/system/files/sec22summer_liu-jian.pdf
+status: verified

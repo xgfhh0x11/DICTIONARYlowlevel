@@ -1,0 +1,14 @@
+title: "Invalidate+Compare: A Timer-Free GPU Cache Attack Primitive"
+slug: invalidate-compare-a-timer-free-gpu-cache-attack-primitive
+category: sidechannel
+summary: Line'ları invalidate edip yeniden okuma sonuçlarını karşılaştırarak bir victim'in cache footprint'ini hiçbir timer olmadan çıkaran bir GPU L2 cache side-channel primitive'i; NVIDIA Ampere ve Ada Lovelace GPU'larda timer-removal savunmalarını çökertir.
+prerequisites: [gpu-cache-side-channel-attack, prime-probe]
+see_also: [gpu-cache-side-channel-attack, webgpu-spy, prime-probe, website-fingerprinting, gpu-zip-on-the-side-channel-implications-of-hardware-based, cache-occupancy-channel, evict-reload, javascript-prime-probe]
+sources:
+  - title: "Invalidate+Compare: A Timer-Free GPU Cache Attack Primitive (USENIX Security 2024)"
+    url: https://www.usenix.org/conference/usenixsecurity24/presentation/zhang-zhenkai
+  - title: "Paper PDF (USENIX)"
+    url: https://www.usenix.org/system/files/usenixsecurity24-zhang-zhenkai.pdf
+  - title: "Artifact repository (GitHub)"
+    url: https://github.com/0x5ec1ab/invalidate-compare
+status: verified

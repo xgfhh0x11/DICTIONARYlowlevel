@@ -1,0 +1,15 @@
+title: Prime+Scope
+slug: prime-scope
+category: sidechannel
+summary: >-
+  Observer effect'i aşan high-precision bir Prime+Probe: tek bir scope line bir
+  sonraki tek eviction adayıdır, böylece tek bir hızlı/yavaş erişim yeniden prime
+  etmeden victim'in set'e dokunduğu anı ortaya çıkarır.
+prerequisites: [prime-probe, cache-eviction-set-construction, set-associative-cache-eviction]
+see_also: [prime-probe, prime-prune-probe, prime-abort, prime-retouch, flush-reload, evict-reload]
+sources:
+  - title: "Prime+Scope: Overcoming the Observer Effect for High-Precision Cache Contention Attacks (Purnal, Turan, Verbauwhede — ACM CCS 2021)"
+    url: https://dl.acm.org/doi/10.1145/3460120.3484816
+  - title: "Prime+Scope open-source implementation (KU Leuven COSIC)"
+    url: https://github.com/KULeuven-COSIC/PRIME-SCOPE
+status: verified

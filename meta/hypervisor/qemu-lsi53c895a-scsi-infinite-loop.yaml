@@ -1,0 +1,11 @@
+title: QEMU LSI53C895A SCSI infinite loop (CVE-2019-12068)
+slug: qemu-lsi53c895a-scsi-infinite-loop
+category: hypervisor
+summary: Hazırlanmış bir SCSI script'i, emüle LSI53C895A controller'ını sonlanmayan bir execution loop'una sürebilir, bir host CPU'sunu meşgul edip QEMU'yu askıya alabilir (guest-to-host DoS).
+prerequisites: []
+see_also: [qemu-coldfire-fec-infinite-loop, qemu-e1000-tx-descriptor-infinite-loop, qemu-address-space-map-dma-reentrancy-reentry-into-device]
+sources:
+  - {title: "Upstream patch: scsi: lsi: exit infinite loop while executing script (CVE-2019-12068)", url: "https://lists.gnu.org/archive/html/qemu-devel/2019-08/msg01518.html"}
+  - {title: "Rapid7 — Oracle Linux CVE-2019-12068", url: "https://www.rapid7.com/db/vulnerabilities/oracle_linux-cve-2019-12068/"}
+  - {title: "Tenable EulerOS-SA-2020-1790 (CVE-2019-12068)", url: "https://www.tenable.com/plugins/nessus/138009"}
+status: verified

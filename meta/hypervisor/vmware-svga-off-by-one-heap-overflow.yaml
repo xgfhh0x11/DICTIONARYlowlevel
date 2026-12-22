@@ -1,0 +1,10 @@
+title: VMware SVGA off-by-one heap overflow (CVE-2020-3969)
+slug: vmware-svga-off-by-one-heap-overflow
+category: hypervisor
+summary: SVGA device'ındaki bir off-by-one heap overflow, 3D-enabled bir guest'in host üzerinde kod çalıştırmasına izin verebilir.
+prerequisites: [off-by-one-error, heap-overflow-to-arbitrary-read-write]
+see_also: [vmware-svga-heap-overflow-pwn2own-escape, vmware-svga-out-of-bounds-write-guest-to-host-rce, vmware-svga-device-use-after-free-guest-to-host-rce, heap-grooming-feng-shui]
+sources:
+  - {title: "VMSA-2020-0015 (VMware advisory, Broadcom support portal)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23581"}
+  - {title: "Tenable: VMSA-2020-0015 (Nessus 137826)", url: "https://www.tenable.com/plugins/nessus/137826"}
+status: verified

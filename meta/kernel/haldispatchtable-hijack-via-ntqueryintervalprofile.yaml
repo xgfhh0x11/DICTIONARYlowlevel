@@ -1,0 +1,11 @@
+title: HalDispatchTable hijack via NtQueryIntervalProfile
+slug: haldispatchtable-hijack-via-ntqueryintervalprofile
+category: kernel
+platform: windows
+summary: Kanonik Windows write-what-where execution hedefi — bir HalDispatchTable slot'unu poison'la ve indirect call'ı NtQueryIntervalProfile üzerinden tetikle.
+prerequisites: [convert-write-where-to-write-what-where-via-gdi-objects]
+see_also: [hevd-arbitrary-write-scenario, eprocess-token-stealing, token-stealing-shellcode-smep-bypass]
+sources:
+  - {title: "Windows Kernel Exploitation — Arbitrary Overwrites (Write-What-Where), Connor McGarr", url: "https://connormcgarr.github.io/Kernel-Exploitation-2/"}
+  - {title: "HackSysExtremeVulnerableDriver (GitHub)", url: "https://github.com/hacksysteam/HackSysExtremeVulnerableDriver"}
+status: verified

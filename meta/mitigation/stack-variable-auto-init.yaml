@@ -1,31 +1,26 @@
 title: Stack variable auto-init (INIT_STACK)
 slug: stack-variable-auto-init
 category: mitigation
-summary: Compiler-driven initialization of otherwise-uninitialized automatic (stack) variables to zero
-  or a poison pattern, eliminating the uninitialized-stack-memory infoleak and exploitation class.
+summary: Aksi halde uninitialized kalacak automatic (stack) variable'ların compiler-güdümlü olarak sıfıra ya da bir poison pattern'e initialize edilmesi; uninitialized-stack-memory infoleak ve exploitation sınıfını ortadan kaldırır.
 prerequisites: []
-see_also:
-- stackleak-stack-erase-on-syscall-return
-- structleak-structure-auto-init
-- init-on-alloc
-- init-on-free
+see_also: [stackleak-stack-erase-on-syscall-return, structleak-structure-auto-init, init-on-alloc, init-on-free, use-of-uninitialized-variable]
 sources:
-- title: linux/security/Kconfig.hardening (torvalds/linux)
-  url: https://github.com/torvalds/linux/blob/master/security/Kconfig.hardening
-- title: The Linux Kernel — Kernel Self-Protection
-  url: https://www.kernel.org/doc/html/latest/security/self-protection.html
-- title: Preventing kernel-stack leaks (LWN.net)
-  url: https://lwn.net/Articles/748642/
-- title: Comparing GCC and Clang security features (LWN.net)
-  url: https://lwn.net/Articles/798913/
-- title: 'security: allow using Clang''s zero initialization for stack variables (LWN.net)'
-  url: https://lwn.net/Articles/823152/
-- title: Security things in Linux v5.9 (Kees Cook)
-  url: https://outflux.net/blog/archives/2021/04/05/security-things-in-linux-v5-9/
-- title: add -ftrivial-auto-var-init to gcc (gcc-patches)
-  url: https://gcc.gnu.org/pipermail/gcc-patches/2021-February/565514.html
-- title: Deprecate -enable-trivial-auto-var-init-zero-knowing-it-will-be-removed-from-clang (D125142)
-  url: https://reviews.llvm.org/D125142
-- title: Zero initialized memory (Android Open Source Project)
-  url: https://source.android.com/docs/security/test/memory-safety/zero-initialized-memory
+  - title: "linux/security/Kconfig.hardening (torvalds/linux)"
+    url: https://github.com/torvalds/linux/blob/master/security/Kconfig.hardening
+  - title: "The Linux Kernel — Kernel Self-Protection"
+    url: https://www.kernel.org/doc/html/latest/security/self-protection.html
+  - title: "Preventing kernel-stack leaks (LWN.net)"
+    url: https://lwn.net/Articles/748642/
+  - title: "Comparing GCC and Clang security features (LWN.net)"
+    url: https://lwn.net/Articles/798913/
+  - title: "security: allow using Clang's zero initialization for stack variables (LWN.net)"
+    url: https://lwn.net/Articles/823152/
+  - title: "Security things in Linux v5.9 (Kees Cook)"
+    url: https://outflux.net/blog/archives/2021/04/05/security-things-in-linux-v5-9/
+  - title: "add -ftrivial-auto-var-init to gcc (gcc-patches)"
+    url: https://gcc.gnu.org/pipermail/gcc-patches/2021-February/565514.html
+  - title: "Deprecate -enable-trivial-auto-var-init-zero-knowing-it-will-be-removed-from-clang (D125142)"
+    url: https://reviews.llvm.org/D125142
+  - title: "Zero initialized memory (Android Open Source Project)"
+    url: https://source.android.com/docs/security/test/memory-safety/zero-initialized-memory
 status: verified

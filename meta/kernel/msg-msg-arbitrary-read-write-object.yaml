@@ -1,0 +1,11 @@
+title: msg_msg arbitrary read/write object
+slug: msg-msg-arbitrary-read-write-object
+category: kernel
+platform: linux
+summary: System V message'leri, inline m_ts ve next field'ları kernel'in ne kadar ve nereye kopyalayacağını belirleyen elastic kmalloc object'lerdir; bir header corruption'ı relative OOB read'e ya da next pointer üzerinden sürülen arbitrary read/write'a dönüştürür.
+prerequisites: [elastic-objects, slab-grooming]
+see_also: [arbitrary-read-via-msg-msg, msg-msgseg-spray, setxattr-userfaultfd-universal-heap-spray, kmalloc-cache-feng-shui, commit-creds, unaligned-msg-msg-technique]
+sources:
+  - {title: "corCTF 2021 Fire of Salvation: msg_msg arbitrary read/write (Will's Root)", url: "https://www.willsroot.io/2021/08/corctf-2021-fire-of-salvation-writeup.html"}
+  - {title: "corCTF 2021 Wall Of Perdition: msg_msg arbitrary read/write (syst3mfailure)", url: "https://syst3mfailure.io/wall-of-perdition/"}
+status: verified

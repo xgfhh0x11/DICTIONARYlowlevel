@@ -1,0 +1,12 @@
+title: HEVD Pool Buffer Overflow scenario
+slug: hevd-pool-buffer-overflow-scenario
+category: kernel
+platform: windows
+summary: HEVD pool-overflow IOCTL'i — kontrol edilmeyen bir copy, non-paged pool chunk'ını taşırıp komşu allocation'ın header ve içeriğine yazar.
+prerequisites: [pool-feng-shui]
+see_also: [kernel-low-fragmentation-heap-exploitation, hevd-stack-buffer-overflow-scenario, swimming-in-the-kernel-pool-low-integrity-pool-lpe, windows-10-19h1-pool-overflow-exploitation, eprocess-token-stealing, named-pipe-non-paged-pool-grooming, non-paged-pool-overflow-exploitation]
+sources:
+  - {title: "Swimming In The (Kernel) Pool, Part 1 (Connor McGarr)", url: "https://connormcgarr.github.io/swimming-in-the-kernel-pool-part-1/"}
+  - {title: "HEVD Win7 x86 Non-Paged Pool Overflow (h0mbre)", url: "https://h0mbre.github.io/HEVD_Pool_Overflow_32bit/"}
+  - {title: "Windows Kernel Exploitation Part 4: Pool Feng-Shui (rootkit)", url: "https://rootkits.xyz/blog/2017/11/kernel-pool-overflow/"}
+status: verified

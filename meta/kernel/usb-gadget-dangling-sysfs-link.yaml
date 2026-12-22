@@ -1,0 +1,15 @@
+title: USB gadget dangling sysfs link (CVE-2026-31723)
+slug: usb-gadget-dangling-sysfs-link
+category: kernel
+platform: linux
+summary: Bir USB gadget f_subset network device'ı sysfs parent'ından daha uzun yaşayabilir ve daha sonraki traversal'ı free edilmiş belleğe referans veren dangling bir sysfs symlink bırakır — gadget subsystem'inde bir lifetime/use-after-free bug sınıfı.
+prerequisites: [use-after-free]
+see_also: [usb-descriptor-parsing-bug-class, userfaultfd-race-window-widening, race-condition]
+sources:
+  - title: "CVE-2026-31723 — NVD"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2026-31723
+  - title: "git.kernel.org stable fix 06524cd1c9011bee141a87e43ab878641ed3652b"
+    url: https://git.kernel.org/stable/c/06524cd1c9011bee141a87e43ab878641ed3652b
+  - title: "git.kernel.org stable fix fde29916e4cc736c4ca6c78f331e12b2c73ccafd"
+    url: https://git.kernel.org/stable/c/fde29916e4cc736c4ca6c78f331e12b2c73ccafd
+status: verified

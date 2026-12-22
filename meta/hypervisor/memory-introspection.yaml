@@ -1,0 +1,18 @@
+title: Memory introspection (external guest RAM read/write)
+slug: memory-introspection
+category: hypervisor
+summary: Çalışan bir VM'in RAM'ini hypervisor'dan ya da privileged bir kardeşten, guest-physical page'leri map'leyip guest page table'larını SLAT üzerinden yürüyerek, guest içinde agent olmadan okuma/yazma.
+prerequisites:
+  - ept-violation-handling
+see_also:
+  - hypervisor-memory-introspection
+  - page-fault-injection-into-guest
+  - out-of-hypervisor-nested-introspection
+  - vmi-based-evasive-monitoring
+  - guest-page-table-walk
+sources:
+  - title: "LibVMI — Simplified Virtual Machine Introspection"
+    url: https://github.com/libvmi/libvmi
+  - title: "An Introduction to Virtual Machine Introspection Using LibVMI (Bryan D. Payne)"
+    url: https://speakerdeck.com/bdpayne/an-introduction-to-virtual-machine-introspection-using-libvmi
+status: verified

@@ -1,0 +1,24 @@
+title: waitid LPE / container escape (CVE-2017-5123)
+slug: waitid-lpe-container-escape
+category: kernel
+platform: linux
+summary: 4.13'teki bir waitid() refactor'u, önce gelen bir access_ok() kontrolü olmadan unsafe_put_user kullandı; bu da unprivileged bir caller'a, SMEP/SMAP altında ve Chrome sandbox'ı içinde bile arbitrary bir kernel adresine constrained bir write (KASLR oracle + LPE) verdi.
+prerequisites:
+  - out-of-bounds-write
+  - smap-bypass-via-kernel-resident-payload
+see_also:
+  - cred-struct-overwrite
+  - commit-creds
+  - smap-bypass-via-kernel-resident-payload
+  - hardened-usercopy
+  - seccomp-syscall-filtering
+sources:
+  - title: "Exploiting CVE-2017-5123 with full protections (Chris Salls)"
+    url: https://salls.github.io/Linux-Kernel-CVE-2017-5123/
+  - title: "oss-security: CVE-2017-5123 waitid() not calling access_ok()"
+    url: https://www.openwall.com/lists/oss-security/2017/10/12/18
+  - title: "waitid(): Add missing access_ok() checks (lore.kernel.org)"
+    url: https://lore.kernel.org/patchwork/patch/840488/
+  - title: "Red Hat Bugzilla — CVE-2017-5123"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2017-5123
+status: verified

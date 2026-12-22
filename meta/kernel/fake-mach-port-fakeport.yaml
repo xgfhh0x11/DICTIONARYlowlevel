@@ -1,0 +1,13 @@
+title: Fake Mach port / fakeport
+slug: fake-mach-port-fakeport
+category: kernel
+platform: xnu
+summary: Bir XNU exploitation primitive'i — kernel'a attacker-controlled memory'yi bir ipc_port gibi muamele ettir, fake bir task port forge et ve onu tam kernel read/write için kernel task port'a (tfp0) bootstrap et.
+prerequisites: [mach-port-use-after-free, heap-spray]
+see_also: [kernel-task-port, mach-port-oriented-programming, voucher-swap, mach-portal, async-wake, iosurface-property-spray, ool-ports-array-spray]
+sources:
+  - title: "A survey of recent iOS kernel exploits — Project Zero"
+    url: "https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html"
+  - title: "voucher_swap: Exploiting MIG reference counting in iOS 12 — Project Zero (Brandon Azad)"
+    url: "https://projectzero.google/2019/01/voucherswap-exploiting-mig-reference.html"
+status: verified

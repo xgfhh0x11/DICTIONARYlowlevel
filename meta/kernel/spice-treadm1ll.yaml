@@ -1,0 +1,20 @@
+title: "Spice / treadm1ll (CVE-2018-4344)"
+slug: spice-treadm1ll
+category: kernel
+platform: xnu
+summary: '"LightSpeed" XNU lio_listio() race condition''ı — kalloc.16 üzerinde bir double-free; tihmstar''ın treadm1ll jailbreak''i bunu iOS 11.4.1''de bir fake Mach port''a ve bir kernel task port''una çevirdi.'
+prerequisites: [double-free, use-after-free]
+see_also:
+  - tachy0n-unc0ver
+  - fake-mach-port-fakeport
+  - kernel-task-port
+  - iosurface-property-spray
+  - mach-port-use-after-free
+sources:
+  - title: "tihmstar/treadm1ll (GitHub)"
+    url: https://github.com/tihmstar/treadm1ll
+  - title: "Project Zero — A survey of recent iOS kernel exploits"
+    url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+  - title: "NVD / vulners: CVE-2018-4344"
+    url: https://vulners.com/cve/CVE-2018-4344
+status: verified

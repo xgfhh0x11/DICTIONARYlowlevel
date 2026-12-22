@@ -1,0 +1,15 @@
+title: Nested hypercall pairing
+slug: nested-hypercall-pairing
+category: hypervisor
+summary: Gerçek host'tan, işbirliği yapan iki thread'i bir core'un SMT context'lerine co-schedule etmesini isteyen ve nested virtualization'ı hızlandıran bir L1->L0 hypercall'u (SVt tekniği).
+prerequisites:
+  - nested-virtualization
+see_also:
+  - kvm-paravirtualized-spinlocks
+  - nested-ept
+  - nested-virtualization-fuzzing-via-harness-vms
+  - vmcs-multiplexing-for-nesting
+sources:
+  - title: "L. Vilanova et al., Using SMT to Accelerate Nested Virtualization (ISCA 2019)"
+    url: https://www.doc.ic.ac.uk/~lvilanov/publications/files/isca19_svt.pdf
+status: verified

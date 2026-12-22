@@ -1,0 +1,23 @@
+title: Mach Port-Oriented Programming (POP/PUSH)
+slug: mach-port-oriented-programming
+category: kernel
+platform: xnu
+summary: >-
+  XNU üzerinde, attacker-controlled fake ya da dangling ipc_port nesnelerinin
+  chain'lenerek kernel'in Mach IPC machinery'sini read, write ve control
+  primitive'leri vermeye ikna ettiği bir code-reuse stili.
+prerequisites:
+  - use-after-free
+  - slab-grooming
+see_also:
+  - mach-port-use-after-free
+  - voucher-swap
+  - arbitrary-read-primitive
+  - arbitrary-write-primitive
+  - kernel-task-port
+sources:
+  - title: "POP and PUSH: Demystifying and Defending against (Mach) Port-Oriented Programming (NDSS 2021)"
+    url: https://www.ndss-symposium.org/wp-content/uploads/ndss2021_5B-2_23126_paper.pdf
+  - title: "A survey of recent iOS kernel exploits (Project Zero)"
+    url: https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html
+status: verified

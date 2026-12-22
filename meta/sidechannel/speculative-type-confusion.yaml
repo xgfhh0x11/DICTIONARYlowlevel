@@ -1,0 +1,12 @@
+title: Speculative type confusion
+slug: speculative-type-confusion
+category: sidechannel
+summary: Bir branch misprediction'ın victim'i yanlış type'ta bir değer tutan bir variable ile çalıştırdığı bir Spectre v1 vector'ü, örneğin attacker'ın seçtiği bir integer'ın pointer olarak dereference edilmesi gibi, transient şekilde memory leak'i sağlar.
+prerequisites: [spectre, flush-reload]
+see_also: [spectre-pht-same-address-space-in-place, bounds-check-bypass-store, load-value-injection, flop-breaking-the-apple-m3-cpu-via-false-load-output, spectre-btb-same-address-space-in-place, spook-js]
+sources:
+  - title: "An Analysis of Speculative Type Confusion Vulnerabilities in the Wild (Kirzner & Morrison, USENIX Security 2021)"
+    url: https://arxiv.org/pdf/2106.15601
+  - title: "Kasper: Scanning for Generalized Transient Execution Gadgets in the Linux Kernel (VUSec, NDSS 2022)"
+    url: https://www.vusec.net/projects/kasper/
+status: verified

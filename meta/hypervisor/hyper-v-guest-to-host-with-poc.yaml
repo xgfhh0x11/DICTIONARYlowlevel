@@ -1,0 +1,22 @@
+title: "Hyper-V guest-to-host EoP class (CVE-2023-36427, no verified PoC) (2023)"
+slug: hyper-v-guest-to-host-with-poc
+category: hypervisor
+summary: "CVE-2023-36427: hem 'guest-to-host' hem de 'PoC' iddiası public materyalde DOĞRULANMAMIŞTIR; doğrulanan kabuk-olgu Kasım 2023 Patch Tuesday'den bir Windows Hyper-V Elevation of Privilege bug'ıdır (CVSS 7.0, local, high complexity) ki SYSTEM ile sonuçlanabilir; derin public içsel detaylar kısıtlı."
+prerequisites: [hyper-v-enlightenments]
+see_also:
+  - hyper-v-elevation-of-privilege
+  - hyper-v-ide-emulator-guest-to-host-escape
+  - hyper-v-vmbus-ring-buffer-persistent-dos
+  - hyper-v-input-validation-guest-to-host-rce
+  - hyper-v-memory-handling-eop
+sources:
+  - title: "MSRC — CVE-2023-36427 (Windows Hyper-V Elevation of Privilege)"
+    url: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36427"
+  - title: "GitHub Advisory Database — GHSA-jxwh-w46f-545j (CVE-2023-36427)"
+    url: "https://github.com/advisories/GHSA-jxwh-w46f-545j"
+  - title: "ZDI — The November 2023 Security Update Review"
+    url: "https://www.thezdi.com/blog/2023/11/14/the-november-2023-security-update-review"
+  - title: "Rapid7 — CVE-2023-36427"
+    url: "https://www.rapid7.com/db/vulnerabilities/msft-cve-2023-36427/"
+# Yalnızca CVE kabuk-olguları (CVE id / CVSS 7.0 / local / high complexity / Kasım 2023 patch) doğrulanmıştır; mekanizma ve "guest-to-host" + PoC iddiası public materyalde doğrulanmamıştır.
+status: unverified

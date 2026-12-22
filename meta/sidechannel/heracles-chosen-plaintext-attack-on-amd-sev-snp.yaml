@@ -1,0 +1,11 @@
+title: "Heracles: Chosen Plaintext Attack on AMD SEV-SNP"
+slug: heracles-chosen-plaintext-attack-on-amd-sev-snp
+category: sidechannel
+summary: Kötü niyetli bir hypervisor, guest-page relocation sırasında deterministic XEX re-encryption'ı suistimal ederek confidential bir VM'in memory'sini decrypt eden bir chosen-plaintext oracle inşa eder.
+prerequisites: [systematic-ciphertext-side-channels-on-sev-snp]
+see_also: [badram, battering-ram, cachewarp, severity-code-injection-attacks-against-encrypted-vms, sev-step, fabricked-misconfiguring-infinity-fabric-to-break-sev-snp, tlb-poisoning-attacks-on-amd-sev]
+sources:
+  - {title: "Heracles project page", url: "https://heracles-attack.github.io/"}
+  - {title: "Heracles CCS 2025 paper (PDF)", url: "https://heracles-attack.github.io/Heracles-CCS2025.pdf"}
+  - {title: "AMD Security Bulletin SB-3014", url: "https://www.amd.com/en/resources/product-security/bulletin/amd-sb-3014.html"}
+status: verified

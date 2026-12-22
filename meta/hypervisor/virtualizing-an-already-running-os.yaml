@@ -1,0 +1,17 @@
+title: Virtualizing an already-running OS (host-takeover hypervisor)
+slug: virtualizing-an-already-running-os
+category: hypervisor
+summary: VT-x'i etkinleştirip mevcut CPU state'i guest olacak şekilde VMLAUNCH ederek boot etmiş bir OS'i runtime'da bir hypervisor altına koymak; Blue Pill'in araştırma karşılığı (ör. hvpp).
+prerequisites:
+  - vm-exit-handler-interception
+see_also:
+  - thin-hypervisor-injection
+  - amd-v-thin-rootkit-hypervisor
+  - vm-exit-latency-fingerprinting
+  - red-pill
+  - cpuid-hypervisor-present-bit-detection
+  - vmcs-manipulation
+sources:
+  - title: "wbenny/hvpp — Intel VT-x hypervisor for virtualizing an already-running OS"
+    url: https://github.com/wbenny/hvpp/blob/master/README.md
+status: verified

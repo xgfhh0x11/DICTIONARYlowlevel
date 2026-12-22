@@ -1,0 +1,20 @@
+title: "QEMU device-emulation guest-to-host escape chain (RTL8139 C+ leak + PCNET write)"
+slug: qemu-slirp-guest-to-host-escape-chain
+category: hypervisor
+summary: >-
+  Kanonik iki aşamalı QEMU device-emulation escape pattern'i (RTL8139 C+ over-read
+  leak + PCNET heap-overflow write): bir info-leak ASLR'ı yener, ardından bir write
+  primitive code execution için QEMU host process'inin kontrolünü ele geçirir. (Not:
+  slug "slirp" içerse de içerik slirp/user-mode networking değil, NIC device-emulation
+  bug'larıdır.)
+prerequisites:
+  - qemu-rtl8139-network-device-emulation-overflow
+  - qemu-pcnet-network-device-emulation-overflow
+see_also:
+  - qemu-slirp-tcp-emu-heap-buffer-overflow
+  - qemu-virtio-gpu-integer-overflow-leak-chain
+  - vmware-xhci-uninitialized-stack-ace-pwn2own-escape
+sources:
+  - title: "Talbi & Fariello, VM escape — QEMU Case Study (Phrack 70:5)"
+    url: https://phrack.org/issues/70/5
+status: verified

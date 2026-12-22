@@ -1,0 +1,20 @@
+title: tagWND.cbWndExtra arbitrary write primitive
+slug: tagwnd-cbwndextra-cbwndextra-arbitrary-write-primitive
+category: kernel
+platform: windows
+summary: Bir window'un tagWND.cbWndExtra extra-bytes length'ini corrupt et, böylece SetWindowLongPtr object'in ötesine, kernel desktop heap'ine yazsın; sınırlı bir window field'ını controlled bir arbitrary write'a çevirerek (CVE-2021-1732'nin çekirdeği).
+prerequisites:
+  - win32k-user-mode-callback-abuse
+see_also:
+  - win32k-consolecontrol-offset-confusion
+  - win32k-window-object-type-confusion
+  - gdi-bitmap-arbitrary-r-w-primitive
+  - win32k-type-isolation-mitigation
+sources:
+  - title: "Inside Win32k Exploitation: CVE-2022-21882 and CVE-2021-1732 (Unit 42)"
+    url: https://unit42.paloaltonetworks.com/win32k-analysis-part-2/
+  - title: "CVE-2021-1732: xxxCreateWindowEx callback out-of-bounds (iamelli0t)"
+    url: https://iamelli0t.github.io/2021/03/25/CVE-2021-1732.html
+  - title: "CVE-2021-1732 flag setting out of sync (Project Zero 0day RCA)"
+    url: https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2021/CVE-2021-1732.html
+status: verified

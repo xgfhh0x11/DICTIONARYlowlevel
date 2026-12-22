@@ -1,0 +1,12 @@
+title: nft_object cross-table reference UAF (CVE-2022-2586)
+slug: nft-object-cross-table-reference-uaf
+category: kernel
+platform: linux
+summary: Bir nftables object'i veya expression'ı farklı bir tablodaki bir set'i reference edebiliyor; o diğer tabloyu silmek set'i free ederken cross-table reference hâlâ ona işaret ediyor ve CAP_NET_ADMIN ile root'a exploit edilebilir bir use-after-free veriyor.
+prerequisites: [elastic-objects]
+see_also: [nf-tables-cross-table-object-reference, nf-tables-nft-object-uaf, nf-tables-uaf-leads-to-lpe, netfilter-nf-tables-hardened-exploitation]
+sources:
+  - {title: "oss-security: CVE-2022-2586 - Linux kernel nf_tables cross-table reference UAF", url: "https://www.openwall.com/lists/oss-security/2022/08/09/5"}
+  - {title: "oss-security: N-day exploit for CVE-2022-2586 (nft_object UAF)", url: "https://www.openwall.com/lists/oss-security/2022/08/29/5"}
+  - {title: "Red Hat Bugzilla 2114878 (CVE-2022-2586)", url: "https://bugzilla.redhat.com/show_bug.cgi?id=2114878"}
+status: verified

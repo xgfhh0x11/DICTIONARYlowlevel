@@ -1,0 +1,11 @@
+title: Foreshadow / L1 Terminal Fault (CVE-2018-3615)
+slug: foreshadow-l1-terminal-fault
+category: sidechannel
+summary: Bir Intel terminal page fault'u suistimal ederek SGX enclave'in içinden L1-data-cache-resident data'yı okuyan ve enclave confidentiality'sini kıran bir transient-execution saldırısı.
+prerequisites: [flush-reload, l1d-cache-flush]
+see_also: [foreshadow-ng, kpti, controlled-channel-attack, sgx-step-single-stepping, mds-buffer-clear]
+sources:
+  - {title: "Foreshadow attack site", url: "https://foreshadowattack.eu/"}
+  - {title: "Intel — L1 Terminal Fault (INTEL-SA-00161)", url: "https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/l1-terminal-fault.html"}
+  - {title: "INTEL-SA-00161 advisory", url: "https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00161.html"}
+status: verified

@@ -1,0 +1,11 @@
+title: KVM AMD nested interrupt-shadow int_ctl desync
+slug: kvm-amd-nested-interrupt-shadow-int-ctl-desync
+category: hypervisor
+summary: "CVE-2026-45987: AMD nested SVM'de, bir L2 restore path'i üzerinde interrupt-shadow / int_ctl state'i vmcb02'ye doğru şekilde senkronize edilmiyor; bu da L2 vCPU'yu interrupt'ları yanlışça masked halde bırakarak hang etmesine yol açabiliyor."
+prerequisites: [nested-virtualization, l2-to-l1-escape]
+see_also: [kvm-amd-nested-virtualization-dos, kvm-nested-svm-nested-svm-vmrun-host-msr-control, vmcb-manipulation, linux-kvm-nested-svm-int-ctl-avic-bypass, vmcb-clean-bits]
+sources:
+  - {title: "MSRC Security Update Guide — CVE-2026-45987: KVM: nSVM: Sync interrupt shadow to cached vmcb12 after VMRUN of L2", url: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45987"}
+  - {title: "lore/openwall linux-kernel: KVM nSVM nested_vmcb02_recalc_intercepts (int_ctl, V_INTR_MASKING)", url: "https://lists.openwall.net/linux-kernel/2026/02/18/1292"}
+  - {title: "windowsnews.ai: CVE-2026-45987 — KVM flaw in AMD nested virtualization can hang L2 guests after restore", url: "https://windowsnews.ai/article/cve-2026-45987-linux-kernel-kvm-flaw-in-amd-nested-virtualization-can-hang-l2-guests-after-restore.420454"}
+status: unverified

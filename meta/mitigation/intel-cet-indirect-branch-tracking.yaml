@@ -1,23 +1,26 @@
 title: Intel CET Indirect Branch Tracking
 slug: intel-cet-indirect-branch-tracking
 category: mitigation
-summary: Forward-edge CET defense that requires every indirect `CALL`/`JMP` to land on an `ENDBR32`/`ENDBR64`
-  instruction; any other target raises a control-protection (#CP) fault, blocking JOP/COOP entry into
-  the middle of functions.
+summary: >-
+  Her indirect CALL/JMP'in bir ENDBR32/ENDBR64 instruction'ına inmesini gerektiren
+  forward-edge CET savunması; başka herhangi bir hedef bir control-protection (#CP)
+  fault'u doğurur ve JOP/COOP'un fonksiyonların ortasına girişini engeller.
 prerequisites: []
 see_also:
-- intel-cet-shadow-stack
-- fineibt
-- control-flow-enforcement-for-indirect-branch
+  - intel-cet-shadow-stack
+  - fineibt
+  - coop-for-intel-cet-bypass
+  - block-oriented-programming
+  - control-flow-enforcement-for-indirect-branch
 sources:
-- title: 'LWN.net: Indirect branch tracking for Intel CPUs'
-  url: https://lwn.net/Articles/889475/
-- title: 'Intel SDM (felixcloutier): ENDBR64'
-  url: https://www.felixcloutier.com/x86/endbr64
-- title: 'Intel: Indirect Branch Tracking (12th Gen Core Datasheet)'
-  url: https://edc.intel.com/content/www/us/en/design/ipla/software-development-platforms/client/platforms/alder-lake-desktop/12th-generation-intel-core-processors-datasheet-volume-1-of-2/006/indirect-branch-tracking/
-- title: A Technical Look at Intel's Control-flow Enforcement Technology (Intel)
-  url: https://www.intel.com/content/www/us/en/developer/articles/technical/technical-look-control-flow-enforcement-technology.html
-- title: Understanding Hardware-enforced Stack Protection (Microsoft)
-  url: https://techcommunity.microsoft.com/blog/windowsosplatform/understanding-hardware-enforced-stack-protection/1247815
+  - title: "LWN.net: Indirect branch tracking for Intel CPUs"
+    url: https://lwn.net/Articles/889475/
+  - title: "Intel SDM (felixcloutier): ENDBR64"
+    url: https://www.felixcloutier.com/x86/endbr64
+  - title: "Intel: Indirect Branch Tracking (12th Gen Core Datasheet)"
+    url: https://edc.intel.com/content/www/us/en/design/ipla/software-development-platforms/client/platforms/alder-lake-desktop/12th-generation-intel-core-processors-datasheet-volume-1-of-2/006/indirect-branch-tracking/
+  - title: A Technical Look at Intel's Control-flow Enforcement Technology (Intel)
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/technical-look-control-flow-enforcement-technology.html
+  - title: Understanding Hardware-enforced Stack Protection (Microsoft)
+    url: https://techcommunity.microsoft.com/blog/windowsosplatform/understanding-hardware-enforced-stack-protection/1247815
 status: verified

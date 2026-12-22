@@ -1,0 +1,15 @@
+title: QEMU vhost-user-gpu memory leaks (CVE-2021-3544)
+slug: qemu-vhost-user-gpu-memory-leaks
+category: hypervisor
+summary: vhost-user-gpu backend'indeki birkaç host-memory leak, guest'in backing/iov state'ini hiç free etmeyen resource lifecycle'larını sürmesine ve böylece host belleğini tüketmesine izin veriyor.
+prerequisites: []
+see_also:
+  - qemu-vhost-user-gpu-get-capset-oob-write
+  - qemu-vhost-user-gpu-uninit-memory-leak
+  - qemu-vhost-vsock-virtqueue-resource-leak
+sources:
+  - title: GitLab commit b9f79858 — reject re-attach of backed resource
+    url: https://gitlab.com/qemu-project/qemu/-/commit/b9f79858
+  - title: Red Hat Bugzilla 1958935 — CVE-2021-3544
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1958935
+status: verified

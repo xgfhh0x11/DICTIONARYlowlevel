@@ -1,0 +1,14 @@
+title: "Linux KVM INVPCID CR0.PG=0 NULL deref (CVE-2022-1789)"
+slug: linux-kvm-invpcid-cr0-pg-0-null-deref
+category: hypervisor
+summary: Shadow paging aktifken, paging devre dışıyken (CR0.PG=0) INVPCID çalıştıran bir guest, set edilmemiş bir MMU invlpg callback'ine ulaşır ve bir NULL-pointer dereference ile host crash'ine (guest-to-host DoS) neden olur.
+prerequisites:
+  - null-pointer-dereference
+see_also:
+  - null-pointer-dereference
+  - linux-kvm-synic-stimer-msr-null-deref
+sources:
+  - {title: "Red Hat Bugzilla 2090723 (CVE-2022-1789)", url: "https://bugzilla.redhat.com/show_bug.cgi?id=2090723"}
+  - {title: "oss-security: CVE-2022-1789", url: "https://www.openwall.com/lists/oss-security/2022/05/25/2"}
+  - {title: "Upstream fix commit 9f46c187e2e6", url: "https://github.com/torvalds/linux/commit/9f46c187e2e680ecd9de7983e4d081c3391acc76"}
+status: verified

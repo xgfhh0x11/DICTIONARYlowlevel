@@ -1,0 +1,11 @@
+title: "VMware EHCI USB info leak (CVE-2020-3964)"
+slug: vmware-ehci-usb-info-leak
+category: hypervisor
+summary: VMware USB 2.0 (EHCI) controller emulation'ındaki bir information leak, guest'in hypervisor (VMX) process belleğinden ayrıcalıklı veriyi okumasına izin verir.
+prerequisites: [info-leak-pointer-leak-aslr-bypass]
+see_also: [vmware-ehci-usb-heap-overflow, vmware-ehci-usb-heap-overflow-race, vmware-svga-out-of-bounds-read-guest-to-host-rce]
+sources:
+  - {title: "VMSA-2020-0015 (VMware/Broadcom advisory)", url: "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/23581"}
+  - {title: "NVD: CVE-2020-3964", url: "https://nvd.nist.gov/vuln/detail/cve-2020-3964"}
+  - {title: "Qualys ThreatPROTECT: VMSA-2020-0015 (per-CVE ESXi 6.7 build mapping)", url: "https://threatprotect.qualys.com/2020/07/08/vmware-multiple-vulnerabilities-vmsa-2020-0015/"}
+status: verified

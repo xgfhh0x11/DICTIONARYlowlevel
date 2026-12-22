@@ -1,0 +1,14 @@
+title: nf_tables nft_payload_copy_vlan stack OOB write (CVE-2023-0179)
+slug: nf-tables-nft-chain-nft-object-uaf
+category: kernel
+alias_of: nft-tables-rop-exploitation
+platform: linux
+summary: nft_payload_copy_vlan() içindeki bir integer underflow bir u8 uzunluğu wrap eder, bir KASLR leak ve code execution için on-stack VLAN buffer'ını aşar.
+prerequisites: []
+see_also: [nft-tables-rop-exploitation]
+sources:
+  - title: "oss-security — CVE-2023-0179: Linux kernel stack buffer overflow in nftables (PoC and writeup)"
+    url: https://www.openwall.com/lists/oss-security/2023/01/13/2
+  - title: "torvalds/linux commit 696e1a4 — incorrect arithmetics when fetching VLAN header bits"
+    url: https://github.com/torvalds/linux/commit/696e1a48b1a1b01edad542a1ef293665864a4dd0
+status: verified

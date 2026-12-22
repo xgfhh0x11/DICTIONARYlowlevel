@@ -1,0 +1,15 @@
+title: GSMem
+slug: gsmem
+category: sidechannel
+summary: >-
+  Multi-channel memory bus'tan leak olan GSM-band radyo dalgalarına data modüle
+  ederek, air-gapped bir bilgisayardan yakındaki (rooted) bir mobil telefona data
+  exfiltrate et.
+prerequisites: []
+see_also: [airhopper, air-fi, fansmitter, diskfiltration, bitwhisper]
+sources:
+  - title: "GSMem: Data Exfiltration from Air-Gapped Computers over GSM Frequencies (USENIX Security 2015)"
+    url: https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/guri
+  - title: "GSMem paper (Semantic Scholar)"
+    url: https://www.semanticscholar.org/paper/GSMem:-Data-Exfiltration-from-Air-Gapped-Computers-Guri-Kachlon/9610afd9c8f3d97b4b952b2e34ab8d0482739939
+status: verified

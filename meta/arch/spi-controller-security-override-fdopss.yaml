@@ -1,0 +1,12 @@
+title: SPI controller security override / FDOPSS (chipsec common.spi_fdopss)
+slug: spi-controller-security-override-fdopss
+category: arch
+summary: Flash Descriptor Security Override pin-strap'i assert edildiğinde (HSFS.FDOPSS = 0), SPI flash descriptor'ının region access permission'ları yok sayılır ve software sınırsız flash erişimi kazanır.
+prerequisites: []
+see_also: [spi-flash-descriptor-not-protected, spi-controller-not-locked, spi-flash-bios-write-protection-misconfig]
+sources:
+  - title: "chipsec.modules.common.spi_fdopss module — CHIPSEC documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.spi_fdopss.html
+  - title: "chipsec.modules.common.spi_desc module — CHIPSEC documentation"
+    url: https://chipsec.github.io/modules/chipsec.modules.common.spi_desc.html
+status: verified

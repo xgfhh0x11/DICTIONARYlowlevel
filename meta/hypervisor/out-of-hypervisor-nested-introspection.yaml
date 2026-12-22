@@ -1,0 +1,14 @@
+title: Out-of-Hypervisor (OoH) nested introspection
+slug: out-of-hypervisor-nested-introspection
+category: hypervisor
+summary: Tek tek hypervisor-oriented hardware feature'larını (örn. Intel PML) nested-virt tesisatı üzerinden guest'e doğru yukarı açma (Shadow/Extended PML); guest process'lerine ya da dış introspection'a tam bir nested VM olmadan feature seviyesinde primitive'ler verme.
+prerequisites:
+  - nested-virtualization
+see_also:
+  - memory-introspection
+  - nested-ept
+  - hypervisor-memory-introspection
+sources:
+  - title: "S. Bitchebe, A. Tchana — Out of Hypervisor (OoH): When Nested Virtualization Becomes Practical (arXiv 2202.13483)"
+    url: https://arxiv.org/abs/2202.13483
+status: verified

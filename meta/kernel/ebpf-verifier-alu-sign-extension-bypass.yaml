@@ -1,0 +1,16 @@
+title: eBPF verifier ALU sign-extension bypass (CVE-2017-16995)
+slug: ebpf-verifier-alu-sign-extension-bypass
+category: kernel
+platform: linux
+summary: >-
+  check_alu_op() 32-bit bir MOV immediate'ini 64-bit gibi sign-extend etti, track edilen
+  register'ı runtime'dan saptırarak bounds check'leri atlattı ve OOB kernel R/W verdi.
+prerequisites: [ebpf-verifier-abuse]
+see_also: [ebpf-verifier-alu-sign-extension-bounds-bypass, ebpf-verifier-32-bit-bounds-oob, ebpf-improper-program-verification-oob, commit-creds, modprobe-path-overwrite]
+sources:
+  - {title: "Rick Larabee: eBPF and Analysis of get-rekt-linux-hardened.c (CVE-2017-16995)", url: "https://ricklarabee.blogspot.com/2018/07/ebpf-and-analysis-of-get-rekt-linux.html"}
+  - {title: "NVD - CVE-2017-16995", url: "https://nvd.nist.gov/vuln/detail/CVE-2017-16995"}
+  - {title: "oss-security: Linux >=4.9 eBPF memory corruption bugs (Jann Horn)", url: "https://www.openwall.com/lists/oss-security/2017/12/21/2"}
+  - {title: "Fix commit 95a762e2c8c9", url: "https://github.com/torvalds/linux/commit/95a762e2c8c942780948091f8f2a4f32fce1ac6f"}
+  - {title: "LWN: KASLR and eBPF verifier fixes", url: "https://lwn.net/Articles/742169/"}
+status: verified

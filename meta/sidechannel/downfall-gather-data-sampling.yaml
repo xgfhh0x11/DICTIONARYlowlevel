@@ -1,0 +1,10 @@
+title: "Downfall / Gather Data Sampling (CVE-2022-40982)"
+slug: downfall-gather-data-sampling
+category: sidechannel
+summary: Intel AVX gather instruction'ları transient şekilde, SGX, process ve thread sınırları boyunca eski (stale) SIMD register-file verisini sızdırır.
+prerequisites: [flush-reload, microarchitectural-data-sampling]
+see_also: [mds-buffer-clear, l1d-cache-flush, microarchitectural-fill-buffer-data-sampling, foreshadow-l1-terminal-fault, load-value-injection]
+sources:
+  - {title: "Downfall: official site / project page (CVE-2022-40982)", url: "https://downfall.page/"}
+  - {title: "Downfall: Exploiting Speculative Data Gathering (USENIX Security 2023)", url: "https://www.usenix.org/system/files/usenixsecurity23-moghimi.pdf"}
+status: verified

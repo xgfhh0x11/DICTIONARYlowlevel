@@ -1,0 +1,10 @@
+title: Load Value Injection
+slug: load-value-injection
+category: sidechannel
+summary: LVI (CVE-2020-0551), attacker'ın kontrol ettiği değerleri victim'in transient execution'ına enjekte ederek Meltdown'ın data flow'unu tersine çevirir ve SGX enclave'lerinin keyfi şekilde hijack edilmesini mümkün kılar.
+prerequisites: [flush-reload]
+see_also: [meltdown-kernel-memory-read, foreshadow-ng, foreshadow-l1-terminal-fault, load-value-injection-lvi, microarchitectural-data-sampling]
+sources:
+  - title: "LVI: Hijacking Transient Execution through Microarchitectural Load Value Injection (lviattack.eu)"
+    url: https://lviattack.eu
+status: verified

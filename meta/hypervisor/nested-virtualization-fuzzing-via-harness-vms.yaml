@@ -1,0 +1,15 @@
+title: Nested-virtualization fuzzing via harness VMs
+slug: nested-virtualization-fuzzing-via-harness-vms
+category: hypervisor
+summary: L0 hypervisor'ın nested-virt interface'ini instrumente edilmiş bir L1 harness VM içinden fuzz'lama (NecoFuzz); VMX/SVM op'larını, VMCS state'ini ve hypercall'ları fiilen erişilebilir oldukları yerde mutate etme.
+prerequisites:
+  - nested-virtualization
+see_also:
+  - l2-to-l1-escape
+  - hypercall-fuzzing
+  - vm-exit-injection-fuzzing
+  - nested-hypercall-pairing
+sources:
+  - title: "NecoFuzz: Effective Fuzzing of Nested Virtualization via Fuzz-Harness Virtual Machines (EuroSys '26)"
+    url: https://arxiv.org/pdf/2512.08858
+status: verified

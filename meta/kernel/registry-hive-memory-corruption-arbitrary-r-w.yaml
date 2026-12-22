@@ -1,0 +1,21 @@
+title: Registry hive memory corruption -> arbitrary R/W (data-only)
+slug: registry-hive-memory-corruption-arbitrary-r-w
+category: kernel
+platform: windows
+summary: The generic Project Zero technique for turning any Windows registry hive memory corruption into a KASLR bypass and fully reliable arbitrary kernel read/write, then SYSTEM — entirely as a data-only attack, no shellcode.
+prerequisites:
+  - registry-hive-cell-corruption-lpe
+see_also:
+  - registry-hive-corruption-lpe
+  - registry-hive-double-fetch-under-memory-pressure
+  - eprocess-token-stealing
+  - access-token-theft-via-arbitrary-kernel-r-w
+  - data-only-kernel-exploit-technique-ported-to-24h2
+sources:
+  - title: "The Windows Registry Adventure #8: Practical exploitation of hive memory corruption"
+    url: https://projectzero.google/2025/05/the-windows-registry-adventure-8-exploitation.html
+  - title: "The Windows Registry Adventure #5: The regf file format"
+    url: https://projectzero.google/2024/12/the-windows-registry-adventure-5-regf.html
+  - title: "The Windows Registry Adventure #1: Introduction and research results"
+    url: https://projectzero.google/2024/04/the-windows-registry-adventure-1.html
+status: verified

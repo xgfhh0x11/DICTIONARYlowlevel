@@ -1,0 +1,16 @@
+title: Wild pointer write
+slug: wild-pointer-write
+category: primitive
+summary: Değeri uninitialized, eski ya da attacker'ın etkilediği bir pointer üzerinden yapılan, esasen keyfi bir adrese düşen ve orada ne varsa onu corrupt eden bir write.
+prerequisites: []
+see_also: [access-of-uninitialized-pointer, arbitrary-write-primitive, function-pointer-overwrite, got-plt-overwrite, out-of-bounds-write, dangling-pointer, use-after-free]
+sources:
+  - title: "CWE-787: Out-of-bounds Write"
+    url: https://cwe.mitre.org/data/definitions/787.html
+  - title: "CWE-465: Pointer Issues"
+    url: https://cwe.mitre.org/data/definitions/465.html
+  - title: "CWE-824: Access of Uninitialized Pointer"
+    url: https://cwe.mitre.org/data/definitions/824.html
+  - title: "CWE-123: Write-what-where Condition"
+    url: https://cwe.mitre.org/data/definitions/123.html
+status: verified

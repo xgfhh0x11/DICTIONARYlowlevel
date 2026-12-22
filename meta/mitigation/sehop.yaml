@@ -1,19 +1,18 @@
 title: SEHOP
 slug: sehop
 category: mitigation
-summary: Structured Exception Handler Overwrite Protection — a Windows mitigation that validates the integrity
-  of a thread's SEH chain at exception dispatch, defeating the classic SEH-overwrite exploitation technique.
+summary: Structured Exception Handler Overwrite Protection, bir thread'in SEH chain'ini exception dispatch sırasında doğrular ve onun sembolik FinalExceptionHandler record'unda sonlanmasını ister, böylece klasik SEH-overwrite tekniğini yener.
 prerequisites:
-- gs-stack-cookie
+  - gs-stack-cookie
 see_also:
-- safeseh
-- data-execution-prevention
-- control-flow-guard
-- address-space-layout-randomization
-- emet
+  - safeseh
+  - data-execution-prevention
+  - control-flow-guard
+  - address-space-layout-randomization
+  - emet
 sources:
-- title: Preventing the Exploitation of SEH Overwrites with SEHOP - Microsoft MSRC blog
-  url: https://msrc.microsoft.com/blog/2009/02/preventing-the-exploitation-of-structured-exception-handler-seh-overwrites-with-sehop/
-- title: How to enable Structured Exception Handling Overwrite Protection (SEHOP) - Microsoft Support
-  url: https://support.microsoft.com/en-us/topic/how-to-enable-structured-exception-handling-overwrite-protection-sehop-in-windows-operating-systems-8d4595f7-827f-72ee-8c34-fa8e0fe7b915
+  - title: "Preventing the Exploitation of SEH Overwrites with SEHOP - Microsoft MSRC blog"
+    url: https://msrc.microsoft.com/blog/2009/02/preventing-the-exploitation-of-structured-exception-handler-seh-overwrites-with-sehop/
+  - title: "How to enable Structured Exception Handling Overwrite Protection (SEHOP) - Microsoft Support"
+    url: https://support.microsoft.com/en-us/topic/how-to-enable-structured-exception-handling-overwrite-protection-sehop-in-windows-operating-systems-8d4595f7-827f-72ee-8c34-fa8e0fe7b915
 status: verified

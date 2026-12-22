@@ -1,0 +1,13 @@
+title: DirtyCred route4_change double free (CVE-2022-2588)
+slug: dirtycred-route4-change-double-free
+category: kernel
+platform: linux
+summary: route4_change() içindeki bir koşul uyumsuzluğu, free edilmiş bir cls_route filter'ı hash list'inde bırakır; bu da DirtyCred'in permission kontrolünden sonra credential'ları takas ederek root'a çevirdiği bir double free verir.
+prerequisites: [dirtycred-credential-swap]
+see_also: [dirtycred-credential-swap, dirtycred-file-exploitation, dirtycred-file-object-swap, cross-cache-attack, cred-struct-overwrite]
+sources:
+  - title: "Markakd/CVE-2022-2588 exploit and writeup"
+    url: https://github.com/Markakd/CVE-2022-2588
+  - title: "What is DirtyCred and how can it be mitigated? (CrowdStrike)"
+    url: https://www.crowdstrike.com/en-us/blog/what-is-the-dirtycred-exploit-technique/
+status: verified

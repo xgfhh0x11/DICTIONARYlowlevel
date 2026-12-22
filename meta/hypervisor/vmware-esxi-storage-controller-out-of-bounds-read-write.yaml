@@ -1,0 +1,10 @@
+title: "VMware ESXi storage controller out-of-bounds read/write (CVE-2024-22273)"
+slug: vmware-esxi-storage-controller-out-of-bounds-read-write
+category: hypervisor
+summary: VMware ESXi/Workstation/Fusion'ın emule edilmiş storage controller'larındaki bir out-of-bounds read/write, bir guest'in DoS'a yol açmasına ya da diğer bug'larla zincirlenince hypervisor üzerinde kod çalıştırmasına izin verir (VMSA-2024-0011).
+prerequisites: [out-of-bounds-write]
+see_also: [integer-overflow-to-buffer-overflow, info-leak-pointer-leak-aslr-bypass, vmware-vmci-integer-underflow-out-of-bounds-write, address-leak, information-leak-memory-disclosure, vmware-fusion-workstation-scsi-cd-dvd-oob-read-write-pwn2own]
+sources:
+  - {title: "GitHub Advisory GHSA-9mq7-wpm3-gv26 (CVE-2024-22273)", url: "https://github.com/advisories/GHSA-9mq7-wpm3-gv26"}
+  - {title: "Rapid7: VMSA-2024-0011 CVE-2024-22273 out-of-bounds read/write", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2024-0011-cve-2024-22273/"}
+status: verified

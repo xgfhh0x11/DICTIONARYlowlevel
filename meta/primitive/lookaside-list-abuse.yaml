@@ -1,0 +1,18 @@
+title: LookAside List (LAL) abuse
+slug: lookaside-list-abuse
+category: primitive
+summary: Free bir pre-Vista lookaside chunk'ının doğrulanmamış singly-linked Flink'ini poison'la ki sonraki allocation attacker-chosen bir adres döndürsün.
+prerequisites: [heap-buffer-overflow]
+see_also: [windows-lookaside-list-overwrite, nt-heap, low-fragmentation-heap, tcache-poisoning, pool-lookaside-list-confusion, windows-listhead-overwrite, arbitrary-write-primitive, heap-grooming-feng-shui]
+sources:
+  - title: "Microsoft MSRC — Preventing the exploitation of user mode heap corruption vulnerabilities (2009)"
+    url: https://www.microsoft.com/en-us/msrc/blog/2009/08/preventing-the-exploitation-of-user-mode-heap-corruption-vulnerabilities
+  - title: "FuzzySecurity — Heap Overflows For Humans 102 (mr_me)"
+    url: https://fuzzysecurity.com/tutorials/mr_me/3.html
+  - title: "FuzzySecurity — Heap Overflows For Humans 102.5 (mr_me)"
+    url: https://fuzzysecurity.com/tutorials/mr_me/4.html
+  - title: "Windows Heap Overflows — David Litchfield (Black Hat 2004)"
+    url: https://brant-ruan.github.io/images/0day/54473267732EFADF62E7A8E13D2F0F7F.pdf
+  - title: "Understanding the Low Fragmentation Heap — Chris Valasek (Black Hat USA 2010)"
+    url: https://www.illmatics.com/Understanding_the_LFH.pdf
+status: verified

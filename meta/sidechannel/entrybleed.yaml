@@ -1,0 +1,10 @@
+title: "EntryBleed (CVE-2022-4543)"
+slug: entrybleed
+category: sidechannel
+summary: Prefetch + iTLB timing, KPTI altında bile Linux kernel KASLR base'ini sızdırır, çünkü syscall entry trampoline'i user page table'larında mapped kalır.
+prerequisites: [kpti, prefetch-side-channel-attack]
+see_also: [prefetch-side-channel-kaslr-break, kaslr-kernel-heap-aslr, kpti, entrybleed-kpti-kaslr-bypass, prefetch-timing-kaslr-bypass]
+sources:
+  - {title: "Will's Root: EntryBleed: Breaking KASLR under KPTI with Prefetch (CVE-2022-4543)", url: "https://www.willsroot.io/2022/12/entrybleed.html"}
+  - {title: "EntryBleed: A Universal KASLR Bypass against KPTI on Linux (HASP 2023)", url: "https://dl.acm.org/doi/10.1145/3623652.3623669"}
+status: verified

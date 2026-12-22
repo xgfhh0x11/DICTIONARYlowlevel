@@ -1,0 +1,26 @@
+title: Meltdown-GP
+slug: meltdown-gp
+category: sidechannel
+summary: "Variant 3a / Rogue System Register Read (CVE-2018-3640): erişimi bir #GP yükseltmesi gereken privileged system register'ları (MSR'ler, control/segment register'ları) transient olarak okur — değeri general-protection fault retire olmadan önceki window'da sızdırır."
+prerequisites:
+  - flush-reload
+  - meltdown-kernel-memory-read
+see_also:
+  - meltdown-nm
+  - meltdown-rw
+  - meltdown-pk
+  - meltdown-bnd
+  - spectre
+  - meltdown-3a-revived
+sources:
+  - title: "Rogue System Register Read / CVE-2018-3640 / INTEL-SA-00115 (Intel)"
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/advisory-guidance/rogue-system-register-read.html
+  - title: "A Systematic Evaluation of Transient Execution Attacks and Defenses (Canella et al., USENIX Security 2019)"
+    url: https://gruss.cc/files/transientsok.pdf
+  - title: "arXiv:1811.05441 — A Systematic Evaluation of Transient Execution Attacks and Defenses"
+    url: https://arxiv.org/abs/1811.05441
+  - title: "transient.fail — classification tree and proofs-of-concept"
+    url: https://transient.fail/
+  - title: "Arm Whitepaper: Cache Speculation Side-channels (v2.5, June 2020) — documents Variant 3a"
+    url: https://documentation-service.arm.com/static/61f904cafa8173727a1b7286
+status: verified

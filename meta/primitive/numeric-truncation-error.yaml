@@ -1,0 +1,10 @@
+title: Numeric truncation error
+slug: numeric-truncation-error
+category: primitive
+summary: Bir değeri daha küçük bir integer type'a cast etmek high-order bit'leri düşürür, böylece saklanan değer sessizce orijinalinden farklı olur.
+prerequisites: []
+see_also: [integer-coercion-error, integer-overflow-wraparound, integer-overflow-to-buffer-overflow, heap-buffer-overflow]
+sources:
+  - title: "CWE-197: Numeric Truncation Error"
+    url: https://cwe.mitre.org/data/definitions/197.html
+status: verified

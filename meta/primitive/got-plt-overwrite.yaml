@@ -1,0 +1,13 @@
+title: GOT/PLT overwrite
+slug: got-plt-overwrite
+category: primitive
+summary: Bir Global Offset Table entry'sini overwrite ederek sonraki bir library call'un saldırganın seçtiği koda atlamasını sağlama.
+prerequisites: [arbitrary-write-primitive]
+see_also: [got-overwrite]
+sources:
+  - title: "PLT and GOT — ir0nstone notes"
+    url: https://ir0nstone.gitbook.io/notes/binexp/stack/aslr/plt_and_got
+  - title: "Exploiting a GOT overwrite — ir0nstone notes"
+    url: https://ir0nstone.gitbook.io/notes/binexp/stack/got-overwrite/exploiting-a-got-overwrite
+status: verified
+alias_of: got-overwrite

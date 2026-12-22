@@ -1,0 +1,16 @@
+title: Xen IRET-in-multicall PV mode confusion (CVE-2017-8903)
+slug: xen-iret-in-multicall-pv-mode-confusion
+category: hypervisor
+summary: Multicall ortasındaki bir IRET hypercall'ı sonraki entry'lerin kernel-mode context'inde çalışmasına yol açar ve 64-bit bir PV guest'e writable pagetable erişimi ile tam bellek kontrolü verir.
+prerequisites:
+  - xen-pv-hypercalls
+  - page-table-manipulation
+see_also:
+  - xen-failsafe-callback-stack-overlap
+  - xen-db-movss-shadow-syscall-privesc
+  - xen-grant-table-misaligned-l1-pagetable-update
+  - xen-pv-cache-incoherency-page-validation-privesc
+sources:
+  - title: Xen Security Advisory XSA-213
+    url: https://xenbits.xen.org/xsa/advisory-213.html
+status: verified

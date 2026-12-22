@@ -1,0 +1,16 @@
+title: "BadRAM (CVE-2024-21944)"
+slug: badram
+category: sidechannel
+summary: ~$10'lık bir interposer, bir DIMM'in SPD çipini boyutu hakkında yalan söyleyecek şekilde yeniden programlar; bu, kısa fiziksel erişime sahip bir saldırganın AMD SEV-SNP'nin access control'ünü bypass etmesine ve confidentiality, integrity ve attestation garantilerini kırmasına olanak tanıyan physical-address alias'ları oluşturur.
+prerequisites: []
+see_also: [rowhammer, double-sided-rowhammer, faultpm-exposing-amd-ftpms-deepest-secrets, drama, battering-ram, systematic-ciphertext-side-channels-on-sev-snp]
+sources:
+  - title: "BadRAM project site (badram.eu)"
+    url: https://badram.eu/
+  - title: "BadRAM: Practical Memory Aliasing Attacks on Trusted Execution Environments (paper PDF)"
+    url: https://badram.eu/badram.pdf
+  - title: "AMD Security Bulletin AMD-SB-3015 (CVE-2024-21944)"
+    url: https://www.amd.com/en/resources/product-security/bulletin/amd-sb-3015.html
+  - title: "Eclypsium: AMD BadRAM analysis"
+    url: https://eclypsium.com/blog/amd-badram/
+status: verified

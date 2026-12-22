@@ -1,0 +1,12 @@
+title: QEMU NVMe DMA reentrancy use-after-free
+slug: qemu-nvme-dma-reentrancy-use-after-free
+category: hypervisor
+summary: "QEMU'nun NVMe controller'ında bir use-after-free (CVE-2021-3929): guest bir device DMA'sını controller'ın kendi MMIO BAR'ına yöneltir, recursive olarak nvme_ctrl_reset()'i tetikler ve in-flight DMA'nın hâlâ kullandığı queue structure'larını free ettirir."
+prerequisites: []
+see_also: [qemu-address-space-map-dma-reentrancy-reentry-into-device, qemu-e1000e-dma-reentrancy-use-after-free, qemu-tulip-device-dma-reentrancy, qemu-nvme-out-of-bounds-arbitrary-memory-read, qemu-virtio-dma-reentrancy-double-free]
+sources:
+  - title: "QEMU issue #782: nvme DMA reentrancy use-after-free (CVE-2021-3929)"
+    url: https://gitlab.com/qemu-project/qemu/-/issues/782
+  - title: "QEMU upstream fix commit 736b01642d85be832385"
+    url: https://gitlab.com/qemu-project/qemu/-/commit/736b01642d85be832385
+status: verified

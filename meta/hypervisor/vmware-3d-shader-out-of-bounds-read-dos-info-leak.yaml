@@ -1,0 +1,11 @@
+title: "VMware 3D shader out-of-bounds read DoS/info leak (CVE-2019-5521)"
+slug: vmware-3d-shader-out-of-bounds-read-dos-info-leak
+category: hypervisor
+summary: VMware pixel-shader path'indeki bir out-of-bounds read, 3D acceleration'lı bir guest'in host memory'sini leak etmesine veya rendering worldlet'ini crash etmesine izin verir.
+prerequisites: []
+see_also: [vmware-shader-out-of-bounds-read, vmware-svga-out-of-bounds-read-guest-to-host-rce, info-leak-pointer-leak-aslr-bypass, amd-atidxx64-pixel-shader-type-confusion-vmware-guest-to]
+sources:
+  - {title: "VMSA-2019-0012 (VMware/Broadcom advisory)", url: "https://www.vmware.com/security/advisories/VMSA-2019-0012.html"}
+  - {title: "Rapid7: VMSA-2019-0012 / CVE-2019-5521 (Workstation)", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2019-0012-cve-2019-5521-workstation/"}
+  - {title: "Tenable Nessus plugin 127807", url: "https://www.tenable.com/plugins/nessus/127807"}
+status: verified

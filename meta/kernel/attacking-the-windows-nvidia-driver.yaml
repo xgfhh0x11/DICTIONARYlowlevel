@@ -1,0 +1,17 @@
+title: "Attacking the Windows NVIDIA Driver (Project Zero)"
+slug: attacking-the-windows-nvidia-driver
+category: kernel
+platform: windows
+summary: Oliver Chang (Project Zero), nvlddmkm.sys'te DxgkDdiEscape interface'ini ve user mode'dan erişilebilen named device objelerini fuzz'layarak 16 güvenlik açığı keşfetti; bunlara stack cookie'siz bir stack overflow ve write-what-where primitive'leri dahil.
+prerequisites: []
+see_also:
+  - commit-creds
+  - access-token-theft-via-arbitrary-kernel-r-w
+  - windows-kernel-stack-overflow-exploitation
+  - write-what-where-via-type-isolation-bypass
+sources:
+  - title: "Project Zero: Attacking the Windows NVIDIA Driver"
+    url: https://projectzero.google/2017/02/attacking-windows-nvidia-driver.html
+  - title: "NVIDIA Security Bulletin – nvlddmkm.sys DxgkDdiEscape vulnerabilities"
+    url: https://nvidia.custhelp.com/app/answers/detail/a_id/4278
+status: verified

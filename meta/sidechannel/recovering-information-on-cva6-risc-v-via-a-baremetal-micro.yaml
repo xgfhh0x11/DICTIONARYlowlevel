@@ -1,0 +1,10 @@
+title: "Recovering Information on CVA6 RISC-V via a Baremetal Micro-Architectural Covert Channel"
+slug: recovering-information-on-cva6-risc-v-via-a-baremetal-micro
+category: sidechannel
+summary: Açık kaynaklı CVA6 (Ariane) RISC-V core'unun L1 data cache'i üzerinde bir Prime+Probe covert/side channel; AES-128 key bilgisini geri çıkarmak için baremetal olarak gösterildi.
+prerequisites: [prime-probe]
+see_also: [flush-reload, constructing-and-characterizing-covert-channels-on-gpgpus, cache-eviction-set-construction, power-side-channel-analysis-of-the-cva6-risc-v-core-at-rtl]
+sources:
+  - {title: "Recovering Information on the CVA6 RISC-V CPU with a Baremetal Micro-Architectural Covert Channel (IEEE Xplore)", url: "https://ieeexplore.ieee.org/document/9897297/"}
+  - {title: "CVA6's Data cache: Structure and Behavior (arXiv:2202.03749)", url: "https://arxiv.org/abs/2202.03749"}
+status: verified

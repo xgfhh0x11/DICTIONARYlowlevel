@@ -1,0 +1,13 @@
+title: LFH grooming
+slug: lfh-grooming
+category: primitive
+summary: Bucket'ı aktif ederek, defragment ederek ve taze, hole-free bir subsegment'i zorlayarak Low Fragmentation Heap allocation'ını deterministic hale getir.
+prerequisites: [low-fragmentation-heap]
+see_also: [low-fragmentation-heap-grooming]
+sources:
+  - title: "Chris Valasek — Understanding the Low Fragmentation Heap (Black Hat USA 2010)"
+    url: https://www.illmatics.com/Understanding_the_LFH.pdf
+  - title: "Mark Vincent Yason — Windows 10 Segment Heap Internals (Black Hat USA 2016)"
+    url: https://blackhat.com/docs/us-16/materials/us-16-Yason-Windows-10-Segment-Heap-Internals-wp.pdf
+status: verified
+alias_of: low-fragmentation-heap-grooming

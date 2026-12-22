@@ -1,0 +1,10 @@
+title: "Hot Pixels: Frequency, Power, and Temperature Attacks on GPUs and Arm SoCs"
+slug: hot-pixels-frequency-power-and-temperature-attacks-on-gpus
+category: sidechannel
+summary: Software'in okuyabildiği DVFS sensor'ları (frequency, power, temperature) GPU'larda ve Arm SoC'lerde data- ve instruction-dependent state sızdırır; bu da browser içinde JavaScript pixel-stealing ve history sniffing'i mümkün kılar.
+prerequisites: [hertzbleed, website-fingerprinting]
+see_also: [gpu-zip-on-the-side-channel-implications-of-hardware-based, plundervolt, collide-power, gpu-cache-side-channel-attack, webgpu-spy, pixel-thief-exploiting-svg-filter-leakage-in-firefox-and, pixelstealing-and-history-stealing-through-floating-point, platypus]
+sources:
+  - {title: "Hot Pixels — arXiv:2305.12784", url: "https://arxiv.org/abs/2305.12784"}
+  - {title: "USENIX Security 2023 presentation", url: "https://www.usenix.org/conference/usenixsecurity23/presentation/taneja"}
+status: verified

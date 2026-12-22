@@ -1,4 +1,4 @@
-﻿# Vector Register Sampling
+# Vector Register Sampling
 
 > A Microarchitectural Data Sampling (MDS) variant in which stale data from SSE/AVX/AVX-512 vector registers can be transiently inferred across process and SMT-sibling boundaries.
 

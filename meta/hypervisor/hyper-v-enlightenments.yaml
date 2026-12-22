@@ -1,0 +1,25 @@
+title: Hyper-V enlightenments (synthetic MSRs / hypercalls)
+slug: hyper-v-enlightenments
+category: hypervisor
+summary: >-
+  Hyper-V TLFS paravirtualized interface'i — CPUID leaf'leri 0x40000000-0x4000000A,
+  synthetic HV_X64_MSR_* register'ları ve VM-exit'leri azaltan bir hypercall page.
+prerequisites:
+  - cpuid-hypervisor-present-bit-detection
+  - cpuid-hypervisor-vendor-id-leaf-probing
+see_also:
+  - vp-index-enlightenment
+  - synthetic-cluster-ipi-hypercall
+  - enlightened-vmcs-for-nested-hyper-v
+  - msr-bitmap-interception
+  - nested-virtualization
+  - hypercall-fuzzing
+  - linux-kvm-synic-stimer-msr-null-deref
+sources:
+  - title: "Microsoft Hypervisor TLFS — Hypercall Interface"
+    url: https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/hypercall-interface
+  - title: "Microsoft Hypervisor TLFS — Feature Discovery (CPUID leaves)"
+    url: https://github.com/MicrosoftDocs/Virtualization-Documentation/blob/main/virtualization/hyper-v-on-windows/tlfs/feature-discovery.md
+  - title: "QEMU — Hyper-V Enlightenments"
+    url: https://www.qemu.org/docs/master/system/i386/hyperv.html
+status: verified

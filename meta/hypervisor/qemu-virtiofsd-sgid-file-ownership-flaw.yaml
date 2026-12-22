@@ -1,0 +1,10 @@
+title: "QEMU virtiofsd SGID file ownership flaw (CVE-2022-0358)"
+slug: qemu-virtiofsd-sgid-file-ownership-flaw
+category: hypervisor
+summary: virtiofsd, bir shared directory'de SGID'yi doğru şekilde temizlemeden / group inheritance'a uymadan dosya oluşturdu; bu da unprivileged bir guest kullanıcısının istenmeyen group ownership'e sahip dosyalar elde etmesine izin verdi — guest/host dosya sınırı boyunca bir privilege-escalation primitive'i.
+prerequisites: []
+see_also: [qemu-virtiofsd-xattrmap-capability-leak, overlayfs-userns-capability-privesc, qemu-virtio-fs-device-file-host-priv-esc]
+sources:
+  - {title: "NVD — CVE-2022-0358", url: "https://nvd.nist.gov/vuln/detail/CVE-2022-0358"}
+  - {title: "Red Hat — CVE-2022-0358", url: "https://access.redhat.com/security/cve/cve-2022-0358"}
+status: verified

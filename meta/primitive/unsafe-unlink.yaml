@@ -1,0 +1,12 @@
+title: unsafe unlink
+slug: unsafe-unlink
+category: primitive
+summary: fd/bk'si (&ptr - 0x18) ve (&ptr - 0x10) olarak ayarlanmış sahte bir free chunk forge et, böylece glibc'nin safe-unlinking check'i FD->bk == P && BK->fd == P geçer; unlink() macro'su sonra bilinen bir global pointer'ı kendi yakınını gösterecek şekilde overwrite eder ve near-arbitrary bir write verir.
+prerequisites: [heap-buffer-overflow]
+see_also: [arbitrary-write-primitive, house-of-einherjar, off-by-null-poison-null-byte]
+sources:
+  - title: "how2heap: unsafe_unlink.c (shellphish, glibc_2.23)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.23/unsafe_unlink.c
+  - title: "CTF-Wiki: Unlink"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/heap/ptmalloc2/unlink/
+status: verified

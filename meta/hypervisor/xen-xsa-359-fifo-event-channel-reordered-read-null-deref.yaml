@@ -1,0 +1,16 @@
+title: Xen XSA-359 FIFO event-channel reordered-read NULL deref
+slug: xen-xsa-359-fifo-event-channel-reordered-read-null-deref
+category: hypervisor
+summary: Xen XSA-359 / CVE-2020-29571 — FIFO event-channel consumer'ı read ordering'den yoksundur; bu yüzden weakly-ordered ARM CPU'larda reordered read'ler bir bounds check'i geçip NULL'ı dereference eder ve hypervisor'ı crash eder.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-fifo-event-channel-use-after-free
+  - xen-xsa-107-fifo-event-channel-control-block-mishandling-dos
+  - xen-2-level-event-channel-32-bit-limit-corruption
+sources:
+  - title: "Xen Security Advisory 359 — FIFO event channels control structure ordering"
+    url: https://xenbits.xen.org/xsa/advisory-359.html
+  - title: "NVD - CVE-2020-29571"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-29571
+status: verified

@@ -1,0 +1,16 @@
+title: anon_vma_name spray
+slug: anon-vma-name-spray
+category: kernel
+platform: linux
+summary: prctl(PR_SET_VMA, PR_SET_VMA_ANON_NAME, ...) kullanarak attacker'ın kontrol ettiği struct anon_vma_name objelerini küçük kmalloc cache'lerinde allocate et; bir heap-spray / reclaim primitive olarak kullan.
+prerequisites: []
+see_also:
+  - kmalloc-cache-feng-shui
+  - slab-grooming
+  - setxattr-spray
+  - msg-msg-arbitrary-read-write-object
+  - universal-heap-spray
+sources:
+  - title: "prctl anon_vma_name: An Amusing Linux Kernel Heap Spray"
+    url: https://kaligulaarmblessed.github.io/post/prctlheapspray/
+status: verified

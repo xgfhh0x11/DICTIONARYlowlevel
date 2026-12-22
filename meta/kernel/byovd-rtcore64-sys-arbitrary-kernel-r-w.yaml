@@ -1,0 +1,24 @@
+title: "BYOVD - RTCore64.sys arbitrary kernel R/W (CVE-2019-16098)"
+slug: byovd-rtcore64-sys-arbitrary-kernel-r-w
+category: kernel
+platform: windows
+summary: MSI Afterburner'ın imzalı RTCore64.sys'i, herhangi bir authenticated user'a arbitrary kernel virtual memory read/write sağlayan IOCTL'ler (0x80002048/0x8000204C) expose eder; RobbinHood ve BlackByte ransomware tarafından kernel notification callback'lerini kaldırıp EDR ürünlerini kör etmek için abuse edilir.
+prerequisites: []
+see_also:
+  - access-token-theft-via-arbitrary-kernel-r-w
+  - eprocess-token-stealing
+  - byovd-msi-center-rtcore64
+  - byovd-lenovo-driver-arbitrary-r-w
+  - byovd-dell-dbutil-2-3-sys-lpe
+sources:
+  - title: "NVD – CVE-2019-16098"
+    url: "https://nvd.nist.gov/vuln/detail/cve-2019-16098"
+  - title: "Sophos – BlackByte Ransomware Disables EDR Via RTCore64.sys Abuse"
+    url: "https://www.sophos.com/en-us/blog/blackbyte-ransomware-returns"
+  - title: "Picus Security – BlackByte Ransomware Bypasses EDR Products via RTCore64.sys Abuse"
+    url: "https://www.picussecurity.com/resource/blog/blackbyte-ransomware-bypasses-edr-products-via-rtcore64.sys-abuse"
+  - title: "LOLDrivers – RTCore64.sys"
+    url: "https://www.loldrivers.io/drivers/e32bc3da-4db1-4858-a62c-6fbe4db6afbd/"
+  - title: "seg-fault.gitbook.io – RTCore64.sys CVE-2019-16098"
+    url: "https://seg-fault.gitbook.io/researchs/windows-security-research/exploit-development/rtcore64.sys-cve-2019-16098"
+status: verified

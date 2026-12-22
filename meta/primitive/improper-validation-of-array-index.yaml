@@ -1,0 +1,10 @@
+title: Improper validation of array index
+slug: improper-validation-of-array-index
+category: primitive
+summary: Untrusted bir değeri, array'in içine düştüğünü doğrulamadan array subscript olarak kullanmak, tek bir integer'ı bir out-of-bounds read ya da write'a çevirir.
+prerequisites: []
+see_also: [out-of-bounds-write, buffer-over-read, off-by-one-error, signed-to-unsigned-conversion-error, buffer-under-read, buffer-underwrite]
+sources:
+  - {title: "CWE-129: Improper Validation of Array Index", url: "https://cwe.mitre.org/data/definitions/129.html"}
+  - {title: "CERT C ARR30-C: Do not form or use out-of-bounds pointers or array subscripts", url: "https://cmu-sei.github.io/secure-coding-standards/sei-cert-c-coding-standard/rules/arrays-arr/arr30-c"}
+status: verified

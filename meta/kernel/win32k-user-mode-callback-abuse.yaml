@@ -1,0 +1,11 @@
+title: Win32k user-mode callback abuse (KeUserModeCallback r0->r3)
+slug: win32k-user-mode-callback-abuse
+category: kernel
+platform: windows
+summary: Kernel'den user mode'a geri çağrı yapan meşru win32k mekanizması (KeUserModeCallback / KernelCallbackTable), xxxClient* callback'lerini intercept etmek ve syscall'ın ortasında kernel state'ini mutate etmek için abuse ediliyor.
+prerequisites: []
+see_also: [hevd-type-confusion-scenario, eprocess-token-stealing, smash-the-ref-win32k-reference-count-bug-class, win32k-consolecontrol-offset-confusion, win32k-window-object-type-confusion]
+sources:
+  - {title: "Kernel exploitation: r0 to r3 transitions via KeUserModeCallback (j00ru)", url: "https://j00ru.vexillium.org/2010/09/kernel-exploitation-r0-to-r3-transitions-via-keusermodecallback/"}
+  - {title: "Kernel Attacks through User-Mode Callbacks (Mandt, Black Hat US 2011)", url: "https://media.blackhat.com/bh-us-11/Mandt/BH_US_11_Mandt_win32k_WP.pdf"}
+status: verified

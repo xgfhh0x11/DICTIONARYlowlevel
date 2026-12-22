@@ -1,0 +1,17 @@
+title: undeSErVed trust (CVE-2021-26311)
+slug: undeserved-trust
+category: hypervisor
+summary: AMD SEV/SEV-ES remote attestation permutation-agnostic'tir — malicious bir hypervisor, confidential bir VM'in measured memory block'larını attestation sonucunu değiştirmeden yeniden düzenleyebilir ve korunan guest içinde code execution mümkün kılar.
+prerequisites: []
+see_also:
+  - severity-code-injection-attacks-against-encrypted-vms
+  - sevurity
+  - heckler-breaking-confidential-vms-with-malicious-interrupts
+  - fabricked-misconfiguring-infinity-fabric-to-break-sev-snp
+  - tlb-poisoning-attacks-on-amd-sev
+sources:
+  - title: undeSErVed trust — project page (University of Lübeck)
+    url: https://uzl-its.github.io/undeserved-trust/
+  - title: NVD — CVE-2021-26311
+    url: https://nvd.nist.gov/vuln/detail/CVE-2021-26311
+status: verified

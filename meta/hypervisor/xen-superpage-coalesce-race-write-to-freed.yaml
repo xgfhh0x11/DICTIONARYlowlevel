@@ -1,0 +1,18 @@
+title: Xen superpage coalesce race write-to-freed (CVE-2020-27672)
+slug: xen-superpage-coalesce-race-write-to-freed
+category: hypervisor
+summary: Xen XSA-345 / CVE-2020-27672 — superpage coalescing lock'ları bırakır ve free edilmiş (muhtemelen reuse edilmiş) bir pagetable page'e yazabilir; bu da passthrough'lu bir guest'in host'u crash etmesine olanak verir (DoS, olası corruption/privesc).
+prerequisites:
+  - race-condition
+  - use-after-free
+see_also:
+  - xen-non-atomic-ept-pte-modification-race
+  - xen-pod-physmap-order-alignment
+  - xen-itlb-multihit-machine-check
+  - xen-iommu-coalesced-tlb-flush-use-after-free
+sources:
+  - title: "Xen Security Advisory 345 (CVE-2020-27672) — write to freed page during superpage coalescing"
+    url: https://xenbits.xen.org/xsa/advisory-345.html
+  - title: "NVD - CVE-2020-27672"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-27672
+status: verified

@@ -1,17 +1,22 @@
 title: Address Space Layout Randomization
 slug: address-space-layout-randomization
 category: mitigation
-summary: Randomize the base of the stack, mmap region (shared libraries/VDSO), heap, and PIE executable
-  so an attacker cannot hard-code the address of code or data.
+summary: >-
+  stack, mmap region (shared libraries/VDSO), heap ve PIE executable'ın base'ini
+  randomize et ki attacker, code ya da data'nın adresini hard-code edemesin.
 prerequisites: []
 see_also:
-- kernel-address-space-layout-randomization
-- position-independent-executable
+  - kernel-address-space-layout-randomization
+  - aslr-brute-force
+  - info-leak-pointer-leak-aslr-bypass
+  - anc
+  - position-independent-executable
+  - prefetch-side-channel-kaslr-break
 sources:
-- title: Linux kernel sysctl/kernel.txt (randomize_va_space)
-  url: https://www.kernel.org/doc/Documentation/sysctl/kernel.txt
-- title: 'Ubuntu security documentation: ASLR'
-  url: https://documentation.ubuntu.com/security/security-features/process-memory/aslr/
-- title: setarch(8) man page
-  url: https://man7.org/linux/man-pages/man8/setarch.8.html
+  - title: "Linux kernel sysctl/kernel.txt (randomize_va_space)"
+    url: https://www.kernel.org/doc/Documentation/sysctl/kernel.txt
+  - title: "Ubuntu security documentation: ASLR"
+    url: https://documentation.ubuntu.com/security/security-features/process-memory/aslr/
+  - title: "setarch(8) man page"
+    url: https://man7.org/linux/man-pages/man8/setarch.8.html
 status: verified

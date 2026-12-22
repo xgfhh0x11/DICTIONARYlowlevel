@@ -1,0 +1,26 @@
+title: mremap() TLB issue (CVE-2018-18281)
+slug: mremap-tlb-issue
+category: kernel
+platform: linux
+summary: >-
+  Linux 3.2'den beri mremap(), TLB'yi page-table lock'u bıraktıktan sonra
+  flush'lıyordu; eşzamanlı bir ftruncate() o pencere içinde bir page'i free
+  edebilir ve geride, artık free edilmiş (ve yeniden tahsis edilmiş) physical
+  page'i hâlâ map'leyen stale bir TLB entry bırakır — userspace'ten erişilebilen
+  physical memory'nin bir use-after-free'i.
+prerequisites:
+  - use-after-free
+  - page-table-manipulation
+see_also:
+  - page-uaf
+  - dirty-pagetable-page-table-data-only-attack
+  - mmap-handler-undocumented-behavior
+  - page-table-entry-overwrite-for-smep-nx-bypass
+sources:
+  - title: "Project Zero — Taking a page from the kernel's book: A TLB issue in mremap()"
+    url: https://projectzero.google/2019/01/taking-page-from-kernels-book-tlb-issue.html
+  - title: "torvalds/linux commit eb66ae0 — mremap: properly flush TLB before releasing the page"
+    url: https://github.com/torvalds/linux/commit/eb66ae030829605d61fbef1909ce310e29f78821
+  - title: "oss-security — TLB flush happens too late on mremap (CVE-2018-18281)"
+    url: https://www.openwall.com/lists/oss-security/2018/10/29/5
+status: verified

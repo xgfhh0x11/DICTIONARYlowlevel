@@ -1,0 +1,10 @@
+title: Hyper-V vmswitch VmsMpCommonPvtHandleMulticastOids kernel-pool overflow
+slug: hyper-v-vmswitch-vmsmpcommonpvthandlemulticastoids-kernel
+category: hypervisor
+summary: Bir guest, length'i vmswitch.sys tarafından yanlış ele alınan RNDIS OID_802_3_MULTICAST_LIST request'leri gönderir ve bir host non-paged pool buffer'ının birkaç byte ötesine kopyalar — bir guest-to-host kernel-pool overflow.
+prerequisites: []
+see_also: [hyper-v-vmswitch-rndis-oid-arbitrary-host-read, hyper-v-vmbus-ring-buffer-persistent-dos, hyper-v-vmswitch-rndis-over-vmbus-guest-to-host-rce, hyper-v-vmswitch-vmsptpipsectranslateaddv2toaddv2ex-oob-read]
+sources:
+  - {title: "Hyper-V — vmswitch.sys VmsMpCommonPvtHandleMulticastOids Guest to Host Kernel-Pool Overflow — Exploit-DB 39713", url: "https://www.exploit-db.com/exploits/39713"}
+  - {title: "Critical 9.9 Vulnerability in Hyper-V Allowed Attackers to Exploit Azure — Akamai (SEPARATE related vmswitch-OID bug CVE-2021-28476, RNDIS OID arbitrary host read; NOT the multicast OID overflow — general OID-handler context only)", url: "https://www.akamai.com/blog/security/critical-vulnerability-in-hyper-v-allowed-attackers-to-exploit-azure"}
+status: verified

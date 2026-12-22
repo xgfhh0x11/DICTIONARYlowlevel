@@ -1,20 +1,10 @@
 title: Kernel Data Protection (KDP)
 slug: kernel-data-protection
 category: mitigation
-summary: Windows virtualization-based-security feature that makes selected kernel/driver data read-only
-  by enforcing the protection in the secure kernel via SLAT, so VTL0 kernel code can never modify it.
-prerequisites:
-- hypervisor-protected-code-integrity
-- read-only-after-init
-see_also:
-- kernel-control-flow-guard
-- hypervisor-protected-code-integrity
-- read-only-after-init
-- credential-guard
-- kaslr-kernel-heap-aslr
+summary: Windows VBS özelliği; seçili kernel/driver data'sını read-only yapar, secure kernel tarafından SLAT üzerinden enforce edilir, böylece VTL0 kernel kodu onu asla değiştiremez.
+prerequisites: [hypervisor-protected-code-integrity, read-only-after-init]
+see_also: [kernel-control-flow-guard, hypervisor-protected-code-integrity, read-only-after-init, credential-guard, kaslr-kernel-heap-aslr]
 sources:
-- title: Introducing Kernel Data Protection — Microsoft Security Blog
-  url: https://www.microsoft.com/en-us/security/blog/2020/07/08/introducing-kernel-data-protection-a-new-platform-security-technology-for-preventing-data-corruption/
-- title: Introducing Kernel Data Protection — Microsoft Community Hub
-  url: https://techcommunity.microsoft.com/blog/windowsosplatform/introducing-kernel-data-protection-a-new-security-technology-for-preventing-data/1508098
+  - {title: "Introducing Kernel Data Protection — Microsoft Security Blog", url: "https://www.microsoft.com/en-us/security/blog/2020/07/08/introducing-kernel-data-protection-a-new-platform-security-technology-for-preventing-data-corruption/"}
+  - {title: "Introducing Kernel Data Protection — Microsoft Community Hub", url: "https://techcommunity.microsoft.com/blog/windowsosplatform/introducing-kernel-data-protection-a-new-security-technology-for-preventing-data/1508098"}
 status: verified

@@ -1,0 +1,21 @@
+title: Pattern History Table Collision
+slug: pattern-history-table-collision
+category: sidechannel
+summary: >-
+  Spectre Variant 1 (Bounds Check Bypass, CVE-2017-5753): conditional-branch Pattern History Table'ı mistrain ederek bir victim'in bir bounds check'i speculatively geçmesini sağla, sonra out-of-bounds veriyi bir cache covert channel üzerinden sızdır.
+prerequisites: [flush-reload]
+see_also:
+  - spectre
+  - spectre-v1-bounds-check-bypass-kernel-gadget
+  - branchscope
+  - branch-history-injection
+  - flush-reload
+  - pathfinder
+  - cache-speculation-side-channels
+  - spectre-pht
+sources:
+  - title: "Spectre Attacks: Exploiting Speculative Execution (Kocher et al., IEEE S&P 2019)"
+    url: https://cseweb.ucsd.edu/~dstefan/cse227-spring21/papers/spectre.pdf
+  - title: "Meltdown and Spectre official site"
+    url: https://meltdownattack.com/
+status: verified

@@ -1,0 +1,21 @@
+title: SMoTherSpectre
+slug: smotherspectre
+category: sidechannel
+summary: >-
+  Bir victim'in secret-dependent branch sonucunu SMoTher üzerinden sızdıran
+  spekülatif bir code-reuse saldırısı — SMT sibling'leri arasındaki
+  execution-port contention'ı zamanlayan bir port-contention side channel — ve
+  hiçbir cache modülasyonu gerektirmez (Flush+Reload yok).
+prerequisites:
+  - spectre-btb
+  - execution-port-contention
+see_also:
+  - spectre-btb
+  - execution-port-contention
+  - branch-history-injection
+sources:
+  - title: "SMoTherSpectre: Exploiting Speculative Execution through Port Contention (CCS 2019)"
+    url: https://dl.acm.org/doi/10.1145/3319535.3363194
+  - title: "SMoTherSpectre (arXiv:1903.01843)"
+    url: https://arxiv.org/abs/1903.01843
+status: verified

@@ -1,0 +1,14 @@
+title: NT Heap (backend allocator)
+slug: nt-heap
+category: primitive
+summary: LFH front-end'inin servis etmediği şeylere hizmet eden eski Windows back-end user-mode heap'i (_HEAP, encode edilmiş _HEAP_ENTRY chunk'ları, doubly-linked free list'ler).
+prerequisites: []
+see_also: [low-fragmentation-heap, nt-heap-unlink, windows-heap-safe-unlinking-bypass, lookaside-list-abuse, segment-heap, backend-freelist-manipulation, heap-entry-unlink, heap-header-bypass]
+sources:
+  - title: "Microsoft MSRC — Preventing the exploitation of user mode heap corruption vulnerabilities (2009)"
+    url: https://www.microsoft.com/en-us/msrc/blog/2009/08/preventing-the-exploitation-of-user-mode-heap-corruption-vulnerabilities
+  - title: "Chris Valasek — Understanding the Low Fragmentation Heap (Black Hat USA 2010)"
+    url: https://www.illmatics.com/Understanding_the_LFH.pdf
+  - title: "Mark Vincent Yason — Windows 10 Segment Heap Internals (Black Hat USA 2016)"
+    url: https://blackhat.com/docs/us-16/materials/us-16-Yason-Windows-10-Segment-Heap-Internals-wp.pdf
+status: verified

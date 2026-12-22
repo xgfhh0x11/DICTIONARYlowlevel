@@ -1,0 +1,13 @@
+title: sch_sfq qlen underflow 0x0000 OOB write (CVE-2025-37752)
+slug: netfilter-nf-tables-0x0000-oob-write
+category: kernel
+platform: linux
+summary: Bir SFQ qdisc qlen underflow'u, 2-byte'lık bir 0x0000'ı ~262 KB out of bounds yazar ve bir page use-after-free ile root'a pivot eder.
+prerequisites: [slab-grooming]
+see_also: [pipe-buffer-hijack, page-uaf, core-pattern-overwrite-privesc, net-sched-cls-tcindex-uaf, net-sched-sch-hfsc-uaf, use-after-free-heap-grooming]
+sources:
+  - title: "CVE-2025-37752 Detail — NVD"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2025-37752
+  - title: "Two Bytes Of Madness: Pwning The Linux Kernel With A 0x0000 Written 262636 Bytes Out-Of-Bounds"
+    url: https://syst3mfailure.io/two-bytes-of-madness/
+status: verified

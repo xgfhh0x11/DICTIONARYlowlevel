@@ -1,0 +1,10 @@
+title: "GPU.zip: On the Side-Channel Implications of Hardware-Based Graphical Data Compression"
+slug: gpu-zip-on-the-side-channel-implications-of-hardware-based
+category: sidechannel
+summary: Kötü niyetli bir web page, GPU'ların transparent, lossless graphical-data compression'ının data-dependent timing'ini gözlemleyerek cross-origin pixel'leri çalar.
+prerequisites: [website-fingerprinting]
+see_also: [hot-pixels-frequency-power-and-temperature-attacks-on-gpus, gpu-cache-side-channel-attack, webgpu-spy, hertzbleed, rendered-insecure-gpu-side-channel-attacks-are-practical]
+sources:
+  - {title: "GPU.zip project page", url: "https://www.hertzbleed.com/gpu.zip/"}
+  - {title: "BleepingComputer: Modern GPUs vulnerable to GPU.zip", url: "https://www.bleepingcomputer.com/news/security/modern-gpus-vulnerable-to-new-gpuzip-side-channel-attack/"}
+status: verified

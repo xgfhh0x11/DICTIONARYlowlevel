@@ -1,0 +1,10 @@
+title: Windows ListHead Overwrite
+slug: windows-listhead-overwrite
+category: primitive
+summary: Classic heap'in base/control region'ındaki FreeList / Lookaside ListHead anchor'larını overwrite ederek, allocator'ın attacker-controlled list head'leri dereference edip bir fake chunk döndürmesini sağlamak.
+prerequisites: [nt-heap, heap-buffer-overflow]
+see_also: [windows-lookaside-list-overwrite, windows-freelist-0-insert-attack, windows-heap-safe-unlinking-bypass, arbitrary-write-primitive, backend-freelist-manipulation, lookaside-list-abuse]
+sources:
+  - {title: "Practical Windows XP/2003 Heap Exploitation — McDonald & Valasek (Black Hat USA 2009)", url: "https://blackhat.com/presentations/bh-usa-09/MCDONALD/BHUSA09-McDonald-WindowsHeap-PAPER.pdf"}
+  - {title: "Windows Heap Overflows — David Litchfield (Black Hat 2004)", url: "https://brant-ruan.github.io/images/0day/54473267732EFADF62E7A8E13D2F0F7F.pdf"}
+status: verified

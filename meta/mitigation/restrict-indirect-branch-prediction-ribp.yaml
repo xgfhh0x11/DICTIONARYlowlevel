@@ -1,19 +1,20 @@
 title: Restrict indirect branch prediction / RIBP
 slug: restrict-indirect-branch-prediction-ribp
 category: mitigation
-summary: ARM's family of context-isolation controls for indirect/branch-history predictors — the AArch64
-  counterpart to x86 IBRS/STIBP that stops one execution context from training another's indirect-branch
-  targets and driving a Spectre-v2 / branch-target-injection leak.
+summary: ARM'ın indirect/branch-history predictor'ları için context-isolation kontrolleri — bir context'in başka bir context'in indirect-branch hedeflerini eğitmesini ve bir Spectre-v2 leak'i sürmesini durduran, IBRS/STIBP'nin AArch64 karşılığı.
 prerequisites:
-- indirect-branch-restricted-speculation
+  - spectre-v2-branch-target-injection
+  - indirect-branch-restricted-speculation
 see_also:
-- enhanced-ibrs
-- indirect-branch-prediction-barrier
-- single-thread-indirect-branch-predictors
-- retpoline
+  - enhanced-ibrs
+  - indirect-branch-prediction-barrier
+  - single-thread-indirect-branch-predictors
+  - retpoline
+  - spectre-variant-2-on-arm
+  - branch-history-injection
 sources:
-- title: 'Arm Whitepaper: Spectre-BHB — Speculative Target Reuse Attacks'
-  url: https://developer.arm.com/Arm%20Security%20Center/Spectre-BHB
-- title: Spectre Side Channels — The Linux Kernel admin guide
-  url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
+  - title: "Arm Whitepaper: Spectre-BHB — Speculative Target Reuse Attacks"
+    url: https://developer.arm.com/Arm%20Security%20Center/Spectre-BHB
+  - title: "Spectre Side Channels — The Linux Kernel admin guide"
+    url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
 status: verified

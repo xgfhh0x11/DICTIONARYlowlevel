@@ -1,0 +1,16 @@
+title: QEMU device emulation MMIO/PIO callback memory corruption (generic)
+slug: qemu-device-emulation-mmio-pio-callback-memory-corruption
+category: hypervisor
+summary: "Emüle edilmiş bir device'ın MMIO/PIO read/write callback'inin, guest-controlled bir register değerini index, length veya offset olarak bounds-checking yapmadan kullanıp bir host buffer'ının dışında okuma veya yazma yaptığı bug sınıfı; CVE-2016-3710 (QEMU VGA) kanonik örnektir."
+prerequisites: []
+see_also:
+  - qemu-address-space-map-dma-reentrancy-reentry-into-device
+  - qemu-rtl8139-network-device-emulation-overflow
+  - qemu-pcnet-network-device-emulation-overflow
+  - qemu-e1000-e1000-receive-iov-stack-buffer-overflow
+sources:
+  - title: "Red Hat — CVE-2016-3710: QEMU VGA out-of-bounds memory access"
+    url: https://access.redhat.com/blogs/766093/posts/2309211
+  - title: "QEMU memory API (MemoryRegionOps / dispatch) developer documentation"
+    url: https://www.qemu.org/docs/master/devel/memory.html
+status: verified

@@ -1,21 +1,21 @@
 title: PaX KERNEXEC
 slug: pax-kernexec
 category: mitigation
-summary: 'PaX/grsecurity mechanism enforcing W^X inside the kernel: kernel data is never executable and
-  critical kernel structures are read-only, so a kernel write primitive cannot turn data into code.'
+summary: Kernel içinde W^X'i uygulayan PaX/grsecurity mekanizması — kernel data'sı asla executable değildir ve kritik table'lar (IDT/GDT/syscall table/page table'lar) read-only'dir — böylece bir kernel write primitive'i data'yı koda çeviremez.
 prerequisites: []
 see_also:
-- pax-uderef
-- supervisor-mode-execution-prevention
-- pax-grsecurity-rap
-- kernel-control-flow-integrity
+  - pax-uderef
+  - supervisor-mode-execution-prevention
+  - page-table-manipulation
+  - pax-grsecurity-rap
+  - kernel-control-flow-integrity
 sources:
-- title: PaX KERNEXEC documentation (grsecurity)
-  url: https://pax.grsecurity.net/docs/kernexec.txt
-- title: 'grsecurity-101-tutorials: kernel_mitigation.md (hardenedlinux)'
-  url: https://github.com/hardenedlinux/grsecurity-101-tutorials/blob/master/kernel_mitigation.md
-- title: Kernel Self-Protection — The Linux Kernel documentation
-  url: https://www.kernel.org/doc/html/latest/security/self-protection.html
-- title: 'gcc-plugins: Add initial x86_64 kernexec plugin (LWN.net)'
-  url: https://lwn.net/Articles/711655/
+  - title: "PaX KERNEXEC documentation (grsecurity)"
+    url: https://pax.grsecurity.net/docs/kernexec.txt
+  - title: "grsecurity-101-tutorials: kernel_mitigation.md (hardenedlinux)"
+    url: https://github.com/hardenedlinux/grsecurity-101-tutorials/blob/master/kernel_mitigation.md
+  - title: "Kernel Self-Protection — The Linux Kernel documentation"
+    url: https://www.kernel.org/doc/html/latest/security/self-protection.html
+  - title: "gcc-plugins: Add initial x86_64 kernexec plugin (LWN.net)"
+    url: https://lwn.net/Articles/711655/
 status: verified

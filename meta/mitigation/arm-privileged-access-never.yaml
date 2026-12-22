@@ -1,15 +1,19 @@
 title: ARM Privileged Access Never
 slug: arm-privileged-access-never
 category: mitigation
-summary: 'Armv8.1 PAN: when `PSTATE.PAN=1`, privileged (EL1) data accesses to user-accessible (EL0) memory
-  fault — the AArch64 analogue of x86 SMAP, blocking ret2usr-style data abuse.'
+summary: >-
+  Armv8.1 PAN: PSTATE.PAN=1 iken, privileged (EL1) data access'leri user-accessible
+  (EL0) memory'ye fault verir — x86 SMAP'in AArch64 karşılığı, ret2usr-tarzı data
+  istismarını block eder.
 prerequisites: []
 see_also:
-- arm-privileged-execute-never
-- supervisor-mode-access-prevention
+  - arm-privileged-execute-never
+  - supervisor-mode-access-prevention
+  - stack-pivot-into-physmap-direct-map
+  - physmap-spraying
 sources:
-- title: 'LWN: arm64 Add support for Privileged Access Never'
-  url: https://lwn.net/Articles/651614/
-- title: torvalds/linux arch/arm64/include/asm/uaccess.h
-  url: https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/uaccess.h
+  - title: "LWN: arm64 Add support for Privileged Access Never"
+    url: https://lwn.net/Articles/651614/
+  - title: "torvalds/linux arch/arm64/include/asm/uaccess.h"
+    url: https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/uaccess.h
 status: verified

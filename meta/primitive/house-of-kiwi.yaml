@@ -1,0 +1,12 @@
+title: House of Kiwi
+slug: house-of-kiwi
+category: primitive
+summary: Bir malloc assertion failure'ı zorla ki abort path stderr'in FILE vtable'ını bir FSOP chain'e sürüklesin ve __malloc_assert'ı kontrollü code execution'a çevirsin.
+prerequisites: [arbitrary-write-primitive, heap-buffer-overflow]
+see_also: [file-stream-oriented-programming, house-of-apple, house-of-emma, fake-vtable, sysmalloc-int-free]
+sources:
+  - title: House Of Kiwi 原理 — ywhkkx
+    url: https://ywhkkx.github.io/2022/08/04/House%20Of%20Kiwi-%E5%8E%9F%E7%90%86/
+  - title: House of Kiwi — Axura
+    url: https://4xura.com/binex/heap/house-of-kiwi/
+status: verified

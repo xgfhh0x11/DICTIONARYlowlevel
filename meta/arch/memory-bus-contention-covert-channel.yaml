@@ -1,0 +1,14 @@
+title: Memory-bus contention covert channel
+slug: memory-bus-contention-covert-channel
+category: arch
+summary: İşbirliği yapmayan iki kiracı, cache-line-spanning atomic (LOCK-prefix bus-lock) operasyonlarla global memory-bus contention'ı açıp kapatarak çekirdekler arası sinyalleşir.
+prerequisites: []
+see_also: [inclusive-llc-cross-core-eviction, memory-bus-covert-channel, ring-interconnect-contention, tlb-contention-channel]
+sources:
+  - title: "Whispers in the Hyper-space: High-speed Covert Channel Attacks in the Cloud (Wu, Xu, Wang; USENIX Security 2012)"
+    url: https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/wu
+  - title: "Understanding Contention-Based Channels and Using Them for Defense (HPCA)"
+    url: https://spark.ece.utexas.edu/pubs/HPCA-15-contention.pdf
+  - title: "Handling Split-Locked Access (Project ACRN)"
+    url: https://projectacrn.github.io/latest/developer-guides/hld/hld-splitlock.html
+status: verified

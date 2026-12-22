@@ -1,0 +1,11 @@
+title: Hypervisor Memory Introspection (HVMI external engine)
+slug: hypervisor-memory-introspection
+category: hypervisor
+summary: Bitdefender'ın açık kaynak out-of-guest introspection engine'i (libintrocore); guest'in altından EPT kullanarak guest kernel/driver belleğini inceleyen ve koruyan, Xen/KVM/napoca'ya entegre bir motor.
+prerequisites: [memory-introspection, ept-violation-handling, guest-page-table-walk]
+see_also: [vmi-based-evasive-monitoring, guest-cr3-kpgd-resolution, guest-state-reconstruction, ept-based-stealth-hooking, drakvuf-stealth-int3-breakpoint-injection, altp2m-views]
+sources:
+  - {title: "bitdefender/hvmi (GitHub)", url: "https://github.com/bitdefender/hvmi"}
+  - {title: "HVMI Overview — hvmi.readthedocs.io", url: "https://hvmi.readthedocs.io/en/latest/chapters/1-overview.html"}
+  - {title: "The Bitdefender VM introspection library is now on GitHub (Xen Project)", url: "https://xenproject.org/2015/08/04/the-bitdefender-virtual-machine-introspection-library-is-now-on-github/"}
+status: verified

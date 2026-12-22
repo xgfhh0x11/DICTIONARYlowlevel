@@ -1,0 +1,12 @@
+title: fastbin reverse into tcache
+slug: fastbin-reverse-into-tcache
+category: primitive
+summary: Poison'lanmış bir fastbin'i ters sırada tcache'e drain ederek size-check'siz bir arbitrary write elde et.
+prerequisites: [fastbin-dup]
+see_also: [fastbin-dup-into-stack, tcache-poisoning, safe-linking-bypass, arbitrary-write-primitive, tcache-stashing-unlink-attack]
+sources:
+  - title: "fastbin_reverse_into_tcache.c (glibc_2.35)"
+    url: https://raw.githubusercontent.com/shellphish/how2heap/master/glibc_2.35/fastbin_reverse_into_tcache.c
+  - title: "CTF-Wiki: fastbin attack"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/heap/ptmalloc2/fastbin-attack/
+status: verified

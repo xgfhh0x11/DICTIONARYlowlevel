@@ -1,0 +1,19 @@
+title: "net/sched tcx ingress/clsact 0-day capability pivot (CVE-2024-41010)"
+slug: netfilter-nf-tables-0-day-capability-pivot
+category: kernel
+platform: linux
+summary: Bir shared tc block'un bir tcx_entry'yi çok erken release ettiği bir net/sched tcx ingress/clsact use-after-free (CVE-2024-41010); açıklayan exploit, unprivileged bir başlangıçtan escalate etmek için Linux capability'lerini pivot eder.
+prerequisites:
+  - use-after-free
+  - heap-grooming-feng-shui
+see_also:
+  - net-sched-cls-tcindex-uaf
+  - net-sched-sch-hfsc-uaf
+sources:
+  - title: "NVD — CVE-2024-41010 Detail"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2024-41010
+  - title: "SUSE Security — CVE-2024-41010"
+    url: https://www.suse.com/security/cve/CVE-2024-41010.html
+  - title: "xairy/linux-kernel-exploitation — Unleashing a 0day (Pedro Pinto), CVE-2024-41010"
+    url: https://github.com/xairy/linux-kernel-exploitation
+status: verified

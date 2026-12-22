@@ -1,0 +1,24 @@
+title: Shadow page mapping (cloned hooked page)
+slug: shadow-page-mapping
+category: hypervisor
+summary: Bir guest page'in temiz read kopyasını ve hook'lanmış execute kopyasını tutan,
+  EPT violation'larda swap'lanan bir EPT introspection tekniği; read'ler eklenen hook'u
+  asla göstermez.
+prerequisites:
+- ept-violation-handling
+- guest-page-table-walk
+see_also:
+- ept-based-stealth-hooking
+- execute-only-ept-page
+- ept-split
+- altp2m-views
+- slat-based-w-x-enforcement
+- npt-based-hooking
+sources:
+- title: https://github.com/tklengyel/drakvuf/wiki/Xen-altp2m
+  url: https://github.com/tklengyel/drakvuf/wiki/Xen-altp2m
+- title: https://xenproject.org/2016/04/13/stealthy-monitoring-with-xen-altp2m
+  url: https://xenproject.org/2016/04/13/stealthy-monitoring-with-xen-altp2m
+- title: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1089.html
+  url: https://xem.github.io/minix86/manual/intel-x86-and-64-manual-vol3/o_fe12b1e2a880e0ce-1089.html
+status: verified

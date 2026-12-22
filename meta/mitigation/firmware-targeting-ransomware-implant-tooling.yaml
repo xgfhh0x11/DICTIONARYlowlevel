@@ -1,0 +1,10 @@
+title: Firmware-targeting ransomware/implant tooling (TrickBoot / TrickBot)
+slug: firmware-targeting-ransomware-implant-tooling
+category: mitigation
+summary: İşletim sisteminin altında firmware persistence'ı ya da yıkıcı "bricking"i mümkün kılmak için SPI flash write-protection'ı yoklayan bir commodity-malware modülü.
+prerequisites: [boot-guard-toctou-vulnerability]
+see_also: [conti-firmware-targeting-tooling, intel-boot-guard-bypass-key-leak, hypervisor-protected-code-integrity, spi-flash-bios-write-protection-misconfig, uefi-firmware-implant-in-spi-flash]
+sources:
+  - {title: 'TrickBot Now Offers "TrickBoot": Persist, Brick, Profit — Eclypsium', url: 'https://eclypsium.com/blog/trickbot-now-offers-trickboot-persist-brick-profit/'}
+  - {title: "TrickBot's new 'TrickBoot' module infects your UEFI firmware — BleepingComputer", url: 'https://www.bleepingcomputer.com/news/security/trickbots-new-trickboot-module-infects-your-uefi-firmware/'}
+status: verified

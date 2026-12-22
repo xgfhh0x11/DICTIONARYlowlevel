@@ -1,0 +1,12 @@
+title: House of Einherjar
+slug: house-of-einherjar
+category: primitive
+summary: Off-by-null backward consolidation, PREV_INUSE'u temizleyip prev_size'ı forge ederek bir chunk'ı attacker-controlled bir fake chunk'a coalesce etmek.
+prerequisites: [off-by-null-poison-null-byte, fake-object]
+see_also: [unsafe-unlink, ptmalloc-consolidation-abuse, overlapping-chunks, off-by-one-error]
+sources:
+  - title: "how2heap/glibc_2.35/house_of_einherjar.c — shellphish/how2heap"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.35/house_of_einherjar.c
+  - title: "House of Einherjar — CTF Wiki EN"
+    url: https://ctf-wiki.mahaloz.re/pwn/linux/glibc-heap/house_of_einherjar/
+status: verified

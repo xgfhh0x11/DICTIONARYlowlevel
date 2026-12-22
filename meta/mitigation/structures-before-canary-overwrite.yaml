@@ -1,0 +1,17 @@
+title: Structures-Before-Canary Overwrite
+slug: structures-before-canary-overwrite
+category: mitigation
+summary: Exploit hedefine, stack canary'den önce yerleştirilmiş local variable'lara, struct'lara ya da pointer'lara overflow ederek ulaş; cookie'ye asla dokunmadan ya da onu leak etmeden.
+prerequisites:
+  - stack-canaries-stack-protector
+see_also:
+  - stack-canaries-stack-protector
+  - stack-canary-leak
+  - byte-by-byte-canary-brute-force
+  - master-tls-canary-overwrite
+sources:
+  - title: "Stack Canaries — jorianwoltjer.com (Practical CTF)"
+    url: https://book.jorianwoltjer.com/binary-exploitation/stack-canaries
+  - title: "Stack Canaries — HackTricks"
+    url: https://hacktricks.wiki/en/binary-exploitation/common-binary-protections-and-bypasses/stack-canaries/index.html
+status: verified

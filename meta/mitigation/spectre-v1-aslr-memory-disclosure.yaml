@@ -1,0 +1,20 @@
+title: Spectre v1 ASLR/Memory Disclosure (bounds-check bypass leak)
+slug: spectre-v1-aslr-memory-disclosure
+category: mitigation
+summary: Spectre v1 (CVE-2017-5753) bir conditional branch'i yanlış eğitir, böylece CPU speculative olarak bir out-of-bounds array erişimi yapar, sonra speculative olarak okunan byte'ı bir cache side channel üzerinden dışarı sızdırır ve (K)ASLR'ı yenen memory ile pointer'ları ifşa eder.
+prerequisites: []
+see_also:
+  - info-leak-pointer-leak-aslr-bypass
+  - speculative-probing-code-region-derandomization
+  - kernel-address-space-layout-randomization
+  - flush-reload
+  - prime-probe
+  - spectre-pht
+sources:
+  - title: "Spectre Side Channels — The Linux Kernel documentation"
+    url: https://docs.kernel.org/admin-guide/hw-vuln/spectre.html
+  - title: "CVE-2018-3693: Spectre v1 sub-variant (Bounds Check Bypass Store) — Red Hat"
+    url: https://access.redhat.com/solutions/3523601
+  - title: "Speculative Buffer Overflows: Attacks and Defenses (Kiriansky & Waldspurger)"
+    url: https://people.csail.mit.edu/vlk/spectre11.pdf
+status: verified

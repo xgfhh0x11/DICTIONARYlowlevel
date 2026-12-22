@@ -1,22 +1,14 @@
 title: Pointer Authentication (PAC)
 slug: pointer-authentication
 category: mitigation
-summary: ARMv8.3-A Pointer Authentication signs pointers with a keyed cryptographic MAC stored in their
-  unused high bits, so tampered code or data pointers fail authentication before use — raising the bar
-  for ROP/JOP and pointer-corruption attacks.
-prerequisites:
-- arm-pointer-authentication
-see_also:
-- pac
-- arm-pointer-authentication
-- pactight-tightly-seal-your-sensitive-pointers-with-pac
-- parts-pointer-integrity-using-arm-pointer-authentication
-- pacstack-an-authenticated-call-stack
+summary: ARMv8.3-A Pointer Authentication, pointer'ları kullanılmayan üst bitlerinde saklanan key'li kriptografik bir MAC ile imzalar; böylece ile oynanmış code veya data pointer'ları kullanılmadan önce authentication'da başarısız olur, ROP/JOP ve pointer-corruption saldırılarına karşı çıtayı yükseltir.
+prerequisites: [arm-pointer-authentication]
+see_also: [pac, arm-pointer-authentication, examining-pointer-authentication-on-the-iphone-xs, pacman, pactight-tightly-seal-your-sensitive-pointers-with-pac, parts-pointer-integrity-using-arm-pointer-authentication, pacstack-an-authenticated-call-stack]
 sources:
-- title: Qualcomm - Pointer Authentication on ARMv8.3
-  url: https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/pointer-auth-v7.pdf
-- title: Project Zero - Examining Pointer Authentication on the iPhone XS
-  url: https://projectzero.google/2019/02/examining-pointer-authentication-on.html
-- title: 'PAC it up: Towards Pointer Integrity using ARM Pointer Authentication (USENIX Security 19)'
-  url: https://www.usenix.org/system/files/sec19fall_liljestrand_prepub.pdf
+  - title: Qualcomm - Pointer Authentication on ARMv8.3
+    url: https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/pointer-auth-v7.pdf
+  - title: "Project Zero - Examining Pointer Authentication on the iPhone XS"
+    url: https://projectzero.google/2019/02/examining-pointer-authentication-on.html
+  - title: "PAC it up: Towards Pointer Integrity using ARM Pointer Authentication (USENIX Security 19)"
+    url: https://www.usenix.org/system/files/sec19fall_liljestrand_prepub.pdf
 status: verified

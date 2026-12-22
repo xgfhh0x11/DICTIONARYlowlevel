@@ -1,0 +1,15 @@
+title: bhyve XHCI USB heap out-of-bounds write (CVE-2024-32668)
+slug: bhyve-xhci-usb-heap-out-of-bounds-write
+category: hypervisor
+summary: bhyve'ın emulated XHCI USB controller'ındaki yetersiz boundary validation, caller/guest tarafından kontrol edilen verinin host bhyve process'inde bir heap allocation'ın dışına yazılmasına izin verir.
+prerequisites: []
+see_also:
+  - bhyve-xhci-usb-out-of-bounds-read-rce
+  - bhyve-e1000-checksum-offset-out-of-bounds-write
+  - qemu-xhci-trb-ring-infinite-loop
+sources:
+  - title: FreeBSD-SA-24:12.bhyve
+    url: https://www.freebsd.org/security/advisories/FreeBSD-SA-24:12.bhyve.asc
+  - title: NVD — CVE-2024-32668
+    url: https://nvd.nist.gov/vuln/detail/CVE-2024-32668
+status: verified

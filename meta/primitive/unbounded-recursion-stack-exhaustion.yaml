@@ -1,0 +1,12 @@
+title: Unbounded recursion / stack exhaustion
+slug: unbounded-recursion-stack-exhaustion
+category: primitive
+summary: Garantili bir sonlanma koşulu olmayan recursion (veya herhangi bir unbounded stack büyümesi) stack pointer'ı stack region'ının ötesine sürer ve bir denial-of-service crash'ine ya da büyük frame'ler guard page'i atladığında komşu bir mapping'in bozulmasına (stack clash) neden olur.
+prerequisites: []
+see_also: [stack-clash, stack-buffer-overflow]
+sources:
+  - title: "CWE-674: Uncontrolled Recursion"
+    url: https://cwe.mitre.org/data/definitions/674.html
+  - title: "Qualys Security Advisory: The Stack Clash"
+    url: https://www.qualys.com/2017/06/19/stack-clash/stack-clash.txt
+status: verified

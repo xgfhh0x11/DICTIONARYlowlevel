@@ -1,0 +1,25 @@
+title: Double-fetch / user-kernel TOCTOU
+slug: double-fetch-user-kernel-toctou
+category: kernel
+platform: linux
+summary: >-
+  Kernel bir user değerini iki kez okur (doğrula sonra kullan) ve yarışan bir thread onu
+  fetch'ler arasında değiştirir; geçilmiş bir bounds kontrolünü bir heap overflow'a çevirir.
+prerequisites: []
+see_also:
+  - fuse-race-window-widening-primitive
+  - exprace-interrupt-raising-kernel-race
+  - gsm-0710-multiplexing-race-uaf
+  - race-condition-uaf-lpe
+sources:
+  - title: "DECAF / DropIt: Detection, Exploitation, Elimination of Double-Fetch Bugs (Schwarz et al.)"
+    url: https://gruss.cc/files/double_fetch.pdf
+  - title: "DECAF / DropIt paper (arXiv 1711.01254)"
+    url: https://arxiv.org/pdf/1711.01254
+  - title: "Bochspwn Reloaded (Jurczyk, Black Hat USA 2017)"
+    url: https://j00ru.vexillium.org/talks/blackhat-usa-bochspwn-reloaded-detecting-kernel-memory-disclosure/
+  - title: "CVE-2016-6516 (Red Hat Bugzilla #1362457)"
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1362457
+  - title: "CVE-2016-6516 exploit (wpengfei)"
+    url: https://github.com/wpengfei/CVE-2016-6516-exploit
+status: verified

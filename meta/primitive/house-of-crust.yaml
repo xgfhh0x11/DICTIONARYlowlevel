@@ -1,0 +1,12 @@
+title: House of Crust
+slug: house-of-crust
+category: primitive
+summary: tcache stashing ve largebin attack'ları üzerinden leak'siz bir Safe-Linking bypass'ı; bir shell'e ulaşmak için yalnızca relative overwrite'lar kullanır.
+prerequisites: [safe-linking-bypass, tcache-stashing-unlink-attack, large-bin-attack]
+see_also: [house-of-rust, house-of-corrosion, tcache-poisoning, file-stream-oriented-programming]
+sources:
+  - title: "Bypassing GLIBC 2.32's Safe-Linking Without Leaks: The House of Rust — c4ebt (archived copy / arsiv kopyasi)"
+    url: https://web.archive.org/web/20250630074315/https://c4ebt.github.io/2021/01/22/House-of-Rust.html
+  - title: "c4ebt/House-of-Rust (GitHub)"
+    url: https://github.com/c4ebt/House-of-Rust
+status: verified

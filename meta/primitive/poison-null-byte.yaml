@@ -1,0 +1,13 @@
+title: Poison Null Byte
+slug: poison-null-byte
+category: primitive
+summary: Bir off-by-one NULL write, komşu chunk'ın size'ının low byte'ını (ve onun PREV_INUSE bit'ini) temizler ve glibc'in overlapping allocation'lar forge etmek için canlı bir chunk üzerinden backward-consolidate etmesine izin verir.
+prerequisites: [off-by-one-error, heap-buffer-overflow]
+see_also: [off-by-null-poison-null-byte]
+sources:
+  - title: "how2heap: poison_null_byte.c (shellphish)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.31/poison_null_byte.c
+  - title: "CWE-193: Off-by-one Error"
+    url: https://cwe.mitre.org/data/definitions/193.html
+status: verified
+alias_of: off-by-null-poison-null-byte

@@ -1,0 +1,25 @@
+title: memory management dangling pointer LPE (CVE-2025-6349)
+slug: memory-management-dangling-pointer-lpe
+category: kernel
+platform: linux
+summary: >-
+  A use-after-free in the Arm Mali GPU kernel driver (Valhall / 5th Gen GPU):
+  improper GPU memory-processing operations leave a dangling pointer to a freed
+  allocation, giving a local non-privileged process access to freed kernel
+  memory — the seed for local privilege escalation.
+prerequisites:
+  - use-after-free
+see_also:
+  - cross-cache-attack
+  - heap-spray
+  - page-uaf
+  - cred-struct-overwrite
+  - commit-creds
+sources:
+  - title: "NVD — CVE-2025-6349"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2025-6349
+  - title: "NVD — CVE-2025-8045"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2025-8045
+  - title: "Arm — Mali GPU Driver Vulnerabilities (Product Security Center)"
+    url: https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities
+status: verified

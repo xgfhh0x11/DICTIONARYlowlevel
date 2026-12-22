@@ -1,0 +1,17 @@
+title: QEMU vhost-user-gpu GET_CAPSET OOB write (CVE-2021-3546)
+slug: qemu-vhost-user-gpu-get-capset-oob-write
+category: hypervisor
+summary: vhost-user-gpu backend'i, max boyutu 0 olan bir capset için VIRTIO_GPU_CMD_GET_CAPSET'i
+  işlerken capability data'sını bir response buffer'ının ötesine yazar.
+prerequisites: []
+see_also:
+- out-of-bounds-write
+- qemu-vhost-user-gpu-uninit-memory-leak
+- qemu-vhost-user-gpu-memory-leaks
+- qemu-virtio-gpu-integer-overflow-leak-chain
+sources:
+- title: GitLab commit 9f22893a — get_capset bounds fix
+  url: https://gitlab.com/qemu-project/qemu/-/commit/9f22893a
+- title: Red Hat Bugzilla 1958978 — CVE-2021-3546
+  url: https://bugzilla.redhat.com/show_bug.cgi?id=1958978
+status: verified

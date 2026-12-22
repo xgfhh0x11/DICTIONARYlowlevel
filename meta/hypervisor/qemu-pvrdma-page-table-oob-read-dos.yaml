@@ -1,0 +1,11 @@
+title: QEMU PVRDMA page-table OOB read DoS (CVE-2023-1544)
+slug: qemu-pvrdma-page-table-oob-read-dos
+category: hypervisor
+summary: Crafted bir PVRDMA guest driver'ı, bir page table'ın tutabileceğinden daha fazla ring page-table entry'si rapor eder; böylece QEMU'nun pvrdma_ring_next_elem_read()'i ring descriptor'larını out of bounds okur ve host process'ini crash'ler.
+prerequisites: [information-leak-memory-disclosure]
+see_also: [qemu-pvrdma-shared-buffer-use-after-free, qemu-pvrdma-create-mr-mremap-flaw, qemu-device-emulation-mmio-pio-callback-memory-corruption]
+sources:
+  - {title: "Red Hat Bugzilla — CVE-2023-1544 pvrdma OOB read in pvrdma_ring_next_elem_read()", url: "https://bugzilla.redhat.com/show_bug.cgi?id=2180364"}
+  - {title: "QEMU commits — hw/pvrdma: Protect against buggy or malicious guest driver", url: "https://www.mail-archive.com/qemu-commits@nongnu.org/msg10492.html"}
+  - {title: "Debian security tracker — CVE-2023-1544", url: "https://security-tracker.debian.org/tracker/CVE-2023-1544"}
+status: verified

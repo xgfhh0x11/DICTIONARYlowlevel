@@ -1,0 +1,16 @@
+title: QEMU e1000 large-packet buffer overflow (SBP/LPE disabled)
+slug: qemu-e1000-large-packet-buffer-overflow
+category: hypervisor
+summary: QEMU'nun emüle e1000 NIC'inde guest-reachable bir buffer overflow (CVE-2012-6075); burada e1000_receive(), SBP ve LPE flag'leri disabled iken oversized bir frame'i guest RX buffer'ının ötesine kopyalıyordu.
+prerequisites: []
+see_also:
+  - qemu-e1000-e1000-receive-iov-stack-buffer-overflow
+  - virtualbox-e1000-integer-underflow-heap-overflow
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+  - qemu-e1000-tx-descriptor-infinite-loop
+sources:
+  - title: "NVD — CVE-2012-6075"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2012-6075
+  - title: "QEMU fix commit (hw/e1000.c, MAXIMUM_ETHERNET_VLAN_SIZE)"
+    url: https://gitlab.com/qemu-project/qemu/-/commit/b0d9ffcd0251161c7c92f94804dcf599dfa3edeb
+status: verified

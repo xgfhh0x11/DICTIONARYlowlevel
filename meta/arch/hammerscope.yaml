@@ -1,0 +1,20 @@
+title: HammerScope
+slug: hammerscope
+category: arch
+summary: >-
+  Rowhammer'ı bir power side channel'a çevir: bit-flip sayısı anlık DRAM power'ı
+  ile korele olduğundan, flip'leri saymak attacker'ın memory aktivitesini ölçüp
+  KASLR'ı kırmasını, covert channel kurmasını veya website fingerprint çıkarmasını sağlar.
+prerequisites:
+  - rowhammer
+  - memory-templating
+see_also:
+  - spyhammer
+  - fp-rowhammer
+  - row-buffer-conflict-timing
+sources:
+  - title: "HammerScope: Observing DRAM Power Consumption Using Rowhammer (ACM CCS 2022)"
+    url: "https://dl.acm.org/doi/10.1145/3548606.3560688"
+  - title: "HammerScope (Oren Lab) — arsivlenmis kopya / archived copy"
+    url: "https://web.archive.org/web/20260201072930/https://orenlab.sise.bgu.ac.il/p/HammerScope"
+status: verified

@@ -1,0 +1,12 @@
+title: SQUIP (CVE-2021-46778)
+slug: squip
+category: sidechannel
+summary: "Scheduler Queue Usage via Interference Probing — AMD Zen 2/Zen 3 (ve Apple M1) üzerinde her execution unit'in kendi scheduler queue'su vardır, böylece bir SMT sibling belirli bir queue'nun occupancy'sini prime-and-probe edebilir, victim'in instruction mix'ini öğrenebilir ve RSA-4096 key'lerini kurtarabilir."
+prerequisites: [prime-probe]
+see_also: [prime-probe, flush-reload, cipherleaks, stackwarp, cache-occupancy-channel, lord-of-the-ring]
+sources:
+  - title: "SQUIP: Exploiting the Scheduler Queue Contention Side Channel (IEEE S&P 2023)"
+    url: https://stefangast.eu/papers/squip.pdf
+  - title: "CVE-2021-46778 (SentinelOne vulnerability database)"
+    url: https://www.sentinelone.com/vulnerability-database/cve-2021-46778/
+status: verified

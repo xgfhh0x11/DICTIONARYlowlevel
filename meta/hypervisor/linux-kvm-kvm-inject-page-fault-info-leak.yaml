@@ -1,0 +1,14 @@
+title: "Linux KVM kvm_inject_page_fault info leak (CVE-2019-7222)"
+slug: linux-kvm-kvm-inject-page-fault-info-leak
+category: hypervisor
+summary: KVM, bir MMIO memory operand'lı bazı VMX instruction'larını emulate ettiğinde, initialize edilmemiş bir exception struct taşıyan bir page fault inject eder ve host kernel stack byte'larını CR2 ile error code üzerinden guest'e leak eder.
+prerequisites:
+  - uninitialized-stack-variable-infoleak
+see_also:
+  - uninitialized-stack-variable-infoleak
+  - linux-kvm-nested-vmx-l2-to-l1-emulation-leak
+sources:
+  - {title: "oss-security: three KVM bugs incl. CVE-2019-7222", url: "https://www.openwall.com/lists/oss-security/2019/02/18/2"}
+  - {title: "Upstream patch (patchwork.kernel.org)", url: "https://patchwork.kernel.org/project/kvm/patch/1549562945-5503-2-git-send-email-pbonzini@redhat.com/"}
+  - {title: "Tenable CVE-2019-7222", url: "https://www.tenable.com/cve/CVE-2019-7222"}
+status: verified

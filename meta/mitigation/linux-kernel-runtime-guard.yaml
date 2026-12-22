@@ -1,20 +1,21 @@
 title: Linux Kernel Runtime Guard
 slug: linux-kernel-runtime-guard
 category: mitigation
-summary: An out-of-tree loadable kernel module (LKRG) that post-detects unauthorized changes to the running
-  kernel and to process credentials, then optionally responds — a defense-in-depth tripwire layered on
-  top of an unmodified kernel.
+summary: >-
+  Çalışan kernel'e ve process credential'larına yapılan yetkisiz değişiklikleri
+  post-detect eden, sonra isteğe bağlı yanıt veren out-of-tree yüklenebilir bir kernel
+  module'ü (LKRG) — değiştirilmemiş bir kernel'in üzerinde bir defense-in-depth tripwire'ı.
 prerequisites: []
 see_also:
-- strict-kernel-rwx
-- grsecurity-autoslab
-- pax-kernexec
-- kpp
-- operating-system-integrity-os-integrity-protections
-- read-only-after-init
+  - strict-kernel-rwx
+  - grsecurity-autoslab
+  - pax-kernexec
+  - kpp
+  - operating-system-integrity-os-integrity-protections
+  - read-only-after-init
 sources:
-- title: LKRG - Linux Kernel Runtime Guard (project site)
-  url: https://lkrg.org/
-- title: 'lkrg-org/lkrg: source, build and sysctl reference (GitHub)'
-  url: https://github.com/lkrg-org/lkrg
+  - title: "LKRG - Linux Kernel Runtime Guard (project site)"
+    url: https://lkrg.org/
+  - title: "lkrg-org/lkrg: source, build and sysctl reference (GitHub)"
+    url: https://github.com/lkrg-org/lkrg
 status: verified

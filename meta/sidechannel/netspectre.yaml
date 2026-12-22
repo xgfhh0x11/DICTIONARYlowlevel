@@ -1,0 +1,23 @@
+title: NetSpectre (remote cache/prefetch leak)
+slug: netspectre
+category: sidechannel
+summary: >-
+  İlk tamamen remote Spectre v1 saldırısı: kurbanda saldırgan kodu olmadan bir
+  bounds check'i network üzerinden mistrain et, sonra speculatively erişilen
+  secret'ı bir remote Evict+Reload cache channel ya da bir AVX power-state channel
+  üzerinden exfiltrate et.
+prerequisites:
+  - spectre
+  - evict-reload
+see_also:
+  - flush-reload
+  - prefetch-side-channel
+  - spectre-v1-bounds-check-bypass-kernel-gadget
+  - netcat
+  - prime-probe
+sources:
+  - title: "NetSpectre: Read Arbitrary Memory over Network (arXiv:1807.10535)"
+    url: https://arxiv.org/abs/1807.10535
+  - title: "NetSpectre — ESORICS 2019 (Springer)"
+    url: https://link.springer.com/chapter/10.1007/978-3-030-29959-0_14
+status: verified

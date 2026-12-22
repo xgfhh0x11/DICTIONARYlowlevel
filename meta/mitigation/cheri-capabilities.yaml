@@ -1,16 +1,15 @@
 title: CHERI capabilities
 slug: cheri-capabilities
 category: mitigation
-summary: Unforgeable 128-bit hardware capabilities (bounds + permissions + tag) that enforce spatial and
-  heap-temporal memory safety in the ISA.
+summary: Spatial ve heap-temporal memory safety'yi ISA seviyesinde dayatan, taklit edilemez 128-bit hardware capability'leri (bounds + permission'lar + tag).
 prerequisites: []
 see_also:
-- arm-memory-tagging-extension
-- code-pointer-integrity
-- memory-integrity-enforcement-enhanced-mte
+  - arm-memory-tagging-extension
+  - code-pointer-integrity
+  - memory-integrity-enforcement-enhanced-mte
 sources:
-- title: 'CHERI: The Arm Morello Board — University of Cambridge (CTSRD)'
-  url: https://www.cl.cam.ac.uk/research/security/ctsrd/cheri/cheri-morello.html
-- title: CHERI OS-feature matrix — Morello Project
-  url: https://www.morello-project.org/cheri-feature-matrix/
+  - title: "CHERI: The Arm Morello Board — University of Cambridge (CTSRD)"
+    url: https://www.cl.cam.ac.uk/research/security/ctsrd/cheri/cheri-morello.html
+  - title: "CHERI OS-feature matrix — Morello Project"
+    url: https://www.morello-project.org/cheri-feature-matrix/
 status: verified

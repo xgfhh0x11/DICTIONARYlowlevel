@@ -1,0 +1,12 @@
+title: fastbin dup into stack
+slug: fastbin-dup-into-stack
+category: primitive
+summary: Bir fastbin dup'tan sonra, fd'yi forge edilmiş bir stack chunk'ına overwrite et ve stack üzerine malloc et.
+prerequisites: [fastbin-dup]
+see_also: [fastbin-reverse-into-tcache, fake-object, safe-linking-bypass, tcache-poisoning]
+sources:
+  - title: "fastbin_dup_into_stack.c (glibc_2.35)"
+    url: https://raw.githubusercontent.com/shellphish/how2heap/master/glibc_2.35/fastbin_dup_into_stack.c
+  - title: "CTF-Wiki: fastbin attack"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/heap/ptmalloc2/fastbin-attack/
+status: verified

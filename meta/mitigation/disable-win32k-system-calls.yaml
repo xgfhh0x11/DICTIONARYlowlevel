@@ -1,17 +1,12 @@
 title: Disable Win32k system calls
 slug: disable-win32k-system-calls
 category: mitigation
-summary: A process-mitigation policy that blocks a process from issuing win32k.sys syscalls, removing
-  a large, historically bug-rich kernel attack surface from sandboxed processes.
+summary: Bir process'in win32k.sys syscall'larını issue etmesini engelleyen bir process-mitigation policy'si; sandbox'lanmış process'lerden geniş, tarihsel olarak bug açısından zengin bir kernel attack surface'ini kaldırır.
 prerequisites: []
-see_also:
-- do-not-allow-child-processes
-- code-integrity-guard
-- arbitrary-code-guard
-- attack-surface-reduction
+see_also: [do-not-allow-child-processes, code-integrity-guard, arbitrary-code-guard, win32k-window-object-type-confusion, attack-surface-reduction]
 sources:
-- title: PROCESS_MITIGATION_SYSTEM_CALL_DISABLE_POLICY (Microsoft Learn)
-  url: https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_system_call_disable_policy
-- title: Exploit protection reference (Microsoft Learn)
-  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
+  - title: PROCESS_MITIGATION_SYSTEM_CALL_DISABLE_POLICY (Microsoft Learn)
+    url: https://learn.microsoft.com/en-us/windows/win32/api/winnt/ns-winnt-process_mitigation_system_call_disable_policy
+  - title: Exploit protection reference (Microsoft Learn)
+    url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
 status: verified

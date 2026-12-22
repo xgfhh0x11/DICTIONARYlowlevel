@@ -1,0 +1,11 @@
+title: Windows Lookaside List Overwrite
+slug: windows-lookaside-list-overwrite
+category: primitive
+summary: Classic-heap bir lookaside list'teki bir chunk'ın singly-linked next pointer'ını overwrite ederek bir sonraki same-size allocation'ın attacker'ın seçtiği bir adresi döndürmesini sağlamak, onu durduracak bir safe-unlink check olmadan.
+prerequisites: [nt-heap, heap-buffer-overflow, heap-grooming-feng-shui]
+see_also: [lookaside-list-abuse]
+sources:
+  - {title: "Windows Heap Overflows — David Litchfield (Black Hat 2004)", url: "https://brant-ruan.github.io/images/0day/54473267732EFADF62E7A8E13D2F0F7F.pdf"}
+  - {title: "Understanding the Low Fragmentation Heap — Chris Valasek (Black Hat USA 2010)", url: "https://www.illmatics.com/Understanding_the_LFH.pdf"}
+status: verified
+alias_of: lookaside-list-abuse

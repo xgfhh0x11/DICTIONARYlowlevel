@@ -1,0 +1,14 @@
+title: jemalloc Thread cache (magazine) corruption
+slug: jemalloc-thread-cache-corruption
+category: primitive
+summary: Per-thread cache'lenmiş bir free-region pointer'ını corrupt et ki sonraki same-size malloc() attacker-chosen bir adres döndürsün.
+prerequisites: [heap-grooming-feng-shui, arbitrary-write-primitive]
+see_also: [jemalloc-chunk-metadata-corruption, jemalloc-run-header-corruption, jemalloc-exploitation, tcache-poisoning, glibc-safe-linking, safe-linking-bypass, tcache-metadata-poisoning]
+sources:
+  - title: "Phrack #68:0x0a — Pseudomonarchia jemallocum"
+    url: https://phrack.org/issues/68/10
+  - title: "Exploiting the jemalloc Memory Allocator: Owning Firefox's Heap (Black Hat USA 2012)"
+    url: https://media.blackhat.com/bh-us-12/Briefings/Argyoudis/BH_US_12_Argyroudis_Exploiting_the_%20jemalloc_Memory_%20Allocator_WP.pdf
+  - title: "MMS Exploit Part 3: Constructing the Memory Corruption Primitives — Project Zero"
+    url: https://projectzero.google/2020/07/mms-exploit-part-3-constructing-primitives.html
+status: verified

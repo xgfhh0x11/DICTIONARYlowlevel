@@ -1,0 +1,12 @@
+title: TagBleed tagged-TLB KASLR break
+slug: tagbleed-tagged-tlb-kaslr-break
+category: sidechannel
+summary: KPTI/KAISER esas olarak Meltdown'u mitigate etmek için tasarlandı, ama PCID/ASID-tagged TLB'ler kernel translation'larını user/kernel switch boyunca resident bırakır; KPTI izolasyonuna rağmen TagBleed, randomize edilmiş kernel virtual-address bit'lerini kurtarmak için o residual TLB entry'lerini probe eder.
+prerequisites: [tlbleed, prime-probe, kernel-address-space-layout-randomization]
+see_also: [kpti, kva-shadow, flare-targeted-kaslr-breaks, drama, entrybleed, meltdown-kernel-memory-read]
+sources:
+  - title: "Koschel et al., TagBleed: Breaking KASLR on the Isolated Kernel Address Space using Tagged TLBs (IEEE EuroS&P 2020)"
+    url: https://comsec.ethz.ch/wp-content/files/tagbleed_eurosp20.pdf
+  - title: "TagBleed paper (VU Amsterdam repository PDF)"
+    url: https://research.vu.nl/ws/portalfiles/portal/253740912/TagBleed.pdf
+status: verified

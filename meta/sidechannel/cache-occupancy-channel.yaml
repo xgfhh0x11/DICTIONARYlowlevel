@@ -1,0 +1,10 @@
+title: Cache Occupancy Channel
+slug: cache-occupancy-channel
+category: sidechannel
+summary: Sandbox'lı JavaScript'ten website fingerprinting için kaba ama robust bir side channel olarak, zaman içinde tüm LLC occupancy'sini (sweep latency) ölç.
+prerequisites: []
+see_also: [prime-probe, website-fingerprinting, javascript-prime-probe, cache-template-attack]
+sources:
+  - title: "Robust Website Fingerprinting Through the Cache Occupancy Channel (USENIX Security 2019, arXiv:1811.07153)"
+    url: https://arxiv.org/abs/1811.07153
+status: verified

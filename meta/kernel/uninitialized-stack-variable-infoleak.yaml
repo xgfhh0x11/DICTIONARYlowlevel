@@ -1,0 +1,19 @@
+title: Uninitialized stack variable infoleak
+slug: uninitialized-stack-variable-infoleak
+category: kernel
+platform: linux
+summary: Bir kernel fonksiyonu, stack üzerindeki bir local'i (ya da struct padding'ini) initialize etmeden userspace'e kopyalar ve önceki bir call frame'in bıraktığı artık byte'ları — çoğu zaman kernel pointer'larını ya da bir stack canary'sini — açığa çıkarır.
+prerequisites: [use-of-uninitialized-variable]
+see_also: [stack-infoleak-to-kernel-pointer-leak, cciss-ioctl32-passthru-stack-infoleak, atyfb-ioctl-padding-byte-stack-infoleak, kaslr-bruteforce, stack-spraying]
+sources:
+  - title: "Exploiting Uses of Uninitialized Stack Variables in Linux Kernels to Leak Kernel Pointers (Cho et al., USENIX WOOT '20)"
+    url: https://www.usenix.org/conference/woot20/presentation/cho
+  - title: "WOOT '20 paper PDF (sefcom.asu.edu)"
+    url: https://sefcom.asu.edu/publications/leak-kptr-woot20.pdf
+  - title: "leak-kptr exploitation toolkit (sefcom)"
+    url: https://github.com/sefcom/leak-kptr
+  - title: "XSA-216 / CVE-2017-10911 - Xen blkif responses leak backend stack data"
+    url: https://xenbits.xen.org/xsa/advisory-216.html
+  - title: "drm/vmwgfx: Make sure backup_handle is always valid (uninitialized backup_handle in vmw_gb_surface_define_ioctl)"
+    url: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=2b57bae6d1e78514ad19554354e22f69e3c51e1a
+status: verified

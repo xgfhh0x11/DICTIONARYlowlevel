@@ -1,0 +1,20 @@
+title: FireWire DMA attack
+slug: firewire-dma-attack
+category: arch
+summary: >-
+  IEEE 1394 (FireWire) üzerinden sahte bir SBP-2 cihazı sun ki kurban DMA versin,
+  ardından login'leri açmak ve disk encryption'ı aşmak için physical RAM'in alt
+  4 GB'ını doğrudan oku/yaz.
+prerequisites: []
+see_also:
+  - thunderclap
+  - pcileech
+  - iommu-bypass-via-device-hotplug
+sources:
+  - title: "Inception: physical memory manipulation via PCI-based DMA (carmaa/inception)"
+    url: "https://github.com/carmaa/inception"
+  - title: "Attacking full-disk encryption with Inception (LWN)"
+    url: "https://lwn.net/Articles/531920/"
+  - title: "Bypass full-disk encryption and passwords via FireWire (jwz)"
+    url: "https://www.jwz.org/blog/2013/01/bypass-full-disk-encryption-and-passwords-on-any-powered-on-computer-via-firewire/"
+status: verified

@@ -1,0 +1,14 @@
+title: setcontext magic gadget pivot
+slug: setcontext-magic-gadget-pivot
+category: primitive
+summary: glibc'nin setcontext()'i, pointer'ını attacker'ın kontrol ettiği bir ucontext_t'den rsp ve rip dahil tüm register file'ını yeniden yükler (2.29 öncesi rdi, setcontext+61'de rdx); böylece tek bir hijack edilmiş call'u tam register kontrolüne ve bir stack pivot'a çevirir.
+prerequisites: [arbitrary-write-primitive]
+see_also: [stack-pivoting, one-gadget, file-vtable-hijack, house-of-apple, io-file-jumps, house-of-cat, house-of-snake]
+sources:
+  - title: "glibc x86_64 setcontext.S"
+    url: https://elixir.bootlin.com/glibc/latest/source/sysdeps/unix/sysv/linux/x86_64/setcontext.S
+  - title: "关于 House of Apple 的学习总结 — ZIKH26"
+    url: https://zikh26.github.io/posts/19609dd.html
+  - title: "CTF-Wiki — IO FILE / FSOP"
+    url: https://ctf-wiki.org/pwn/linux/user-mode/io-file/fsop/
+status: verified

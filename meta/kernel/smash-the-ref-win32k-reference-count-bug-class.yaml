@@ -1,0 +1,22 @@
+title: Smash the Ref win32k reference-count bug class
+slug: smash-the-ref-win32k-reference-count-bug-class
+category: kernel
+platform: windows
+summary: Bir win32k use-after-free bug ailesi - parent object lock'lansa bile, bir child object'e tutulan "dumb" pointer hiç lock'lanmadığı için object, user-mode callback sırasında free ediliyor.
+prerequisites:
+  - win32k-user-mode-callback-abuse
+  - use-after-free
+see_also:
+  - win32k-window-object-type-confusion
+  - win32k-type-isolation-mitigation
+  - win32k-race-condition-exploitation
+sources:
+  - title: "Win32k – Smash The Ref (Ragestorm blog, Gil Dabah)"
+    url: https://www.ragestorm.net/blogs/?p=502
+  - title: "Win32k Smash the Ref whitepaper (PDF)"
+    url: https://www.ragestorm.net/Win32k%20Smash%20the%20Ref.pdf
+  - title: "gdabah/win32k-bugs SmashTheRef PoCs (GitHub)"
+    url: https://github.com/gdabah/win32k-bugs/tree/master/SmashTheRef
+  - title: "Exploitability Analysis: Smash the Ref Bug Class (Rapid7)"
+    url: https://www.rapid7.com/blog/post/2020/09/30/exploitability-analysis-smash-the-ref-bug-class/
+status: verified

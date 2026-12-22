@@ -1,0 +1,11 @@
+title: HEVD Stack Buffer Overflow scenario
+slug: hevd-stack-buffer-overflow-scenario
+category: kernel
+platform: windows
+summary: HEVD stack-overflow IOCTL'i — sabit boyutlu bir kernel stack buffer'ına yapılan kontrol edilmeyen bir copy, saklı return address'i overwrite eder.
+prerequisites: []
+see_also: [windows-kernel-stack-overflow-exploitation, eprocess-token-stealing, token-stealing-shellcode-smep-bypass, hevd-pool-buffer-overflow-scenario]
+sources:
+  - {title: "Exploiting Windows 10 Kernel Drivers — Stack Overflow (XPN)", url: "https://blog.xpnsec.com/hevd-stack-overflow/"}
+  - {title: "HackSysExtremeVulnerableDriver (GitHub)", url: "https://github.com/hacksysteam/HackSysExtremeVulnerableDriver"}
+status: verified

@@ -1,0 +1,20 @@
+title: Null-byte overflow
+slug: null-byte-overflow
+category: kernel
+platform: linux
+summary: Komşu bir object'in size field'ına yapılan tek byte'lık off-by-one (çoğunlukla NUL) write, allocator'ı desenkronize eder; bu da overlapping allocation'lar ve arbitrary read/write primitive üretir.
+prerequisites: []
+see_also:
+  - freelist-poisoning
+  - slab-grooming
+  - elastic-objects
+  - off-by-null-poison-null-byte
+  - overlapping-chunks
+sources:
+  - title: "how2heap poison_null_byte (glibc 2.31)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.31/poison_null_byte.c
+  - title: "how2heap poison_null_byte (glibc 2.35)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.35/poison_null_byte.c
+  - title: "Heap Exploitation: Off-By-One / Poison Null Byte (devel0pment.de)"
+    url: https://devel0pment.de/?p=688
+status: verified

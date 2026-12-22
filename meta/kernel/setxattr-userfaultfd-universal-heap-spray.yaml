@@ -1,0 +1,14 @@
+title: setxattr + userfaultfd universal heap spray
+slug: setxattr-userfaultfd-universal-heap-spray
+category: kernel
+platform: linux
+summary: setxattr()'ı (user-boyutunda, user-kontrollü bir buffer'ı kmalloc'lar) userfaultfd ile birleştirerek kernel-içi copy_from_user()'ı kopyalama ortasında durdur; allocation'ı kontrollü bir state'te canlı tut.
+prerequisites: [setxattr-spray, slab-grooming]
+see_also: [universal-heap-spray]
+sources:
+  - title: "Linux Kernel universal heap spray (Vitaly Nikolenko, duasynt)"
+    url: https://duasynt.com/blog/linux-kernel-heap-spray
+  - title: "Four Bytes of Power: Exploiting CVE-2021-26708 (Alexander Popov)"
+    url: https://a13xp0p0v.github.io/2021/02/09/CVE-2021-26708.html
+status: verified
+alias_of: universal-heap-spray

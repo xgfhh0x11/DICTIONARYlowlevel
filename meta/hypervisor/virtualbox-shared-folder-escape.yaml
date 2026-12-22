@@ -1,0 +1,14 @@
+title: VirtualBox shared-folder escape (cooperating VMs)
+slug: virtualbox-shared-folder-escape
+category: hypervisor
+summary: İşbirlikçi guest'lerin, host filesystem'inde shared folder dışındaki dosyaları açmak için host vbsfPathCheckRootEscape path kontrolüne karşı bir rename'i race ettiği bir VirtualBox shared-folder TOCTOU.
+prerequisites: [time-of-check-time-of-use, race-condition]
+see_also:
+  - virtualbox-vbva-hgsmi-double-fetch-escape
+  - virtualbox-hgcm-pwn2own-2023-guest-to-host-escape
+  - race-condition
+  - time-of-check-time-of-use
+sources:
+  - title: "Exploit-DB 41597 — VirtualBox Cooperating VMs can Escape from Shared Folder"
+    url: https://www.exploit-db.com/exploits/41597
+status: verified

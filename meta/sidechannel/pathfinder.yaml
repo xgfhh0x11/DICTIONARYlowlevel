@@ -1,0 +1,20 @@
+title: Pathfinder
+slug: pathfinder
+category: sidechannel
+summary: >-
+  Conditional branch predictor'ın Path History Register'ını ve Pattern History Table'larını okuyup zehirleyerek bir victim'in tam branch history'sini yeniden inşa eden ve secret'ları sızdıran yüksek çözünürlüklü control-flow saldırıları.
+prerequisites: [pattern-history-table-collision]
+see_also:
+  - pattern-history-table-collision
+  - branchscope
+  - branch-history-injection
+  - branch-target-buffer-poisoning
+  - spectre
+sources:
+  - title: "Pathfinder: High-Resolution Control-Flow Attacks Exploiting the Conditional Branch Predictor (ASPLOS 2024)"
+    url: https://cseweb.ucsd.edu/~dstefan/pubs/yavarzadeh:2024:pathfinder.pdf
+  - title: "Pathfinder project page"
+    url: https://pathfinder.cpusec.org/
+  - title: "Pathfinder reference implementation (GitHub)"
+    url: https://github.com/hoseinyavarzadeh/Pathfinder_Attack
+status: verified

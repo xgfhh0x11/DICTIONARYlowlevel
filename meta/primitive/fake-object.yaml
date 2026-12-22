@@ -1,0 +1,12 @@
+title: Fake object
+slug: fake-object
+category: primitive
+summary: Controlled bellekte counterfeit bir allocator/kernel struct'ı forge edip dereference edilmesini sağlama.
+prerequisites: []
+see_also: [house-of-spirit, fake-vtable, controlled-size-allocation, tcache-poisoning]
+sources:
+  - title: "house_of_spirit.c (glibc_2.31)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.31/house_of_spirit.c
+  - title: "shellphish/how2heap"
+    url: https://github.com/shellphish/how2heap
+status: verified

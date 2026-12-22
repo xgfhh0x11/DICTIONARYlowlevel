@@ -1,0 +1,12 @@
+title: tcache dup
+slug: tcache-dup
+category: primitive
+summary: Aynı chunk'ı bir tcache bin'ine iki kez free ederek singly-linked freelist'in kendisini göstermesini ve malloc'un aynı pointer'ı tekrar tekrar dağıtmasını sağlamak.
+prerequisites: [double-free]
+see_also: [tcache-poisoning, tcache-key-bypass, use-after-free, safe-linking-bypass]
+sources:
+  - title: "glibc 2.35 malloc/malloc.c (tcache_put / tcache_get)"
+    url: https://raw.githubusercontent.com/bminor/glibc/glibc-2.35/malloc/malloc.c
+  - title: "Analysis: Tcache under glibc 2.27 && Bypass double free (Retr0)"
+    url: https://0reg.dev/blog/analysis-tcache-under-glibc-227-bypass-double-free
+status: verified

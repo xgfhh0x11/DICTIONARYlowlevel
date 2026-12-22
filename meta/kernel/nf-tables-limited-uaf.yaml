@@ -1,0 +1,19 @@
+title: nf_tables limited UAF (CVE-2022-32250)
+slug: nf-tables-limited-uaf
+category: kernel
+platform: linux
+summary: Set oluşturma sırasında stateful bir expression'ı bir set'e bind etmek set'in bindings listesine bir nft_set_binding kaydeder, ama validation-başarısız cleanup expression'ı unlink etmeden free eder, geride sonraki bir expression'ın kontrollü bir UAF write'a dönüştürdüğü bir dangling list node bırakır.
+prerequisites: [slab-grooming, setxattr-spray]
+see_also: [nf-tables-nft-set-uaf, nf-tables-cross-table-object-reference, kernel-function-pointer-overwrite, modprobe-path-overwrite, nft-tables-rop-exploitation, mqueue-object-spray, user-key-payload-spray]
+sources:
+  - title: "SETTLERS OF NETLINK: Exploiting a limited UAF in nf_tables (CVE-2022-32250) — NCC Group / Theori"
+    url: https://www.nccgroup.com/research-blog/settlers-of-netlink-exploiting-a-limited-uaf-in-nf_tables-cve-2022-32250/
+  - title: "CVE-2022-32250 — Debian security tracker"
+    url: https://security-tracker.debian.org/tracker/CVE-2022-32250
+  - title: "NVD — CVE-2022-32250"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2022-32250
+  - title: "torvalds/linux commit 520778042ccc — disallow non-stateful expression in sets earlier"
+    url: https://github.com/torvalds/linux/commit/520778042ccca019f3ffa136dd0ca565c486cedd
+  - title: "Theori — Linux kernel exploit CVE-2022-32250 with mqueue"
+    url: https://theori.io/blog/linux-kernel-exploit-cve-2022-32250-with-mqueue
+status: verified

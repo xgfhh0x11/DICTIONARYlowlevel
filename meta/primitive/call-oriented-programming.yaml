@@ -1,0 +1,14 @@
+title: Call-Oriented Programming (COP)
+slug: call-oriented-programming
+category: primitive
+summary: Indirect CALL instruction'larında (RET değil) sonlanan gadget'ları zincirle; CFG-legal call edge'lerinde kalarak return-address savunmalarını ve coarse-grained CFI'yı bypass et.
+prerequisites: [return-oriented-programming]
+see_also: [pure-call-oriented-programming, jump-oriented-programming, counterfeit-object-oriented-programming, function-oriented-programming, got-plt-overwrite]
+sources:
+  - title: On the Effectiveness of Control-Flow Integrity (Carlini et al., USENIX 2015)
+    url: https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-carlini.pdf
+  - title: "Stitching the Gadgets: On the Ineffectiveness of Coarse-Grained CFI (Davi et al., USENIX 2014)"
+    url: https://www.usenix.org/system/files/conference/usenixsecurity14/sec14-paper-davi.pdf
+  - title: Jump-Oriented Programming (Bletsch et al., AsiaCCS 2011)
+    url: https://www.comp.nus.edu.sg/~liangzk/papers/asiaccs11.pdf
+status: verified

@@ -1,0 +1,22 @@
+title: Guest single-stepping (Monitor Trap Flag stepping)
+slug: guest-single-stepping
+category: hypervisor
+summary: >-
+  Bir guest vCPU'yu VM dışından, her seferinde bir instruction, Intel VT-x Monitor
+  Trap Flag ile adımlamak; bu, guest instruction başına bir VM-exit zorlar.
+prerequisites:
+  - vmcs-manipulation
+  - ept-violation-handling
+see_also:
+  - hyper-breakpoint
+  - ept-switch-single-step
+  - guest-state-reconstruction
+  - memory-introspection
+sources:
+  - title: "Intel 64 & IA-32 SDM Vol. 3C (Monitor Trap Flag, VMX exit reasons)"
+    url: https://cdrdv2-public.intel.com/812396/326019-sdm-vol-3c.pdf
+  - title: "Monitor Trap Flag (MTF) Usage in EPT-based Guest Physical Memory Monitoring"
+    url: http://hypervsir.blogspot.com/2014/11/monitor-trap-flag-mtf-usage-in-ept.html
+  - title: "HyperDbg: Reinventing Hardware-Assisted Debugging (CCS '22)"
+    url: https://misc0110.net/files/hyperdbg_ccs22.pdf
+status: verified

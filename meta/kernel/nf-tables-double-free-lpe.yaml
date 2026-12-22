@@ -1,0 +1,16 @@
+title: nf_tables double-free LPE (CVE-2024-1086)
+slug: nf-tables-double-free-lpe
+category: kernel
+alias_of: nf-tables-flipping-pages-double-free
+platform: linux
+summary: Özel hazırlanmış bir verdict NF_DROP'u NF_ACCEPT gibi gösterir, skb'yi double-free eder; "Flipping Pages" bunu page-level UAF'e ve %99.4 güvenilir root'a pivot eder.
+prerequisites: [cross-cache-attack]
+see_also: [nf-tables-flipping-pages-double-free]
+sources:
+  - title: "Flipping Pages: an analysis of a new Linux vulnerability in nf_tables (Notselwyn)"
+    url: https://pwning.tech/nftables/
+  - title: "Notselwyn/CVE-2024-1086 PoC"
+    url: https://github.com/Notselwyn/CVE-2024-1086
+  - title: "Wiz vulnerability database — CVE-2024-1086"
+    url: https://www.wiz.io/vulnerability-database/cve/cve-2024-1086
+status: verified

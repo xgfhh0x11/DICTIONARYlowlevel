@@ -1,0 +1,17 @@
+title: Controlled-Channel Attack
+slug: controlled-channel-attack
+category: sidechannel
+summary: "Kötü niyetli bir OS'in, memory erişimlerinin page seviyesindeki sırasından enclave secret'larını geri çıkardığı deterministik, noise'suz bir page-fault side channel'ı."
+prerequisites: []
+see_also:
+  - copycat
+  - cachezoom
+  - sgx-step-single-stepping
+  - pigeonhole-page-fault-sequence-attack
+  - frontal-attack
+  - membuster
+  - sgx-lego-controlled-channel-attack
+sources:
+  - title: "Controlled-Channel Attacks: Deterministic Side Channels for Untrusted Operating Systems"
+    url: https://www.microsoft.com/en-us/research/publication/controlled-channel-attacks-deterministic-side-channels-for-untrusted-operating-systems/
+status: verified

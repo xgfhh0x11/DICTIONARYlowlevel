@@ -1,0 +1,10 @@
+title: 'TPM-FAIL: TPM meets Timing and Lattice Attacks (CVE-2019-16863)'
+slug: tpm-fail-tpm-meets-timing-and-lattice-attacks
+category: sidechannel
+summary: Intel fTPM ve STMicroelectronics ST33 TPM'lerinde ECDSA scalar multiplication'ındaki secret-dependent execution time, nonce bit'lerini leak eder; lattice attack'ları bunları birleştirerek 256-bit private key'i kurtarır.
+prerequisites: []
+see_also: [cachebleed, portsmash, simple-power-analysis, a-side-journey-to-titan-cloning-google-titan-security-keys]
+sources:
+  - {title: "TPM-FAIL paper PDF", url: "https://tpm.fail/tpmfail.pdf"}
+  - {title: "CVE-2019-16863 (Tenable)", url: "https://www.tenable.com/cve/CVE-2019-16863"}
+status: verified

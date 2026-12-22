@@ -1,0 +1,19 @@
+title: Registry hive cell corruption LPE (CVE-2023-23420)
+slug: registry-hive-cell-corruption-lpe
+category: kernel
+platform: windows
+summary: Windows registry'nin transactional key-rename path'inde bir key-node cell'inin use-after-free'i; hive cell/bin structure'larını user mode'dan corrupt ederek SYSTEM'e tamamen güvenilir, data-only bir LPE sağlar.
+prerequisites: []
+see_also:
+  - registry-hive-corruption-lpe
+  - registry-hive-memory-corruption-arbitrary-r-w
+  - eprocess-token-stealing
+  - access-token-theft-via-arbitrary-kernel-r-w
+sources:
+  - title: "The Windows Registry Adventure #8: Practical exploitation of hive memory corruption"
+    url: https://projectzero.google/2025/05/the-windows-registry-adventure-8-exploitation.html
+  - title: "The Windows Registry Adventure #1: Introduction and research results"
+    url: https://projectzero.google/2024/04/the-windows-registry-adventure-1.html
+  - title: "CVE-2023-23420 Detail — NVD"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2023-23420
+status: verified

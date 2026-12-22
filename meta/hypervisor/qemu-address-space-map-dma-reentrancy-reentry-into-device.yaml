@@ -1,0 +1,19 @@
+title: QEMU address_space_map / DMA reentrancy reentry into device emulation
+slug: qemu-address-space-map-dma-reentrancy-reentry-into-device
+category: hypervisor
+summary: "Bir guest'in DMA descriptor'ını device MMIO'ya işaret ettirip address_space_map/dispatch'in operation ortasında bir device callback'ine re-enter ederek host state'ini corrupt ettiği device-emulation bug sınıfı; upstream'de per-MemoryRegion mem_reentrancy_guard ile düzeltildi."
+prerequisites: []
+see_also:
+  - qemu-virtio-dma-reentrancy-double-free
+  - qemu-e1000e-dma-reentrancy-use-after-free
+  - qemu-nvme-dma-reentrancy-use-after-free
+  - qemu-tulip-device-dma-reentrancy
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+  - qemu-eepro100-dma-reentry-stack-overflow
+  - qemu-nic-loopback-dma-reentrancy-infinite-loop
+sources:
+  - title: "QEMU patch series: memory: prevent dma-reentrancy issues (Alexander Bulekov)"
+    url: https://patchew.org/QEMU/20230427211013.2994127-1-alxndr@bu.edu/
+  - title: "GitLab issue #556 — Fix DMA MMIO reentrancy issues"
+    url: https://gitlab.com/qemu-project/qemu/-/issues/556
+status: verified

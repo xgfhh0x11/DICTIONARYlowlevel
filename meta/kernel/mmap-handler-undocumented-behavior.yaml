@@ -1,0 +1,25 @@
+title: mmap handler undocumented behavior (CVE-2024-44068)
+slug: mmap-handler-undocumented-behavior
+category: kernel
+platform: linux
+summary: >-
+  Samsung'un m2m1shot_scaler0 Exynos driver'ı userspace sayfalarını cihazın
+  IOMMU'suna map'liyor ama PFNMAP sayfaları için get_page()'i atlayıp mapping'i
+  asimetrik tear-down ediyor — unprivileged bir process canlı bir I/O-virtual
+  mapping'in altından backing sayfalarını free edip free edilmiş fiziksel belleği
+  okuyup yazabiliyor (in-the-wild bir Android 0-day).
+prerequisites:
+  - use-after-free
+  - page-uaf
+see_also:
+  - page-table-manipulation
+  - dirty-pagetable-page-table-data-only-attack
+  - page-table-entry-overwrite-for-smep-nx-bypass
+  - mremap-tlb-issue
+  - heap-spray
+  - mali-gpu-iommu-race
+  - refcount-imbalance-uaf
+sources:
+  - title: "Project Zero 0-days In-the-Wild — CVE-2024-44068: Samsung m2m1shot_scaler0 page use-after-free"
+    url: https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2024/CVE-2024-44068.html
+status: verified

@@ -1,0 +1,12 @@
+title: BackupRefPtr (MiraclePtr) bypass
+slug: backuprefptr-bypass
+category: primitive
+summary: Chromium'un raw_ptr<T>/BackupRefPtr UAF mitigation'ını, BRP'nin korumadığı bir pointer üzerinden free'lenmiş object'e ulaşarak yen (ham T*, non-PartitionAlloc memory, OOB/arithmetic kaçış ya da quarantine exhaustion).
+prerequisites: [use-after-free]
+see_also: [use-after-free, partitionalloc-double-free-to-arbitrary-allocation, partitionalloc-freelist-pointer-encoding-bypass, use-after-free-heap-grooming, dangling-pointer]
+sources:
+  - title: "raw_ptr<T> (MiraclePtr / BackupRefPtr / BRP) — chromium/src base/memory/raw_ptr.md"
+    url: https://chromium.googlesource.com/chromium/src/+/main/base/memory/raw_ptr.md
+  - title: "Use-after-freedom: MiraclePtr — Google Online Security Blog"
+    url: https://security.googleblog.com/2022/09/use-after-freedom-miracleptr.html
+status: verified

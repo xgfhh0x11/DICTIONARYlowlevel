@@ -1,0 +1,15 @@
+title: bhyve virtio_scsi/CTL use-after-free host code execution (CVE-2024-45063)
+slug: bhyve-virtio-scsi-ctl-use-after-free-host-code-execution
+category: hypervisor
+summary: ctl_write_buffer'da yanlış işlenen bir flag, command completion sırasında hâlâ referans verilen bir buffer'ı serbest bırakıyor — bhyve guest'inden virtio-scsi üzerinden (ve network'ten iSCSI ile) erişilebilen bir host-kernel use-after-free.
+prerequisites: []
+see_also:
+  - bhyve-virtio-device-models-uninitialized-iovec-memory
+  - bhyve-xhci-usb-out-of-bounds-read-rce
+  - qemu-virtio-blk-scsi-handling-heap-overflow
+sources:
+  - title: FreeBSD-SA-24:11.ctl
+    url: https://www.freebsd.org/security/advisories/FreeBSD-SA-24:11.ctl.asc
+  - title: NVD — CVE-2024-45063
+    url: https://nvd.nist.gov/vuln/detail/CVE-2024-45063
+status: verified

@@ -1,0 +1,10 @@
+title: Arbitrary write primitive (write-what-where)
+slug: arbitrary-write-primitive
+category: primitive
+summary: Hem yazılan değeri hem de hedef adresi kontrol et - evrensel corruption primitive'i (CWE-123).
+prerequisites: []
+see_also: [arbitrary-read-primitive, got-plt-overwrite, free-hook-overwrite, function-pointer-overwrite, format-string-write]
+sources:
+  - title: "CWE-123: Write-what-where Condition (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/123.html
+status: verified

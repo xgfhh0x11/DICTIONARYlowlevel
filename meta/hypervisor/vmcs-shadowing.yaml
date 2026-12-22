@@ -1,0 +1,18 @@
+title: VMCS shadowing
+slug: vmcs-shadowing
+category: hypervisor
+summary: L1'in L0'a exit etmeden bir shadow VMCS'e karşı VMREAD/VMWRITE çalıştırmasını sağlayan, 4KB VMREAD/VMWRITE bitmap'leriyle kapılanan Intel VT-x özelliği; isolation'a duyarlı field'ları trap etmesi gereken bir nested-virtualization hızlanması.
+prerequisites:
+  - vmcs-manipulation
+  - vmcs-multiplexing-for-nesting
+see_also:
+  - vmcs-multiplexing-for-nesting
+  - enlightened-vmcs-for-nested-hyper-v
+  - l2-to-l1-escape
+  - nested-ept
+sources:
+  - title: "William Lam: Intel VMCS Shadowing and nested virtualization"
+    url: https://williamlam.com/2013/06/will-intels-vmcs-shadowing-feature.html
+  - title: "KVM Forum 2013: Nested virtualization — shadow turtles"
+    url: https://www.linux-kvm.org/images/e/e9/Kvm-forum-2013-nested-virtualization-shadow-turtles.pdf
+status: verified

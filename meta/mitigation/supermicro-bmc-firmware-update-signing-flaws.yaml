@@ -1,0 +1,16 @@
+title: Supermicro BMC/firmware update signing flaws
+slug: supermicro-bmc-firmware-update-signing-flaws
+category: mitigation
+summary: Supermicro BMC firmware image authentication'ındaki tasarım kusurları, bir saldırganın signed region'ları yeniden map'lemesine izin verir; böylece kötü niyetli bir update signature verification'ı geçer ve OS'in altında kalıcı olur.
+prerequisites: []
+see_also:
+  - uefi-firmware-implant-in-spi-flash
+  - intel-boot-guard-bypass-key-leak
+  - spi-flash-bios-write-protection-misconfig
+  - vulnerable-signed-firmware-access-drivers
+  - boot-guard-toctou-vulnerability
+  - time-of-check-time-of-use
+sources:
+  - {title: "Ghost in the Controller: Abusing Supermicro BMC Firmware Verification — Binarly", url: "https://www.binarly.io/blog/ghost-in-the-controller-abusing-supermicro-bmc-firmware-verification"}
+  - {title: "Patch Bypassed for Supermicro Vulnerability Allowing BMC Hack — SecurityWeek", url: "https://www.securityweek.com/patch-bypassed-for-supermicro-vulnerability-allowing-bmc-hack/"}
+status: verified

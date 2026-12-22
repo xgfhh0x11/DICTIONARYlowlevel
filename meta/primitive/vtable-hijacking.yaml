@@ -1,0 +1,12 @@
+title: Vtable hijacking
+slug: vtable-hijacking
+category: primitive
+summary: Bir C++ object'inin vtable pointer'ını (ya da vtable'ındaki bir entry'yi) overwrite ederek bir virtual call'un attacker'ın seçtiği koda dispatch etmesini sağlamak.
+prerequisites: [function-pointer-overwrite]
+see_also: [fake-vtable, use-after-free, type-confusion, counterfeit-object-oriented-programming, address-leak]
+sources:
+  - title: "defuse.ca — Instance Replacement: Exploiting C++ VTABLEs"
+    url: https://defuse.ca/exploiting-cpp-vtables.htm
+  - title: "VTPin: Practical VTable Hijacking Protection for Binaries (ACSAC 2016)"
+    url: https://download.vusec.net/papers/vtpin_acsac16.pdf
+status: verified

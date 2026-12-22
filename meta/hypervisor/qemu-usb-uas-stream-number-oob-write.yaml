@@ -1,0 +1,16 @@
+title: QEMU USB UAS stream-number OOB write (CVE-2021-3713)
+slug: qemu-usb-uas-stream-number-oob-write
+category: hypervisor
+summary: Emüle USB Attached SCSI (UAS) device, guest tarafından sağlanan bir stream number'ı bounds check olmadan per-stream array'leri indekslemek için kullanır ve host process'inde bir out-of-bounds write'a izin verir.
+prerequisites: []
+see_also:
+  - out-of-bounds-write
+  - qemu-usb-ehci-mmio-overlap-uaf
+  - qemu-ohci-usb-stack-over-read
+  - qemu-usb-usb-process-one-out-of-bounds-r-w-vm-escape
+sources:
+  - title: qemu-devel — uas stream number sanity checks
+    url: https://lists.nongnu.org/archive/html/qemu-devel/2021-10/msg04305.html
+  - title: Red Hat Bugzilla 1994640 — CVE-2021-3713
+    url: https://bugzilla.redhat.com/show_bug.cgi?id=1994640
+status: verified

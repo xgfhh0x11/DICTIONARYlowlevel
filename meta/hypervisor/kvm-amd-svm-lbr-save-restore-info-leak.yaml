@@ -1,0 +1,17 @@
+title: KVM AMD SVM LBR save/restore info leak (L2->L0)
+slug: kvm-amd-svm-lbr-save-restore-info-leak
+category: hypervisor
+summary: KVM'in AMD LBR MSR'larının save/restore'unu bir L2->L0 transition boyunca yanlış yönettiği, stale guest branch-record control-flow state'ini isolation sınırı boyunca sızdıran nested-SVM bug'ı (CVE-2026-46014).
+prerequisites:
+  - nested-virtualization
+  - msr-bitmap-interception
+see_also:
+  - l2-to-l1-escape
+  - kvm-nested-svm-nested-svm-vmrun-host-msr-control
+  - vmcb-manipulation
+sources:
+  - title: "NVD - CVE-2026-46014"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2026-46014
+  - title: "CVE-2026-46014: KVM AMD SVM LBR Save/Restore Bug Threatens Nested Virtualization Security"
+    url: https://windowsnews.ai/article/cve-2026-46014-kvm-amd-svm-lbr-saverestore-bug-threatens-nested-virtualization-security.420368
+status: verified

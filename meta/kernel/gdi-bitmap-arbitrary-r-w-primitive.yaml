@@ -1,0 +1,11 @@
+title: GDI Bitmap (SURFOBJ) arbitrary R/W primitive
+slug: gdi-bitmap-arbitrary-r-w-primitive
+category: kernel
+platform: windows
+summary: GDI bitmap objelerini (SURFOBJ pvScan0) SetBitmapBits/GetBitmapBits ile kötüye kullanarak kararlı, data-only bir kernel arbitrary read/write kuran bir Windows kernel tekniği.
+prerequisites: [pool-feng-shui, arbitrary-overwrite-primitive-intro]
+see_also: [gdi-palette-object-arbitrary-r-w-primitive, convert-write-where-to-write-what-where-via-gdi-objects, gdi-ring0-primitives, eprocess-token-stealing]
+sources:
+  - title: "Kernel Exploitation: GDI Bitmap Abuse (Win7-10 32/64bit) — fuzzysecurity"
+    url: "https://fuzzysecurity.com/tutorials/expDev/21.html"
+status: verified

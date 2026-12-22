@@ -1,0 +1,15 @@
+title: LFH UserBlocks manipulation
+slug: lfh-userblocks-manipulation
+category: primitive
+summary: Bir _HEAP_USERDATA_HEADER'daki doğrulanmamış per-block FreeEntryOffset'i corrupt et ki sonraki bir allocation seçilmiş bir adrese düşsün.
+prerequisites: [low-fragmentation-heap, lfh-bucket-grooming, heap-buffer-overflow]
+see_also: [windows-lfh-freeentryoffset-overwrite, windows-lfh-blockstride-firstallocationoffset-corruption, nt-heap, segment-heap, overlapping-chunks]
+sources:
+  - title: "Chris Valasek — Understanding the Low Fragmentation Heap (Black Hat USA 2010)"
+    url: https://www.illmatics.com/Understanding_the_LFH.pdf
+  - title: "Mark Vincent Yason — Windows 10 Segment Heap Internals (Black Hat USA 2016)"
+    url: https://blackhat.com/docs/us-16/materials/us-16-Yason-Windows-10-Segment-Heap-Internals-wp.pdf
+  - title: "Zhenhua Liu — Advanced Heap Manipulation in Windows 8 (Black Hat EU 2013, via Corelan)"
+    url: https://www.corelan.be/index.php/2013/03/15/blackhateu2013-day2-advanced-heap-manipulation-in-windows-8/
+# LFH key encoding'in geçerli olduğu kesin Windows build'leri burada doğrulanmamıştır.
+status: unverified

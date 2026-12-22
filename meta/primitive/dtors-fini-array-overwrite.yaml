@@ -1,0 +1,16 @@
+title: .dtors / .fini_array overwrite
+slug: dtors-fini-array-overwrite
+category: primitive
+summary: Bir ELF destructor function-pointer array'ini overwrite ederek C runtime'ın program sonlandığında attacker-controlled kod çağırmasını sağla.
+prerequisites: [arbitrary-write-primitive]
+see_also: [fini-array-overwrite, run-exit-handlers-abuse, format-string-write, stack-pivot, link-map-dl-fini-corruption, tls-dtor-list-hijack]
+sources:
+  - title: WWW2Exec - .dtors and .fini_array (HackTricks)
+    url: https://github.com/HackTricks-wiki/hacktricks/blob/master/src/binary-exploitation/arbitrary-write-2-exec/www2exec-.dtors-and-.fini_array.md
+  - title: CTF_WRITEUPS - CODEGATE 2016 pwnable/oldschool (smokeleeteveryday)
+    url: https://github.com/smokeleeteveryday/CTF_WRITEUPS/tree/master/2016/CODEGATE/pwnable/oldschool
+  - title: "ian.nl: Arbitrary write via .fini_array"
+    url: https://ian.nl/blog/arbitrary-write-fini-array
+  - title: "Introduction to the ELF Format Part V (k3170makan)"
+    url: http://blog.k3170makan.com/2018/10/introduction-to-elf-format-part-v.html
+status: verified

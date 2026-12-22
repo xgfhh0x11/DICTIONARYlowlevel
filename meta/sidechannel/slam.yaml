@@ -1,0 +1,20 @@
+title: SLAM
+slug: slam
+category: sidechannel
+summary: "SLAM (VUSec, S&P 2024) — Spectre based on Linear Address Masking — yaklaşan address-ignore özelliklerini (Intel LAM, AMD UAI, Arm TBI) suistimal ederek aksi halde exploit edilemez unmasked Spectre gadget'larını exploit eder ve bir TLB Evict+Reload kanalı üzerinden sızdırır."
+prerequisites:
+  - spectre
+see_also:
+  - spectre-btb
+  - prime-probe
+  - flush-reload
+  - slam-spectre-based-on-linear-address-masking
+  - tlbleed
+sources:
+  - title: "Leaky Address Masking: Exploiting Unmasked Spectre Gadgets with Noncanonical Address Translation (S&P 2024)"
+    url: https://download.vusec.net/papers/slam_sp24.pdf
+  - title: "SLAM project page (VUSec)"
+    url: https://www.vusec.net/projects/slam/
+  - title: "SLAM PoC repository"
+    url: https://github.com/vusec/slam
+status: verified

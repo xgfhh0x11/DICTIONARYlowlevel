@@ -1,0 +1,16 @@
+title: OverlayFS GameOverlay privesc (CVE-2023-2640 / CVE-2023-32629)
+slug: overlayfs-gameoverlay-privesc
+category: kernel
+alias_of: overlayfs-gameover-lpe
+platform: linux
+summary: Ubuntu'nun downstream OverlayFS'i, unprivileged bir user namespace içinden bir dosyaya security.capability damgalamaya izin verir; copy-up bunu unscoped şekilde gerçek upper filesystem'e taşır ve root verir.
+prerequisites: []
+see_also: [overlayfs-gameover-lpe]
+sources:
+  - title: "GameOver(lay): Ubuntu OverlayFS vulnerability (Wiz)"
+    url: https://www.wiz.io/blog/ubuntu-overlayfs-vulnerability
+  - title: "GameOver(lay) PoC and details (gist, win3zz)"
+    url: https://gist.github.com/win3zz/aa1ac16c4458aaaec6dd79343b8cd46f
+  - title: "GameOver(lay) LPE in Ubuntu kernel (ProjectDiscovery)"
+    url: https://projectdiscovery.io/blog/gameover-lay-local-privilege-escalation-in-ubuntu-kernel
+status: verified

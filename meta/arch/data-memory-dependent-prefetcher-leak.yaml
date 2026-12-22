@@ -1,0 +1,27 @@
+title: Data Memory-Dependent Prefetcher leak (Augury)
+slug: data-memory-dependent-prefetcher-leak
+category: arch
+summary: >-
+  Augury, Apple Silicon'ın Data Memory-Dependent Prefetcher'ının (DMP) bellekte
+  bulduğu pointer-şeklindeki değerleri dereference edip target'larını prefetch
+  ettiğini ve core'un mimari olarak hiç okumadığı "data at rest"i sızdırdığını
+  gösterir.
+prerequisites:
+  - flush-reload
+  - prime-probe
+  - stride-ip-prefetcher-leakage
+see_also:
+  - prefetch-side-channel
+  - cross-core-prefetcher-channel
+  - prefetch-timing-kaslr-bypass
+  - constant-time-programming
+sources:
+  - title: "Augury: Using Data Memory-Dependent Prefetchers to Leak Data at Rest (S&P 2022)"
+    url: https://jose-sv.github.io/publication/augury
+  - title: "Augury official site (prefetchers.info)"
+    url: https://www.prefetchers.info/
+  - title: "GoFetch: Breaking Constant-Time Crypto Using DMPs (USENIX Security 2024)"
+    url: https://gofetch.fail/
+  - title: "Intel: Data Dependent Prefetcher (DDP) / DOITM guidance"
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/data-dependent-prefetcher.html
+status: verified

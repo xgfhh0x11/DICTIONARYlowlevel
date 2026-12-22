@@ -1,0 +1,18 @@
+title: PLATYPUS
+slug: platypus
+category: sidechannel
+summary: >-
+  Veriyi ve instruction'ları ayırt etmek için unprivileged Intel RAPL enerji okumalarını suistimal eden, AES-NI anahtarlarını recover eden, KASLR'yi kıran ve SGX secret'larını sızdıran, x86 üzerinde software-tabanlı power side-channel saldırıları.
+prerequisites: []
+see_also:
+  - differential-power-analysis
+  - correlation-power-analysis
+  - simple-power-analysis
+  - collide-power
+  - foreshadow-ng
+sources:
+  - title: "PLATYPUS: Software-based Power Side-Channel Attacks on x86 (Lipp et al., IEEE S&P 2021)"
+    url: https://pure-oai.bham.ac.uk/ws/files/115385754/platypus.pdf
+  - title: "PLATYPUS attack site"
+    url: https://platypusattack.com/
+status: verified

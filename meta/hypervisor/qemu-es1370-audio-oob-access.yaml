@@ -1,0 +1,18 @@
+title: QEMU es1370 audio OOB access (CVE-2020-13361)
+slug: qemu-es1370-audio-oob-access
+category: hypervisor
+summary: QEMU'nun emüle ENSONIQ ES1370 sound card'ında guest-to-host bir out-of-bounds access; burada bir es1370 register yazması sırasında validate edilmemiş, guest-controlled bir frame count, audio-transfer loop'unu buffer'ının ötesine sürer.
+prerequisites:
+  - out-of-bounds-write
+see_also:
+  - qemu-device-emulation-mmio-pio-callback-memory-corruption
+  - qemu-arm-gic-oob-heap-access
+  - qemu-eth-get-gso-type-reachable-assertion
+sources:
+  - title: "SUSE — CVE-2020-13361"
+    url: https://www.suse.com/security/cve/CVE-2020-13361.html
+  - title: "Ubuntu — CVE-2020-13361"
+    url: https://ubuntu.com/security/CVE-2020-13361
+  - title: "Debian DLA-2262-1 (qemu security update)"
+    url: https://lists.debian.org/debian-lts-announce/2020/06/msg00032.html
+status: verified

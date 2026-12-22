@@ -1,0 +1,12 @@
+title: Mayhem
+slug: mayhem
+category: arch
+summary: Rowhammer bit flip'lerini register ve stack değişkenlerine yönlendirerek bir kurbanın geçici program durumu bozulur.
+prerequisites: [memory-templating, double-sided-rowhammer]
+see_also: [flip-feng-shui, rambleed, drammer, leapfrog]
+sources:
+  - title: "Mayhem: Targeted Corruption of Register and Stack Variables (arXiv:2309.02545)"
+    url: https://arxiv.org/abs/2309.02545
+  - title: "Mayhem (author PDF)"
+    url: https://andrewadiletta.org/documents/mayhem.pdf
+status: verified

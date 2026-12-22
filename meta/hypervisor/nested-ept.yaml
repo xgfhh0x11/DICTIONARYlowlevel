@@ -1,0 +1,24 @@
+title: Nested EPT (shadow EPT in L0)
+slug: nested-ept
+category: hypervisor
+summary: L1'in guest EPT'sini (EPT12) L0'ın EPT'siyle (EPT01) compose ederek, L2'yi çalıştıran tek bir donanım shadow EPT'sine (EPT02) dönüştürüp Intel EPT'yi virtualize etme.
+prerequisites:
+  - nested-virtualization
+see_also:
+  - kvm-nested-ept-npt-tlb-flush-state-confusion
+  - vmcs-shadowing
+  - l2-to-l1-escape
+  - ept-remapping
+  - ept-violation-handling
+  - linux-kvm-shadow-page-permission-miscompute
+  - shadow-page-mapping
+sources:
+  - title: "Nested VMX — KVM x86 documentation"
+    url: https://docs.kernel.org/virt/kvm/x86/nested-vmx.html
+  - title: "The Turtles Project: Design and Implementation of Nested Virtualization (OSDI 2010)"
+    url: https://www.cs.utexas.edu/~witchel/380L/papers/benyehuda10osdi-turtles.pdf
+  - title: "CVE-2026-46131 — KVM: x86: check for nEPT/nNPT in slow flush hypercalls (MSRC)"
+    url: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-46131
+  - title: "CVE-2026-46131 — CVE Record (cve.org)"
+    url: https://www.cve.org/CVERecord?id=CVE-2026-46131
+status: verified

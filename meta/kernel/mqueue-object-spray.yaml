@@ -1,0 +1,13 @@
+title: mqueue object spray
+slug: mqueue-object-spray
+category: kernel
+platform: linux
+summary: Seçilmiş uzunlukta POSIX message-queue mesajları göndererek kernel'in attacker-sized, attacker-filled struct msg_msg (ve posix_msg_tree_node) objelerini allocate etmesini sağla; bu objeler mesaj receive edilene kadar yaşar — kontrol edilebilir bir heap-spray ve UAF-reclaim primitive'i.
+prerequisites: [slab-grooming]
+see_also: [msg-msg-arbitrary-read-write-object, setxattr-userfaultfd-universal-heap-spray, sk-buff-spray, cross-cache-attack, mq-notify-netlink-sock-double-sock-put-uaf, elastic-objects]
+sources:
+  - title: "corCTF 2021 Fire of Salvation Writeup — utilizing msg_msg objects (Will's Root)"
+    url: https://www.willsroot.io/2021/08/corctf-2021-fire-of-salvation-writeup.html
+  - title: "Linux Kernel Exploit (CVE-2022-32250) with mqueue (Theori)"
+    url: https://theori.io/blog/linux-kernel-exploit-cve-2022-32250-with-mqueue
+status: verified

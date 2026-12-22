@@ -1,0 +1,15 @@
+title: UDP UFO out-of-bounds LPE (CVE-2017-1000112)
+slug: udp-ufo-out-of-bounds-lpe
+category: kernel
+platform: linux
+summary: Bir MSG_MORE UDP send'i, mesaj ortasında UFO append yolundan sıradan fragmentation yoluna geçebilir; bu da negatif copy uzunlukları üretir ve bir socket buffer'a out-of-bounds write sürükler.
+prerequisites: [out-of-bounds-write, sk-buff-spray]
+see_also: [heap-grooming-feng-shui, disable-smep-via-cr4-rop, token-stealing-shellcode-smep-bypass, ret2usr]
+sources:
+  - title: "CVE-2017-1000112: Exploiting an out-of-bounds bug in the Linux kernel UFO packets - Andrey Konovalov"
+    url: https://xairy.io/articles/cve-2017-1000112
+  - title: "oss-security disclosure (Andrey Konovalov)"
+    url: https://www.openwall.com/lists/oss-security/2017/08/13/1
+  - title: "CVE-2017-1000112 - Ubuntu Security"
+    url: https://ubuntu.com/security/CVE-2017-1000112
+status: verified

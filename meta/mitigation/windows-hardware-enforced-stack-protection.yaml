@@ -1,21 +1,24 @@
 title: Windows Hardware-enforced Stack Protection
 slug: windows-hardware-enforced-stack-protection
 category: mitigation
-summary: Windows' use of Intel CET shadow stacks to give the backward edge a hardware-protected second
-  copy of every return address, so a stack overwrite that corrupts a saved return address is caught at
-  `RET` instead of redirecting execution.
+summary: >-
+  Windows'un Intel CET shadow stack'leri kullanarak backward edge'e her return
+  address'in hardware ile korunan bir kopyasını vermesi; böylece kaydedilmiş bir
+  return address'i bozan bir stack overwrite, flow'u yönlendirmek yerine RET'te
+  yakalanır.
 prerequisites:
-- intel-cet-shadow-stack
+  - intel-cet-shadow-stack
 see_also:
-- intel-cet-shadow-stack
-- windows-control-flow-guard
-- windows-extended-flow-guard
-- windows-kernel-cfg
+  - intel-cet-shadow-stack
+  - windows-control-flow-guard
+  - windows-extended-flow-guard
+  - intel-cet-shadow-stack-bypass-via-counterfeit-objects
+  - windows-kernel-cfg
 sources:
-- title: 'Microsoft Learn: /CETCOMPAT (CET Shadow Stack compatible)'
-  url: https://learn.microsoft.com/en-us/cpp/build/reference/cetcompat?view=msvc-170
-- title: 'Microsoft: Developer Guidance for Hardware-enforced Stack Protection'
-  url: https://techcommunity.microsoft.com/blog/windowsosplatform/developer-guidance-for-hardware-enforced-stack-protection/2163340
-- title: 'Connor McGarr: Investigating Kernel Mode Shadow Stacks on Windows'
-  url: https://connormcgarr.github.io/km-shadow-stacks/
+  - title: "Microsoft Learn: /CETCOMPAT (CET Shadow Stack compatible)"
+    url: https://learn.microsoft.com/en-us/cpp/build/reference/cetcompat?view=msvc-170
+  - title: "Microsoft: Developer Guidance for Hardware-enforced Stack Protection"
+    url: https://techcommunity.microsoft.com/blog/windowsosplatform/developer-guidance-for-hardware-enforced-stack-protection/2163340
+  - title: "Connor McGarr: Investigating Kernel Mode Shadow Stacks on Windows"
+    url: https://connormcgarr.github.io/km-shadow-stacks/
 status: verified

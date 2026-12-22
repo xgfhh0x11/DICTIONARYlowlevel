@@ -1,0 +1,18 @@
+title: VMCS multiplexing for nesting (VMCS01/02/12)
+slug: vmcs-multiplexing-for-nesting
+category: hypervisor
+summary: L0'ın vmcs01 (L0->L1) ile guest-authored vmcs12'yi (L1->L2) L2'yi çalıştırmak için gerçek bir vmcs02'ye merge ettiği nested-VMX tekniği; sanitize edilmemiş vmcs12 field'ları bir guest-hypervisor-to-host escape yüzeyidir.
+prerequisites:
+  - vmcs-manipulation
+  - nested-virtualization
+see_also:
+  - vmcs-shadowing
+  - nested-ept
+  - l2-to-l1-escape
+  - kvm-nested-ept-npt-tlb-flush-state-confusion
+sources:
+  - title: "Linux Kernel: Nested VMX documentation (vmcs01/02/12)"
+    url: https://docs.kernel.org/virt/kvm/x86/nested-vmx.html
+  - title: "KVM Forum: Nested Virtualization (Turtles) overview"
+    url: https://www.linux-kvm.org/images/3/33/02x03-NestedVirtualization.pdf
+status: verified

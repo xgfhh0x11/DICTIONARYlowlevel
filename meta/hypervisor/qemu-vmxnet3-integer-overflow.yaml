@@ -1,0 +1,11 @@
+title: "QEMU vmxnet3 integer overflow (CVE-2021-20203)"
+slug: qemu-vmxnet3-integer-overflow
+category: hypervisor
+summary: Privileged bir guest, activation'da vmxnet3 NIC'i geçersiz ring boyutları ya da MTU ile programlayabiliyordu; doğrulanmamış değerler QEMU'nun ring/buffer matematiğinde overflow etti ve QEMU process'ini çökertti — bir guest-to-host DoS.
+prerequisites: [integer-overflow-wraparound]
+see_also: [integer-overflow-to-buffer-overflow]
+sources:
+  - {title: "NVD — CVE-2021-20203", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-20203"}
+  - {title: "QEMU patch — net: vmxnet3: validate configuration values during activate (CVE-2021-20203)", url: "https://lists.gnu.org/archive/html/qemu-devel/2021-01/msg07935.html"}
+  - {title: "QEMU Launchpad bug #1913873", url: "https://bugs.launchpad.net/qemu/+bug/1913873"}
+status: verified

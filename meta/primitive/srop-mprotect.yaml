@@ -1,0 +1,16 @@
+title: SROP + mprotect
+slug: srop-mprotect
+category: primitive
+summary: Bir signal frame forge et ki tek bir rt_sigreturn, mprotect syscall numarasını ve tüm argümanlarını tek seferde yüklesin, bir bölgeyi RWX'e çevirsin, sonra oraya yerleştirilen shellcode'a jump et.
+prerequisites: [sigreturn-oriented-programming, stack-pivoting]
+see_also: [virtualprotect-mprotect-via-rop, stack-pivot, ret2mprotect, ret2syscall]
+sources:
+  - title: "Bosman & Bos, Framing Signals - A Return to Portable Shellcode (IEEE S&P 2014)"
+    url: https://www.cs.vu.nl/~herbertb/papers/srop_sp14.pdf
+  - title: "man 2 sigreturn"
+    url: https://man7.org/linux/man-pages/man2/sigreturn.2.html
+  - title: "SigReturn-Oriented Programming (SROP) - Practical CTF (mprotect chain)"
+    url: https://book.jorianwoltjer.com/binary-exploitation/return-oriented-programming-rop/sigreturn-oriented-programming-srop
+  - title: "pwntools - SigreturnFrame (rop.srop)"
+    url: https://docs.pwntools.com/en/stable/rop/srop.html
+status: verified

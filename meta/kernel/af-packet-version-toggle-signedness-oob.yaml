@@ -1,0 +1,15 @@
+title: VSOCK multi-transport refcount race (CVE-2021-26708)
+slug: af-packet-version-toggle-signedness-oob
+category: kernel
+platform: linux
+alias_of: refcount-memory-management-flaw
+summary: 'Four Bytes of Power: CVE-2021-26708, freed bir object''e 4 byte''lık write veren ve root R/W''ye escalate edilen bir vsock multi-transport race condition. Bu sayfa canonical refcount notuna yönlendiren bir alias''tır (eski "AF_PACKET version-toggle" başlığı yanlış etiketlemeydi, düzeltildi).'
+prerequisites: []
+see_also:
+  - refcount-memory-management-flaw
+sources:
+  - title: "Four Bytes of Power: Exploiting CVE-2021-26708 in the Linux kernel (Alexander Popov)"
+    url: https://a13xp0p0v.github.io/2021/02/09/CVE-2021-26708.html
+  - title: "CVE-2021-26708 (Ubuntu Security)"
+    url: https://ubuntu.com/security/CVE-2021-26708
+status: verified

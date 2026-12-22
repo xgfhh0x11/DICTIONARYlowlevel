@@ -1,0 +1,10 @@
+title: "Hardware-Backed Heist: Extracting ECDSA Keys from Qualcomm's TrustZone"
+slug: hardware-backed-heist-extracting-ecdsa-keys-from-qualcomm-s
+category: sidechannel
+summary: Qualcomm'un QSEE/Keymaster'ına karşı bir cache ve branch-predictor side channel'ı, signing sırasında ECDSA nonce bit'lerini leak eder ve hardware-backed keystore'dan 256-bit bir private key'in tam recovery'sine olanak tanır.
+prerequisites: [prime-probe, flush-reload]
+see_also: [voltjockey-breaching-trustzone-by-software-controlled, trusense-information-leakage-from-trustzone, downgrade-attack-on-trustzone, controlled-channel-attack, sgx-step-single-stepping, tpm-fail-tpm-meets-timing-and-lattice-attacks]
+sources:
+  - {title: "NCC Group: Hardware-Backed Heist whitepaper (PDF)", url: "https://www.nccgroup.com/media/xw4fmndo/_hardwarebackedheist.pdf"}
+  - {title: "Threatpost: Qualcomm Critical Flaw (CVE-2018-11976)", url: "https://threatpost.com/qualcomm-critical-flaw-private-keys-android/144112/"}
+status: verified

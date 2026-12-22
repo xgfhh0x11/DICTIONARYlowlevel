@@ -1,0 +1,18 @@
+title: "Binarly SMM callout, Gigabyte AMD (BRLY-2022-044 / CVE-2023-20558)"
+slug: binarly-smm-callout-gigabyte-amd
+category: arch
+summary: Bir Gigabyte AMD UEFI SMM driver'ındaki bir SMI handler'ı, SMRAM dışındaki bir function pointer'a callout yapar; bu da ring-0 kodunun SMM execution'ını yeniden yönlendirmesine ve ring 0'dan ring -2'ye yükselmesine olanak tanır.
+prerequisites:
+  - smm-callout
+see_also:
+  - binarly-smm-callout-class
+  - smram-not-locked
+  - spi-flash-bios-write-protection-misconfig
+sources:
+  - title: "Binarly - BRLY-2022-044: SMM callout vulnerability in SMM driver on AMD-based Gigabyte devices"
+    url: https://www.binarly.io/advisories/brly-2022-044
+  - title: "Binarly - BRLY-2022-045: SMM callout vulnerability in SMM driver on AMD-based Gigabyte devices (sibling advisory)"
+    url: https://www.binarly.io/advisories/brly-2022-045
+  - title: "CERT/CC VU#746790 - SMM callout vulnerabilities identified in Gigabyte UEFI firmware modules"
+    url: https://kb.cert.org/vuls/id/746790
+status: verified

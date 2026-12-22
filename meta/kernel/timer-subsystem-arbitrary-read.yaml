@@ -1,0 +1,15 @@
+title: Timer subsystem arbitrary read (CVE-2017-18344)
+slug: timer-subsystem-arbitrary-read
+category: kernel
+platform: linux
+summary: Out-of-range bir sigev_notify ile bir POSIX timer oluştur, ardından /proc/PID/timers'ı okuyarak show_timer()'ın global bir string array'i out of bounds indekslemesini ve kernel memory sızdırmasını sağla.
+prerequisites: []
+see_also:
+  - kaslr-bruteforce
+  - stack-infoleak-to-kernel-pointer-leak
+sources:
+  - title: "CVE-2017-18344: Exploiting an arbitrary-read vulnerability in the Linux kernel timer subsystem (xairy)"
+    url: https://xairy.io/articles/cve-2017-18344
+  - title: "posix-timer: Properly check sigevent->sigev_notify (kernel commit cef31d9)"
+    url: https://github.com/torvalds/linux/commit/cef31d9af908243421258f1df35a4a644604efbe
+status: verified

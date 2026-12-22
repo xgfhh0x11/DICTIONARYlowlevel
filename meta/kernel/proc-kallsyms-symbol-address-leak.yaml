@@ -1,0 +1,20 @@
+title: /proc/kallsyms symbol address leak
+slug: proc-kallsyms-symbol-address-leak
+category: kernel
+platform: linux
+summary: /proc/kallsyms'ten kernel symbol'lerinin runtime adreslerini okuyarak boot başına KASLR slide'ını kurtar ve commit_creds gibi privesc gadget'larını bul.
+prerequisites: []
+see_also:
+  - proc-modules-and-sys-kernel-notes-kaslr-leak
+  - kptr-restrict-pk-pointer-leak-bypass
+  - commit-creds
+  - kaslr-bruteforce
+  - dmesg-kernel-log-buffer-pointer-leak
+sources:
+  - title: "Kernel sysctls — kptr_restrict (kernel.org)"
+    url: https://www.kernel.org/doc/html/latest/admin-guide/sysctl/kernel.html
+  - title: "kptr_restrict – Finding kernel symbols for shell code (~ryiron)"
+    url: https://ryiron.wordpress.com/2013/09/05/kptr_restrict-finding-kernel-symbols-for-shell-code/
+  - title: "Learning Linux Kernel Exploitation - Part 3 (Midas)"
+    url: https://lkmidas.github.io/posts/20210205-linux-kernel-pwn-part-3/
+status: verified

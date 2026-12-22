@@ -1,0 +1,16 @@
+title: "Attacking the Qualcomm Adreno GPU (Project Zero)"
+slug: attacking-the-qualcomm-adreno-gpu
+category: kernel
+platform: linux
+summary: Ben Hawkes (Project Zero), unprivileged Android uygulamaları tarafından erişilebilen kgsl /dev/kgsl-3d0 attack surface'ini exploit ederek GPU ring-buffer scratch pointer'ını corrupt eder ve kernel code execution elde eder (CVE-2019-10567 / CVE-2020-11179).
+prerequisites: []
+see_also:
+  - cve-2021-1905-qualcomm-adreno-gpu-memory-mapping-use-after
+  - cve-2023-33106-qualcomm-adreno-gpu-kgsl-gpu-aux-command
+  - cve-2023-33107-qualcomm-adreno-gpu-kgsl-ioctl-gpuobj-import
+  - cve-2024-23373-qualcomm-adreno-gpu-kgsl-memory-management
+  - android-gpu-use-after-free-lpe
+sources:
+  - title: "Project Zero: Attacking the Qualcomm Adreno GPU"
+    url: https://projectzero.google/2020/09/attacking-qualcomm-adreno-gpu.html
+status: verified

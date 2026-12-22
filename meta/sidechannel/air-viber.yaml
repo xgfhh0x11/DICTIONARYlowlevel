@@ -1,0 +1,10 @@
+title: AiR-ViBeR
+slug: air-viber
+category: sidechannel
+summary: Yakındaki bir smartphone accelerometer'ı tarafından algılanan fan kaynaklı yüzey titreşimleri yoluyla air-gapped bir bilgisayardan veri exfiltrate et.
+prerequisites: []
+see_also: [bitwhisper, air-fi, airhopper, brightness, fansmitter]
+sources:
+  - title: "AiR-ViBeR: Exfiltrating Data from Air-Gapped Computers via Covert Surface ViBrAtIoNs (arXiv:2004.06195)"
+    url: https://arxiv.org/abs/2004.06195
+status: verified

@@ -1,0 +1,10 @@
+title: House of IO
+slug: house-of-io
+category: primitive
+summary: Heap-resident tcache_perthread_struct'ı (underflow veya arena-sharing UAF ile) corrupt edip unmangled entries[] head'lerini overwrite ederek bir arbitrary-allocation primitive elde et.
+prerequisites: [tcache-poisoning, double-free, heap-buffer-overflow]
+see_also: [tcache-poisoning, tcache-metadata-poisoning, safe-linking-bypass, dangling-pointer]
+sources:
+  - {title: "House of IO — Heap Reuse (Maxwell Dulin)", url: "https://maxwelldulin.com/BlogPost?post=6295828480"}
+  - {title: "shellphish/how2heap house_of_io.c", url: "https://github.com/shellphish/how2heap/blob/master/glibc_2.31/house_of_io.c"}
+status: verified

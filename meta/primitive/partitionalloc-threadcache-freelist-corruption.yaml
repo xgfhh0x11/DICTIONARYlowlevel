@@ -1,0 +1,12 @@
+title: PartitionAlloc ThreadCache freelist corruption
+slug: partitionalloc-threadcache-freelist-corruption
+category: primitive
+summary: Chrome'un PartitionAlloc'undaki per-thread bir freelist slot'unun encoded next-pointer'ını bozmak, böylece sonraki bir allocation attacker-etkili bir adreste döndürülür.
+prerequisites: [use-after-free, heap-buffer-overflow, heap-grooming-feng-shui]
+see_also: [partitionalloc-freelist-pointer-encoding-bypass, backuprefptr-bypass, tcache-poisoning, partitionalloc-double-free-to-arbitrary-allocation]
+sources:
+  - title: "PartitionAlloc Design (chromium.googlesource.com)"
+    url: https://chromium.googlesource.com/chromium/src/+/master/base/allocator/partition_allocator/PartitionAlloc.md
+  - title: "Exploiting the libwebp Vulnerability, Part 2: Diving into Chrome Blink (DarkNavy)"
+    url: https://www.darknavy.org/blog/exploiting_the_libwebp_vulnerability_part_2/
+status: verified

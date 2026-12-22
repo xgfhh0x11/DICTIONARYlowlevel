@@ -1,0 +1,12 @@
+title: SMRAM write via SMM memory corruption (Binarly Gigabyte/Dell SMRAM-write advisories)
+slug: smram-write-via-smm-memory-corruption
+category: arch
+summary: Saldırgan kontrolündeki bir pointer ya da length'in ring-0 kodun SMRAM'in içine yazmasına imkân verdiği, SMI handler state'ini bozan ve ring -2 kod yürütmeye yükselten bir SMI-handler bug sınıfı.
+prerequisites: [smm-callout]
+see_also: [commbuffer-smm-pointer-not-in-smram, smm-callout, toctou-race-against-smm-commbuffer, smram-not-locked, thinkpwn-smm-privilege-escalation]
+sources:
+  - title: "Binarly BRLY-DVA-2025-008 — Multiple SMM memory corruption vulnerabilities on Gigabyte device (SMRAM write)"
+    url: https://www.binarly.io/advisories/brly-dva-2025-008
+  - title: "Binarly BRLY-DVA-2024-022 — SMM memory corruption on Dell device (SMRAM write)"
+    url: https://www.binarly.io/advisories/brly-dva-2024-022
+status: verified

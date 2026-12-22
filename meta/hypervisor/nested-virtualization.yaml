@@ -1,0 +1,19 @@
+title: Nested virtualization (L0/L1/L2 trap-and-emulate)
+slug: nested-virtualization
+category: hypervisor
+summary: L0'ın guest hypervisor'ın (L1'in) VMX/SVM instruction'larını trap-and-emulate etmesini sağlayarak bir VM içinde hypervisor çalıştırma; tek donanım virtualization katmanını L1 ve L2 arasında multiplex etme.
+prerequisites: []
+see_also:
+  - nested-ept
+  - vmcs-shadowing
+  - l2-to-l1-escape
+  - enlightened-vmcs-for-nested-hyper-v
+  - vmcs-multiplexing-for-nesting
+  - red-pill
+  - vmcs-manipulation
+sources:
+  - title: "The Turtles Project: Design and Implementation of Nested Virtualization (OSDI 2010)"
+    url: https://www.cs.utexas.edu/~witchel/380L/papers/benyehuda10osdi-turtles.pdf
+  - title: "Nested VMX — KVM x86 documentation"
+    url: https://docs.kernel.org/virt/kvm/x86/nested-vmx.html
+status: verified

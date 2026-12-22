@@ -1,0 +1,23 @@
+title: Reload+Refresh
+slug: reload-refresh
+category: sidechannel
+summary: >-
+  Bir victim'in erişimlerini, LLC replacement-policy (tree-PLRU) state'ini
+  suistimal ederek victim'in line'ını evict etmeden izleyen gizli bir cross-core
+  cache saldırısı; neredeyse hiç cache miss üretmez ve miss-counter detector'larından
+  kaçar.
+prerequisites:
+  - flush-reload
+  - evict-reload
+  - prime-probe
+see_also:
+  - flush-flush
+  - flush-reload
+  - prime-probe
+  - prime-retouch
+sources:
+  - title: "RELOAD+REFRESH: Abusing Cache Replacement Policies to Perform Stealthy Cache Attacks (USENIX Security 2020)"
+    url: https://www.usenix.org/conference/usenixsecurity20/presentation/briongos
+  - title: "RELOAD+REFRESH preprint (arXiv:1904.06278)"
+    url: https://arxiv.org/abs/1904.06278
+status: verified

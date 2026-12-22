@@ -1,0 +1,12 @@
+title: Intel Boot Guard bypass / key leak (MSI breach)
+slug: intel-boot-guard-bypass-key-leak
+category: mitigation
+summary: 2023 MSI ihlali OEM Boot Guard signing key'lerini (KM/BPM) leak etti ve Boot Guard'ın etkilenen platformlarda erken firmware'i doğrulamak için dayandığı hardware root of trust'ı zayıflattı.
+prerequisites: [secure-boot-bypass]
+see_also: [boot-guard-toctou-vulnerability, uefi-firmware-implant-in-spi-flash, spi-flash-bios-write-protection-misconfig, secure-boot-bypass, hypervisor-protected-code-integrity]
+sources:
+  - {title: "Help Net Security: MSI's firmware, Intel Boot Guard private keys leaked", url: "https://www.helpnetsecurity.com/2023/05/08/msi-private-keys-leaked/"}
+  - {title: "Binarly: Leaked MSI source code with Intel OEM keys — software supply chain impact", url: "https://www.binarly.io/blog/leaked-msi-source-code-with-intel-oem-keys-how-does-this-affect-industry-wide-software-supply-chain"}
+  - {title: "BleepingComputer: Intel investigating leak of Intel Boot Guard private keys after MSI breach", url: "https://www.bleepingcomputer.com/news/security/intel-investigating-leak-of-intel-boot-guard-private-keys-after-msi-breach/"}
+  - {title: "The Hacker News: MSI data breach — private code signing keys leaked", url: "https://thehackernews.com/2023/05/msi-data-breach-private-code-signing.html"}
+status: verified

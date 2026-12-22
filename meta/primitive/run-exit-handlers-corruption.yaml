@@ -1,0 +1,10 @@
+title: __run_exit_handlers corruption
+slug: run-exit-handlers-corruption
+category: primitive
+summary: glibc'nin __exit_funcs listesini forge et ya da overwrite et ki normal program exit'i attacker'ın kontrol ettiği (mangle edilmiş) bir function pointer'ı çağırsın.
+prerequisites: [tcache-poisoning]
+see_also: [exit-handler-hijack-via-ptr-mangle-bypass, ptr-mangle-pointer-guard-bypass, fsop-via-io-list-all-io-flush-all-lockp, run-exit-handlers-abuse, tls-dtor-list-hijack]
+sources:
+  - title: "Code execution on the last libc — nobodyisnobody/docs"
+    url: https://github.com/nobodyisnobody/docs/blob/main/code.execution.on.last.libc/README.md
+status: verified

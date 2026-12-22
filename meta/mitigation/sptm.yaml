@@ -1,20 +1,12 @@
 title: SPTM (Secure Page Table Monitor)
 slug: sptm
 category: mitigation
-summary: A monitor more privileged than XNU that exclusively owns page-table updates, so even a kernel-write
-  attacker cannot map arbitrary executable or writable memory.
-prerequisites:
-- hypervisor-protected-code-integrity
-see_also:
-- txm
-- ppl
-- ktrr
-- ctrr
-- arm-pointer-authentication
-- kheap-segregation
+summary: XNU'dan daha privileged olan ve page-table update'lerine münhasıran sahip olan bir monitor; öyle ki kernel-write yeteneğine sahip bir saldırgan bile keyfi executable veya writable memory map'leyemez.
+prerequisites: [page-table-manipulation, hypervisor-protected-code-integrity]
+see_also: [txm, ppl, ktrr, ctrr, arm-pointer-authentication, kheap-segregation]
 sources:
-- title: Apple Platform Security — Operating system integrity
-  url: https://support.apple.com/guide/security/operating-system-integrity-sec8b776536b/web
-- title: Apple Platform Security — Apple SoC security
-  url: https://support.apple.com/guide/security/apple-soc-security-sec87716a080/web
+  - title: Apple Platform Security — Operating system integrity
+    url: https://support.apple.com/guide/security/operating-system-integrity-sec8b776536b/web
+  - title: Apple Platform Security — Apple SoC security
+    url: https://support.apple.com/guide/security/apple-soc-security-sec87716a080/web
 status: verified

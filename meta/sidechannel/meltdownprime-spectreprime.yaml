@@ -1,0 +1,12 @@
+title: MeltdownPrime / SpectrePrime
+slug: meltdownprime-spectreprime
+category: sidechannel
+summary: Meltdown ve Spectre'nin Prime+Probe variant'ları - invalidation-based cache-coherence protokollerini suistimal ederek, hiçbir explicit cache flush olmadan transient olarak sızdırılmış veriyi recover eder.
+prerequisites: [prime-probe, meltdown-us, spectre]
+see_also: [prime-probe, spectre, meltdown-us, prime-abort, prime-scope]
+sources:
+  - title: MeltdownPrime and SpectrePrime (arXiv:1802.03802)
+    url: https://arxiv.org/abs/1802.03802
+  - title: MeltdownPrime and SpectrePrime (Semantic Scholar)
+    url: https://www.semanticscholar.org/paper/MeltdownPrime-and-SpectrePrime:-Attacks-Exploiting-Trippel-Lustig/f8d021c1c501e8d8a950c9d67aa52071a18bc1ea
+status: verified

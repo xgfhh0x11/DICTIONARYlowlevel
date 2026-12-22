@@ -1,0 +1,12 @@
+title: Stack pivot
+slug: stack-pivot
+category: primitive
+summary: Daha uzun bir ROP chain'in, orijinal buffer'ın çok küçük olduğu yerde çalışabilmesi için stack pointer'ı (RSP/ESP) attacker'ın kontrol ettiği belleğe yönlendirmek.
+prerequisites: [stack-buffer-overflow, return-oriented-programming]
+see_also: [kernel-rop-stack-pivot, ret2libc, ret2csu, ret2syscall, sigreturn-oriented-programming, address-leak, svcudp-reply-gadget, heap-spray, one-gadget, ret2win, stack-pivoting]
+sources:
+  - title: "ir0nstone — Stack Pivoting"
+    url: https://ir0nstone.gitbook.io/notes/binexp/stack/stack-pivoting
+  - title: "HackTricks — Stack Pivoting"
+    url: https://hacktricks.wiki/en/binary-exploitation/stack-overflow/stack-pivoting.html
+status: verified

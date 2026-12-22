@@ -1,0 +1,25 @@
+title: Meltdown-P
+slug: meltdown-p
+category: sidechannel
+summary: "Foreshadow / L1 Terminal Fault: bir PTE'nin present bit'i clear olduğunda, CPU, PTE'nin ham physical bit'leriyle adreslenen L1D data'sını speculative olarak forward eder ve terminal fault retire olmadan önce L1'de resident olan herhangi bir line'ı transient olarak sızdırır."
+prerequisites:
+  - flush-reload
+  - meltdown-kernel-memory-read
+see_also:
+  - foreshadow-ng
+  - sgaxe
+  - microarchitectural-data-sampling
+  - cacheout
+  - meltdown-pk
+  - meltdown-br
+  - spectre
+sources:
+  - title: "Foreshadow / Foreshadow-NG official site"
+    url: https://foreshadowattack.eu/
+  - title: "Intel L1TF advisory (INTEL-SA-00161)"
+    url: https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00161.html
+  - title: "Linux kernel admin-guide: L1TF"
+    url: https://www.kernel.org/doc/html/latest/admin-guide/hw-vuln/l1tf.html
+  - title: "Canella et al., A Systematic Evaluation of Transient Execution Attacks and Defenses (USENIX Security 2019)"
+    url: https://www.usenix.org/conference/usenixsecurity19/presentation/canella
+status: verified

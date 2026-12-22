@@ -1,0 +1,13 @@
+title: kptr_restrict / %pK pointer leak bypass
+slug: kptr-restrict-pk-pointer-leak-bypass
+category: kernel
+platform: linux
+summary: "%pK format specifier'ının credential- ve context-duyarlı logic'ini suistimal et, böylece kptr_restrict=1 altında yazdırılan bir kernel pointer sıfırlanmak yerine açık olarak gösterilsin."
+prerequisites: [proc-kallsyms-symbol-address-leak]
+see_also: [dmesg-kernel-log-buffer-pointer-leak, kernel-base-leak-via-ops-pointer, kaslr-bruteforce]
+sources:
+  - title: "Documentation/admin-guide/sysctl/kernel.rst — kptr_restrict / dmesg_restrict (kernel.org)"
+    url: https://www.kernel.org/doc/html/latest/admin-guide/sysctl/kernel.html
+  - title: "lib/vsprintf.c — restricted_pointer() (torvalds/linux)"
+    url: https://raw.githubusercontent.com/torvalds/linux/master/lib/vsprintf.c
+status: verified

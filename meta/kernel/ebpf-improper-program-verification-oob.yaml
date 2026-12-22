@@ -1,0 +1,29 @@
+title: eBPF improper program verification OOB (CVE-2020-8835)
+slug: ebpf-improper-program-verification-oob
+category: kernel
+platform: linux
+summary: >-
+  Hatalı 32-bit jmp32 bounds daraltması (__reg_bound_offset32), verifier'ın 0 olarak
+  modellediği bir register'ın runtime'da 1 tutmasına izin verdi; OOB map erişimi ve
+  arbitrary kernel R/W verdi.
+prerequisites:
+  - ebpf-verifier-abuse
+see_also:
+  - ebpf-verifier-32-bit-bounds-oob
+  - ebpf-verifier-alu32-bounds-tracking-bypass
+  - ebpf-verifier-alu-sign-extension-bounds-bypass
+  - ebpf-verifier-register-limit-tracking-bug
+  - commit-creds
+  - modprobe-path-overwrite
+sources:
+  - title: "ZDI: CVE-2020-8835 Linux Kernel Privilege Escalation via Improper eBPF Program Verification"
+    url: https://www.thezdi.com/blog/2020/4/8/cve-2020-8835-linux-kernel-privilege-escalation-via-improper-ebpf-program-verification
+  - title: "NVD - CVE-2020-8835"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2020-8835
+  - title: "oss-security: CVE-2020-8835 Linux kernel bpf incorrect verifier vulnerability"
+    url: https://www.openwall.com/lists/oss-security/2020/03/30/3
+  - title: "Ubuntu Security - CVE-2020-8835"
+    url: https://ubuntu.com/security/CVE-2020-8835
+  - title: "Fix commit f2d67fec0b43"
+    url: https://github.com/torvalds/linux/commit/f2d67fec0b43edce8c416101cdc52e71145b5fef
+status: verified

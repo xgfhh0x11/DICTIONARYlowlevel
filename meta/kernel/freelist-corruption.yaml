@@ -1,0 +1,15 @@
+title: Freelist corruption
+slug: freelist-corruption
+category: kernel
+platform: linux
+summary: Free edilmiş bir SLUB objesindeki next-pointer'ı overwrite et; böylece bozuk değer per-CPU freelist'e propagate olur ve allocator attacker kontrollü bir adres dağıtır.
+prerequisites: [slab-grooming, freelist-poisoning]
+see_also: [fake-object-forgery, freelist-poisoning, freelist-barrier-objects, cross-cache-attack]
+sources:
+  - title: "SLUB Allocator Internals"
+    url: https://kernel-internals.org/mm/slab-internals/
+  - title: "mm: Add SLUB free list pointer obfuscation (v4)"
+    url: https://www.openwall.com/lists/kernel-hardening/2017/08/02/7
+  - title: "How a simple Linux kernel memory corruption bug can lead to complete system compromise (Project Zero)"
+    url: https://projectzero.google/2021/10/how-simple-linux-kernel-memory.html
+status: verified

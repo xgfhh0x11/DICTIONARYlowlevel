@@ -1,0 +1,13 @@
+title: page-cache write Dirty Frag (CVE-2026-43284)
+slug: page-cache-write-dirty-frag
+category: kernel
+platform: linux
+summary: '"Dirty Frag": page-cache-backed fragment''lar üzerinde in-place bir ESP decrypt''i, unprivileged (namespaced) bir kullanıcının read-only dosyaların page cache''ine controlled byte''lar yazmasına ve root''a pivot etmesine izin verir.'
+prerequisites: [dirty-pipe-pipe-page-cache-write]
+see_also: [rxrpc-page-cache-write-dirty-frag, page-level-uaf-fragnesia, dirty-pipe-pipe-page-cache-write, dirty-pagetable-page-table-data-only-attack, af-alg-page-cache-write-copy-fail]
+sources:
+  - {title: 'Sysdig — Dirty Frag (CVE-2026-43284 and CVE-2026-43500)', url: 'https://www.sysdig.com/blog/dirty-frag-cve-2026-43284-and-cve-2026-43500-detecting-unpatched-local-privilege-escalation-via-linux-kernel-esp-and-rxrpc'}
+  - {title: 'Tenable — Dirty Frag (CVE-2026-43284, CVE-2026-43500) FAQ', url: 'https://www.tenable.com/blog/dirty-frag-cve-2026-43284-cve-2026-43500-frequently-asked-questions-linux-kernel-lpe'}
+  - {title: 'Wiz — Dirty Frag: Linux kernel LPE via ESP and RxRPC', url: 'https://www.wiz.io/blog/dirty-frag-linux-kernel-local-privilege-escalation-via-esp-and-rxrpc'}
+  - {title: 'Red Hat — RHSB-2026-003 Networking subsystem Privilege Escalation (Dirty Frag)', url: 'https://access.redhat.com/security/vulnerabilities/RHSB-2026-003'}
+status: verified

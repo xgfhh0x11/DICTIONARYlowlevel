@@ -1,0 +1,10 @@
+title: 'TDXploit: Single-Stepping and Cache Attacks on Intel TDX'
+slug: tdxploit-single-stepping-and-cache-attacks-on-intel-tdx
+category: sidechannel
+summary: Intel'in iyileştirilmiş mitigation'ına rağmen Intel TDX guest'lerinin güvenilir single-stepping'ini canlandırır ve clflush'un TD guest physical memory üzerinde hâlâ çalıştığını gösterir, shared-memory'siz Flush+Flush cache attack'larını mümkün kılar.
+prerequisites: [sgx-step-single-stepping, flush-reload]
+see_also: [controlled-channel-attack, nemesis, sgx-step-single-stepping, flush-flush, tdxdown-single-stepping-and-instruction-counting-against]
+sources:
+  - {title: "TDXploit (USENIX Security 2025)", url: "https://www.usenix.org/conference/usenixsecurity25/presentation/rauscher"}
+  - {title: "TDXploit paper PDF", url: "https://www.usenix.org/system/files/usenixsecurity25-rauscher.pdf"}
+status: verified

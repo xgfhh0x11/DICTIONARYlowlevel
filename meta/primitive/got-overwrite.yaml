@@ -1,0 +1,14 @@
+title: GOT Overwrite
+slug: got-overwrite
+category: primitive
+summary: Writable bir Global Offset Table entry'sini (no/partial RELRO) overwrite et ki bir sonraki library call system/one_gadget'a yönlendirilsin.
+prerequisites: [arbitrary-write-primitive]
+see_also: [got-plt-overwrite, ret2got, format-string-bug, function-pointer-overwrite, ret2dlresolve]
+sources:
+  - title: "Relocation Read-Only (RELRO) — CTF101"
+    url: https://ctf101.org/binary-exploitation/relocation-read-only/
+  - title: "RELRO — ir0nstone Notes"
+    url: https://ir0nstone.gitbook.io/notes/binexp/stack/relro
+  - title: "PLT and GOT — ir0nstone notes"
+    url: https://ir0nstone.gitbook.io/notes/binexp/stack/aslr/plt_and_got
+status: verified

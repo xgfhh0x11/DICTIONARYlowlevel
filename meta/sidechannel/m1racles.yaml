@@ -1,0 +1,15 @@
+title: M1RACLES
+slug: m1racles
+category: sidechannel
+summary: Apple M1 üzerinde, herhangi iki EL0 process'inin okuyup yazabildiği iki bitlik, per-cluster bir system register; OS izolasyonunu bypass eden bir cross-process covert channel oluşturur.
+prerequisites: []
+see_also:
+  - btb-covert-channel
+  - memory-bus-covert-channel
+  - pacman
+sources:
+  - title: M1RACLES official disclosure (m1racles.com)
+    url: https://m1racles.com/
+  - title: "Phoronix: M1RACLES covert channel"
+    url: https://www.phoronix.com/news/Apple-M1-M1RACLES
+status: verified

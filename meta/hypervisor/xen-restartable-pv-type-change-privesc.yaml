@@ -1,0 +1,17 @@
+title: Xen restartable PV type-change privesc (CVE-2019-19580)
+slug: xen-restartable-pv-type-change-privesc
+category: hypervisor
+summary: Xen XSA-310 / CVE-2019-19580 — restartable PV type-change operasyonlarındaki corner case'ler partial-validation flag'lerini ve type reference'ları yanlış işler; bu da bir PV guest admin'inin type count'larını desenkronize edip host ayrıcalığına escalate olmasına olanak verir.
+prerequisites:
+  - xen-pv-hypercalls
+see_also:
+  - xen-pv-early-tlb-flush-type-ref-race-privesc
+  - xen-pv-cache-incoherency-page-validation-privesc
+  - xen-linear-pagetable-refcount-reset-on-resume
+  - xen-linear-pagetable-recursion
+sources:
+  - title: "Xen Security Advisory 310 — further issues with restartable PV type change operations"
+    url: https://xenbits.xen.org/xsa/advisory-310.html
+  - title: "NVD - CVE-2019-19580"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2019-19580
+status: verified

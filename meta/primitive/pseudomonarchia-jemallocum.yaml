@@ -1,0 +1,12 @@
+title: Pseudomonarchia jemallocum
+slug: pseudomonarchia-jemallocum
+category: primitive
+summary: "argp & huku tarafından Phrack 68:10 — jemalloc içselleri ve onun run/chunk/region metadata'sının nasıl bozulduğuna dair temel çalışma; çünkü jemalloc'ta suistimal edilecek klasik bir unlink/frontlink yok."
+prerequisites: [heap-buffer-overflow, heap-grooming-feng-shui]
+see_also: [jemalloc-exploitation, jemalloc-run-header-corruption, jemalloc-chunk-metadata-corruption, jemalloc-thread-cache-corruption, a-tale-of-two-jemallocs-exploiting-vlc, shadow]
+sources:
+  - title: "Phrack 68:10 - Pseudomonarchia jemallocum (argp & huku)"
+    url: http://phrack.org/issues/68/10.html
+  - title: "jemalloc (jemalloc.net)"
+    url: https://jemalloc.net/
+status: verified

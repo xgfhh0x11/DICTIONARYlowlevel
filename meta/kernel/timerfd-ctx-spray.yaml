@@ -1,0 +1,16 @@
+title: timerfd_ctx spray
+slug: timerfd-ctx-spray
+category: kernel
+platform: linux
+summary: struct timerfd_ctx'i kmalloc-256'ya spray etmek için timerfd_create()'i tekrar tekrar çağır ve free edilmiş bir slot'u reclaim et; timer'ı arm etmek bir KASLR leak veya control-flow hijack için kernel symbol'ü timerfd_tmrproc'u yerleştirir.
+prerequisites: []
+see_also:
+  - timer-list-hrtimer-function-pointer-hijack
+  - timer-list-spray
+  - slab-grooming
+sources:
+  - title: "CUCTF 2020 Hotrod — timerfd_ctx spray and hrtimer hijack (syst3mfailure)"
+    url: https://syst3mfailure.io/hotrod/
+  - title: "CVE-2022-1786 — A Journey To The Dawn (kylebot)"
+    url: https://blog.kylebot.net/2022/10/16/CVE-2022-1786/
+status: verified

@@ -1,0 +1,24 @@
+title: "Arbitrary overwrite (write-what-where) primitive intro"
+slug: arbitrary-overwrite-primitive-intro
+category: kernel
+platform: windows
+summary: Bir write-what-where primitive'i, attacker'ın seçtiği bir değeri attacker'ın seçtiği bir kernel adresine yazmasına olanak tanır; klasik Windows escalation path'i HalDispatchTable+0x4'ü overwrite eder ve sonra NtQueryIntervalProfile üzerinden execution'ı tetikler.
+prerequisites: []
+see_also:
+  - haldispatchtable-hijack-via-ntqueryintervalprofile
+  - commit-creds
+  - return-oriented-programming
+  - kernel-rop-stack-pivot
+  - dirtycred-credential-swap
+  - ret2usr
+  - token-stealing-shellcode-smep-bypass
+sources:
+  - title: "Connor McGarr — Windows Kernel Exploitation: Arbitrary Overwrites (Write-What-Where)"
+    url: "https://connormcgarr.github.io/Kernel-Exploitation-2/"
+  - title: "FuzzySecurity — Part 11: Kernel Exploitation → Write-What-Where"
+    url: "https://fuzzysecurity.com/tutorials/expDev/15.html"
+  - title: "rootkits.xyz — Windows Kernel Exploitation Tutorial Part 3: Arbitrary Memory Overwrite"
+    url: "https://rootkits.xyz/blog/2017/09/kernel-write-what-where/"
+  - title: "Osanda Malith — Windows Kernel Exploitation – Arbitrary Overwrite"
+    url: "https://osandamalith.com/2017/06/14/windows-kernel-exploitation-arbitrary-overwrite/"
+status: verified

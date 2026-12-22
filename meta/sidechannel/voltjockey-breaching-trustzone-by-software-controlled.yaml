@@ -1,0 +1,10 @@
+title: 'VoltJockey: Breaching TrustZone by Software-Controlled Voltage Manipulation'
+slug: voltjockey-breaching-trustzone-by-software-controlled
+category: sidechannel
+summary: ARM (ve Intel) CPU'larını computation hatalarına glitch'lemek için DVFS voltage kontrolünü suistimal eden, TrustZone'un içinden/karşısında AES key çıkaran ve RSA forge eden, yalnızca software ile yapılan bir fault-injection saldırısı.
+prerequisites: []
+see_also: [clkscrew-exposing-the-perils-of-security-oblivious-energy, plundervolt, voltpillager, bypassing-isolated-execution-on-risc-v-with-fault-injection]
+sources:
+  - {title: "VoltJockey (CCS 2019)", url: "https://dl.acm.org/doi/pdf/10.1145/3319535.3354201"}
+  - {title: "ACM DL record", url: "https://dl.acm.org/doi/10.1145/3319535.3354201"}
+status: verified

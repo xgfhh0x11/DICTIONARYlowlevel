@@ -1,0 +1,13 @@
+title: IRDA use-after-free (CVE-2018-6554)
+slug: irda-use-after-free
+category: kernel
+platform: linux
+summary: irda_setsockopt(IRLMP_IAS_SET) üzerinden IrDA IAS hashbin'ine yeniden eklenen bir ias_object dangling bir queue entry'sine dönüşür; bu da bir bind() reference leak'iyle (CVE-2018-6554) eşleşen bir use-after-free (CVE-2018-6555) verir.
+prerequisites: []
+see_also: [kernel-low-fragmentation-heap-exploitation, setxattr-spray, arbitrary-read-via-msg-msg, n-gsm-tty-use-after-free]
+sources:
+  - title: "SSD Advisory – IRDA Linux Driver UAF"
+    url: https://ssd-disclosure.com/ssd-advisory-irda-linux-driver-uaf/
+  - title: "oss-sec: CVE-2018-6554 and CVE-2018-6555 — irda memory leak and use after free"
+    url: https://seclists.org/oss-sec/2018/q3/212
+status: verified

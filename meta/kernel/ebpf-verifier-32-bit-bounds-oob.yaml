@@ -1,0 +1,16 @@
+title: eBPF verifier 32-bit bounds OOB (CVE-2020-8835)
+slug: ebpf-verifier-32-bit-bounds-oob
+category: kernel
+alias_of: ebpf-improper-program-verification-oob
+platform: linux
+summary: >-
+  Verifier jmp32'den sonra 32-bit register bounds'unu yanlış çıkardı; attacker'ın runtime'dan
+  sapan verified bir scalar forge etmesine ve OOB kernel R/W için kontrolleri bypass etmesine
+  izin verdi.
+prerequisites: [ebpf-verifier-abuse]
+see_also: [ebpf-improper-program-verification-oob]
+sources:
+  - {title: "ZDI: CVE-2020-8835 Linux Kernel Privilege Escalation via Improper eBPF Program Verification", url: "https://www.thezdi.com/blog/2020/4/8/cve-2020-8835-linux-kernel-privilege-escalation-via-improper-ebpf-program-verification"}
+  - {title: "oss-security: CVE-2020-8835 Linux kernel bpf incorrect verifier vulnerability", url: "https://www.openwall.com/lists/oss-security/2020/03/30/3"}
+  - {title: "Fix commit 581738a681b6", url: "https://github.com/torvalds/linux/commit/581738a681b6faae5725c2555439189ca81c0f1f"}
+status: verified

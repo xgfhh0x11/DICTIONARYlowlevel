@@ -1,21 +1,11 @@
 title: Validate API invocation (CallerCheck)
 slug: validate-api-invocation
 category: mitigation
-summary: An EMET-lineage ROP mitigation that confirms a sensitive API was reached by a real `CALL` from
-  a valid caller, not by a `ret` into the API via a gadget.
-prerequisites:
-- emet
-see_also:
-- simulate-execution
-- arbitrary-code-guard
-- control-flow-guard
-- intel-cet-shadow-stack
-- windows-hardware-enforced-stack-protection
+summary: Hassas bir API'ye bir gadget üzerinden ret ile değil, geçerli bir caller'dan gelen gerçek bir CALL ile ulaşıldığını doğrulayan EMET soyundan bir ROP mitigation'ı.
+prerequisites: [emet, return-oriented-programming]
+see_also: [simulate-execution, stack-pivot, arbitrary-code-guard, control-flow-guard, intel-cet-shadow-stack, windows-hardware-enforced-stack-protection]
 sources:
-- title: Exploit protection reference — Validate API invocation (CallerCheck) — Microsoft Learn
-  url: https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference
-- title: Customize exploit protection (EnableRopCallerCheck) — Microsoft Learn
-  url: https://learn.microsoft.com/en-us/defender-endpoint/customize-exploit-protection
-- title: Moving Beyond EMET II – Windows Defender Exploit Guard — MSRC
-  url: https://msrc.microsoft.com/blog/2017/08/moving-beyond-emet-ii-windows-defender-exploit-guard/
+  - {title: "Exploit protection reference — Validate API invocation (CallerCheck) — Microsoft Learn", url: "https://learn.microsoft.com/en-us/defender-endpoint/exploit-protection-reference"}
+  - {title: "Customize exploit protection (EnableRopCallerCheck) — Microsoft Learn", url: "https://learn.microsoft.com/en-us/defender-endpoint/customize-exploit-protection"}
+  - {title: "Moving Beyond EMET II – Windows Defender Exploit Guard — MSRC", url: "https://msrc.microsoft.com/blog/2017/08/moving-beyond-emet-ii-windows-defender-exploit-guard/"}
 status: verified

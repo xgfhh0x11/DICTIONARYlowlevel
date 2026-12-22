@@ -1,0 +1,10 @@
+title: House of Storm
+slug: house-of-storm
+category: primitive
+summary: Bir unsorted-bin attack ile bir large-bin attack'i birleştirerek kontrol edilen bir adreste sahte bir chunk size forge et ve malloc'un o keyfi adresi döndürmesini sağla.
+prerequisites: [unsorted-bin-attack, large-bin-attack, overlapping-chunks]
+see_also: [unsorted-bin-attack, large-bin-attack, arbitrary-write-primitive]
+sources:
+  - title: "shellphish/how2heap — glibc_2.27/house_of_storm.c (Maxwell Dulin)"
+    url: https://github.com/shellphish/how2heap/blob/master/glibc_2.27/house_of_storm.c
+status: verified

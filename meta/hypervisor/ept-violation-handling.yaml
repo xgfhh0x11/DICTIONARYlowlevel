@@ -1,0 +1,18 @@
+title: EPT violation handling
+slug: ept-violation-handling
+category: hypervisor
+summary: Bir guest erişimi EPT translation'daki host-owned R/W/X permission bit'lerini ihlal ettiğinde tetiklenen hypervisor VM-exit path'i — her SLAT-tabanlı stealth ve introspection primitive'inin üzerine kurulduğu dispatch noktası.
+prerequisites:
+  - vm-exit-handler-interception
+see_also:
+  - ept-based-stealth-hooking
+  - ept-split
+  - ept-switch-single-step
+  - altp2m-views
+  - ve-virtualization-exception
+sources:
+  - title: "Hypervisor From Scratch – Part 7: Using EPT & Page-Level Monitoring Features"
+    url: https://rayanfam.com/topics/hypervisor-from-scratch-part-7/
+  - title: "Design of !epthook — HyperDbg Documentation"
+    url: https://docs.hyperdbg.org/design/features/vmm-module/design-of-epthook
+status: verified

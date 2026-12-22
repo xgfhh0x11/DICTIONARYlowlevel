@@ -1,0 +1,16 @@
+title: EPT Remapping (alternate-p2m view switching)
+slug: ept-remapping
+category: hypervisor
+summary: >-
+  Bir guest için birden çok Extended Page Table tut ve aktif EPTP'yi hot-swap
+  ederek farklı fiziksel-memory görünümleri sun — stealth EPT hooking'in temeli.
+prerequisites: []
+see_also: [ept-split, ept-based-stealth-hooking, altp2m-views, vmfunc-eptp-switching]
+sources:
+  - title: "Stealthy monitoring with Xen altp2m (Xen Project)"
+    url: https://xenproject.org/2016/04/13/stealthy-monitoring-with-xen-altp2m/
+  - title: "DRAKVUF wiki: Xen altp2m"
+    url: https://github.com/tklengyel/drakvuf/wiki/Xen-altp2m
+  - title: "Intel 64 & IA-32 SDM (EPT, Vol. 3C)"
+    url: https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html
+status: verified

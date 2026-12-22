@@ -1,0 +1,17 @@
+title: 'BREAKFAST: Confused Deputy on Infinity Fabric to Break SEV-SNP'
+slug: breakfast-confused-deputy-on-infinity-fabric-to-break-sev
+category: hypervisor
+summary: AMD'nin PSP'sini, hypervisor-controlled data ile benign PSP access'lerini üst üste bindirerek privileged Control-Fabric read/write'ları issue etmeye kandıran ve SEV-SNP garantilerini kıran bir interconnect-misconfiguration confused-deputy saldırısı.
+prerequisites: []
+see_also:
+  - fabricked-misconfiguring-infinity-fabric-to-break-sev-snp
+  - heckler-breaking-confidential-vms-with-malicious-interrupts
+  - tlb-poisoning-attacks-on-amd-sev
+  - severity-code-injection-attacks-against-encrypted-vms
+  - wesee-malicious-vc-interrupts-break-sev-snp
+sources:
+  - title: BreakFAST — XCA project page
+    url: https://xca-attacks.github.io/breakfast/
+  - title: BREAKFAST paper (IEEE S&P 2026)
+    url: https://www.shwetashinde.org/publications/breakfast_oakland26.pdf
+status: verified

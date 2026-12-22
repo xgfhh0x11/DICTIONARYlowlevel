@@ -1,0 +1,10 @@
+title: VMware SVGA uninitialized stack memory Pwn2Own (CVE-2017-4903)
+slug: vmware-svga-uninitialized-stack-memory-pwn2own
+category: hypervisor
+summary: SVGA device'ında uninitialized bir stack structure kullanımı stale stack verisini leak eder/ona dayanır ve bir guest'in host üzerinde kod çalıştırmasına izin verebilir.
+prerequisites: [use-of-uninitialized-variable, uninitialized-stack-variable-infoleak]
+see_also: [vmware-svga-heap-overflow-pwn2own-escape, vmware-xhci-uninitialized-stack-ace-pwn2own-escape, vmware-vmxnet3-uninitialized-stack-info-leak, vmware-workstation-backdoor-rpci-uninitialized-memory-escape]
+sources:
+  - {title: "VMSA-2017-0006 (Rapid7, CVE-2017-4903)", url: "https://www.rapid7.com/db/vulnerabilities/vmsa-2017-0006-cve-2017-4903-fusion/"}
+  - {title: "ZDI: VMware Exploitation through Uninitialized Buffers", url: "https://www.thezdi.com/blog/2018/3/1/vmware-exploitation-through-uninitialized-buffers"}
+status: verified

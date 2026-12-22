@@ -1,0 +1,17 @@
+title: Freelist poisoning
+slug: freelist-poisoning
+category: kernel
+platform: linux
+summary: SLUB freelist next-pointer'ını overwrite ederek allocation'ları yeniden yönlendir — ve tam tersine, bu overwrite'ı detectable ya da işe yaramaz kılmak için tasarlanan hardening ve debug poison değerleri.
+prerequisites: [slab-grooming]
+see_also: [freelist-corruption, fake-object-forgery, freelist-barrier-objects, cross-cache-attack]
+sources:
+  - title: "linux/mm/slub.c (torvalds/linux)"
+    url: https://raw.githubusercontent.com/torvalds/linux/master/mm/slub.c
+  - title: "linux/include/linux/poison.h (torvalds/linux)"
+    url: https://github.com/torvalds/linux/blob/master/include/linux/poison.h
+  - title: "mm: Add SLUB free list pointer obfuscation (v4)"
+    url: https://www.openwall.com/lists/kernel-hardening/2017/07/26/5
+  - title: "slub: improve bit diffusion for freelist ptr obfuscation (commit 1ad53d9fa3f6)"
+    url: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=1ad53d9fa3f6168ebcf48a50e08b170432da2257
+status: verified

@@ -1,0 +1,11 @@
+title: HEVD Arbitrary Write (Write-What-Where) scenario
+slug: hevd-arbitrary-write-scenario
+category: kernel
+platform: windows
+summary: HEVD write-what-where IOCTL'i — kontrol edilmeyen bir pointer write'ı, çağıranın kontrollü data'yı kontrollü bir kernel adresine yerleştirmesine izin verir.
+prerequisites: []
+see_also: [haldispatchtable-hijack-via-ntqueryintervalprofile, convert-write-where-to-write-what-where-via-gdi-objects, hevd-type-confusion-scenario, eprocess-token-stealing, arbitrary-overwrite-primitive-intro, dirty-pagetable-page-table-data-only-attack, hevd-use-after-free-scenario]
+sources:
+  - {title: "Windows Kernel Exploitation — Arbitrary Overwrites (Write-What-Where), Connor McGarr", url: "https://connormcgarr.github.io/Kernel-Exploitation-2/"}
+  - {title: "HackSysExtremeVulnerableDriver (GitHub)", url: "https://github.com/hacksysteam/HackSysExtremeVulnerableDriver"}
+status: verified

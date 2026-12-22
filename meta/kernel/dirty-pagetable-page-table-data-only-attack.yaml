@@ -1,0 +1,11 @@
+title: Dirty PageTable page-table data-only attack
+slug: dirty-pagetable-page-table-data-only-attack
+category: kernel
+platform: linux
+summary: Freed bir heap object'ini bir donanım page-table sayfasıyla overlap ettir, sonra bir PTE'yi corrupt ederek arbitrary physical read/write elde et; KASLR, SMAP, SMEP ve CFI'yı bypass et.
+prerequisites: [cross-cache-attack, page-uaf]
+see_also: [page-table-manipulation-attack, cross-cache-attack, dirtycred-credential-swap, seq-operations-function-pointer-overwrite-leak, pagejack-page-level-uaf, ret2page-dedicated-cache-uaf]
+sources:
+  - title: "Dirty Pagetable (Nicolas Wu)"
+    url: https://yanglingxi1993.github.io/dirty_pagetable/dirty_pagetable.html
+status: verified

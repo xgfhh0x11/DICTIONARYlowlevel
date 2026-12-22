@@ -1,0 +1,20 @@
+title: Secure Boot bypass via misused NVRAM variable (VU#806555, DTBios/BiosFlashShell)
+slug: secure-boot-bypass-via-misused-nvram-variable
+category: mitigation
+summary: Microsoft tarafından imzalı UEFI utility'leri (DTBios, BiosFlashShell), attacker'ın kontrol edebildiği IhisiParamBuffer NVRAM variable'ını memory pointer olarak okuyor ve gSecurity2 Secure Boot enforcement pointer'ını üzerine yazan bir arbitrary write veriyor (VU#806555 / CVE-2025-3052).
+prerequisites:
+  - secure-boot-bypass
+see_also:
+  - secure-boot-bypass-via-signed-uefi-app-nvram-write
+  - secure-boot-bypass-via-custom-pe-loader
+  - spi-flash-bios-write-protection-misconfig
+sources:
+  - title: "VU#806555: A Vulnerability in UEFI Applications allows for secure boot bypass via misused NVRAM variable - CERT/CC"
+    url: https://kb.cert.org/vuls/id/806555
+  - title: "CVE-2025-3052 - Wiz Vulnerability Database"
+    url: https://www.wiz.io/vulnerability-database/cve/cve-2025-3052
+  - title: "Another Crack in the Chain of Trust: Uncovering (Yet Another) Secure Boot Bypass - Binarly"
+    url: https://www.binarly.io/blog/another-crack-in-the-chain-of-trust
+  - title: "New Secure Boot flaw lets attackers install bootkit malware, patch now - BleepingComputer"
+    url: https://www.bleepingcomputer.com/news/security/new-secure-boot-flaw-lets-attackers-install-bootkit-malware-patch-now/
+status: verified

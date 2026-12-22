@@ -1,0 +1,12 @@
+title: XFRM xfrmi_changelink UAF (CVE-2025-38500)
+slug: xfrm-xfrmi-changelink-uaf
+category: kernel
+platform: linux
+summary: xfrmi_changelink() bir collect_md xfrm interface üzerindeki değişiklikleri reddetmiyordu; per-netns singleton'ı double-list ederek network-namespace teardown sırasında bir double free (use-after-free) oluşturuyordu.
+prerequisites: [use-after-free, double-free, refcount-imbalance-uaf]
+see_also: [slab-grooming, kmalloc-cache-feng-shui, cross-cache-attack, commit-creds]
+sources:
+  - {title: "NVD: CVE-2025-38500", url: "https://nvd.nist.gov/vuln/detail/CVE-2025-38500"}
+  - {title: "Vigilance.fr: Linux kernel use-after-free via xfrmi_changelink()", url: "https://www.globalsecuritymag.com/vigilance-fr-linux-kernel-use-after-free-via-xfrmi_changelink-analyzed-on-13-08.html"}
+  - {title: "SUSE security: CVE-2025-38500", url: "https://www.suse.com/security/cve/CVE-2025-38500.html"}
+status: verified

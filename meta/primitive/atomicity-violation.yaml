@@ -1,0 +1,14 @@
+title: Atomicity violation
+slug: atomicity-violation
+category: primitive
+summary: Kesintisiz çalıştığı varsayılan bir code region başka bir thread tarafından interleave edilir ve shared state'e yapılan birden fazla erişim boyunca bir invariant kırılır.
+prerequisites: []
+see_also: [race-condition, time-of-check-time-of-use, double-fetch-shared-memory-ring-toctou-from-guest-memory, signal-handler-race-condition, use-after-free]
+sources:
+  - title: "CWE-362: Race Condition (MITRE)"
+    url: https://cwe.mitre.org/data/definitions/362.html
+  - title: "OSTEP Ch.32: Concurrency Problems"
+    url: https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf
+  - title: Learning from Mistakes (Lu, Park, Seo, Zhou - ASPLOS 2008)
+    url: https://dl.acm.org/doi/10.1145/1353535.1346323
+status: verified

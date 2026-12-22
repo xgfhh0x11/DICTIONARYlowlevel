@@ -2,7 +2,7 @@
 
 [![validate](https://github.com/xgfhh0x11/DICTIONARYlowlevel/actions/workflows/validate.yml/badge.svg)](https://github.com/xgfhh0x11/DICTIONARYlowlevel/actions/workflows/validate.yml)
 [![pages](https://github.com/xgfhh0x11/DICTIONARYlowlevel/actions/workflows/pages.yml/badge.svg)](https://xgfhh0x11.github.io/DICTIONARYlowlevel/)
-[![entries](https://img.shields.io/badge/entries-150-indigo)](https://xgfhh0x11.github.io/DICTIONARYlowlevel/catalog/)
+[![entries](https://img.shields.io/badge/entries-1549-indigo)](https://xgfhh0x11.github.io/DICTIONARYlowlevel/catalog/)
 [![license CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-blue)](LICENSE)
 
 **ð Live site: <https://xgfhh0x11.github.io/DICTIONARYlowlevel/>** Â· [Full catalog](https://xgfhh0x11.github.io/DICTIONARYlowlevel/catalog/)
@@ -11,19 +11,18 @@ A source-backed encyclopedia of low-level security techniques â each entry 
 short, cross-referenced, cited card over kernel, hypervisor, microarchitecture,
 and firmware security.
 
-This repository is the **public defensive sample**: it ships the framework (the
-entry schema, a validating CI, and the MkDocs site) together with the full
-**defense** half of the corpus. The complete corpus â which also contains
-offensive primitives, exploitation case studies, and bypass techniques â is
-maintained separately and is access-gated. Nothing here is a weaponized how-to.
+This repository ships the **full corpus**: the framework (the entry
+schema, a validating CI, and the MkDocs site) together with every
+category — offensive techniques, exploitation primitives, and the
+defenses that stop them. Nothing here is a weaponized how-to; each entry
+is a cited, conceptual write-up that explains *why* a technique works.
 
-- **In this repo:** 150 hardening / mitigation / detection entries, plus the
-  schema + validator + CI that keep the whole corpus honest.
-- **Deliberately not here:** entries whose subject is an attack, a mitigation
-  *bypass*, a spraying/leak primitive, or a firmware implant. 61 such entries
-  were screened out of the mitigation set for this public sample, and the
-  offensive categories (`primitive`, `kernel`-exploit, `hypervisor`-escape) are
-  not published here at all.
+- **In this repo:** ~1,549 entries across `kernel`, `hypervisor`,
+  `primitive`, `sidechannel`, `arch`, and `mitigation`, plus the schema +
+  validator + catalog generator that keep the whole corpus honest.
+- **Data model:** every entry is a prose card plus a structured YAML
+  sidecar; CI validates the sidecars and regenerates the catalog so the
+  overview can never drift from the data.
 
 ## What an entry looks like
 

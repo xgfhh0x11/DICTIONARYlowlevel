@@ -1,0 +1,13 @@
+title: Pwning the all Google phone with a non-Google bug (CVE-2022-38181)
+slug: pwning-the-all-google-phone-with-a-non-google-bug
+category: kernel
+alias_of: mali-gpu-iommu-race
+platform: linux
+summary: JIT memory free etmede bir Arm Mali GPU driver use-after-free'i — unprivileged bir app'ten erişilebilir — Pixel 6'da root'a zincirlendi (GHSL-2022-054 / CVE-2022-38181).
+prerequisites: [use-after-free]
+see_also: [mali-gpu-iommu-race]
+sources:
+  - {title: "Pwning Pixel 6 with a leftover patch — GitHub Security Lab blog", url: "https://github.blog/security/vulnerability-research/pwning-pixel-6-with-a-leftover-patch/"}
+  - {title: "GHSL-2022-054: UAF in the Arm Mali Kernel driver (CVE-2022-38181)", url: "https://securitylab.github.com/advisories/GHSL-2022-054_Arm_Mali/"}
+  - {title: "Arm Vulnerability Leads to Code Execution, Root on Pixel 6 — SecurityWeek", url: "https://www.securityweek.com/arm-vulnerability-leads-to-code-execution-root-on-pixel-6-phones/"}
+status: verified

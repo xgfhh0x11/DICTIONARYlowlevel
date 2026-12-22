@@ -1,0 +1,15 @@
+title: VMCB (Virtual Machine Control Block) manipulation
+slug: vmcb-manipulation
+category: hypervisor
+summary: VMRUN tarafından kullanılan AMD-V (SVM) VMCB control-area intercept'lerini ve state-save field'larını düzenleyerek guest yürütmesini yapılandırmak ya da host SVM ayrıcalığıyla guest/host sınırını zayıflatmak.
+prerequisites: []
+see_also:
+  - vmcb-clean-bits
+  - vmcs-manipulation
+  - vmmcall-intercept
+sources:
+  - title: "AMD64 / Secure Virtual Machine Architecture Reference Manual (Pacifica)"
+    url: https://www.0x04.net/doc/amd/33047.pdf
+  - title: "Back Engineering: AMD-V Hypervisor Development — VMCB and VMRUN"
+    url: https://blog.back.engineering/04/08/2022/
+status: verified

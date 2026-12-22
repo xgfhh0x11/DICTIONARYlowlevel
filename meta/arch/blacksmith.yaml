@@ -1,0 +1,24 @@
+title: Blacksmith
+slug: blacksmith
+category: arch
+summary: >-
+  In-DRAM Target Row Refresh'i yenmek için non-uniform, frequency-domain hammering
+  pattern'leri (frequency / phase / amplitude) üreten bir Rowhammer fuzzer'ı — test
+  edilen 40 DDR4 DIMM'in hepsinde bit flip.
+prerequisites:
+  - rowhammer
+  - dram-bank-row-addressing-reverse-engineering
+see_also:
+  - trrespass
+  - many-sided-rowhammer
+  - double-sided-rowhammer
+  - hammerscope
+  - zenhammer
+sources:
+  - title: "BLACKSMITH: Scalable Rowhammering in the Frequency Domain (IEEE S&P 2022)"
+    url: https://comsec.ethz.ch/wp-content/files/blacksmith_sp22.pdf
+  - title: "Blacksmith - COMSEC ETH Zürich project page"
+    url: https://comsec.ethz.ch/research/dram/blacksmith/
+  - title: "comsec-group/blacksmith source"
+    url: https://github.com/comsec-group/blacksmith
+status: verified

@@ -1,0 +1,12 @@
+title: Arbitrary read primitive
+slug: arbitrary-read-primitive
+category: primitive
+summary: "Bir \"read-where\": programın dereference edip açığa çıkardığı bir pointer'ı etkile; böylece bir read'i, attacker'ın seçtiği herhangi bir adresten okumaya çevir."
+prerequisites: []
+see_also: [arbitrary-write-primitive, format-string-read, address-leak, relative-read-write, buffer-over-read]
+sources:
+  - title: Format String Bug - ir0nstone Notes
+    url: https://ir0nstone.gitbook.io/notes/binexp/stack/format-string
+  - title: "Format String Exploitation: A Hands-On Exploration for Linux (NVISO Labs)"
+    url: https://blog.nviso.eu/2024/05/23/format-string-exploitation-a-hands-on-exploration-for-linux/
+status: verified

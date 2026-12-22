@@ -1,0 +1,12 @@
+title: Hyper-V vSMB guest-to-host RCE (CVE-2018-0961)
+slug: hyper-v-vsmb-guest-to-host-rce
+category: hypervisor
+summary: Hyper-V'nin VM worker process içindeki vSMB server'ı, guest tarafından sağlanan vSMB packet verisini düzgün validate etmiyor; authenticated bir guest'in host state'ini bozmasına ve host üzerinde kod çalıştırmasına izin veriyor.
+prerequisites: [hyper-v-enlightenments]
+see_also: [hyper-v-ide-emulator-guest-to-host-escape, hyper-v-input-validation-guest-to-host-rce, hyper-v-guest-to-host-rce, hyper-v-ide-storage-emulator-guest-to-host-rce]
+sources:
+  - {title: "CVE-2018-0961 — Rapid7 Vulnerability Database", url: "https://www.rapid7.com/db/vulnerabilities/msft-cve-2018-0961/"}
+  - {title: "Attacking the VM Worker Process — Microsoft MSRC", url: "https://www.microsoft.com/en-us/msrc/blog/2019/09/attacking-the-vm-worker-process"}
+  - {title: "Joe Bialek — Black Hat USA 2018 speaker page", url: "https://www.blackhat.com/us-18/speakers/Joe-Bialek.html"}
+  - {title: "CVE-2018-0961 — VulDB entry", url: "https://vuldb.com/?id.117444"}
+status: verified

@@ -1,0 +1,14 @@
+title: Speculative Probing Code-Region Derandomization (BlindSide variant)
+slug: speculative-probing-code-region-derandomization
+category: mitigation
+summary: Crash-bastırılmış speculative control-flow hijacking, tek bir memory write'ı, fine-grained ve execute-only şemalar dahil kernel kodunu hiç crash olmadan derandomize eden bir blind probing primitive'ine dönüştürür.
+prerequisites: [kernel-address-space-layout-randomization]
+see_also: [kernel-control-flow-integrity, fineibt, indirect-branch-prediction-barrier, blindside]
+sources:
+  - title: "Speculative Probing: Hacking Blind in the Spectre Era (BlindSide, CCS 2020)"
+    url: https://download.vusec.net/papers/blindside_ccs20.pdf
+  - title: "VUSec BlindSide project page"
+    url: https://www.vusec.net/projects/blindside/
+  - title: "The Register: Don't be BlindSided"
+    url: https://www.theregister.com/2020/09/10/dont_be_blindsided_speculative_memory/
+status: verified

@@ -1,0 +1,20 @@
+title: eBPF tail_call OOB via incorrect value range (CVE-2022-2905)
+slug: ebpf-tail-call-oob-via-incorrect-value-range
+category: kernel
+alias_of: ebpf-tail-call-oob
+platform: linux
+summary: >-
+  Verifier sabit bir tail-call index'ini tnum_range (bir bitmask superset) ile kontrol etti,
+  bir OOB PROG_ARRAY index'inin geçmesine izin verdi ve bir out-of-bounds read'e yol açtı.
+prerequisites:
+  - ebpf-verifier-abuse
+see_also:
+  - ebpf-tail-call-oob
+sources:
+  - title: "NVD - CVE-2022-2905"
+    url: https://nvd.nist.gov/vuln/detail/CVE-2022-2905
+  - title: "Fix commit a657182a5c51"
+    url: https://github.com/torvalds/linux/commit/a657182a5c5150cdfacb6640aad1d2712571a409
+  - title: "LWN: Linux 5.15.64 announcement"
+    url: https://lwn.net/Articles/906630/
+status: verified

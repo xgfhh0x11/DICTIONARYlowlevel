@@ -1,0 +1,13 @@
+title: QEMU PVRDMA REG_DSRHIGH uninit pointer (CVE-2021-3608)
+slug: qemu-pvrdma-reg-dsrhigh-uninit-pointer
+category: hypervisor
+summary: Guest'in PVRDMA_REG_DSRHIGH'a yaptığı bir write, QEMU'yu düzgün şekilde initialize edilmemiş bir ring->pages array'i ile pvrdma_ring_init()'ten geçirir; böylece rdma_pci_dma_unmap()'e uninitialized bir pointer geçirilir — undefined behavior ve bir host crash'i.
+prerequisites: [access-of-uninitialized-pointer]
+see_also: [qemu-pvrdma-create-mr-mremap-flaw, qemu-pvrdma-shared-buffer-use-after-free, null-pointer-dereference, qemu-pvrdma-page-table-oob-read-dos]
+sources:
+  - {title: "Red Hat Bugzilla — CVE-2021-3608 pvrdma uninitialized memory unmap in pvrdma_ring_init()", url: "https://bugzilla.redhat.com/show_bug.cgi?id=1973383"}
+  - {title: "NVD — CVE-2021-3608", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-3608"}
+  - {title: "Ubuntu security — CVE-2021-3608", url: "https://ubuntu.com/security/CVE-2021-3608"}
+  - {title: "Red Hat Bugzilla — CVE-2021-3607 pvrdma unchecked malloc size due to integer overflow in init_dev_ring()", url: "https://bugzilla.redhat.com/show_bug.cgi?id=1973349"}
+  - {title: "NVD — CVE-2021-3607", url: "https://nvd.nist.gov/vuln/detail/CVE-2021-3607"}
+status: verified

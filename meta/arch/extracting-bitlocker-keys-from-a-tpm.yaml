@@ -1,0 +1,19 @@
+title: Extracting BitLocker keys from a TPM (LPC/SPI bus sniffing, TPM-only mode)
+slug: extracting-bitlocker-keys-from-a-tpm
+category: arch
+summary: >-
+  Varsayılan TPM-only modunda, BitLocker'ın Volume Master Key'i TPM tarafından
+  unseal edilir ve LPC/SPI bus üzerinden CPU'ya açık (plaintext) gönderilir;
+  burada bir bus sniffer onu yakalayabilir.
+prerequisites: []
+see_also:
+  - tpm-genie-interposer-attacks-against-the-trusted-platform
+  - tpm-fail-tpm-meets-timing-and-lattice-attacks
+sources:
+  - title: "Pulse Security - Extracting BitLocker keys from a TPM"
+    url: https://pulsesecurity.co.nz/articles/TPM-sniffing
+  - title: "SySS-Research - icestick-lpc-tpm-sniffer (FPGA LPC bus sniffing tool)"
+    url: https://github.com/SySS-Research/icestick-lpc-tpm-sniffer
+  - title: "SCRT Team Blog - TPM sniffing"
+    url: https://blog.scrt.ch/2021/11/15/tpm-sniffing/
+status: verified

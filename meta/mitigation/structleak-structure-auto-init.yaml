@@ -1,17 +1,12 @@
 title: STRUCTLEAK structure auto-init
 slug: structleak-structure-auto-init
 category: mitigation
-summary: A GCC-plugin hardening (ported from grsecurity/PaX) that zero-initializes on-stack structures
-  the compiler would otherwise leave uninitialized, closing a common source of kernel stack infoleaks.
+summary: Compiler'ın aksi halde uninitialized bırakacağı on-stack structure'ları zero-initialize eden bir GCC-plugin hardening'i (grsecurity/PaX'ten port edilmiş); yaygın bir kernel stack infoleak kaynağını kapatır.
 prerequisites: []
-see_also:
-- stack-variable-auto-init
-- stackleak-stack-erase-on-syscall-return
-- init-on-alloc
-- hardened-usercopy
+see_also: [stack-variable-auto-init, stackleak-stack-erase-on-syscall-return, init-on-alloc, hardened-usercopy]
 sources:
-- title: 'Linux kernel docs: Kernel Self-Protection (Memory initialization)'
-  url: https://docs.kernel.org/security/self-protection.html
-- title: 'Linux Kernel Driver DataBase: CONFIG_GCC_PLUGIN_STRUCTLEAK'
-  url: https://cateee.net/lkddb/web-lkddb/GCC_PLUGIN_STRUCTLEAK.html
+  - title: "Linux kernel docs: Kernel Self-Protection (Memory initialization)"
+    url: https://docs.kernel.org/security/self-protection.html
+  - title: "Linux Kernel Driver DataBase: CONFIG_GCC_PLUGIN_STRUCTLEAK"
+    url: https://cateee.net/lkddb/web-lkddb/GCC_PLUGIN_STRUCTLEAK.html
 status: verified

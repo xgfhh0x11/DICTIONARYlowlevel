@@ -1,0 +1,21 @@
+title: EchoLoad
+slug: echoload
+category: sidechannel
+summary: >-
+  Physically-backed kernel adreslerini tespit etmek için stall eden bir load'u,
+  transient çalışmış (ama sıfırlanmış) illegal bir load'dan ayırt et; böylece
+  Meltdown/MDS'e dirençli CPU'larda ve JavaScript'ten bile KASLR'ı kır.
+prerequisites:
+  - flush-reload
+see_also:
+  - flare-targeted-kaslr-breaks
+  - drk
+  - entrybleed
+  - prefetch-side-channel-attack
+  - tagbleed-tagged-tlb-kaslr-break
+sources:
+  - title: "KASLR: Break It, Fix It, Repeat (ASIA CCS 2020)"
+    url: https://www.cc0x1f.net/publications/kaslr.pdf
+  - title: "KASLR: Break It, Fix It, Repeat — ACM Digital Library"
+    url: https://dl.acm.org/doi/abs/10.1145/3320269.3384747
+status: verified

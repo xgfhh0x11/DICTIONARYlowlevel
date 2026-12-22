@@ -1,0 +1,24 @@
+title: EPT-based stealth hooking
+slug: ept-based-stealth-hooking
+category: hypervisor
+summary: "Bir inline patch'i ya da breakpoint'i guest'ten gizlemek: hook'lanmış bir host frame'inden execute edilen byte'lar sunulurken, aynı GPA'nın her read'i şeffaf biçimde temiz, patch'siz frame'e yönlendirilir."
+prerequisites:
+  - ept-violation-handling
+  - ept-split
+  - altp2m-views
+see_also:
+  - ept-switch-single-step
+  - ept-hook-page-table-monitoring
+  - shadow-page-mapping
+  - npt-based-hooking
+  - drakvuf-stealth-int3-breakpoint-injection
+  - ept-remapping
+  - execute-only-ept-page
+sources:
+  - title: "Design of !epthook — HyperDbg Documentation"
+    url: https://docs.hyperdbg.org/design/features/vmm-module/design-of-epthook
+  - title: "Design of !epthook2 — HyperDbg Documentation"
+    url: https://docs.hyperdbg.org/design/features/vmm-module/design-of-epthook2
+  - title: "tandasat/DdiMon — stealth EPT hooks"
+    url: https://github.com/tandasat/DdiMon
+status: verified

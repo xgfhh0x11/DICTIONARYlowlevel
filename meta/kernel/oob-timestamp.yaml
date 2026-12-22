@@ -1,0 +1,11 @@
+title: oob_timestamp (CVE-2020-3837)
+slug: oob-timestamp
+category: kernel
+platform: xnu
+summary: IOAccelCommandQueue2::processSegmentKernelCommand() içindeki bir header-size hesaplama hatası, pageable bir shared-memory region'ın sonundan 8 byte'a kadar timestamp verisini taşırarak yazar; tam iOS/macOS kernel read/write'a dönüştürüldü.
+prerequisites: [iokit-driver-userclient-exploitation, kalloc-zone-grooming]
+see_also: [kernel-task-port, mach-port-use-after-free, iosurface-property-spray, iokit-driver-userclient-exploitation, arbitrary-physical-mapping-primitive]
+sources:
+  - {title: "iOS/macOS – Out-of-Bounds Timestamp Write in IOAccelCommandQueue2::processSegmentKernelCommand() (Exploit-DB 48035)", url: "https://www.exploit-db.com/exploits/48035"}
+  - {title: "A survey of recent iOS kernel exploits (Project Zero)", url: "https://projectzero.google/2020/06/a-survey-of-recent-ios-kernel-exploits.html"}
+status: verified

@@ -1,0 +1,17 @@
+title: VirtualBox Core privilege escalation (CVE-2023-22098)
+slug: virtualbox-core-privilege-escalation
+category: hypervisor
+summary: VirtualBox'ın virtio-net VLAN handling'inde ters çevrilmiş bir bounds check, guest tarafından verilen bir VLAN ID'sini out-of-bounds bir array write'a dönüştürerek guest-to-host escape'e olanak tanır.
+prerequisites: []
+see_also:
+  - out-of-bounds-write
+  - virtualbox-core-escape
+  - virtualbox-core-takeover
+  - virtualbox-core-dos
+  - virtualbox-e1000-e1kcsum16-out-of-bounds-read
+sources:
+  - title: NVD — CVE-2023-22098
+    url: https://nvd.nist.gov/vuln/detail/CVE-2023-22098
+  - title: Google Security Research — GHSA-q7p4-pxjx-6h42
+    url: https://github.com/google/security-research/security/advisories/GHSA-q7p4-pxjx-6h42
+status: verified

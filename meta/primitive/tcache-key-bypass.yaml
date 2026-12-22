@@ -1,0 +1,14 @@
+title: tcache key bypass
+slug: tcache-key-bypass
+category: primitive
+summary: glibc 2.29+'ın free edilmiş tcache chunk'larına damgaladığı key alanını overwrite ederek, double-free guard'ının chunk'ı artık tanımamasını ve ikinci bir free'nin başarılı olmasını sağlamak.
+prerequisites: [use-after-free, double-free]
+see_also: [tcache-dup, tcache-poisoning, safe-linking-bypass]
+sources:
+  - title: "glibc 2.35 malloc/malloc.c (tcache_entry, tcache_key, _int_free double-free check)"
+    url: https://raw.githubusercontent.com/bminor/glibc/glibc-2.35/malloc/malloc.c
+  - title: "Tcache Keys (ir0nstone notes)"
+    url: https://ir0nstone.gitbook.io/notes/binexp/heap/tcache-keys
+  - title: "malloc: tcache double free check (glibc commit bcdaad21)"
+    url: https://gitlab.com/freedesktop-sdk/mirrors/sourceware/glibc/commit/bcdaad21d4635931d1bd3b54a7894276925d081d
+status: verified

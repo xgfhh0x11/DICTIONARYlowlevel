@@ -1,0 +1,20 @@
+title: StackDefiler (Losing Control CFI bypass)
+slug: stackdefiler
+category: mitigation
+summary: Writable stack memory'de compiler tarafından spill edilmiş, zaten doğrulanmış
+  control-flow pointer'larını bozup check'i geçtikten sonra yenen bir CFI bypass'ı
+  (TOCTTOU).
+prerequisites:
+- clang-cfi
+- kernel-control-flow-integrity
+see_also:
+- intel-cet-shadow-stack
+- intel-cet-supervisor-shadow-stack
+- fineibt
+- windows-control-flow-guard
+sources:
+- title: https://dl.acm.org/doi/10.1145/2810103.2813671
+  url: https://dl.acm.org/doi/10.1145/2810103.2813671
+- title: https://ics.uci.edu/~perl/publication/losing_control/
+  url: https://ics.uci.edu/~perl/publication/losing_control/
+status: verified

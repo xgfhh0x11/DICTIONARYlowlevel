@@ -1,0 +1,12 @@
+title: PartitionAlloc cross-bucket overflow
+slug: partitionalloc-cross-bucket-overflow
+category: primitive
+summary: Bir PartitionAlloc bucket'ının slot span'inden komşu memory'ye geçen lineer bir heap overflow'u kullanarak, size-isolation tasarımının ayrı tutmaya çalıştığı bir nesneyi bozmak.
+prerequisites: [heap-overflow-to-arbitrary-read-write, heap-grooming-feng-shui]
+see_also: [partitionalloc-double-free-to-arbitrary-allocation, partitionalloc-freelist-pointer-encoding-bypass, allocation-primitive-shaping, backuprefptr-bypass, use-after-free, partitionalloc-superpage-metadata-overwrite, partitionalloc-threadcache-freelist-corruption]
+sources:
+  - title: "PartitionAlloc design (buckets, slot spans, guard pages) — chromium.googlesource.com"
+    url: https://chromium.googlesource.com/chromium/src/+/main/base/allocator/partition_allocator/PartitionAlloc.md
+  - title: "Exploiting the libwebp Vulnerability, Part 2: Diving into Chrome Blink — DARKNAVY"
+    url: https://www.darknavy.org/blog/exploiting_the_libwebp_vulnerability_part_2/
+status: verified

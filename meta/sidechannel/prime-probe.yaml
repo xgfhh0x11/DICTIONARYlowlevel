@@ -1,0 +1,15 @@
+title: Prime+Probe
+slug: prime-probe
+category: sidechannel
+summary: >-
+  Bir cache set'ini kendi line'larınla doldur, victim'i çalıştır, sonra set'e
+  tekrar erişip süresini ölç — bir yavaşlama victim'in bir line'ı evict ettiğini,
+  o set'e dokunduğunu gösterir. Shared memory gerektirmez.
+prerequisites: [cache-eviction-set-construction, set-associative-cache-eviction, inclusive-llc-cross-core-eviction]
+see_also: [flush-reload, evict-reload, prime-scope, prime-prune-probe, prime-abort, javascript-prime-probe, drama]
+sources:
+  - title: "Last-Level Cache Side-Channel Attacks are Practical (Liu, Yarom, Ge, Heiser, Lee — IEEE S&P 2015)"
+    url: https://dl.acm.org/doi/10.1109/SP.2015.43
+  - title: "Cache Attacks and Countermeasures: the Case of AES (Osvik, Shamir, Tromer — CT-RSA 2006)"
+    url: https://eprint.iacr.org/2005/271
+status: verified

@@ -1,0 +1,12 @@
+title: Spook.js
+slug: spook-js
+category: sidechannel
+summary: Bir eTLD+1 paylaşan page'lerin aynı renderer process'inde toplandığı durumları exploit ederek Chrome'un Strict Site Isolation'ını yenen, ardından address space boyunca okumak için speculative type confusion kullanan bir JavaScript Spectre attack'ı.
+prerequisites: [spectre, flush-reload]
+see_also: [spectre-pht, spectre-btb, prime-probe]
+sources:
+  - title: "Spook.js: Attacking Chrome Strict Site Isolation via Speculative Execution (project site)"
+    url: https://www.spookjs.com/
+  - title: "Spook.js paper (PDF)"
+    url: https://www.spookjs.com/files/spook-js.pdf
+status: verified

@@ -1,0 +1,15 @@
+title: "Android GPU use-after-free LPE (CVE-2025-38352)"
+slug: android-gpu-use-after-free-lpe
+category: kernel
+platform: linux
+summary: "GPU alias'ına rağmen CVE-2025-38352 bir POSIX CPU-timers race'idir: zombie state'e ulaşan bir task, timer expiry ile eşzamanlı olarak handle_posix_cpu_timers()'ın hâlâ üzerinde gezdiği bir k_itimer'ı free eder; 32-bit Android'de in-the-wild exploit edilmiştir."
+prerequisites: [use-after-free, race-condition]
+see_also: [commit-creds, slab-grooming, refcount-imbalance-uaf]
+sources:
+  - title: "Android Security Bulletin — September 2025"
+    url: https://source.android.com/docs/security/bulletin/2025-09-01
+  - title: "PoC: poc-CVE-2025-38352 (farazsth98)"
+    url: https://github.com/farazsth98/poc-CVE-2025-38352
+  - title: "Racing the Zombie: PoC for Linux Kernel POSIX Timer Vulnerability (securityonline)"
+    url: https://securityonline.info/racing-the-zombie-poc-released-for-linux-kernel-posix-timer-vulnerability-cve-2025-38352/
+status: verified

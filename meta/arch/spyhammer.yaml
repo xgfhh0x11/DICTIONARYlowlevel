@@ -1,0 +1,10 @@
+title: SpyHammer (Rowhammer temperature side channel)
+slug: spyhammer
+category: arch
+summary: Rowhammer'ı bir sıcaklık side channel'ı olarak kullanmak; tetiklenen bit flip'lerin oranı DRAM sıcaklığıyla monoton şekilde korele olur ve ortam sıcaklığını açığa çıkarır.
+prerequisites: [rowhammer, memory-templating]
+see_also: [rowpress, hammerscope, fp-rowhammer]
+sources:
+  - title: "SpyHammer: Understanding and Exploiting RowHammer under Fine-Grained Temperature Variations (arXiv:2210.04084)"
+    url: https://arxiv.org/abs/2210.04084
+status: verified

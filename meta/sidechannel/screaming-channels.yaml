@@ -1,0 +1,21 @@
+title: Screaming Channels
+slug: screaming-channels
+category: sidechannel
+summary: >-
+  Bir mixed-signal çipte digital crypto EM leakage'i paylaşılan RF transmitter'a
+  couple olur ve antenna tarafından yayınlanır; santimetre menzilli bir power/EM
+  side channel'ı, AES key'lerini metrelerce uzaktan geri çıkaran bir uzaktan
+  saldırıya dönüştürür (Camurati ve diğ., CCS 2018).
+prerequisites:
+  - differential-power-analysis
+  - correlation-power-analysis
+see_also:
+  - correlation-power-analysis
+  - differential-power-analysis
+  - differential-electromagnetic-analysis
+  - multi-screaming-channel-attack
+  - template-attack
+sources:
+  - title: "Screaming Channels: When Electromagnetic Side Channels Meet Radio Transceivers (CCS 2018 preprint, EURECOM)"
+    url: https://www.s3.eurecom.fr/docs/ccs18_camurati_preprint.pdf
+status: verified

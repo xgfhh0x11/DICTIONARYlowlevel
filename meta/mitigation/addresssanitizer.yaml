@@ -1,15 +1,17 @@
 title: AddressSanitizer
 slug: addresssanitizer
 category: mitigation
-summary: Compiler instrumentation (`-fsanitize=address`) that uses shadow memory and redzones to catch
-  heap/stack/global overflows and use-after-free at the moment of access.
+summary: >-
+  heap/stack/global overflow'ları ve use-after-free'i tam erişim anında yakalamak
+  için shadow memory ve redzone'lar kullanan compiler instrumentation
+  (-fsanitize=address).
 prerequisites: []
 see_also:
-- hardware-assisted-addresssanitizer
-- arm-memory-tagging-extension
+  - hardware-assisted-addresssanitizer
+  - arm-memory-tagging-extension
 sources:
-- title: 'Clang documentation: AddressSanitizer'
-  url: https://clang.llvm.org/docs/AddressSanitizer.html
-- title: 'google/sanitizers wiki: AddressSanitizer algorithm'
-  url: https://github.com/google/sanitizers/wiki/AddressSanitizerAlgorithm
+  - title: "Clang documentation: AddressSanitizer"
+    url: https://clang.llvm.org/docs/AddressSanitizer.html
+  - title: "google/sanitizers wiki: AddressSanitizer algorithm"
+    url: https://github.com/google/sanitizers/wiki/AddressSanitizerAlgorithm
 status: verified

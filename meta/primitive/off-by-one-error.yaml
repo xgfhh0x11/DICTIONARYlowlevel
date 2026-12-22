@@ -1,0 +1,10 @@
+title: Off-by-one error
+slug: off-by-one-error
+category: primitive
+summary: Doğru değerden tam bir fazla (veya bir eksik) hesaplanan bir sınır, tek bir elemanın amaçlanan aralığın hemen dışında okunmasına ya da yazılmasına yol açar.
+prerequisites: []
+see_also: [off-by-null-poison-null-byte, heap-buffer-overflow, out-of-bounds-write, improper-validation-of-array-index]
+sources:
+  - title: "CWE-193: Off-by-one Error"
+    url: https://cwe.mitre.org/data/definitions/193.html
+status: verified

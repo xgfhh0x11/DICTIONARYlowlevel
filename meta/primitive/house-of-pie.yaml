@@ -1,0 +1,10 @@
+title: House of Pie
+slug: house-of-pie
+category: primitive
+summary: Self-repairing bir unsorted-bin attack üzerinden arena'nın top-chunk pointer'ının kontrolünü ele geçiren, sonra hiçbir info leak olmadan bir one_gadget'a inmek için ASLR'yi brute-force eden leakless bir glibc technique'i.
+prerequisites: [unsorted-bin-attack, fastbin-dup]
+see_also: [house-of-roman, partial-pointer-overwrite-aslr-bypass, malloc-hook-overwrite, top-chunk-extension, heap-grooming-feng-shui]
+sources:
+  - title: "Linux Heap Exploitation — House of Pie (y3a / cppblog)"
+    url: https://y3a.github.io/2021/11/27/house-of-pie/
+status: verified
