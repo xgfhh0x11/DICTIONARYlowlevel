@@ -25,7 +25,7 @@
     SVGA3D/guestrpc escape *class*; treat the specific CVE-to-component mapping per
     the cited advisories rather than the title.
 
-This is the modern successor to [Cloudburst](cloudburst.md) and the substrate for
+This is the modern successor to Cloudburst and the substrate for
 [SVGA II modern shader exploitation](vmware-svga-ii-3d-modern-shader-exploitation.md).
 
 ## Walkthrough

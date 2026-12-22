@@ -19,6 +19,8 @@ jobs:
         run: python tools/validate.py
       - name: Check the generated catalog is in sync
         run: python tools/gen_catalog.py --check
+      - name: Check the generated nav is in sync
+        run: python tools/gen_nav.py --check
 
   build:
     runs-on: ubuntu-latest

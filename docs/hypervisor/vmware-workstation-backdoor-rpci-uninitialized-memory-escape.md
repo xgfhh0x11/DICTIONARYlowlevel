@@ -20,7 +20,7 @@
     code execution — an out-of-VM escape.
 
 This is the same "trust guest-supplied device descriptors" failure class as the
-SVGA display escapes (see [Cloudburst](cloudburst.md)) and QEMU device-emulation
+SVGA display escapes (see Cloudburst) and QEMU device-emulation
 corruption (see
 [QEMU device-emulation MMIO/PIO callback memory corruption](qemu-device-emulation-mmio-pio-callback-memory-corruption.md)).
 

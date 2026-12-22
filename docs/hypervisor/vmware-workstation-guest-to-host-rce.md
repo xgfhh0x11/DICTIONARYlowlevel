@@ -16,7 +16,7 @@
     "may allow a guest to execute code on the host."
 
 This is the device-emulation memory-safety class shared by the VMware SVGA
-escapes (see [Cloudburst](cloudburst.md)) and by QEMU NIC emulation bugs (see
+escapes (see Cloudburst) and by QEMU NIC emulation bugs (see
 [QEMU e1000 large-packet buffer overflow](qemu-e1000-large-packet-buffer-overflow.md)).
 
 ## Walkthrough

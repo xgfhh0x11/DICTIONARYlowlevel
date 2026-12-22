@@ -87,4 +87,4 @@ QEMU 11.0.0). Conceptual path, illustrative fragment only:
 ## References
 
 - [Calif.io — MAD Bugs: QEMU and UTM Escape](https://blog.calif.io/p/mad-bugs-qemu-and-utm-escape)
-- Related: [3D Red Pill: virtio-gpu / virglrenderer heap overflow](3d-red-pill-virtio-gpu-virglrenderer-heap-overflow-guest-to.md), [SLIRP guest-to-host escape chain](qemu-slirp-guest-to-host-escape-chain.md), [virtio DMA reentrancy double-free](qemu-virtio-dma-reentrancy-double-free.md)
+- Related: 3D Red Pill: virtio-gpu / virglrenderer heap overflow, [SLIRP guest-to-host escape chain](qemu-slirp-guest-to-host-escape-chain.md), [virtio DMA reentrancy double-free](qemu-virtio-dma-reentrancy-double-free.md)
